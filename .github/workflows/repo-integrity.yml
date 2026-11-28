@@ -75,3 +75,6 @@ jobs:
 
       - name: Megabrain AI Discoverability regression tests
         run: python -m unittest tools.tests.test_ai_discoverability_contract -v
+
+      - name: GSC property separation regressions
+        run: python -m unittest tools.tests.test_check_gsc_property_binding -v
