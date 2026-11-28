@@ -1,9 +1,6 @@
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_gsc_property_binding import inspect_record
+from tools.check_gsc_property_binding import inspect_record
 
 
 class PropertyBindingTests(unittest.TestCase):
