@@ -1,6 +1,6 @@
 {
   "schema": "megabrain/ai-discoverability-work-queue/1",
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "policy": "Candidates require current-state triage; this queue is not an instruction to collect data or a quota.",
   "items": [
     {
@@ -366,6 +366,47 @@
         "owner-checked Google snapshot: 14398 impressions, 347 clicks, average position 8.2, 2026-08-23—2026-11-23",
         "assistant verification of Google metrics and live page content: NOT_PERFORMED"
       ]
+    },
+    {
+      "id": "AI-DISC-2026-010",
+      "title": "Separate Audio+ Search Console ownership and stop cross-site attribution",
+      "work_type": "analytics_integration",
+      "priority": "P0",
+      "status": "blocked_until_authorized_machine_access",
+      "market": "RU",
+      "language": "ru",
+      "service": "audio_plus_short_order",
+      "target_surface": "google_search_console",
+      "obstacle": "OpenSEO Audio+ project was selected on the studio's verified Google Search Console property, while the actual https://audio.plus/ URL-prefix property returned siteUnverifiedUser. The authorized read-only connector rejected binding it because verified access is missing. Studio web clicks must never become an Audio+ search or AI visibility baseline.",
+      "evidence_refs": [
+        "research/AI_DISCOVERABILITY_GSC_PROPERTY_SEPARATION_2026-11-29.md",
+        "https://gitlab.com/audioreclama/audio.plus/-/merge_requests/3",
+        "ops/ai-discoverability/PUBLISHING_AUTHORITY_2026-11-25.md"
+      ],
+      "decision_to_unlock": "Whether Audio+ has independently verified, property-specific Google organic discovery after the exact ownership file is published to the live application's root and recognized by Search Console.",
+      "hypothesis": "Binding the correct verified property and refusing foreign-domain metrics prevents false Audio+ performance claims and enables a trustworthy product-specific search baseline; it does not by itself increase traffic or AI citations.",
+      "success_criteria": [
+        "Check the active Audio+ site root and read-only hosting route before releasing the existing GSC ownership file; the old static master must not replace the live application.",
+        "Publish or request the website release only through the approved separate site release gate, not by merging static-source MR !3 alone.",
+        "Require a fresh GSC listing that marks https://audio.plus/ as a verified accessible property, not siteUnverifiedUser.",
+        "Bind only the OpenSEO Audio+ project to https://audio.plus/ after verification; keep the studio OpenSEO project bound to https://www.audio-reclama.ru/.",
+        "Run the offline cross-property validator against a dated manifest and compare the selected siteUrl returned by each subsequent data read.",
+        "Record search web clicks, AI answer mentions, website citations and paid orders as separate, independently verified metrics; never fabricate the Audio+ baseline.",
+        "Stop if no authorized route exists to establish GSC ownership; keep status BLOCKED/UNKNOWN and continue other repository-only discoverability tasks."
+      ],
+      "autonomy_class": "authorized_external_read_only",
+      "requires_new_measurement": true,
+      "measurement_guard": {
+        "decision_to_unlock": "Can Audio+ use its own GSC property as baseline without importing studio traffic?",
+        "minimum_sufficient_sample": "One verified-property read and one siteUrl-checked Search Console query for each of the two projects after the authorized release.",
+        "stop_rule": "Stop on absent ownership, missing website-release authority or wrong property; do not make repeated unauthorized verification attempts or buy credits.",
+        "cost_or_access_class": "existing_authorized_google_account_only_no_paid_checks"
+      },
+      "expected_effort": "low",
+      "risk": "medium",
+      "blocker": "Audio+ URL-prefix property is siteUnverifiedUser; existing source-only GitLab verification MR !3 is not a live-file deployment.",
+      "unblock_condition": "A permitted website operator publishes the exact existing verification file to the active audio.plus root and Google Search Console confirms verified property access; only then may the authenticated integration be selected.",
+      "validation_refs": []
     }
   ]
 }
