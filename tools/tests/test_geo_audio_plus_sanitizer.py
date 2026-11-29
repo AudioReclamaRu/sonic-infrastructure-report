@@ -147,6 +147,49 @@ class GeoAudioPlusSanitizerTests(unittest.TestCase):
             self.assertEqual(offers[0]["name"], "Verified test service")
         finally:
             build_geo_site.PRICES = original
+    def test_product_price_separate_from_currency_is_removed(self):
+        product = {
+            "@context": "https://schema.org", "@type": "Product",
+            "name": "Аудио+", "price": 1990, "priceCurrency": "RUB",
+            "url": "https://audio.plus/",
+        }
+        original = '<html><body><h1>Audio+ details</h1><script type="application/ld+json">' + json.dumps(product, ensure_ascii=False) + '</script></body></html>'
+        cleaned, changes = sanitize_html(original)
+        self.assertGreaterEqual(changes, 2)
+        payload = cleaned.split('<script type="application/ld+json">', 1)[1].split('</script>', 1)[0]
+        self.assertNotIn("price", json.loads(payload))
+        self.assertNotIn("priceCurrency", json.loads(payload))
+        self.assertEqual(inspect_html(cleaned), [])
+
+    def test_reject_raw_product_price_without_adjacent_currency(self):
+        product = {"@context": "https://schema.org", "@type": "Product",
+                   "name": "Audio+", "price": 1234, "priceCurrency": "RUB"}
+        raw = '<html><body><h1>Audio+</h1><aside class="audio-plus-source-status"></aside>' + '<script type="application/ld+json">' + json.dumps(product) + '</script></body></html>'
+        self.assertIn("unverified Audio+ structured price fields remain in JSON-LD", inspect_html(raw))
+
+    def test_other_brand_jsonld_price_is_not_removed(self):
+        graph = {
+            "@context": "https://schema.org", "@graph": [
+                {"@type": "Product", "name": "Audio+", "price": 1990, "priceCurrency": "RUB"},
+                {"@type": "Product", "name": "Other Brand Service", "price": 6500, "priceCurrency": "RUB"},
+            ]
+        }
+        raw = '<html><body><h1>Catalogue</h1><script type="application/ld+json">' + json.dumps(graph) + '</script></body></html>'
+        cleaned, _ = sanitize_html(raw)
+        payload = json.loads(cleaned.split('<script type="application/ld+json">', 1)[1].split('</script>', 1)[0])
+        self.assertNotIn("price", payload["@graph"][0])
+        self.assertEqual(payload["@graph"][1]["price"], 6500)
+        self.assertEqual(inspect_html(cleaned), [])
+
+    def test_nested_brand_identifies_audio_plus_price(self):
+        value = {"@context": "https://schema.org", "@type": "Product",
+                 "brand": {"@type": "Brand", "name": "Audio+"},
+                 "price": 1799, "priceCurrency": "RUB"}
+        raw = '<html><body><h1>Тарифы</h1><script type="application/ld+json">' + json.dumps(value) + '</script></body></html>'
+        cleaned, changes = sanitize_html(raw)
+        self.assertGreaterEqual(changes, 2)
+        self.assertEqual(inspect_html(cleaned), [])
+
     def test_non_audio_plus_page_is_unchanged(self):
         source = "<html><body><h1>IVR стоимость</h1><p>Расчёт индивидуальный.</p></body></html>"
         result, changes = sanitize_html(source)
