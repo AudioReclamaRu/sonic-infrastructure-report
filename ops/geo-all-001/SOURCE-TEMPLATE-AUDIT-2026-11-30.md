@@ -31,3 +31,16 @@
 - Добавлен `scripts/check_geo_press_patch.py`, проверка byte-exact отсутствия изменений вне двух абзацев. Её исполнение в локальном checkout, а также `php -l` и браузерный staging пока **NOT_TESTED**.
 - Реально запрошен GitLab MR pipeline, возвращено `HTTP 400: Missing CI config file`; это **BLOCKED_CI_CONFIG**, не тестовый PASS. Не создавать фиктивное «ALL GREEN» из статических проверок.
 - Производственная политика: **HOLD**, исходный звук, каталог, формы и вся регрессия не проверены на этом патче. Нет выпуска в прод.
+
+## Owner-authorized /feedbacks.html evidence hub — 2026-11-30 update
+
+The owner authorized direct improvement of `https://www.audio-reclama.ru/feedbacks.html`. **This supersedes the earlier two-link-paragraph candidate**, which remains documented above as a historical intermediate revision.
+
+- Draft GitLab [MR !169](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/merge_requests/169) now contains a compact, server-rendered RU/EN evidence hub, not a second award widget: exact WOW Awards 2018 Gold in radio advertising with organizer archive and Sostav, archived Biz360 2016/2018 editorial coverage, professionally identified Ruward listing, and source-matched service routes (radio advertising / voice catalogue / IVR).
+- Specific caveats distinguish historical business claims from live prices and mutable rating/review counts. No current legal continuity or 16-year website claim is introduced, and no fabricated ratings or endorsements appear.
+- Exact source HEAD at readback: `be9d52e450bd6d82d7b2ff24a10f5816c83f7973`; source changes only `ext/feedbacks.php` plus `scripts/check_geo_press_patch.py`. A temporary `.gitlab-ci.yml` was deliberately removed after an unsuccessful isolated CI run, to avoid changing the site's release pipeline.
+- Connector-side static check **21/21 structural assertions PASS**; removing precisely the new evidence fragments reconstructs `master` `ext/feedbacks.php` byte-for-byte, so existing review widgets, the award block, client logos, recommendation carousel, forms and audio-related source remain intact. This is **not** PHP lint, rendering QA or production proof.
+- [GitLab pipeline #3129694464](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/pipelines/3129694464) created successfully but both jobs were prevented from executing with reason `ci_quota_exceeded`. No job-level PASS; CI remains BLOCKED_QUOTA.
+- Before merge: run `php -l ext/feedbacks.php` and `python3 scripts/check_geo_press_patch.py --base-ref origin/master` in an authorized full Git checkout; inspect actual RU/EN HTML, desktop/mobile layout, all source links, page metadata, audio/catalog/form regressions. Independent PROD release and post-deploy AI-citation measurement remain on HOLD.
+
+**Current: SOURCE-REVIEW READY; CI BLOCKED_QUOTA; STAGING NOT_TESTED; PROD HOLD; AI CITATIONS UNKNOWN.**
