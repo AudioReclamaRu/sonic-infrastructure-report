@@ -56,6 +56,29 @@ NOTICE = (
 )
 
 
+PRICE_FIELDS = {"price", "priceCurrency", "lowPrice", "highPrice", "priceSpecification", "priceRange", "minPrice", "maxPrice"}
+
+
+def _audio_plus_identity(value: dict[str, Any]) -> bool:
+    """Identify a priced entity by its own name, ID, URL or brand, not unrelated siblings."""
+    return any(
+        AUDIO_PLUS_MARKER_RE.search(json.dumps(value[key], ensure_ascii=False))
+        for key in ("name", "@id", "url", "brand") if key in value
+    )
+
+
+def _has_audio_plus_price(value: Any, context: bool = False) -> bool:
+    """Reject machine-readable price keys even when amount and currency are separate."""
+    if isinstance(value, dict):
+        local = context or _audio_plus_identity(value)
+        if local and any(key in value for key in PRICE_FIELDS):
+            return True
+        return any(_has_audio_plus_price(item, local) for item in value.values())
+    if isinstance(value, list):
+        return any(_has_audio_plus_price(item, context) for item in value)
+    return False
+
+
 def _audio_plus_offer(node: Any) -> bool:
     if isinstance(node, dict):
         if node.get("@type") == "Offer":
@@ -86,11 +109,13 @@ def _sanitize_json(value: Any, question_context: str = "") -> tuple[Any, int]:
         return out, changes
     if isinstance(value, dict):
         local_context = question_context
-        q = value.get("name")
-        if isinstance(q, str) and AUDIO_PLUS_MARKER_RE.search(q):
-            local_context = q
+        if _audio_plus_identity(value):
+            local_context = "Audio+"
         out = {}
         for key, item in value.items():
+            if AUDIO_PLUS_MARKER_RE.search(local_context) and key in PRICE_FIELDS:
+                changes += 1
+                continue
             if key == "offers" and _audio_plus_offer(item):
                 changes += 1
                 continue
@@ -170,6 +195,8 @@ def inspect_html(html: str) -> list[str]:
             continue
         if _audio_plus_offer(data):
             errors.append("Audio+ Offer remains in JSON-LD")
+        if _has_audio_plus_price(data):
+            errors.append("unverified Audio+ structured price fields remain in JSON-LD")
         serialized = json.dumps(data, ensure_ascii=False)
         if AUDIO_PLUS_MARKER_RE.search(serialized) and PRICE_RE.search(serialized):
             errors.append("unverified Audio+ numeric price remains in JSON-LD")
