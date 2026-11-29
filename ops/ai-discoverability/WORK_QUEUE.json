@@ -389,7 +389,7 @@
         "Check the active Audio+ site root and read-only hosting route before releasing the existing GSC ownership file; the old static master must not replace the live application.",
         "Publish or request the website release only through the approved separate site release gate, not by merging static-source MR !3 alone.",
         "Require a fresh GSC listing that marks https://audio.plus/ as a verified accessible property, not siteUnverifiedUser.",
-        "Bind only the OpenSEO Audio+ project to https://audio.plus/ after verification; keep the studio OpenSEO project bound to https://www.audio-reclama.ru/.",
+        "Bind only the OpenSEO Audio+ project to https://audio.plus/ after verification; keep the studio OpenSEO project bound to https://www.audio-reclama.ru.",
         "Run the offline cross-property validator against a dated manifest and compare the selected siteUrl returned by each subsequent data read.",
         "Record search web clicks, AI answer mentions, website citations and paid orders as separate, independently verified metrics; never fabricate the Audio+ baseline.",
         "Stop if no authorized route exists to establish GSC ownership; keep status BLOCKED/UNKNOWN and continue other repository-only discoverability tasks."
