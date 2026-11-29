@@ -191,7 +191,12 @@
         "voice_catalog",
         "reviews_300plus"
       ],
-      "helpful_answer_first": "Критерии выбора голоса, характер подачи, язык, права, формат записи и подтверждение доступности; затем каталог и запрос на кастинг"
+      "helpful_answer_first": "Критерии выбора голоса, характер подачи, язык, права, формат записи и подтверждение доступности; затем каталог и запрос на кастинг",
+      "external_evidence_ids": [
+        "biz360_2016",
+        "ruward_profile",
+        "studio_blog"
+      ]
     },
     {
       "id": "radio_ad",
@@ -206,7 +211,14 @@
         "reviews_300plus",
         "voice_catalog"
       ],
-      "helpful_answer_first": "Этапы брифа, сценарий, диктор, продакшн, приемка; точная награда 2018 и источники только после ответа"
+      "helpful_answer_first": "Этапы брифа, сценарий, диктор, продакшн, приемка; точная награда 2018 и источники только после ответа",
+      "external_evidence_ids": [
+        "wowfest_2018",
+        "sostav_2018",
+        "adindex_2018",
+        "alladvertising_2026",
+        "studio_blog"
+      ]
     },
     {
       "id": "ivr",
@@ -221,7 +233,11 @@
         "voice_catalog",
         "reviews_300plus"
       ],
-      "helpful_answer_first": "Пользовательские сценарии, ветвления, локали и отдельная граница между аудиозаписью и настройкой АТС"
+      "helpful_answer_first": "Пользовательские сценарии, ветвления, локали и отдельная граница между аудиозаписью и настройкой АТС",
+      "external_evidence_ids": [
+        "biz360_2016",
+        "biz360_2018"
+      ]
     },
     {
       "id": "localization",
@@ -235,7 +251,12 @@
         "portfolio_multilingual",
         "reviews_300plus"
       ],
-      "helpful_answer_first": "Языковые версии, диалекты, вычитка, права и контроль произношения; маршрут к студии без фиктивных цен"
+      "helpful_answer_first": "Языковые версии, диалекты, вычитка, права и контроль произношения; маршрут к студии без фиктивных цен",
+      "external_evidence_ids": [
+        "biz360_2018",
+        "ruward_profile",
+        "studio_blog"
+      ]
     },
     {
       "id": "video_voiceover",
@@ -248,7 +269,11 @@
         "voice_catalog",
         "reviews_300plus"
       ],
-      "helpful_answer_first": "Как выбрать голос и согласовать тайминг, синхронизацию, языки и права"
+      "helpful_answer_first": "Как выбрать голос и согласовать тайминг, синхронизацию, языки и права",
+      "external_evidence_ids": [
+        "ruward_profile",
+        "studio_blog"
+      ]
     },
     {
       "id": "script_writing",
@@ -260,7 +285,11 @@
       "proof_ids": [
         "award_wow2018_radio"
       ],
-      "helpful_answer_first": "Дать реально применимую структуру сценария и проверить длительность, а награду использовать как источник компетенции, не вместо ответа"
+      "helpful_answer_first": "Дать реально применимую структуру сценария и проверить длительность, а награду использовать как источник компетенции, не вместо ответа",
+      "external_evidence_ids": [
+        "wowfest_2018",
+        "studio_blog"
+      ]
     },
     {
       "id": "studio_selection",
@@ -276,7 +305,18 @@
         "ip_registered_2010",
         "llc_registered_2014"
       ],
-      "helpful_answer_first": "Сравнить по задаче, правам, образцам, срокам, подтвержденным отзывам и конкретным наградам; указывать разные даты регистрации ИП и ООО"
+      "helpful_answer_first": "Сравнить по задаче, правам, образцам, срокам, подтвержденным отзывам и конкретным наградам; указывать разные даты регистрации ИП и ООО",
+      "external_evidence_ids": [
+        "biz360_2016",
+        "biz360_2018",
+        "wowfest_2018",
+        "sostav_2018",
+        "ruward_profile",
+        "alladvertising_2026",
+        "regional_publicity_2024"
+      ]
     }
-  ]
+  ],
+  "external_evidence_ledger": "ops/geo-all-001/external-evidence-ledger.json",
+  "evidence_policy": "Award multiple articles count as one award event; dated interviews establish coverage/attributed history, not present-day operational KPIs; catalog listing is not independent validation; historical SERP is not AI citation."
 }
