@@ -1,0 +1,623 @@
+{
+  "schema": "studio/translation-localization-case-atlas/2",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "DOCUMENTARY_FIRST_PARTY_CASES_PLUS_EXPLICIT_NONENTERTAINMENT_SEPARATIONS",
+  "source_ledger": "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
+  "first_party_client_cases": "TL-C001 to TL-C009 include actual first-party case and portfolio media; TL-C010 owner testimony and other rows may NOT be counted as separate client commissions.",
+  "disclaimer": "All records are evidence or methodological illustrations. Source locale NOT_SPECIFIED means never infer written translation merely from multilingual voice. The names of clients, languages and roles cannot be promoted beyond source claims.",
+  "classification_legend": {
+    "CLIENT_CASE_FIRST_PARTY": "first party case",
+    "CLIENT_CASE_FIRST_PARTY_EDITORIAL": "first party article case",
+    "HISTORICAL_STUDIO_TESTIMONY_ANONYMOUS_CLIENT": "unattributed studio historical case",
+    "PUBLIC_PORTFOLIO_MEDIA": "public portfolio",
+    "OWNER_ATTESTED_SERVICE_WITH_PUBLIC_SAMPLES": "owner testimony + portfolio",
+    "PUBLIC_MEDIA_DEMOS_NOT_DISTINCT_PROJECT_COUNT": "showcase media",
+    "PUBLIC_MEDIA_DEMOS_NEIGHBORING_SKILL": "voice sample only",
+    "EDUCATIONAL_ANALYSIS_NOT_CLIENT_CASE": "educational case not client",
+    "ILLUSTRATIVE_TEXT_REWRITE_NOT_CONFIRMED_CLIENT": "educational rewrite no client confirmation",
+    "INSTITUTIONAL_EDUCATION_NOT_CLIENT_CASE": "university visit",
+    "CROSS_CASE_SYNTHESIS_NOT_EXTRA_PROJECT": "cross-case synthetic relation",
+    "EDITIORIAL_ADVICE_NOT_CLIENT_CASE": "editorial source",
+    "EDITORIAL_INTELLECTUAL_SOURCE_NOT_CLIENT_CASE": "editorial source"
+  },
+  "entries": [
+    {
+      "id": "TL-C001",
+      "name": "Braun CoolTec — 6 целевых рынков",
+      "classification": "CLIENT_CASE_FIRST_PARTY",
+      "source_ids": [
+        "TL-S001",
+        "TL-S011"
+      ],
+      "source_locale": "EN",
+      "target_locale": [
+        "hu",
+        "sk",
+        "pl",
+        "am",
+        "lv",
+        "lt"
+      ],
+      "translation_proof": "STUDIO_SITE_DOCUMENTS_TRANSLATION_AND_ADAPTATION",
+      "documented_or_proposed_stages": [
+        "T0",
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-007",
+        "CAP-015",
+        "CAP-017",
+        "CAP-018",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "observed_facts": "Сервисная страница говорит о переводе с английского на шесть локализаций для Восточной Европы и Северной Африки.",
+      "limits": "Конкретный голос, формат дубляжа, sample rights, exact countries and QA logs не предъявлены; шесть языков не доказывают шесть независимых контрактов.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C002",
+      "name": "ABBYY — IVR, 214 файлов на четырёх языках",
+      "classification": "CLIENT_CASE_FIRST_PARTY",
+      "source_ids": [
+        "TL-S002",
+        "TL-S011"
+      ],
+      "source_locale": "ru",
+      "target_locale": [
+        "ru",
+        "en",
+        "fr",
+        "de"
+      ],
+      "translation_proof": "STUDIO_EXPLICITLY_DESCRIBES_EN_TRANSLATION_OTHER_TARGET_TEXT_ORIGIN_UNKNOWN",
+      "documented_or_proposed_stages": [
+        "T0",
+        "T1",
+        "T3",
+        "T5",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-017",
+        "CAP-020",
+        "CAP-021",
+        "CAP-033",
+        "CAP-037",
+        "CAP-039"
+      ],
+      "observed_facts": "Проектная страница документирует кастинг голосов и создание 214 файлов MP3 на RU/EN/FR/DE; перевод текста на английский указан как собственный этап.",
+      "limits": "Не приписывать собственный перевод на французский и немецкий без перечня реально переводившихся сценариев; нельзя считать это настройкой PBX.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C003",
+      "name": "Внуково — 11 языков, свыше 7 000 аудиотреков",
+      "classification": "CLIENT_CASE_FIRST_PARTY",
+      "source_ids": [
+        "TL-S003",
+        "TL-S011"
+      ],
+      "source_locale": "NOT_SPECIFIED",
+      "target_locale": [
+        "ru",
+        "en",
+        "de",
+        "es",
+        "el",
+        "tr",
+        "az",
+        "ro-MD",
+        "uz",
+        "tg",
+        "kk"
+      ],
+      "translation_proof": "FIRST_PARTY_HOME_LABEL_TRANSLATION_CASE_DETAILS_RECORDING_AND_DELIVERY",
+      "documented_or_proposed_stages": [
+        "T0",
+        "T2",
+        "T5",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-020",
+        "CAP-021",
+        "CAP-027",
+        "CAP-033",
+        "CAP-040",
+        "CAP-074"
+      ],
+      "observed_facts": "На сайте описаны 11 языковых направлений, кастинг, организация записи, монтаж, обработка и подготовка треков под систему аэропорта.",
+      "limits": "Молдавский в источнике назван так; тег ro-MD — нормализующая рабочая гипотеза, не утверждённая клиентская локаль. Нельзя утверждать собственный перевод всех 7 000 текстов или разработку системы.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C004",
+      "name": "РЖД — объявления Стриж / Сапсан по-русски и по-английски",
+      "classification": "CLIENT_CASE_FIRST_PARTY",
+      "source_ids": [
+        "TL-S004"
+      ],
+      "source_locale": "NOT_SPECIFIED",
+      "target_locale": [
+        "ru",
+        "en"
+      ],
+      "translation_proof": "MULTILINGUAL_VOICE_RECORDING_TRANSLATION_AUTHORSHIP_NOT_DOCUMENTED",
+      "documented_or_proposed_stages": [
+        "T0",
+        "T5",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-020",
+        "CAP-021",
+        "CAP-033",
+        "CAP-041"
+      ],
+      "observed_facts": "В собственном кейсе описана запись и подготовка двуязычных объявлений для поездов Стриж и Сапсан.",
+      "limits": "Язык оригинала, автор перевода и межъязыковой глоссарий не раскрыты; не приписывать аппаратуру.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C005",
+      "name": "«Русское богатство» — русское и английское телефонные приветствия",
+      "classification": "CLIENT_CASE_FIRST_PARTY_EDITORIAL",
+      "source_ids": [
+        "TL-S022"
+      ],
+      "source_locale": "ru",
+      "target_locale": [
+        "ru",
+        "en"
+      ],
+      "translation_proof": "STUDIO_EDITORIAL_DOCUMENTS_RU_TO_EN_TRANSLATION",
+      "documented_or_proposed_stages": [
+        "T0",
+        "T1",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-007",
+        "CAP-017",
+        "CAP-020",
+        "CAP-021",
+        "CAP-035"
+      ],
+      "observed_facts": "Архивный полный текст: сначала перевели русское приветствие, затем выбрали Ольгу Жуланову для RU и Silvia McClure для EN, подобрали музыку и подготовили 2 записи.",
+      "limits": "Не указаны дата фактического заказа, точные тексты, версии файлов, NDA и права на новое распространение; упомянутые голоса — исторические.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C006",
+      "name": "Амхарский видеоролик — оперативный международный кастинг",
+      "classification": "HISTORICAL_STUDIO_TESTIMONY_ANONYMOUS_CLIENT",
+      "source_ids": [
+        "TL-S014",
+        "TL-S023"
+      ],
+      "source_locale": "NOT_SPECIFIED",
+      "target_locale": [
+        "am"
+      ],
+      "translation_proof": "STUDIO_EDITORIAL_DESCRIBES_TRANSLATION_ADAPTATION_AND_RECORDING",
+      "documented_or_proposed_stages": [
+        "T0",
+        "T3",
+        "T4",
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-017",
+        "CAP-018",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "observed_facts": "Исторический материал студии прямо говорит о поиске амхарского диктора, текстовой адаптации и производстве озвучки неизвестного клиентского видеоролика.",
+      "limits": "Имя клиента, год, исходный язык, итоговая версия и связь с роликом Braun CoolTec не установлены; не объединять два кейса без первичной связки.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C007",
+      "name": "Mercedes-Benz — англоязычный пэкшот",
+      "classification": "CLIENT_CASE_FIRST_PARTY",
+      "source_ids": [
+        "TL-S005"
+      ],
+      "source_locale": "NOT_SPECIFIED",
+      "target_locale": [
+        "en"
+      ],
+      "translation_proof": "FOREIGN_LANGUAGE_VOICE_NO_SOURCE_TRANSLATION_EVIDENCE",
+      "documented_or_proposed_stages": [
+        "T0",
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-020",
+        "CAP-021",
+        "CAP-054",
+        "CAP-073"
+      ],
+      "observed_facts": "Сайт заявляет организацию англоязычной записи на BBC London и сопутствующую постобработку.",
+      "limits": "Не приписывать перевод сценария, использование британской студии как собственного филиала или автоматически current rights.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C008",
+      "name": "IGLA — французская озвучка видеоинфографики",
+      "classification": "PUBLIC_PORTFOLIO_MEDIA",
+      "source_ids": [
+        "TL-S006"
+      ],
+      "source_locale": "NOT_SPECIFIED",
+      "target_locale": [
+        "fr"
+      ],
+      "translation_proof": "FOREIGN_LANGUAGE_VOICE_TRANSLATION_ROLE_NOT_DOCUMENTED",
+      "documented_or_proposed_stages": [
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-018",
+        "CAP-020",
+        "CAP-031",
+        "CAP-066"
+      ],
+      "observed_facts": "Портфолио видеоозвучки представляет французскую версию инфографики IGLA.",
+      "limits": "Подтверждена речь на французском, не исходный язык, письменный перевод или производство графики.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C009",
+      "name": "JOKASAFE — русская озвучка видео финской компании",
+      "classification": "PUBLIC_PORTFOLIO_MEDIA",
+      "source_ids": [
+        "TL-S006"
+      ],
+      "source_locale": "NOT_SPECIFIED",
+      "target_locale": [
+        "ru"
+      ],
+      "translation_proof": "RUSSIAN_VOICE_TARGET_SOURCE_LANGUAGE_UNKNOWN",
+      "documented_or_proposed_stages": [
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-019",
+        "CAP-031"
+      ],
+      "observed_facts": "Портфолио показывает русскоязычную озвучку видео финской компании.",
+      "limits": "Страна происхождения клиента не означает, что исходная дорожка была на финском и что студия её перевела.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C010",
+      "name": "Аудиогиды на иностранных языках — несколько проектов",
+      "classification": "OWNER_ATTESTED_SERVICE_WITH_PUBLIC_SAMPLES",
+      "source_ids": [
+        "TL-S007",
+        "TL-S049"
+      ],
+      "source_locale": "NOT_SPECIFIED",
+      "target_locale": [],
+      "translation_proof": "OWNER_CONFIRMS_NON_RUSSIAN_PRODUCTION_NOT_SPECIFIC_TRANSLATION",
+      "documented_or_proposed_stages": [
+        "T0",
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-045",
+        "CAP-046"
+      ],
+      "observed_facts": "Владелец прямо подтвердил неоднократно выполненные аудиогиды не только на русском; сайт показывает три примера аудиогидов.",
+      "limits": "Три публичные записи не привязаны к конкретным иностранным локалям; точный состав проектов не установлен.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C011",
+      "name": "«Зоопарк», «Музейный город», «Вашингтон» — три аудиогида",
+      "classification": "PUBLIC_MEDIA_DEMOS_NOT_DISTINCT_PROJECT_COUNT",
+      "source_ids": [
+        "TL-S007"
+      ],
+      "source_locale": "NOT_SPECIFIED",
+      "target_locale": [],
+      "translation_proof": "FOREIGN_LANGUAGE_OR_TRANSLATION_UNPROVEN_FOR_INDIVIDUAL_DEMOS",
+      "documented_or_proposed_stages": [
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-045"
+      ],
+      "observed_facts": "На странице аудиокниг есть три отдельных файла/образца аудиогидов, в интерфейсе назван диктор Алексей Елёв.",
+      "limits": "Название «Вашингтон» не доказывает язык аудио или американского заказчика. Не считать проекты из TL-C010 этими же тремя.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C012",
+      "name": "Обучающие курсы — Axalta, Иркутскэнерго, Папа Джонс, «Физика 7»",
+      "classification": "PUBLIC_MEDIA_DEMOS_NEIGHBORING_SKILL",
+      "source_ids": [
+        "TL-S007"
+      ],
+      "source_locale": "NOT_SPECIFIED",
+      "target_locale": [],
+      "translation_proof": "VOICE_NARRATION_DOCUMENTED_TRANSLATION_NOT_PROVEN",
+      "documented_or_proposed_stages": [
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "related_cap_ids": [
+        "CAP-047"
+      ],
+      "observed_facts": "На сайте размещены четыре примера озвучки обучающих материалов.",
+      "limits": "Не заявлять выполненную локализацию курсов или интеграцию в LMS по наличию аудиозаписи.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C013",
+      "name": "Promethean ActivEngage — учебное AVT упражнение Веры Королёвой",
+      "classification": "EDUCATIONAL_ANALYSIS_NOT_CLIENT_CASE",
+      "source_ids": [
+        "TL-S020"
+      ],
+      "source_locale": "en",
+      "target_locale": [
+        "ru"
+      ],
+      "translation_proof": "STUDENT_TRANSLATION_EXERCISE_NOT_STUDIO_DELIVERABLE",
+      "documented_or_proposed_stages": [
+        "T1",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "related_cap_ids": [
+        "CAP-017"
+      ],
+      "observed_facts": "В подписанной статье Калинин описывает работу студентки Веры Королёвой с фрагментом ролика Promethean: сокращение, конкретизацию, чтение русской версии на тайминг.",
+      "limits": "НИКОГДА не выводить, что Promethean заказывала перевод у студии, что ученический вариант был выпущен или права на ролик принадлежат студии.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C014",
+      "name": "Англоязычная агротехническая реклама — исправление буквализмов",
+      "classification": "ILLUSTRATIVE_TEXT_REWRITE_NOT_CONFIRMED_CLIENT",
+      "source_ids": [
+        "TL-S020"
+      ],
+      "source_locale": "NOT_PROVEN",
+      "target_locale": [
+        "en"
+      ],
+      "translation_proof": "PEDAGOGICAL_EXAMPLE_SOURCE_ORIGINAL_NOT_KNOWN",
+      "documented_or_proposed_stages": [
+        "T1",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "related_cap_ids": [
+        "CAP-008",
+        "CAP-017"
+      ],
+      "observed_facts": "В подписанной статье приведены неестественные английские рекламные фразы и редакторская переформулировка ради понятной устной подачи.",
+      "limits": "Статья прямо допускает, что русский исходник неизвестен и реконструирован; не выдавать вымышленную RU-оригинальную фразу за реальный файл клиента.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C015",
+      "name": "Мастер-класс НГЛУ в студии по закадровой озвучке",
+      "classification": "INSTITUTIONAL_EDUCATION_NOT_CLIENT_CASE",
+      "source_ids": [
+        "TL-S034",
+        "TL-S035"
+      ],
+      "source_locale": "NOT_APPLICABLE",
+      "target_locale": [],
+      "translation_proof": "ACADEMIC_WORKSHOP_PROFESSIONAL_RELATIONSHIP_ONLY",
+      "documented_or_proposed_stages": [
+        "T1",
+        "T3",
+        "T5",
+        "T7"
+      ],
+      "related_cap_ids": [
+        "CAP-018"
+      ],
+      "observed_facts": "Официальная новость НГЛУ от февраля 2023 документирует встречу с участием Калинина, Демидовой и Хонина и работающую связку перевода с дикторской записью.",
+      "limits": "Не является сертификацией компании, универсальным утверждением авторства и не доказывает платный заказ НГЛУ.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C016",
+      "name": "ABBYY/Внуково/РЖД — кейсы голосовых библиотек с управлением версиями",
+      "classification": "CROSS_CASE_SYNTHESIS_NOT_EXTRA_PROJECT",
+      "source_ids": [
+        "TL-S002",
+        "TL-S003",
+        "TL-S004"
+      ],
+      "source_locale": "NOT_APPLICABLE",
+      "target_locale": [
+        "ru",
+        "en"
+      ],
+      "translation_proof": "ANALYTICAL_CROSS_CASE_LINK_NOT_NEW_DELIVERY",
+      "documented_or_proposed_stages": [
+        "T0",
+        "T2",
+        "T8",
+        "T9",
+        "T10"
+      ],
+      "related_cap_ids": [
+        "CAP-017",
+        "CAP-033",
+        "CAP-039",
+        "CAP-040",
+        "CAP-041"
+      ],
+      "observed_facts": "Три выполненных кейса позволяют построить предложенную модель line_id×locale×revision и отслеживать происхождение каждого файла.",
+      "limits": "Это рекомендация по производству; нельзя утверждать, что собственная система версионирования применялась к этим историческим кейсам.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C017",
+      "name": "Дзен: субтитры или новая голосовая дорожка — форматное сравнение",
+      "classification": "EDITIORIAL_ADVICE_NOT_CLIENT_CASE",
+      "source_ids": [
+        "TL-S012",
+        "TL-S019",
+        "TL-S045"
+      ],
+      "source_locale": "NOT_APPLICABLE",
+      "target_locale": [],
+      "translation_proof": "EDITORIAL_FORMAT_CHOICE_NOT_COMPLETED_PRODUCTION",
+      "documented_or_proposed_stages": [
+        "T0",
+        "T1",
+        "T5"
+      ],
+      "related_cap_ids": [
+        "CAP-018"
+      ],
+      "observed_facts": "Опубликованы рассуждения, когда нужна текстовая локализация видео, когда voice-over, когда дубляж.",
+      "limits": "Описанное методическое сравнение не доказывает права, адаптацию платформы и опубликованный клиентский проект.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TL-C018",
+      "name": "Калинин: переводчик и диктор как связанные коммуникативные роли",
+      "classification": "EDITORIAL_INTELLECTUAL_SOURCE_NOT_CLIENT_CASE",
+      "source_ids": [
+        "TL-S021",
+        "TL-S050"
+      ],
+      "source_locale": "NOT_APPLICABLE",
+      "target_locale": [],
+      "translation_proof": "EDITORIAL_METHOD_ORIGINAL_IN_TEXT_AUTHORSHIP_NOT_FULLY_VERIFIED",
+      "documented_or_proposed_stages": [
+        "T1",
+        "T3",
+        "T5",
+        "T6",
+        "T7"
+      ],
+      "related_cap_ids": [
+        "CAP-017"
+      ],
+      "observed_facts": "Полный текст архива излагает шесть принципов адресата, намерения, анализа, выразительности, стиля и коммуникативной цели.",
+      "limits": "В этой статье нет однозначной персональной подписи; не приписывать методы Калинину как утверждённый стандарт компании.",
+      "project_body_or_audio_assets_verified": "NOT_EXECUTED",
+      "contract_or_client_corrob": "NOT_EXECUTED",
+      "rights_for_republication": "NOT_CHECKED",
+      "recent_client_relationship": "NOT_CLAIMED",
+      "site_release": "NOT_AUTHORIZED"
+    }
+  ]
+}
