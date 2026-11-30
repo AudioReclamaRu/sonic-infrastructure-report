@@ -3,7 +3,6 @@
   "date": "2026-11-30",
   "brand": "Аудио-Реклама•ru",
   "source": {
-    "repository": "audioreclama/audio-reclama-ru-site",
     "mr": 167,
     "head": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
     "source_branch": "release/studio-master-candidate-20261129",
@@ -46,7 +45,8 @@
         "provider_content_sha256": "d28413ccf7ad1441e3b1add0cd4394f2e7bc8f0ec81d4b41dc2d7594f73ef871"
       }
     ],
-    "method": "Read exact GitLab blobs; remove HTML comments; match literal href attributes and FAQ article ids/headings in templates. Not a PHP execution, HTML DOM parser, routing crawl or independently recomputed SHA256. Dynamic layout/header links, PHP-rendered hrefs and locale branches not resolved."
+    "method": "Read exact GitLab blobs; remove HTML comments; match literal href attributes and FAQ article ids/headings in templates. Not a PHP execution, HTML DOM parser, routing crawl or independently recomputed SHA256. Dynamic layout/header links, PHP-rendered hrefs and locale branches not resolved.",
+    "project_id": 29409891
   },
   "observations": {
     "faq_article_count": 70,
