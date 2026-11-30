@@ -36,6 +36,8 @@ jobs:
           node tools/editorial_scan_archive_audit.cjs --self-test
           node tools/editorial_scan_archive_audit.cjs --from 2026-09-11 --through 2026-09-23 > "$RUNNER_TEMP/kg-archive-audit.json"
           node tools/editorial_research_scan.cjs --self-test
+          pwsh -NoLogo -NoProfile -NonInteractive -File tools/search-web.ps1 -EditorialTransport -Query 'offline-invalid-bound' -Max 6 -Out "$RUNNER_TEMP/kg-transport-denied.json"
+          node -e 'const p=require(process.argv[1]); if(p.schema!=="kg-search-transport/1" || p.status!=="FAILED" || p.html!==null || p.curl_exit!==null || p.http_status!==null || p.query!=="offline-invalid-bound") process.exit(1)' "$RUNNER_TEMP/kg-transport-denied.json"
           node <<'NODE'
           const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process'),assert=require('node:assert/strict');
           const dir=fs.mkdtempSync(path.join(process.env.RUNNER_TEMP,'kg-doc-pair-'));
