@@ -169,16 +169,24 @@
       "topic": "Локализация, перевод и дубляж",
       "scope": "studio",
       "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
-      "coverage_type": "draft_framework",
+      "coverage_type": "source_pinned_case_method_intent_archive_graph",
       "primary_repo_assets": [
         "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
         "guides/international-voice.md",
         "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
         "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
         "knowledge/TEXT_TRANSLATION_BEFORE_DURING_AFTER_VOICE.v1.json",
-        "research/attention/TRANSLATION_AUTHOR_SOURCE_PROVENANCE.v1.json"
+        "research/attention/TRANSLATION_AUTHOR_SOURCE_PROVENANCE.v1.json",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
+        "knowledge/TRANSLATION_LOCALIZATION_CASE_ATLAS.v2.json",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_QUALITY_GATES.v2.json",
+        "knowledge/TRANSLATION_LOCALIZATION_DZEN_INVENTORY.v2.json",
+        "knowledge/TRANSLATION_LOCALIZATION_INTENT_ROUTER.v1.json"
       ],
-      "open_gap": "18 новых ответов, T0–T10 и историческая связь с Калининым имеют статус редакторских/инженерных кандидатов; требуется его профессиональная проверка и отдельная атрибуция конкретных статей Дзена",
+      "open_gap": "Глубокая карта источников и профессиональных решений подготовлена; нет клиентских source/target/spoken/take masters и разрешений на новые публикации. 55 QA пунктов НЕ выполнялись как реальные тесты. Подтверждена авторская подпись Калинина в двух Дзен-статьях; третья без явной подписи. Нужна экспертная приёмка и конечная медиа/договорная сверка.",
       "publication_status": "KNOWLEDGE_ONLY",
       "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
     },
