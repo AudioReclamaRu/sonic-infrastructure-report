@@ -67,7 +67,8 @@
     "Specific editorial answer is a draft with all sources, limitations and human signoff still required.",
     "Cluster anchor is not an answer to every specific query: agent must research and prepare response, not quote it blindly.",
     "Never auto-publish on website from this router; site deployment awaits independent comparator and full regression.",
-    "Query volume is unknown for each item; page-level GSC attention must not be re-used as query frequency."
+    "Query volume is unknown for each item; page-level GSC attention must not be re-used as query frequency.",
+    "For CQ-105 to CQ-128, canonical_service_url is a prior editorial candidate, not proof of the advertised scope: course narration is listed, Retail/Mall audio is listed without installed-PA measurement, and museum service was not established on checked site pages. Consult knowledge/EDU_MUSEUM_RETAIL_DESK_AUDIT.v1.json and maintain publication HOLD."
   ],
   "cluster_coverage": [
     {
