@@ -67,17 +67,23 @@
       "editorial_id": "PRIMARY_SOURCE_N52",
       "name": "Первоисточник(52)",
       "editorial_convention": "N52",
-      "verified_public_primary": null,
-      "permalink_template": null,
-      "primary_access": "SOURCE_URL_UNRESOLVED_2026-11-30",
+      "verified_public_primary": "https://t.me/Nizhny_N52",
+      "permalink_template": "https://t.me/Nizhny_N52/{message_id}",
+      "primary_access": "OWNER_CONFIRMED_LINK_PUBLIC_CHANNEL_PAGE_FETCHED_2026-11-30",
       "account_subscription": "NOT_PERFORMED",
       "secondary_mirrors": [],
       "operational_files": [],
       "editorial_gate": "Independent N52 process: WIN/AVOID/SEE/SILENCE; automatic publication of WIN not allowed; do not override editorial consent.",
-      "reading_policy": "Discover original controlled URL from verified owner-linked infrastructure, not public lookalikes; read only once exact identity is established.",
+      "reading_policy": "Owner confirmed this exact channel URL; fetch public posts when available, record real permalink/message ID and original dates. Do not equate public title Рай with any other channel. If preview redirects to landing page or posts are missing, mark ACCESS_INCOMPLETE, not NO_NEW_POSTS.",
       "baseline_last_seen_message_id": null,
-      "baseline_status": "BLOCKED_UNVERIFIED_CHANNEL_ID",
-      "next_action": "Find exact N52 publication channel URL in owner-confirmed sources; do not invent it."
+      "baseline_status": "CHANNEL_LANDING_PAGE_ONLY_NO_POSTS_VERIFIED",
+      "next_action": "On scheduled checks visit owner-confirmed https://t.me/Nizhny_N52 and public preview https://t.me/s/Nizhny_N52, record posts only when actual content and IDs are visible. Keep separate N52 cursor and editorial WIN/AVOID/SEE/SILENCE publication gate.",
+      "public_displayed_title": "Рай",
+      "public_description": "Без шума: деньги, права, сроки — и всё, что мир скажет завтра.",
+      "public_preview_url": "https://t.me/s/Nizhny_N52",
+      "public_preview_observation": "Telegram public page fetched on 2026-11-30. It shows channel identity/description but did not expose post texts or message IDs. /s/ URL redirected to channel landing page.",
+      "observed_public_permalink_ids": [],
+      "owner_confirmation": "OWNER_PROVIDED_EXACT_URL_2026-11-30"
     }
   ],
   "additional_sources": [
@@ -104,5 +110,5 @@
   "completeness_rule": "A public Telegram preview may show only recent posts; detect gaps in message IDs and do not claim a complete archive unless reconciled.",
   "publication_policy": "GitHub knowledge-only PR with source evidence and CI; website release remains HOLD until independent comparator.",
   "deduplication_key": "editorial_id + canonical permalink or stable message_id; normalized content hash only for mirror equivalence",
-  "update_conditions": "Only report or record a new source when link and content are verified; otherwise note a transient access failure."
+  "update_conditions": "A user-provided exact channel URL verifies ownership of the routing choice, not historical post content; any NEW_POSTS status requires independently retrieved message URLs and text."
 }
