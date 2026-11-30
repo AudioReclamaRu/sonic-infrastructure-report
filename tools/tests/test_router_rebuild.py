@@ -50,8 +50,8 @@ class TestRouterRebuild(unittest.TestCase):
     def test_cluster_coverage_after_regeneration(self):
         result=self.regenerate()
         self.assertEqual(result["statistics"]["query_count"],136)
-        self.assertEqual(result["statistics"]["specific_draft_count"],112)
-        self.assertEqual(result["statistics"]["anchor_only_count"],24)
+        self.assertEqual(result["statistics"]["specific_draft_count"],136)
+        self.assertEqual(result["statistics"]["anchor_only_count"],0)
 
     def test_no_site_ready_after_regen(self):
         self.assertTrue(all(x["site_publication"]=="NOT_AUTHORIZED" for x in self.regenerate()["routes"]))
