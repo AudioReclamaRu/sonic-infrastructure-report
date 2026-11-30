@@ -57,7 +57,7 @@ def validate(root: Path = ROOT) -> list[str]:
         return errors
     if g.get("schema") != "studio-attention/gsc-source-snapshot/1":
         errors.append("invalid GSC snapshot schema")
-    if g.get("property") != WEBSITE or g.get("source_system", "").find("Search Console") < 0:
+    if g.get("property", "").rstrip("/") != WEBSITE or g.get("source_system", "").find("Search Console") < 0:
         errors.append("GSC source/property drift")
     window = g.get("window", {})
     if window.get("start") != "2026-08-27" or window.get("end") != "2026-11-27" or window.get("data_state") != "final":
