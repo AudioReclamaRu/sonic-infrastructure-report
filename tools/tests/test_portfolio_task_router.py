@@ -93,5 +93,46 @@ class PortfolioTaskTests(unittest.TestCase):
     def test_file_backed(self):
         self.assertEqual(len(load().tasks), 16)
 
+
+    def test_named_cards_returned_separately_from_cases(self):
+        result = self.r.resolve("corporate_song")
+        self.assertEqual(result["cases"], [])
+        self.assertEqual(len(result["source_observations"]), 9)
+        self.assertEqual(sum(x["source_context"] == "ANTHEM_CARD" for x in result["source_observations"]), 5)
+        self.assertEqual(sum(x["source_context"] == "SONG_CARD" for x in result["source_observations"]), 4)
+        self.assertTrue(all(not x["live_verified"] and not x["rights_verified"]
+                            and not x["client_confirmed"] for x in result["source_observations"]))
+
+    def test_inventory_cannot_be_promoted(self):
+        items = copy.deepcopy(self.items)
+        items[5]["media_rows"][0]["rights_verified"] = True
+        with self.assertRaisesRegex(ValueError, "unsafe source observation"):
+            Resolver(*items)
+
+    def test_inventory_aggregate_drift_rejected(self):
+        items = copy.deepcopy(self.items)
+        items[5]["totals"]["distinct_literal_reference_keys"] += 1
+        with self.assertRaisesRegex(ValueError, "aggregate drift"):
+            Resolver(*items)
+
+    def test_duplicate_ledger_drift_rejected(self):
+        items = copy.deepcopy(self.items)
+        items[5]["duplicate_literal_reference_groups"].pop()
+        with self.assertRaisesRegex(ValueError, "duplicate reference ledger"):
+            Resolver(*items)
+
+    def test_unrelated_selector_rejected(self):
+        items = copy.deepcopy(self.items)
+        song = next(x for x in items[0]["tasks"] if x["id"] == "corporate_song")
+        other = next(x for x in items[0]["tasks"] if x["id"] == "full_video")
+        other["source_inventory_ref"] = copy.deepcopy(song["source_inventory_ref"])
+        other["source_inventory_ref"]["canonical_case_count"] = len(other["case_ids"])
+        with self.assertRaisesRegex(ValueError, "unsafe inventory selector"):
+            Resolver(*items)
+
+    def test_hold_never_returns_source_cards(self):
+        for value in ("купить пакет аудио+", "неизвестная задача"):
+            self.assertEqual(self.r.resolve(value)["source_observations"], [])
+
 if __name__ == "__main__":
     unittest.main()
