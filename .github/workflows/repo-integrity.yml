@@ -139,6 +139,9 @@ jobs:
           node tools/translation_intent_packet.mjs --check
           node tools/tests/test_translation_intent_packet.mjs
 
+      - name: Spoken localization semantic fidelity fixtures
+        run: node --test tools/tests/test_spoken_localization_numeric_fixtures.mjs
+
       - name: First-party November organic attention and anti-fabrication gate
         run: |
           python tools/check_attention_gsc_november.py validate
