@@ -22,7 +22,7 @@ related: [AGENTS.md, FACT-METHOD.md, research/attention/GSC_ATTENTION_SNAPSHOT_2
 | [AUDIOBOOK](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) | 31 | 216 | 14.35% | 19.69 |
 | [FAMOUS-VOICE](https://www.audio-reclama.ru/diktoryi/muzhskie-diktor-golosa/russian-diktor-sergey-chonishvili.html) | 83 | 9 621 | 0.86% | 9.17 |
 | [STUDIO-CATALOG](https://www.audio-reclama.ru/diktoryi/) | 58 | 1 925 | 3.01% | 9.66 |
-| [STUDIO-HOME](https://www.audio-reclama.ru/) | 21 | 426 | 4.93% | 6.85 |
+| [STUDIO-HOME](https://www.audio-reclama.ru) | 21 | 426 | 4.93% | 6.85 |
 
 В составе полученной выборки **604 page rows: 1787 кликов и 137557 показов**; **2895 query rows: 540 кликов и 62333 показа**. **Складывать два набора или делить query clicks на page impressions нельзя.** Google может скрывать части запросов; страницы с `#1`–`#6` показываются как отдельные строки URL, а не как дополнительные уникальные посетители.
 
@@ -45,7 +45,7 @@ related: [AGENTS.md, FACT-METHOD.md, research/attention/GSC_ATTENTION_SNAPSHOT_2
 Реально востребованы **практический справочник «Как озвучить видео»**, **исторический обзор студий озвучивания**, **каталог английских голосов** и **хрономер**. Не надо уничтожать их самостоятельную ценность ради агрессивных продаж. Нужно последовательно пояснять компетенцию и давать **одну естественную тематическую связь** с соответствующим профессиональным материалом.
 
 Хрономер содержит ложное универсальное утверждение, что эвристика «2 слова/сек» никогда не ошибается. На непроизводственной ветке GitLab подготовлен **точечный source-only патч**, сохраняющий оформление и вычислительный JS:
-[Studio Attention P0 — MR !174](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/merge_requests/174). Внутри пояснено, что расчёт приблизительный; при переводе нужен контроль фактического spoken duration и дана одна ссылка на существующую страницу [переводчиков](https://www.audio-reclama.ru/perevodchiki/). **Не заявлять рост CTR до его измерения**.
+Studio Attention P0 — GitLab MR !174. Внутри пояснено, что расчёт приблизительный; при переводе нужен контроль фактического spoken duration и дана одна ссылка на существующую страницу [переводчиков](https://www.audio-reclama.ru/perevodchiki/). **Не заявлять рост CTR до его измерения**.
 
 ## Реальная матрица допуска внимания
 
