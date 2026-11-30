@@ -173,9 +173,12 @@
       "primary_repo_assets": [
         "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
         "guides/international-voice.md",
-        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+        "knowledge/TEXT_TRANSLATION_BEFORE_DURING_AFTER_VOICE.v1.json",
+        "research/attention/TRANSLATION_AUTHOR_SOURCE_PROVENANCE.v1.json"
       ],
-      "open_gap": "Методика ожидает экспертного ревью и разрешённых примеров",
+      "open_gap": "18 новых ответов, T0–T10 и историческая связь с Калининым имеют статус редакторских/инженерных кандидатов; требуется его профессиональная проверка и отдельная атрибуция конкретных статей Дзена",
       "publication_status": "KNOWLEDGE_ONLY",
       "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
     },
