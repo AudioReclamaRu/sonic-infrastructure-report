@@ -20,6 +20,7 @@ PACKS = [
     ("knowledge/LOCALIZATION_PA_ANSWERS.v1.json", "question_id", "scope_limit", "right_to_publish", "verification"),
     ("knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json", "query_id", "limits", "site_publication", "verification"),
     ("knowledge/CASTING_VIDEO_ANSWERS.v1.json", "query_id", "limits", "site_publication", "verification"),
+    ("knowledge/VOICE_MASKING_ANSWERS.v1.json", "query_id", "limits", "publication", "verification"),
 ]
 EXTRAS = [
     "knowledge/TEXT_TRANSLATION_BEFORE_DURING_AFTER_VOICE.v1.json",
@@ -140,7 +141,7 @@ def check(router: dict, questions: dict, anchors: dict, sources: dict, root: Pat
         "anchor_only_count":sum(x["anchor_only"] for x in counts),
         "ready_for_site_count":0,"real_query_volume_observations":0,
     }
-    if stats!=expected_stats or expected_stats["query_count"]!=136 or expected_stats["specific_draft_count"]!=72:
+    if stats!=expected_stats or expected_stats["query_count"]!=136 or expected_stats["specific_draft_count"]!=88:
         issues.append("counts, experimental status or coverage overstated")
     return issues
 
@@ -158,7 +159,7 @@ def main() -> int:
         return 1
     for issue in issues: print("FAIL:",issue)
     if issues: return 1
-    print("Agent answer router PASS: 136 questions; 72 draft specifics; 64 anchor-only gaps; zero website publications.")
+    print("Agent answer router PASS: 136 questions; 88 draft specifics; 48 anchor-only gaps; zero website publications.")
     print("No query volumes, live human review or scientific results are certified.")
     return 0
 
