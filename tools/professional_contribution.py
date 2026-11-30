@@ -106,25 +106,25 @@ EXPECTED_SOURCES = {
     "PCS-011": [
         "UNIVERSITY_ROSTER",
         "https://lunn.ru/sveden/employees",
-        null,
+        None,
         "INDEXED_PAGE_TEXT"
     ],
     "PCS-012": [
         "UNIVERSITY_EVENT",
         "https://legacy.lunn.ru/news/studenty-i-magistranty-vysshey-shkoly-perevoda-nglu-posetili-studiyu-zvukozapisi",
-        null,
+        None,
         "INDEXED_PAGE_TEXT_DIRECT_CACHE_MISS"
     ],
     "PCS-013": [
         "OWNED_VIDEO_DESCRIPTION",
         "https://rutube.ru/video/87142c58e4f58ba2a846bfdf66997b09/",
-        null,
+        None,
         "INDEXED_DESCRIPTION_ONLY"
     ],
     "PCS-014": [
         "OWNED_VIDEO_DESCRIPTION",
         "https://rutube.ru/video/0c8498b35e7761ea57c4eefbcbe5bcd7/",
-        null,
+        None,
         "INDEXED_DESCRIPTION_ONLY"
     ]
 }
