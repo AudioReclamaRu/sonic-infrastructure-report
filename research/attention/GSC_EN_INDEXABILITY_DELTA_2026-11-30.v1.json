@@ -1,0 +1,183 @@
+{
+  "schema": "studio-attention/en-indexability-delta/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source": {
+    "connector": "OpenSEO Google Search Console read only",
+    "property": "https://www.audio-reclama.ru/",
+    "inspection": "Saved index status, not live test",
+    "performance": {
+      "window": {
+        "start": "2026-08-27",
+        "end": "2026-11-27",
+        "time_zone": "Pacific Time",
+        "data_state": "final",
+        "search_type": "web"
+      },
+      "dimension": "page",
+      "filter": {
+        "dimension": "page",
+        "operator": "contains",
+        "expression": "https://www.audio-reclama.ru/en/"
+      },
+      "rows_returned": 2,
+      "has_more": false,
+      "no_country_filter": true
+    }
+  },
+  "previous_evidence": "research/AI_DISCOVERABILITY_EN_INDEXABILITY_P0_EXECUTION_BRIEF_2026-11-21.md",
+  "source_audit": "research/attention/STUDIO_CRAWL_SOURCE_AUDIT_2026-11-30.v1.json",
+  "candidate": {
+    "project_id": 29409891,
+    "mr": 167,
+    "audited_sha": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "current_sha": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "sha_matches": true,
+    "draft": true,
+    "pipeline": "failed",
+    "sitemap_entries": 874,
+    "english_paths": [
+      "/en/"
+    ]
+  },
+  "rows": [
+    {
+      "url": "https://www.audio-reclama.ru/en/",
+      "path": "/en/",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "robots": "ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "last_crawl": "2026-11-26T20:07:39Z",
+      "google_canonical": "https://www.audio-reclama.ru/en/",
+      "comparison": "IMPROVED_SINCE_2026_11_21",
+      "source_candidate": {
+        "googlebot_allowed_under_source_model": true,
+        "in_sitemap": true,
+        "llms_url_literal_present": true
+      },
+      "live_http": "NOT_VERIFIED"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/en/project/abbyy.html",
+      "path": "/en/project/abbyy.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Blocked by robots.txt",
+      "robots": "DISALLOWED",
+      "fetch": "BLOCKED_ROBOTS_TXT",
+      "last_crawl": "2026-11-23T12:54:28Z",
+      "google_canonical": null,
+      "comparison": "NEW_INSPECTION",
+      "source_candidate": {
+        "googlebot_allowed_under_source_model": true,
+        "in_sitemap": false,
+        "llms_url_literal_present": false
+      },
+      "live_http": "NOT_VERIFIED"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/en/project/braun.html",
+      "path": "/en/project/braun.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Blocked by robots.txt",
+      "robots": "DISALLOWED",
+      "fetch": "BLOCKED_ROBOTS_TXT",
+      "last_crawl": "2026-11-24T07:48:37Z",
+      "google_canonical": null,
+      "comparison": "NEW_INSPECTION",
+      "source_candidate": {
+        "googlebot_allowed_under_source_model": true,
+        "in_sitemap": false,
+        "llms_url_literal_present": false
+      },
+      "live_http": "NOT_VERIFIED"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/en/project/vnukovo.html",
+      "path": "/en/project/vnukovo.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "robots": "ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "last_crawl": "2026-11-29T03:01:33Z",
+      "google_canonical": "https://www.audio-reclama.ru/en/project/vnukovo.html",
+      "comparison": "IMPROVED_SINCE_2026_11_21",
+      "source_candidate": {
+        "googlebot_allowed_under_source_model": true,
+        "in_sitemap": false,
+        "llms_url_literal_present": false
+      },
+      "live_http": "NOT_VERIFIED"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/en/project/renessans-credit.html",
+      "path": "/en/project/renessans-credit.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl": null,
+      "google_canonical": null,
+      "comparison": "NEW_INSPECTION",
+      "source_candidate": {
+        "googlebot_allowed_under_source_model": true,
+        "in_sitemap": false,
+        "llms_url_literal_present": false
+      },
+      "live_http": "NOT_VERIFIED"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/en/online-zakaz.html",
+      "path": "/en/online-zakaz.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl": null,
+      "google_canonical": null,
+      "comparison": "UNCHANGED_KNOWN_STATUS",
+      "source_candidate": {
+        "googlebot_allowed_under_source_model": true,
+        "in_sitemap": false,
+        "llms_url_literal_present": false
+      },
+      "live_http": "NOT_VERIFIED"
+    }
+  ],
+  "page_metrics": [
+    {
+      "page": "https://www.audio-reclama.ru/en/",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "average_position": 21.6
+    },
+    {
+      "page": "https://www.audio-reclama.ru/en/diktoryi/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "average_position": 4
+    }
+  ],
+  "metrics_summary": {
+    "returned_page_rows": 2,
+    "visible_impressions": 30,
+    "visible_clicks": 0,
+    "scope": "Returned English URL page rows, not query language or worldwide demand"
+  },
+  "status_counts": {
+    "indexed": 2,
+    "blocked_at_last_crawl": 2,
+    "unknown_to_google": 2
+  },
+  "acceptance": [
+    "Read actual HTTP and robots by applicable crawler; compare live bytes and deployment generation with pinned source. Cached GSC status alone cannot establish current rules.",
+    "Verify intended public English case and buyer URLs, final HTTP 200, canonical, HTML language, index permissions and links. Retain only verified canonical/indexable paths in sitemap, and reciprocal hreflang for true counterparts.",
+    "Full studio regression including original audio, forms and external comparator before release. Do not deploy from knowledge branch.",
+    "After authorized release compare saved Google inspection states after actual recrawl and matched organic windows. Unknown URLs may be missing, redirected, or unobserved; resolve individually.",
+    "Measure English lead route and neutral AI answers separately. No paid runs or requests for indexing performed."
+  ],
+  "release": "HOLD"
+}

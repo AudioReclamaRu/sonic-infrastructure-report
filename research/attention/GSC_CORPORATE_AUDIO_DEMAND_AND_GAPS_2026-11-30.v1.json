@@ -1,0 +1,784 @@
+{
+  "schema": "studio-attention/corporate-audio-demand-and-gaps/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source": {
+    "connector": "OpenSEO GSC free read-only",
+    "property": "https://www.audio-reclama.ru/",
+    "window": {
+      "start": "2026-08-27",
+      "end": "2026-11-27",
+      "time_zone": "Pacific Time",
+      "data_state": "final",
+      "search_type": "web"
+    },
+    "dimensions": [
+      "query",
+      "page"
+    ],
+    "filters_note": "Filters overlap; counts are visible rows, not market volume. Retained selected generic pairs only; no raw private query dump."
+  },
+  "filters": [
+    {
+      "dimension": "query",
+      "operator": "contains",
+      "expression": "голосовое приветств",
+      "returned_rows": 44,
+      "visible_impressions": 681,
+      "visible_clicks": 6,
+      "row_limit": 250,
+      "has_more": false
+    },
+    {
+      "dimension": "query",
+      "operator": "contains",
+      "expression": "автоответчик",
+      "returned_rows": 128,
+      "visible_impressions": 1301,
+      "visible_clicks": 2,
+      "row_limit": 250,
+      "has_more": false
+    },
+    {
+      "dimension": "query",
+      "operator": "contains",
+      "expression": "ivr",
+      "returned_rows": 27,
+      "visible_impressions": 383,
+      "visible_clicks": 3,
+      "row_limit": 250,
+      "has_more": false
+    },
+    {
+      "dimension": "query",
+      "operator": "contains",
+      "expression": "радиоролик",
+      "returned_rows": 4,
+      "visible_impressions": 200,
+      "visible_clicks": 0,
+      "row_limit": 250,
+      "has_more": false
+    },
+    {
+      "dimension": "query",
+      "operator": "contains",
+      "expression": "радиореклам",
+      "returned_rows": 8,
+      "visible_impressions": 121,
+      "visible_clicks": 1,
+      "row_limit": 250,
+      "has_more": false
+    },
+    {
+      "dimension": "query",
+      "operator": "contains",
+      "expression": "джингл",
+      "returned_rows": 31,
+      "visible_impressions": 505,
+      "visible_clicks": 1,
+      "row_limit": 250,
+      "has_more": false
+    },
+    {
+      "dimension": "query",
+      "operator": "contains",
+      "expression": "корпоративн",
+      "returned_rows": 2,
+      "visible_impressions": 13,
+      "visible_clicks": 0,
+      "row_limit": 250,
+      "has_more": false
+    }
+  ],
+  "pairs": [
+    {
+      "id": "G01",
+      "query": "голосовое приветствие для атс",
+      "page": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "impressions": 101,
+      "clicks": 1,
+      "average_position": 23,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G02",
+      "query": "голосовое приветствие для атс",
+      "page": "https://www.audio-reclama.ru/blog/kak-ustanovit'-golosovoe-privetstvie-na-ats-ili-mobiljnyj-telefon-poshagovye-instruktsiya.html",
+      "impressions": 60,
+      "clicks": 1,
+      "average_position": 17.3,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G03",
+      "query": "записать голосовое приветствие для компании",
+      "page": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "impressions": 41,
+      "clicks": 2,
+      "average_position": 23.3,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G04",
+      "query": "записать голосовое приветствие для компании",
+      "page": "https://www.audio-reclama.ru/blog/rolj-golosovogo-privetstviya-v-imidzhe-kompanii.html",
+      "impressions": 27,
+      "clicks": 0,
+      "average_position": 35.1,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G05",
+      "query": "автоответчик для бизнеса",
+      "page": "https://www.audio-reclama.ru/blog/avtootvetchik-dlya-biznesa-prakticheskie-sovety-po-sozdaniyu.html",
+      "impressions": 67,
+      "clicks": 0,
+      "average_position": 6.8,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G06",
+      "query": "автоответчик для компании",
+      "page": "https://www.audio-reclama.ru/blog/avtootvetchik-dlya-biznesa-prakticheskie-sovety-po-sozdaniyu.html",
+      "impressions": 41,
+      "clicks": 0,
+      "average_position": 4.2,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G07",
+      "query": "текст автоответчика",
+      "page": "https://www.audio-reclama.ru/blog/avtootvetchik-dlya-biznesa-prakticheskie-sovety-po-sozdaniyu.html",
+      "impressions": 45,
+      "clicks": 0,
+      "average_position": 22.8,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G08",
+      "query": "запись ivr",
+      "page": "https://www.audio-reclama.ru/blog/kto-razgovarivaet-s-vami-cherez-golosovoe-menyu-ivr-i-kak-ono-sozdaetsya.html",
+      "impressions": 107,
+      "clicks": 1,
+      "average_position": 13,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G09",
+      "query": "запись ivr",
+      "page": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "impressions": 51,
+      "clicks": 1,
+      "average_position": 45.3,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G10",
+      "query": "ivr автоответчик",
+      "page": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "impressions": 46,
+      "clicks": 0,
+      "average_position": 30.2,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G11",
+      "query": "ivr примеры",
+      "page": "https://www.audio-reclama.ru/blog/ivr/",
+      "impressions": 32,
+      "clicks": 0,
+      "average_position": 10.7,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "G12",
+      "query": "ivr примеры",
+      "page": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "impressions": 22,
+      "clicks": 0,
+      "average_position": 19.7,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "R01",
+      "query": "заказать радиоролик",
+      "page": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "impressions": 52,
+      "clicks": 0,
+      "average_position": 5.4,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "R02",
+      "query": "радиоролик",
+      "page": "https://www.audio-reclama.ru/blog/vidy-reclamy.html",
+      "impressions": 98,
+      "clicks": 0,
+      "average_position": 5.3,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "R03",
+      "query": "радиоролик",
+      "page": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "impressions": 47,
+      "clicks": 0,
+      "average_position": 22.1,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "R04",
+      "query": "радиореклама",
+      "page": "https://www.audio-reclama.ru/blog/vidy-reclamy.html",
+      "impressions": 85,
+      "clicks": 1,
+      "average_position": 11.2,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "J01",
+      "query": "джингл это",
+      "page": "https://www.audio-reclama.ru/blog/odezhda-dlya-efira-raznovidnosti-i-osobennosti-dzhinglov.html",
+      "impressions": 60,
+      "clicks": 0,
+      "average_position": 15.9,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "J02",
+      "query": "что такое джинглы",
+      "page": "https://www.audio-reclama.ru/blog/odezhda-dlya-efira-raznovidnosti-i-osobennosti-dzhinglov.html",
+      "impressions": 38,
+      "clicks": 0,
+      "average_position": 9.7,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "J03",
+      "query": "примеры джинглов",
+      "page": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "impressions": 31,
+      "clicks": 0,
+      "average_position": 26.7,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    },
+    {
+      "id": "C01",
+      "query": "корпоративный гимн",
+      "page": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+      "impressions": 12,
+      "clicks": 0,
+      "average_position": 30.8,
+      "orders": "NOT_MEASURED",
+      "ai_citations": "NOT_MEASURED"
+    }
+  ],
+  "index_inspections": [
+    {
+      "url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "last_crawl": "2026-11-24T16:42:26Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "last_crawl": "2026-11-23T17:21:31Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "last_crawl": "2026-11-23T23:56:41Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "last_crawl": "2026-11-07T20:31:14Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+      "last_crawl": "2026-11-30T04:16:36Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html",
+      "last_crawl": "2026-11-23T07:39:01Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/project/vnukovo.html",
+      "last_crawl": "2026-10-22T22:53:37Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/project/vnukovo.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/project/abbyy.html",
+      "last_crawl": "2026-11-10T11:24:03Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/project/abbyy.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/perevodchiki/",
+      "last_crawl": "2026-11-29T21:43:03Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/perevodchiki/",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/faq.html",
+      "last_crawl": "2026-10-19T15:53:37Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/faq.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/perevodchiki/perevod-tekstov-zakaz.html",
+      "last_crawl": "2026-11-29T21:43:03Z",
+      "verdict": "NEUTRAL",
+      "coverage": "Page with redirect",
+      "google_canonical": "https://www.audio-reclama.ru/perevodchiki/",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/audio/golos-na-avtootvetchik.html",
+      "last_crawl": "2026-11-24T16:42:26Z",
+      "verdict": "NEUTRAL",
+      "coverage": "Page with redirect",
+      "google_canonical": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/blog/kto-razgovarivaet-s-vami-cherez-golosovoe-menyu-ivr-i-kak-ono-sozdaetsya.html",
+      "last_crawl": "2026-11-03T09:41:27Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/blog/kto-razgovarivaet-s-vami-cherez-golosovoe-menyu-ivr-i-kak-ono-sozdaetsya.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/blog/avtootvetchik-dlya-biznesa-prakticheskie-sovety-po-sozdaniyu.html",
+      "last_crawl": "2026-11-27T07:20:52Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/blog/avtootvetchik-dlya-biznesa-prakticheskie-sovety-po-sozdaniyu.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/blog/odezhda-dlya-efira-raznovidnosti-i-osobennosti-dzhinglov.html",
+      "last_crawl": "2026-11-10T10:21:42Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/blog/odezhda-dlya-efira-raznovidnosti-i-osobennosti-dzhinglov.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/blog/vidy-reclamy.html",
+      "last_crawl": "2026-11-19T16:34:34Z",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "google_canonical": "https://www.audio-reclama.ru/blog/vidy-reclamy.html",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED",
+      "fetch": "SUCCESSFUL",
+      "inspection_type": "STORED_GOOGLE_INDEX_STATUS_NOT_LIVE_TEST"
+    }
+  ],
+  "old_written_route": {
+    "url": "https://www.audio-reclama.ru/perevodchiki/perevod-tekstov-zakaz.html",
+    "query_page_rows_returned": 0,
+    "interpretation": "Redirect, not missing market demand"
+  },
+  "exact_route_gaps": [
+    {
+      "url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+      "exact_cq_route_count": 0,
+      "status": "EXACT_ROUTE_GAP_NOT_ABSENCE_OF_COMPETENCE"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html",
+      "exact_cq_route_count": 0,
+      "status": "EXACT_ROUTE_GAP_NOT_ABSENCE_OF_COMPETENCE"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/video/videoroliki-zakaz.html",
+      "exact_cq_route_count": 0,
+      "status": "EXACT_ROUTE_GAP_NOT_ABSENCE_OF_COMPETENCE"
+    }
+  ],
+  "source_pages": [
+    {
+      "url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "access": "cached 4 months",
+      "observation": "service examples and templates; historical language count not refreshed"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/blog/kto-razgovarivaet-s-vami-cherez-golosovoe-menyu-ivr-i-kak-ono-sozdaetsya.html",
+      "access": "cached 3 months",
+      "observation": "existing link to service, broad claim about requirements"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/blog/avtootvetchik-dlya-biznesa-prakticheskie-sovety-po-sozdaniyu.html",
+      "access": "cached 3 months",
+      "observation": "human/robot contrast, useful practical framing"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "access": "cached 4 months",
+      "observation": "many image entries; scope and form visible, historic counters/SLA unverified"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "access": "cached 4 months",
+      "observation": "distinct examples corporate radio, RPG, documentary, logo; no inference of current rights"
+    },
+    {
+      "url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+      "access": "cached 7 months",
+      "observation": "portfolio and form, scope of rights not independently verified"
+    }
+  ],
+  "actions": [
+    {
+      "id": "A01",
+      "priority": "P0",
+      "pairs": [
+        "G01",
+        "G02",
+        "G03",
+        "G08",
+        "G09",
+        "G11",
+        "G12"
+      ],
+      "observed_page": "https://www.audio-reclama.ru/blog/kto-razgovarivaet-s-vami-cherez-golosovoe-menyu-ivr-i-kak-ono-sozdaetsya.html",
+      "target": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "existing_knowledge": [
+        "knowledge/IVR_ANSWERS.v1.json",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
+      ],
+      "atlas_ids": [
+        "CAP-037",
+        "CAP-039",
+        "CASE-002"
+      ],
+      "gap": "Статья по запросу запись IVR заметнее страницы услуги. В копии статьи уже есть ссылка на услугу; значит, одной новой ссылкой проблема не решается. Утверждение об отсутствии иных обязательных требований слишком широкое.",
+      "draft": "Запись IVR начинается с утверждённой карты меню, реплик, локалей и профиля файлов. Студия отвечает за согласованный сценарий, запись и обработку; интегратор — за настройки и тестовые вызовы. Для сложного меню фиксируют обработку неверного ввода, ожидания и выход к оператору. Пример ABBYY показывает четырёхъязычное производство; не переносить его формат на все АТС.",
+      "test": "Сравнить существующий исходник статьи и услуги, сохранить старую ссылку, заменить только подтверждённое чрезмерное утверждение. Раздельно отслеживать пары запрос–URL и переход к услуге; не суммировать позиции и не объявлять каннибализацию.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "measured_effect": "NOT_MEASURED"
+    },
+    {
+      "id": "A02",
+      "priority": "P0",
+      "pairs": [
+        "G05",
+        "G06",
+        "G07"
+      ],
+      "observed_page": "https://www.audio-reclama.ru/blog/avtootvetchik-dlya-biznesa-prakticheskie-sovety-po-sozdaniyu.html",
+      "target": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "existing_knowledge": [
+        "knowledge/IVR_ANSWERS.v1.json",
+        "knowledge/VOICE_MASKING_ANSWERS.v1.json"
+      ],
+      "atlas_ids": [
+        "CAP-037"
+      ],
+      "gap": "Две бизнес-фразы уже встречаются на позициях 6,8 и 4,2 без кликов. Статья противопоставляет робота и живого человека; это не достаточная модель качества.",
+      "draft": "Автоответчик — сообщение при недоступности, IVR — набор реплик для выбора маршрута, автоинформатор — передача сведений по сценарию. Для каждого нужны точные условия срабатывания, понятное следующее действие, языковая проверка и формат получателя. Проверять не только тембр, но и способность слушателя понять, что делать дальше. Синтетическая и записанная речь сравниваются по одной задаче.",
+      "test": "Проверить реальный HTML и сниппет, наличие релевантных примеров и права на них. Сохранить статью, избегать навязчивой продажи. Сравнить независимое окно, не обещать эффект по 108 показам двух фраз.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "measured_effect": "NOT_MEASURED"
+    },
+    {
+      "id": "A03",
+      "priority": "P0",
+      "pairs": [
+        "R01",
+        "R02",
+        "R03",
+        "R04"
+      ],
+      "observed_page": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "target": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "existing_knowledge": [
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "atlas_ids": [
+        "CAP-025",
+        "CASE-001"
+      ],
+      "gap": "У запроса заказа 52 показа без кликов при 5,4. Текстовая копия услуги содержит длинное портфолио, но большая часть образцов извлекается как изображения. Старые обещания срока и счётчик требуют проверки.",
+      "draft": "Аудиоролик под задачу: информационный, постановочный, имиджевый или вокальный. В брифе указывают аудиторию, носитель, длительность, обязательный смысл и действие. Состав результата — сценарий, исполнители, музыка, монтаж, мастер и согласованный профиль выдачи. Права и сроки подтверждаются отдельно. Для опубликованного примера добавить короткое разрешённое описание задачи и результата; не дублировать аудиофайл.",
+      "test": "Проверить подписи к реальным образцам в candidate HTML, извлечение текста без JS, оригинальное аудио и порядок элементов. Не менять плеер, форму, цену или договор. Сравнить CTR конкретной пары после выпуска; 0 кликов не доказывают причину.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "measured_effect": "NOT_MEASURED"
+    },
+    {
+      "id": "A04",
+      "priority": "P1",
+      "pairs": [
+        "J01",
+        "J02",
+        "J03"
+      ],
+      "observed_page": "https://www.audio-reclama.ru/blog/odezhda-dlya-efira-raznovidnosti-i-osobennosti-dzhinglov.html",
+      "target": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "existing_knowledge": [
+        "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json"
+      ],
+      "atlas_ids": [
+        "CAP-049",
+        "CAP-052",
+        "CAP-055",
+        "CASE-024",
+        "CASE-025",
+        "CASE-026"
+      ],
+      "gap": "Информационный спрос на джинглы обслуживает статья, а в портфолио услуги спрятаны разные классы работ.",
+      "draft": "Джингл, звуковой логотип, музыкальная заставка и корпоративная радиопрограмма решают разные задачи. Уточнить роль звука, аудиторию, длительность, варианты, речевой текст, права и способы использования. EXEN, CAAS и корпоративное радио — разные примеры, не взаимозаменяемые доказательства.",
+      "test": "Проверить существующие текстовые подписи и отдельные ID образцов. Не назначать неизвестному файлу чужой кейс; не дублировать публичные страницы. Сопоставлять правильную атрибуцию бренда отдельно от знакомости мелодии.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "measured_effect": "NOT_MEASURED"
+    },
+    {
+      "id": "A05",
+      "priority": "P1",
+      "pairs": [
+        "C01"
+      ],
+      "observed_page": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+      "target": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+      "existing_knowledge": [
+        "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+        "standards/responsible-release.md"
+      ],
+      "atlas_ids": [
+        "CAP-051"
+      ],
+      "gap": "Гимны имеют отдельный индексируемый URL, но нет точного маршрута в графе 136 CQ. Поисковая копия содержит форму и портфолио, не объяснение процедуры подготовки.",
+      "draft": "Корпоративный гимн и песня для события: согласовать историю, адресата, повод, текст, музыкальную концепцию, характер вокала, длительность и форматы. Для переделки существующей песни сначала проверить допустимость переработки и использования. Раздельно принять текст, пробу, мастер и оговорённые права. Не обещать мотивационный эффект или автоматический переход прав.",
+      "test": "Предложить самостоятельный buyer brief внутри существующей услуги; сверить права, реальный состав и текущий текст. 12 показов одной фразы — не оценка рынка.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "measured_effect": "NOT_MEASURED"
+    },
+    {
+      "id": "A06",
+      "priority": "P1",
+      "pairs": [],
+      "observed_page": "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html",
+      "target": "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html",
+      "existing_knowledge": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/CASTING_VIDEO_ANSWERS.v1.json"
+      ],
+      "atlas_ids": [
+        "CAP-072",
+        "CASE-031",
+        "CASE-032",
+        "CASE-033",
+        "CASE-034"
+      ],
+      "gap": "Точная посадочная презентаций отсутствует в графе 136 CQ, хотя кейсы есть; CQ-089 сейчас ведёт на главную.",
+      "draft": "Озвучивание презентации: выбрать запись к готовому монтажу, озвучку по слайдам или дорожку с синхронизацией. До записи согласовать фактически произносимые числа, термины, переходы и длину слайдов; для локализации отдельно проверить текст и запись. Форматы и дополнительный монтаж согласовать.",
+      "test": "Сверить актуальный brief, случаи CQ-089 и реальные кейсы. Не подменять звуковой заказ полным видеопроизводством. Проверить синхронизацию экспортированного результата.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "measured_effect": "NOT_MEASURED"
+    },
+    {
+      "id": "A07",
+      "priority": "P1",
+      "pairs": [],
+      "observed_page": "https://www.audio-reclama.ru/video/videoroliki-zakaz.html",
+      "target": "https://www.audio-reclama.ru/video/videoroliki-zakaz.html",
+      "existing_knowledge": [
+        "problem-solutions/VIDEO_VOICEOVER_CLIENT_BRIEF.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "atlas_ids": [
+        "CAP-056",
+        "CAP-057",
+        "CAP-058",
+        "CASE-005",
+        "CASE-011"
+      ],
+      "gap": "Полное видеопроизводство имеет маршрут, но нет точного соответствия 136 CQ. Существующий кейс Peg Perego подтверждает описанные операции, а не все технические возможности.",
+      "draft": "Отделить заказ готового видео от заказа одной озвучки. В согласуемом составе: задача, сценарий, площадка и съёмка, исполнители, монтаж, звук, исходные материалы и права. Заказчик утверждает промежуточные материалы по брифу. Локализация готового видео — отдельный маршрут.",
+      "test": "Сначала подтвердить фактическую доступность URL и scope, поскольку текущее чтение этой страницы не выполнялось. Не обещать каждый этап во всех заказах.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "measured_effect": "NOT_MEASURED"
+    },
+    {
+      "id": "A08",
+      "priority": "P0",
+      "pairs": [],
+      "observed_page": "https://www.audio-reclama.ru/perevodchiki/",
+      "target": "https://www.audio-reclama.ru/perevodchiki/",
+      "existing_knowledge": [
+        "knowledge/TRANSLATION_LOCALIZATION_INTENT_ROUTER.v1.json"
+      ],
+      "atlas_ids": [
+        "CAP-017"
+      ],
+      "gap": "Старый адрес заказа письменного перевода имеет статус Page with redirect; ноль query rows для старого URL не говорит об отсутствии спроса.",
+      "draft": "Не восстанавливать устаревший URL ради SEO. В существующей странице переводчиков отдельно отвечать на задачу письменного перевода без обязательной озвучки; подтвердить маршрут формы и не создавать новую страницу до проверки необходимости.",
+      "test": "Проверить действительный HTTP redirect и цепочку на стенде/после допуска; заменить внутренние ссылки на конечный URL там, где старые действительно обнаружены. Сохранить redirect и не менять canonical вслепую.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "measured_effect": "NOT_MEASURED"
+    }
+  ],
+  "gaps": [
+    {
+      "priority": "P0",
+      "id": "GAP-01",
+      "finding": "Накопленные доказательства пока не становятся видимым результатом для пользователя. 70 FAQ и 136 CQ — разные редакционные представления, не измеренные отдельные поисковые запросы. Проверить реальный HTML кандидата, привязку к источнику, внутренние ссылки и разрешённые аудиоописания.",
+      "verification": "Точная ревизия, rendered HTML и регресс оригинального звука; затем независимый период GSC."
+    },
+    {
+      "priority": "P0",
+      "id": "GAP-02",
+      "finding": "Не измерена нейтральная AI-выдача: OpenSEO tracker configured=false, prompts=0, recentRuns=0, сохранённый список конкурентов пуст. Нельзя назвать слабые движки, долю упоминаний или конкурента, который выигрывает.",
+      "verification": "Использовать существующий RU benchmark; выделить нейтральные задачи IVR, радиорекламы, перевода, музыки, корпоративного радио. Зафиксировать рынок, локаль, движок, поверхность, дату, полный ответ и URL. Никаких платных запусков без отдельного допуска."
+    },
+    {
+      "priority": "P0",
+      "id": "GAP-03",
+      "finding": "Индексирование 14 из 16 проверенных адресов и два redirect не доказывают рабочий UX, текущий crawl или доступность для OAI-SearchBot. Чтение live robots через web reader не удалось; предыдущий source audit остаётся source-only.",
+      "verification": "Проверить фактический HTTP, robots по агентам, canonical, sitemap, HTML и оригинальный звук; сравнить с кандидатным исходником."
+    },
+    {
+      "priority": "P0",
+      "id": "GAP-04",
+      "finding": "В существующих наблюдениях GA4 вернул 0 строк, Audio+ GSC property не верифицирована, сквозной путь от экспертной статьи до квалифицированной заявки не измерен. Не путать отсутствие данных с нулём заказов.",
+      "verification": "Отдельно верифицировать продуктовую собственность, проверить существующие цели и согласованность событий до формы, отправку только на разрешённом тестовом стенде; не собирать лишние персональные данные."
+    },
+    {
+      "priority": "P1",
+      "id": "GAP-05",
+      "finding": "Невидимые компетенции в портфолио: CAP-055 корпоративное радио, CASE-022 озвучка RPG, CASE-023 документальная фонограмма, CASE-024 звуковая заставка. Они уже учтены в атласе, но общеотраслевой вопрос должен иметь путь к точному доказательству, не только общий каталог.",
+      "verification": "Существующие кейсы и их точные локаторы, разрешённые короткие текстовые описания, связь с реальными услугами. Не заявлять разработку игр, монтаж радиосетей или конкретный коммерческий результат."
+    },
+    {
+      "priority": "P0",
+      "id": "GAP-06",
+      "finding": "Speedrun нельзя измерять размером PHP или количеством текста. Изображения, медиа, внешние скрипты, JS и декодирование оригинального звука могут влиять на пользовательский сценарий; причина не установлена.",
+      "verification": "До и после на одинаковых устройствах/сети: HTTP payload, request count, LCP, INP, CLS, click-to-playing оригинала, ошибки и отсутствие регресса формы. Не откладывать обязательные тексты за JS и не менять утверждённый дизайн."
+    }
+  ],
+  "ai_visibility": {
+    "configured": false,
+    "prompt_count": 0,
+    "recent_runs": 0,
+    "saved_competitors_count": 0,
+    "actual_answer_observations": 0,
+    "mention_rate": null,
+    "citation_rate": null,
+    "status": "NOT_MEASURED",
+    "paid_runs": 0,
+    "live_robots_web_read": "UNAVAILABLE"
+  },
+  "qa": {
+    "query_pairs": 20,
+    "duplicate_pairs": 0,
+    "inspected_urls": 16,
+    "indexed": 14,
+    "redirects": 2,
+    "existing_knowledge_paths_checked": true,
+    "atlas_ids_checked": true,
+    "route_gaps_checked": true,
+    "prior_naming_fix": "Two homepage Markdown links, no change to machine property string",
+    "semantic_review": "PENDING",
+    "browser": "NOT_EXECUTED",
+    "production": false
+  },
+  "release": "HOLD"
+}

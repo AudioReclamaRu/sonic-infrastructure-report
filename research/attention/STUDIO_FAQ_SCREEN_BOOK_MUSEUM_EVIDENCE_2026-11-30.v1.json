@@ -1,0 +1,762 @@
+{
+  "schema": "studio-faq-screen-book-museum-evidence/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source_candidate": {
+    "project_id": 29409891,
+    "mr": 167,
+    "ref": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "path": "ext/faq.php",
+    "provider_sha256": "adacbcb8c5dcdbcdd7f88505298a274957d7e9bd696f2a6cd93e81f37ba09cfa",
+    "provider_blob_id": "5d6e6464aeecf7c12ff908380cc740a41ffc2dfa",
+    "provider_bytes": 162412,
+    "decoded_bytes": 162412,
+    "method": "Single metadata plus base64 response; byte length verified, hash supplied by provider."
+  },
+  "previous_bridges": [
+    "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+    "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+    "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json"
+  ],
+  "sources": [
+    {
+      "id": "CV-S01",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258052221459-Dubbing-Guiding-Principles",
+      "locator": "Casting, recording and mixing",
+      "kind": "RECIPIENT_GUIDANCE",
+      "finding": "Требования Netflix ставят выразительность исполнения выше механического совпадения тембра, если сходство не критично для роли; сведение должно интегрировать речь в пространство сцены.",
+      "limit": "Руководство конкретного заказчика. Не стандарт для всех фильмов, не доказательство партнёрства студии с Netflix.",
+      "existing": []
+    },
+    {
+      "id": "CV-S02",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258372720147-Dubbing-Creative-Guidelines-Animation-Anime",
+      "locator": "Adaptation, casting, editing, mixing",
+      "kind": "RECIPIENT_GUIDANCE",
+      "finding": "Для анимации разделены сохранение авторского смысла, синхронность ключевых кадров, голосовые реакции, контекст персонажа и монтаж по изображению.",
+      "limit": "Требования этого получателя; не универсальная инструкция, не подтверждение выполненного проекта.",
+      "existing": []
+    },
+    {
+      "id": "CV-S03",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258693072403-Dubbing-Creative-Guidelines-Films-Series",
+      "locator": "Mixing: spatial perspective, M&E and optional tracks",
+      "kind": "RECIPIENT_GUIDANCE",
+      "finding": "Локализованная речь должна согласоваться с акустическим окружением и подготовленными музыкально-шумовыми дорожками; дополнительные элементы могут поставляться отдельно.",
+      "limit": "Применимость зависит от брифа, прав и состава исходников.",
+      "existing": []
+    },
+    {
+      "id": "CV-S04",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/38234663714835-BWAV-ADM-Creation-Guidelines-for-Dubbing",
+      "locator": "Introduction and ADM rendering, updated 2025-08-06",
+      "kind": "RECIPIENT_TECHNICAL_GUIDANCE",
+      "finding": "Для описанных поставок вторичной аудиодорожки и аудиодескрипции Netflix предусматривает разделение речи и M&E в BWAV ADM.",
+      "limit": "Не требование ко всякому заказу озвучки. Не переносить числовой профиль в другие проекты.",
+      "existing": []
+    },
+    {
+      "id": "CV-S05",
+      "url": "https://www.w3.org/TR/audiobooks/",
+      "locator": "W3C Recommendation, sections 4.2, 5.6.2, 5.7, 9.2",
+      "kind": "PUBLIC_TECHNICAL_STANDARD",
+      "finding": "Веб-публикация аудиокниги связывает упорядоченные аудиоресурсы, метаданные и навигацию; длительности отдельных ресурсов сопоставляются с общей.",
+      "limit": "Стандарт конкретной формы веб-публикации, а не требования каждого издателя к записи.",
+      "existing": [
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "P-W3C-AUDIOBOOKS"
+        }
+      ]
+    },
+    {
+      "id": "CV-S06",
+      "url": "https://www.rfc-editor.org/rfc/rfc5646.html",
+      "locator": "Abstract / 2.1 language tag syntax",
+      "kind": "PUBLIC_TECHNICAL_STANDARD",
+      "finding": "BCP 47 определяет структуру языковых идентификаторов.",
+      "limit": "Не измеряет мастерство, акцент и качество исполнения.",
+      "existing": [
+        {
+          "path": "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
+          "id": "TL-S040"
+        }
+      ]
+    },
+    {
+      "id": "CV-S07",
+      "url": "https://www.audio-reclama.ru/blog/osobennosti-perevoda-teksta-dlya-ozvuchki.html",
+      "locator": "Этапы перевода текста для озвучки",
+      "kind": "FIRST_PARTY_CACHED_METHOD",
+      "finding": "Статья студии описывает перевод, языковую проверку, вычитку текста диктором и проверку восприятия на слух.",
+      "limit": "Поисковая копия примерно восьмимесячной давности; описанная методика не означает её применение во всех проектах.",
+      "existing": [
+        {
+          "path": "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
+          "id": "TL-S013"
+        }
+      ]
+    },
+    {
+      "id": "CV-S08",
+      "url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "locator": "Виды работ, примеры IGLA и JOKASAFE, форма выбора типа видео",
+      "kind": "FIRST_PARTY_CACHED_SERVICE_CASES",
+      "finding": "В портфолио представлены французская озвучка IGLA и русская озвучка для финской JOKASAFE; описаны закадровая работа, lipsync и кастинг. Форма содержит фильм и мультипликацию.",
+      "limit": "Копия около четырёх месяцев; список услуг и типы заказа не доказывают законченный полный дубляж конкретного фильма или мультсериала. Нет основания заявлять партнёрство с зарубежной платформой.",
+      "existing": []
+    },
+    {
+      "id": "CV-S09",
+      "url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "locator": "Аудиокниги, аудиогиды, курсы и тренинги",
+      "kind": "FIRST_PARTY_CACHED_PORTFOLIO",
+      "finding": "Представлены фрагменты аудиоспектакля по «Лабиринту отражений», книжной озвучки, саммари, аудиогиды «Зоопарк», «Музейный город», «Вашингтон» и примеры учебных курсов.",
+      "limit": "Копии возрастом один и три месяца. Фрагменты не подтверждают полный объём каждого произведения, текущую цену, права на повторную публикацию или языки этих трёх конкретных гидов.",
+      "existing": [
+        {
+          "path": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+          "id": "MUS-SRC-001"
+        }
+      ]
+    },
+    {
+      "id": "CV-S10",
+      "url": "https://www.audio-reclama.ru/project/nghm.html",
+      "locator": "О проекте и реализация",
+      "kind": "FIRST_PARTY_CACHED_CASE",
+      "finding": "Портфолио Нижегородского государственного художественного музея описывает 29 выпусков, видеосерии, музыкальный клип и онлайн-концерт 2020 года, включая съёмку и постпродакшн.",
+      "limit": "Копия около десяти месяцев. Не доказательство создания аудиогидов именно для этого музея или внедрения музейного приложения.",
+      "existing": [
+        {
+          "path": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+          "id": "MUS-SRC-002"
+        }
+      ]
+    },
+    {
+      "id": "CV-S11",
+      "url": "https://play.google.com/store/apps/details?id=org.britishmuseum.tapartme",
+      "locator": "Official British Museum app listing; updated 2026-09-10",
+      "kind": "INSTITUTION_PUBLISHED_PRODUCT_DESCRIPTION",
+      "finding": "Британский музей описывает приложение с комментариями к 250 объектам, вводными материалами для 65 галерей, языковыми версиями и BSL, тематическими маршрутами и поиском экспоната по номеру.",
+      "limit": "Данные предоставлены разработчиком; приложение не установлено и не протестировано. Восемь устных языков и BSL не следует называть девятью звуковыми дорожками. Это внешний пример, не проект нашей студии.",
+      "existing": []
+    },
+    {
+      "id": "CV-S12",
+      "url": "https://naturalhistory.si.edu/visit/accessibility/audio-and-visual-description/lights-out-visual-description-highlights-tour",
+      "locator": "About this page / Introduction",
+      "kind": "INSTITUTION_PUBLISHED_ACCESSIBLE_CONTENT",
+      "finding": "Музей естественной истории Smithsonian публикует текстовое описание объектов для посетителей с нарушением зрения с возможностью чтения средствами своего устройства; у входа предусмотрены QR-ссылки.",
+      "limit": "На странице прямо сказано, что дополнительные аудиозаписи появятся позднее. Не выдавать их за уже готовый комплект озвучки.",
+      "existing": []
+    },
+    {
+      "id": "CV-S13",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-only-and-video-only-prerecorded.html",
+      "locator": "SC 1.2.1, Level A, prerecorded audio-only",
+      "kind": "PUBLIC_ACCESSIBILITY_GUIDANCE",
+      "finding": "Для применимого записанного веб-аудио нужен эквивалент информации; текст является одним из доступных способов.",
+      "limit": "Исключение для явно обозначенного медиаэквивалента текста; не подтверждает полное соответствие WCAG, права на тексты или доступность физического музея.",
+      "existing": []
+    },
+    {
+      "id": "CV-S14",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html",
+      "locator": "SC 1.2.2, criterion and intent",
+      "kind": "PUBLIC_ACCESSIBILITY_GUIDANCE",
+      "finding": "Для применимого записанного синхронного медиа субтитры передают речь и необходимые неречевые звуки.",
+      "limit": "Исключение для явно маркированного эквивалента текста; не приравнивать переводные субтитры к полной доступности.",
+      "existing": [
+        {
+          "path": "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
+          "id": "TL-S042"
+        }
+      ]
+    },
+    {
+      "id": "CV-S15",
+      "url": "https://www.acx.com/mp/blog/i-submit-i-submit",
+      "locator": "Historical ACX guidance on consistency",
+      "kind": "HISTORICAL_RECIPIENT_GUIDANCE",
+      "finding": "ACX объясняла важность последовательности уровня, тембра, шума, пауз и произношения в длинной аудиокниге.",
+      "limit": "Историческая публикация 2014 года, не актуальная техническая спецификация доставки. Численные требования не переносить из неё.",
+      "existing": []
+    }
+  ],
+  "rows": [
+    {
+      "anchor": "answer-speaker-definition",
+      "source_ids": [
+        "CV-S01",
+        "CV-S02",
+        "CV-S08"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-019"
+        }
+      ],
+      "addition": "Различать профессиональные задачи: передача точного текста, повествование, исполнение роли, синхронизация с действием. Название профессии само по себе не измеряет пригодность. Для актёрской озвучки отбирать исполнение характера и реакций, а не только тембр.",
+      "check": "Одинаковый короткий фрагмент в двух разных контекстах; оценить смысл, артикуляцию, характер и соответствие заданию.",
+      "limit": "Классификация функциональная; не жёсткая граница между профессиями.",
+      "title": "Кто такой диктор и чем он отличается от актёра озвучивания?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-speaker-definition",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-speaker-native",
+      "source_ids": [
+        "CV-S06",
+        "CV-S07",
+        "CV-S08"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-020"
+        },
+        {
+          "path": "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
+        }
+      ],
+      "addition": "В многоязычном проекте фиксировать целевую локаль, словарь терминов, региональную подачу и языкового редактора. Родной язык исполнителя — важный ресурс, не единственная проверка смысла или отраслевой терминологии.",
+      "check": "Утвердить реальную пробу по целевому тексту с языковым специалистом и проверить ключевые числа, имена и обязательные смыслы.",
+      "limit": "Не объявлять носительство гарантией качества, а демо — текущей доступностью актёра.",
+      "title": "Когда нужен диктор — носитель языка?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-speaker-native",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-speaker-brief",
+      "source_ids": [
+        "CV-S07",
+        "CV-S02"
+      ],
+      "refs": [
+        {
+          "path": "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        },
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-009"
+        }
+      ],
+      "addition": "Перед записью передать утверждённую редакцию, фактически произносимые числа, имена и сокращения, роли и контекст. Для материала с изображением добавить таймкоды и допустимые паузы; для серии — согласованный глоссарий.",
+      "check": "Сверить текст и контрольную читку до основной записи, зафиксировать ID версии и спорные места.",
+      "limit": "Производственный метод; снижение перезаписей требует измерения, не гарантируется.",
+      "title": "Как подготовить текст диктору, чтобы избежать перезаписи?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-speaker-brief",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-voice-video",
+      "source_ids": [
+        "CV-S01",
+        "CV-S03",
+        "CV-S08"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-089"
+        },
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-091"
+        }
+      ],
+      "addition": "Уточнять, нужен ли голос к готовому монтажу, закадр, локализация или актёрский дубляж. Составить список сцен и реплик, указать требуемую синхронность и согласованные дорожки; сначала проверить один репрезентативный фрагмент.",
+      "check": "Сверить принятый таймкод, картинку, реплики и результат после экспорта; проверить готовый файл на целевом устройстве.",
+      "limit": "Портфолио примеров озвучки видео не доказывает производство всех перечисленных типов целиком.",
+      "title": "Чем озвучивание видео отличается от дикторской начитки?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-voice-video",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-brand-pronunciation",
+      "source_ids": [
+        "CV-S06",
+        "CV-S07",
+        "CV-S02"
+      ],
+      "refs": [
+        {
+          "path": "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        }
+      ],
+      "addition": "Для каждой локали хранить письменную форму, согласованное произношение, ссылку на разрешённый образец, источник и редакцию. Вымышленные имена и устоявшиеся термины франшизы проверять в согласованном глоссарии.",
+      "check": "Сделать контрольную начитку сложных единиц; сверить её с утверждённым референсом и финальным экспортом.",
+      "limit": "Не обещать отсутствие перезаписей; языковая маркировка не заменяет проверку.",
+      "title": "Как утвердить произношение сложного бренда, аббревиатуры или иностранного названия?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-brand-pronunciation",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-voice-character",
+      "source_ids": [
+        "CV-S01",
+        "CV-S02"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-019"
+        },
+        {
+          "path": "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+        }
+      ],
+      "addition": "Задание на персонажа описывает намерение, обстоятельства сцены, отношение к собеседнику, эмоциональную динамику, диапазон и допустимые варианты. Для многосерийной работы сохранить согласованную голосовую пробу и карту персонажей; не имитировать чужую личность без прав.",
+      "check": "Оценить несколько реплик с разными эмоциями и повторить их в следующей сессии, сравнивая характер и интонационную связность.",
+      "limit": "Художественная методика, не объективный рейтинг актёров или гарантия идентичности.",
+      "title": "Как сформулировать голосовое задание без расплывчатого «дорого и красиво»?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-voice-character",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-voiceover-vs-dubbing",
+      "source_ids": [
+        "CV-S01",
+        "CV-S02",
+        "CV-S03",
+        "CV-S08"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-093"
+        },
+        {
+          "path": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+        }
+      ],
+      "addition": "Закадр и дубляж различаются не просто количеством голосов. Определить сохранность исходной речи, необходимый уровень синхронизации, роль персонажей и условия сведения. В анимации существенны движения рта, реакции и ключевые моменты, а не механическая замена слов.",
+      "check": "Принять тестовую сцену по смыслу, характеру, синхронизации и совместимости с M&E; зафиксировать ограничения исходников.",
+      "limit": "Руководства зарубежной платформы — внешний пример профессиональной постановки задачи, не утверждение о её заказах у студии.",
+      "title": "Чем дубляж отличается от закадрового перевода и простой озвучки?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-voiceover-vs-dubbing",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-audiobook-cast",
+      "source_ids": [
+        "CV-S05",
+        "CV-S09",
+        "CV-S15"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-099"
+        },
+        {
+          "path": "guides/audiobook-production.md"
+        }
+      ],
+      "addition": "Выбирать рассказчика по длинному контексту, работе с персонажами и согласованной манере, а не по рекламному демо. Различать одноголосную книгу, роли и аудиоспектакль по договорному составу производства.",
+      "check": "Два фрагмента с разной драматургией, чтение нескольких минут при комфортном уровне, оценка понимания и последовательности ролей.",
+      "limit": "Портфолио содержит демонстрационные фрагменты; не доказывает полный объём книг или снижение утомления.",
+      "title": "Чем кастинг голоса для аудиокниги отличается от кастинга радиоролика?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-audiobook-cast",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-book-consistency",
+      "source_ids": [
+        "CV-S05",
+        "CV-S15"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-098"
+        },
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-099"
+        },
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-100"
+        }
+      ],
+      "addition": "Связать главу, редакцию текста, голос, словарь, исходник, финальную дорожку и контрольную сумму. Сверять порядок и суммарную длительность по манифесту, а смысловую и актёрскую связность — отдельно на стыках исправленных участков.",
+      "check": "Сверить план глав и экспорт, длительности и версии; прослушать переходы между сессиями. Проверка манифеста не заменяет звукорежиссёрскую приёмку.",
+      "limit": "W3C относится к веб-публикации; актуальный формат сдачи определяет издатель.",
+      "title": "Как контролировать непрерывность озвучивания длинной книги?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-book-consistency",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-stems-delivery",
+      "source_ids": [
+        "CV-S03",
+        "CV-S04"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-095"
+        },
+        {
+          "path": "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        }
+      ],
+      "addition": "Зафиксировать состав речи, музыки, эффектов и дополнительных элементов. Раздельные дорожки могут позволить локализацию без разрушения оригинальной среды. В конкретных поставках существуют форматы с явным разделением компонентов; состав не выводить из одного примера платформы.",
+      "check": "Проверить одинаковую точку начала, каналы, версии и согласованную сумму стемов; открыть экспорт в принимающей системе.",
+      "limit": "Не обещать BWAV ADM, M&E или стемы без согласования заказа.",
+      "title": "Зачем сдавать звуковые дорожки отдельно от готового микса?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-stems-delivery",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-dialogue-vs-narration",
+      "source_ids": [
+        "CV-S01",
+        "CV-S02",
+        "CV-S03"
+      ],
+      "refs": [
+        {
+          "path": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+        },
+        {
+          "path": "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        }
+      ],
+      "addition": "Речь персонажа соотносится с пространством, дистанцией, движением и действиями в кадре. Закадровый голос может выполнять иную функцию. Обрабатывать по референсу сцены, а не применять один рекламный пресет.",
+      "check": "Сверить финальный микс с изображением, соседними репликами, пространственной перспективой и исходной режиссёрской задачей.",
+      "limit": "Художественная приёмка необходима; рекомендации не определяют единый EQ или громкость.",
+      "title": "Чем обработка диалогов в фильме отличается от рекламного голоса?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-dialogue-vs-narration",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    }
+  ],
+  "museum_existing_answer_addenda": [
+    {
+      "id": "MUS-BRIDGE-01",
+      "existing": {
+        "path": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+        "id": "EMR-CQ-113"
+      },
+      "source_ids": [
+        "CV-S09",
+        "CV-S12",
+        "CV-S13"
+      ],
+      "route": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "addition": "Для аудиогида разделить краткую идентификацию экспоната, проверенный куратором текст и дополнительную историю. Там, где важен доступ без звука, предусмотреть разрешённый эквивалент информации; текст и аудио не обязаны быть разными страницами.",
+      "check": "Проверить идентификатор экспоната, точность текста, согласование и понятность независимому слушателю.",
+      "limit": "Внешний музейный пример не доказывает работу нашей студии с его коллекцией.",
+      "status": "EXISTING_KB_ANSWER_ADDENDUM_NOT_NEW_FAQ_ANCHOR",
+      "live_verified": false
+    },
+    {
+      "id": "MUS-BRIDGE-02",
+      "existing": {
+        "path": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+        "id": "EMR-CQ-115"
+      },
+      "source_ids": [
+        "CV-S06",
+        "CV-S07",
+        "CV-S09",
+        "CV-S11"
+      ],
+      "route": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "addition": "Связать стабильный ID экспоната с локалью, утверждённым текстом и версией записи. Описание British Museum показывает рабочую логику многоязычных материалов с ID экспоната и дополнительными формами контента; BSL — отдельная форма доступа. Студия располагает опубликованными примерами аудиогидов, а многоязычный опыт отдельно зафиксирован свидетельством владельца.",
+      "check": "Сверить матрицу экспонат × обязательная локаль × редакция, исключить пропуски и дубли; проверить перевод с куратором.",
+      "limit": "Не переносить число языков British Museum на портфолио студии; конкретные языки трёх демонстраций не установлены.",
+      "status": "EXISTING_KB_ANSWER_ADDENDUM_NOT_NEW_FAQ_ANCHOR",
+      "live_verified": false
+    },
+    {
+      "id": "MUS-BRIDGE-03",
+      "existing": {
+        "path": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+        "id": "EMR-CQ-119"
+      },
+      "source_ids": [
+        "CV-S10",
+        "CV-S11",
+        "CV-S12"
+      ],
+      "route": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "addition": "Проверять маршрут и указание местоположения с ответственным сотрудником музея; QR и числовой ID — возможные механизмы связи, не обязательная архитектура. Собственный музейный видеокейс сохранять как независимое доказательство видеопродакшна.",
+      "check": "На разрешённом тестовом маршруте сверить указатель с экспонатом, проверить резервный текст и переход между точками.",
+      "limit": "Не приписывать студии разработку ПО, монтаж оборудования или аудиогид именно для НГХМ.",
+      "status": "EXISTING_KB_ANSWER_ADDENDUM_NOT_NEW_FAQ_ANCHOR",
+      "live_verified": false
+    }
+  ],
+  "fixture": {
+    "status": "SYNTHETIC_ONLY_NO_AUDIO",
+    "expected": [
+      {
+        "id": "E01",
+        "locale": "ru",
+        "revision": "r1"
+      },
+      {
+        "id": "E01",
+        "locale": "en",
+        "revision": "r1"
+      },
+      {
+        "id": "E02",
+        "locale": "ru",
+        "revision": "r2"
+      },
+      {
+        "id": "E02",
+        "locale": "en",
+        "revision": "r2"
+      }
+    ],
+    "cases": [
+      {
+        "name": "complete",
+        "assets": [
+          {
+            "id": "E01",
+            "locale": "ru",
+            "revision": "r1"
+          },
+          {
+            "id": "E01",
+            "locale": "en",
+            "revision": "r1"
+          },
+          {
+            "id": "E02",
+            "locale": "ru",
+            "revision": "r2"
+          },
+          {
+            "id": "E02",
+            "locale": "en",
+            "revision": "r2"
+          }
+        ],
+        "expected": true,
+        "result": {
+          "expected": 4,
+          "unique_actual": 4,
+          "missing": [],
+          "duplicates": [],
+          "unexpected": [],
+          "pass": true
+        }
+      },
+      {
+        "name": "missing",
+        "assets": [
+          {
+            "id": "E01",
+            "locale": "en",
+            "revision": "r1"
+          },
+          {
+            "id": "E02",
+            "locale": "ru",
+            "revision": "r2"
+          },
+          {
+            "id": "E02",
+            "locale": "en",
+            "revision": "r2"
+          }
+        ],
+        "expected": false,
+        "result": {
+          "expected": 4,
+          "unique_actual": 3,
+          "missing": [
+            "E01|ru|r1"
+          ],
+          "duplicates": [],
+          "unexpected": [],
+          "pass": false
+        }
+      },
+      {
+        "name": "duplicate",
+        "assets": [
+          {
+            "id": "E01",
+            "locale": "ru",
+            "revision": "r1"
+          },
+          {
+            "id": "E01",
+            "locale": "en",
+            "revision": "r1"
+          },
+          {
+            "id": "E02",
+            "locale": "ru",
+            "revision": "r2"
+          },
+          {
+            "id": "E02",
+            "locale": "en",
+            "revision": "r2"
+          },
+          {
+            "id": "E01",
+            "locale": "ru",
+            "revision": "r1"
+          }
+        ],
+        "expected": false,
+        "result": {
+          "expected": 4,
+          "unique_actual": 4,
+          "missing": [],
+          "duplicates": [
+            "E01|ru|r1"
+          ],
+          "unexpected": [],
+          "pass": false
+        }
+      },
+      {
+        "name": "stale_revision",
+        "assets": [
+          {
+            "id": "E01",
+            "locale": "ru",
+            "revision": "r1"
+          },
+          {
+            "id": "E01",
+            "locale": "en",
+            "revision": "r1"
+          },
+          {
+            "id": "E02",
+            "locale": "ru",
+            "revision": "r1"
+          },
+          {
+            "id": "E02",
+            "locale": "en",
+            "revision": "r2"
+          }
+        ],
+        "expected": false,
+        "result": {
+          "expected": 4,
+          "unique_actual": 4,
+          "missing": [
+            "E02|ru|r2"
+          ],
+          "duplicates": [],
+          "unexpected": [
+            "E02|ru|r1"
+          ],
+          "pass": false
+        }
+      },
+      {
+        "name": "unplanned_locale",
+        "assets": [
+          {
+            "id": "E01",
+            "locale": "ru",
+            "revision": "r1"
+          },
+          {
+            "id": "E01",
+            "locale": "en",
+            "revision": "r1"
+          },
+          {
+            "id": "E02",
+            "locale": "ru",
+            "revision": "r2"
+          },
+          {
+            "id": "E02",
+            "locale": "en",
+            "revision": "r2"
+          },
+          {
+            "id": "E02",
+            "locale": "de",
+            "revision": "r2"
+          }
+        ],
+        "expected": false,
+        "result": {
+          "expected": 4,
+          "unique_actual": 5,
+          "missing": [],
+          "duplicates": [],
+          "unexpected": [
+            "E02|de|r2"
+          ],
+          "pass": false
+        }
+      }
+    ],
+    "passed": 5,
+    "replay_logic": "function checkManifest(expected,assets){const want=new Set(expected.map(x=>x.id+\"|\"+x.locale+\"|\"+x.revision));if(want.size!==expected.length)throw Error(\"duplicate expected\");const seen=new Set(),dupes=[],unexpected=[];for(const x of assets){const key=x.id+\"|\"+x.locale+\"|\"+x.revision;if(seen.has(key))dupes.push(key);seen.add(key);if(!want.has(key))unexpected.push(key)}const missing=[...want].filter(k=>!seen.has(k));return {expected:want.size,unique_actual:seen.size,missing,duplicates:dupes,unexpected,pass:!missing.length&&!dupes.length&&!unexpected.length};}",
+    "limits": "Синтетическая проверка уникальных ключей и полноты комплекта, не существование файлов, качество перевода, воспроизведение или внедрённый музейный продукт. Реальная приёмка добавляет sha256 фактического файла, длительность, права, редактора, согласованное произношение и прослушивание."
+  },
+  "portfolio_boundary": {
+    "multilingual_audioguides": {
+      "ref": {
+        "path": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+        "id": "MUS-SRC-003"
+      },
+      "status": "OWNER_ATTESTED_PROJECT_DETAILS_UNSPECIFIED"
+    },
+    "museum_video": {
+      "ref": {
+        "path": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+        "id": "MUS-CLAIM-003"
+      },
+      "status": "FIRST_PARTY_PUBLIC_DOCUMENTED"
+    },
+    "nghm_audioguides": {
+      "ref": {
+        "path": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+        "id": "MUS-CLAIM-004"
+      },
+      "status": "NOT_ESTABLISHED"
+    },
+    "netflix": {
+      "status": "EXTERNAL_GUIDANCE_ONLY_NO_PARTNERSHIP_CLAIM"
+    }
+  },
+  "qa": {
+    "new_faq_anchors": 11,
+    "cumulative_unique_faq_anchors": 43,
+    "existing_museum_answers": 3,
+    "source_records": 15,
+    "anchor_duplicates": 0,
+    "source_ids_resolved": true,
+    "existing_record_ids_checked": true,
+    "synthetic_tests": 5,
+    "actual_audio_tests": 0,
+    "external_editor_review": "PENDING",
+    "live_verified": false
+  },
+  "release": "HOLD"
+}

@@ -1,0 +1,1656 @@
+{
+  "schema": "studio-kb/sector-deliverable-evidence-bridge/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "CURATED_SECTOR_CONTEXT_NOT_LIVE_OR_AUTOMATIC_SALES",
+  "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+  "reference_paths": {
+    "catalog": "knowledge/STUDIO_PORTFOLIO_SEMANTIC_CATALOG.v1.json",
+    "atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+    "cases": "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+    "questions": "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
+    "tasks": "knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json",
+    "routes": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+    "authority_dedup": "research/industry-authority/data/authority_topic_dedup.v1.json",
+    "historical_sector_atlas": "research/industry-authority/AUTH-001_INDUSTRY_EVIDENCE_ATLAS.md"
+  },
+  "policy": {
+    "ready_to_publish": false,
+    "canonical_case_registry_changed": false,
+    "rights_verified": false,
+    "live_verified": false,
+    "commercial_terms_verified": false,
+    "market_demand_measured": false,
+    "automatic_client_reply_permitted": false,
+    "site_publication": "NOT_AUTHORIZED",
+    "release": "HOLD"
+  },
+  "method": "Existing 18-sector atlas is historical baseline. Curated sector × deliverable lanes reuse exact IDs. Media and case links are context only. No new service URLs, no inferred client contracts or measured query demand. AUTH associations are calculated from shared CQ IDs, not permission to publish.",
+  "totals": {
+    "sectors": 18,
+    "lanes": 36,
+    "professional_candidates": 32,
+    "case_context_lanes": 19,
+    "source_context_lanes": 12,
+    "method_only_lanes": 4,
+    "product_hold_lanes": 1,
+    "distinct_object_ids": 121,
+    "distinct_case_ids": 27,
+    "distinct_cq_ids": 78,
+    "distinct_authority_ids": 32,
+    "assigned_sector_filter_objects": 58,
+    "sector_filter_objects": 65
+  },
+  "sectors": [
+    {
+      "id": "airport",
+      "atlas_id": "01",
+      "title": "Аэропорты/терминалы/пассажирская инфраструктура",
+      "historical_level": "A"
+    },
+    {
+      "id": "rail",
+      "atlas_id": "02",
+      "title": "Железные дороги/общественный транспорт",
+      "historical_level": "A"
+    },
+    {
+      "id": "finance",
+      "atlas_id": "03",
+      "title": "Банки и финтех",
+      "historical_level": "A"
+    },
+    {
+      "id": "it",
+      "atlas_id": "04",
+      "title": "IT/SaaS/B2B ПО",
+      "historical_level": "A"
+    },
+    {
+      "id": "fmcg",
+      "atlas_id": "05",
+      "title": "Международные бренды/FMCG",
+      "historical_level": "A"
+    },
+    {
+      "id": "automotive",
+      "atlas_id": "06",
+      "title": "Автопром и транспортные бренды",
+      "historical_level": "A"
+    },
+    {
+      "id": "realty",
+      "atlas_id": "07",
+      "title": "Девелопмент/недвижимость/строительство",
+      "historical_level": "B"
+    },
+    {
+      "id": "retail",
+      "atlas_id": "08",
+      "title": "Ритейл/ТРЦ/магазины",
+      "historical_level": "B"
+    },
+    {
+      "id": "horeca",
+      "atlas_id": "09",
+      "title": "HoReCa/гостиницы/туризм",
+      "historical_level": "B"
+    },
+    {
+      "id": "pharma",
+      "atlas_id": "10",
+      "title": "Фарма/медицинские коммуникации",
+      "historical_level": "B"
+    },
+    {
+      "id": "education",
+      "atlas_id": "11",
+      "title": "Образование/corporate L&D",
+      "historical_level": "A"
+    },
+    {
+      "id": "publishing",
+      "atlas_id": "12",
+      "title": "Издательства/медиа",
+      "historical_level": "A"
+    },
+    {
+      "id": "culture",
+      "atlas_id": "13",
+      "title": "Музеи/культура/выставки",
+      "historical_level": "A"
+    },
+    {
+      "id": "games",
+      "atlas_id": "14",
+      "title": "Игры/интерактивные развлечения",
+      "historical_level": "B"
+    },
+    {
+      "id": "telecom",
+      "atlas_id": "15",
+      "title": "Телеком и контакт-центры",
+      "historical_level": "A"
+    },
+    {
+      "id": "streaming",
+      "atlas_id": "16",
+      "title": "Стриминг/подкасты/медиаплатформы",
+      "historical_level": "B"
+    },
+    {
+      "id": "industry",
+      "atlas_id": "17",
+      "title": "Производство/промышленность",
+      "historical_level": "B"
+    },
+    {
+      "id": "smb_product",
+      "atlas_id": "18",
+      "title": "Малый и средний бизнес/платформенные микрозаказы",
+      "historical_level": "A (наличие сервиса)"
+    }
+  ],
+  "lanes": [
+    {
+      "id": "airport_announcements",
+      "sector_id": "airport",
+      "title": "Многоязычные объявления для терминала",
+      "route_id": null,
+      "task_id": null,
+      "capability_ids": [
+        "CAP-040",
+        "CAP-033"
+      ],
+      "case_ids": [
+        "CASE-004"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-138",
+        "MEDIA-SRCMEDIA-139",
+        "MEDIA-SRCMEDIA-140",
+        "MEDIA-SRCMEDIA-141",
+        "MEDIA-SRCMEDIA-142",
+        "MEDIA-SRCMEDIA-143"
+      ],
+      "query_ids": [
+        "CQ-081",
+        "CQ-083",
+        "CQ-085",
+        "CQ-088"
+      ],
+      "case_reference_route_id": "airport_announcements_vnukovo_case",
+      "brief": "Утвердить пофразовый реестр: событие, локаль, топонимы, редакция, формат принимающей системы.",
+      "acceptance": "Проверить эталонные пары рейс/направление, замену отдельных реплик и понимание на целевом тракте с оператором.",
+      "limit": "Внуково — контекст; не монтаж, сертификация или проверенная слышимость в терминале.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C13",
+        "AUTH-C15"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "PROOF_REFERENCE_ONLY_NO_ORDER_ROUTE",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "rail_messages",
+      "sector_id": "rail",
+      "title": "Реплики для поездов и вокзалов",
+      "route_id": null,
+      "task_id": null,
+      "capability_ids": [
+        "CAP-041",
+        "CAP-033"
+      ],
+      "case_ids": [
+        "CASE-008"
+      ],
+      "object_ids": [],
+      "query_ids": [
+        "CQ-083",
+        "CQ-086",
+        "CQ-087",
+        "CQ-088"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Разделить постоянные фразы и переменные станции/время; утвердить произношение и формат склейки.",
+      "acceptance": "Проверить маршруты, последовательность, числа и замену фразы на тестовом тракте с оператором.",
+      "limit": "РЖД — документированный контекст; отдельный заказной URL и поставка оборудования не подтверждены.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C13",
+        "AUTH-C14",
+        "AUTH-C15",
+        "AUTH-C16"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "HOLD_NO_SCOPED_ORDER_ROUTE",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "bank_ivr",
+      "sector_id": "finance",
+      "title": "Банковское голосовое меню",
+      "route_id": "ivr_voice_production",
+      "task_id": null,
+      "capability_ids": [
+        "CAP-037",
+        "CAP-038",
+        "CAP-035"
+      ],
+      "case_ids": [
+        "CASE-007",
+        "CASE-010"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-120",
+        "MEDIA-SRCMEDIA-123",
+        "MEDIA-SRCMEDIA-132",
+        "MEDIA-SRCMEDIA-133",
+        "MEDIA-SRCMEDIA-134",
+        "MEDIA-SRCMEDIA-135",
+        "MEDIA-SRCMEDIA-136",
+        "MEDIA-SRCMEDIA-137"
+      ],
+      "query_ids": [
+        "CQ-057",
+        "CQ-065",
+        "CQ-068",
+        "CQ-071",
+        "CQ-072"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Утвердить термины, поведение при неверном выборе, ожидание и выход к человеку; отделить информационные реплики от операций.",
+      "acceptance": "Проверить обязательные состояния, ID, числа и смысл; настройки АТС проверяет интегратор.",
+      "limit": "Не обещать банковскую безопасность, финансовую консультацию, интеграцию или язык конкретного файла.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C07",
+        "AUTH-C09",
+        "AUTH-C10",
+        "AUTH-C12"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "finance_ads",
+      "sector_id": "finance",
+      "title": "Реклама финансового продукта",
+      "route_id": "radio_advertising_production",
+      "task_id": "radio_spot",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-070"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-017",
+        "MEDIA-SRCMEDIA-018",
+        "MEDIA-SRCMEDIA-019",
+        "MEDIA-SRCMEDIA-040",
+        "MEDIA-SRCMEDIA-041"
+      ],
+      "query_ids": [
+        "CQ-001",
+        "CQ-008",
+        "CQ-011",
+        "CQ-016"
+      ],
+      "case_reference_route_id": null,
+      "brief": "До записи получить утверждённые условия, обязательный текст и способ произнесения чисел.",
+      "acceptance": "После одного прослушивания восстановить предложение и действие; профильный сотрудник клиента принимает условия.",
+      "limit": "Фильтр не доказывает разрешение регулятора, юридическую экспертизу или продажи.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C17",
+        "AUTH-C33"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "finance_explainer",
+      "sector_id": "finance",
+      "title": "Голос к объяснению финансового сервиса",
+      "route_id": "video_voiceover_production",
+      "task_id": "picture_voiceover",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-072"
+      ],
+      "case_ids": [
+        "CASE-029"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-233"
+      ],
+      "query_ids": [
+        "CQ-089",
+        "CQ-091",
+        "CQ-096"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Закрепить версию интерфейса, текст экранов, произнесение ставок и условий.",
+      "acceptance": "Сравнить звук с утверждённым экраном и проверить отсутствие неоднозначностей на смене слайдов.",
+      "limit": "Avansa — озвучка, не производство сервиса или финансовый совет.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C24",
+        "AUTH-C25",
+        "AUTH-C35"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "software_ivr",
+      "sector_id": "it",
+      "title": "Многоязычные телефонные реплики для IT-компании",
+      "route_id": "ivr_voice_production",
+      "task_id": "multilingual_ivr",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-039",
+        "CAP-017"
+      ],
+      "case_ids": [
+        "CASE-002"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-144",
+        "MEDIA-SRCMEDIA-145",
+        "MEDIA-SRCMEDIA-146",
+        "MEDIA-SRCMEDIA-147",
+        "MEDIA-SRCMEDIA-148",
+        "MEDIA-SRCMEDIA-149"
+      ],
+      "query_ids": [
+        "CQ-061",
+        "CQ-067",
+        "CQ-071",
+        "CQ-072"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Зафиксировать ключ реплики, локаль, состояние меню, ограничения длины и формат; отдельно принять перевод и запись.",
+      "acceptance": "Проверить line_id × locale × revision и наличие всех согласованных файлов; импорт проверяет интегратор.",
+      "limit": "ABBYY — IVR, не разработка ПО или универсальная готовность всех языков.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C09",
+        "AUTH-C12",
+        "AUTH-C34"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "software_text",
+      "sector_id": "it",
+      "title": "Локализация строк интерфейса",
+      "route_id": "multilingual_localization",
+      "task_id": null,
+      "capability_ids": [
+        "CAP-007",
+        "CAP-010",
+        "CAP-011",
+        "CAP-012"
+      ],
+      "case_ids": [],
+      "object_ids": [],
+      "query_ids": [
+        "CQ-076",
+        "CQ-078",
+        "CQ-079",
+        "CQ-080"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Передать ключи строк, экранный контекст, лимиты, переменные и словарь; отделить письменный перевод от записи.",
+      "acceptance": "Сверить текст на экране, сохранность переменных и смысл на согласованной сборке с разработчиком.",
+      "limit": "Это применимость перечисленной услуги; конкретный кейс полной локализации приложения не установлен.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C02",
+        "AUTH-C03",
+        "AUTH-C04"
+      ],
+      "evidence_class": "METHOD_OR_SERVICE_ONLY",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "software_voice",
+      "sector_id": "it",
+      "title": "Иностранный голос к презентации приложения",
+      "route_id": "multilingual_localization",
+      "task_id": null,
+      "capability_ids": [
+        "CAP-018",
+        "CAP-020",
+        "CAP-017"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-238"
+      ],
+      "query_ids": [
+        "CQ-074",
+        "CQ-076",
+        "CQ-078",
+        "CQ-079"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Уточнить целевую локаль, исходный текст, экранный контекст, акцент и тайминг; отдельно согласовать перевод.",
+      "acceptance": "Сопоставить утверждённую речевую версию с экраном и проверить смысл у носителя языка.",
+      "limit": "DeskBell подписан как испанский аудиообразец; не доказательство перевода, полной локализации приложения или кода.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C02",
+        "AUTH-C03",
+        "AUTH-C04",
+        "AUTH-C05"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "software_presentation",
+      "sector_id": "it",
+      "title": "Презентация технологического решения",
+      "route_id": "presentation_voiceover_production",
+      "task_id": "presentation_narration",
+      "capability_ids": [
+        "CAP-072",
+        "CAP-031"
+      ],
+      "case_ids": [
+        "CASE-006"
+      ],
+      "object_ids": [],
+      "query_ids": [
+        "CQ-089",
+        "CQ-090",
+        "CQ-091",
+        "CQ-096"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Выбрать озвучку по слайдам или фиксированному видео; согласовать функции, термины, числа и длительность.",
+      "acceptance": "Сверить с утверждённой версией продукта и картой слайдов.",
+      "limit": "HoloLens — презентационная озвучка, не разработка продукта или всей презентации.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C24",
+        "AUTH-C25",
+        "AUTH-C35"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "fmcg_radio",
+      "sector_id": "fmcg",
+      "title": "Рекламный аудиоролик массового продукта",
+      "route_id": "radio_advertising_production",
+      "task_id": "radio_spot",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-070"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-012",
+        "MEDIA-SRCMEDIA-013",
+        "MEDIA-SRCMEDIA-020",
+        "MEDIA-SRCMEDIA-021",
+        "MEDIA-SRCMEDIA-022",
+        "MEDIA-SRCMEDIA-023",
+        "MEDIA-SRCMEDIA-024",
+        "MEDIA-SRCMEDIA-025",
+        "MEDIA-SRCMEDIA-047",
+        "MEDIA-SRCMEDIA-053"
+      ],
+      "query_ids": [
+        "CQ-001",
+        "CQ-004",
+        "CQ-008",
+        "CQ-016"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Согласовать название продукта, смысл предложения, длительность и звуковой образ; разделить варианты кампании и заказы.",
+      "acceptance": "Проверить воспроизведение названия и действия после одного прослушивания; не заменять тест громкостью.",
+      "limit": "Категория FMCG не доказывает продажи; несовпадающий slug Челнинского кваса требует сверки.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C17",
+        "AUTH-C33"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "fmcg_localization",
+      "sector_id": "fmcg",
+      "title": "Адаптация рекламного видео для разных рынков",
+      "route_id": "multilingual_localization",
+      "task_id": "localized_video",
+      "capability_ids": [
+        "CAP-015",
+        "CAP-018"
+      ],
+      "case_ids": [
+        "CASE-003"
+      ],
+      "object_ids": [],
+      "query_ids": [
+        "CQ-073",
+        "CQ-075",
+        "CQ-076",
+        "CQ-077",
+        "CQ-080"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Запросить исходный монтаж, обязательные смыслы, локали и версии кампании; проверить тайминг до записи, произношение после.",
+      "acceptance": "Редактор целевого языка сверяет смысл; продюсер сверяет слоты и версии.",
+      "limit": "Braun — адаптация под шесть рынков; не устанавливать полный состав поставки или права по этому числу.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C01",
+        "AUTH-C03",
+        "AUTH-C04",
+        "AUTH-C05",
+        "AUTH-C06"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "auto_packshot",
+      "sector_id": "automotive",
+      "title": "Иноязычный пэкшот и голос к автомобильному ролику",
+      "route_id": "multilingual_localization",
+      "task_id": "localized_video",
+      "capability_ids": [
+        "CAP-018",
+        "CAP-020",
+        "CAP-054",
+        "CAP-066"
+      ],
+      "case_ids": [
+        "CASE-009",
+        "CASE-027"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-234"
+      ],
+      "query_ids": [
+        "CQ-005",
+        "CQ-074",
+        "CQ-079",
+        "CQ-080"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Утвердить название модели, лексику, рекламный смысл, язык и окно финальной реплики; отделить запись от перевода.",
+      "acceptance": "Сопоставить мастер с монтажом и согласованной фонетикой; проверить носители и территории использования.",
+      "limit": "Mercedes-Benz — английский пэкшот, IGLA — французская речь к инфографике. Не считать BBC собственным филиалом и не обещать перевод.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C02",
+        "AUTH-C04",
+        "AUTH-C05"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "auto_phone",
+      "sector_id": "automotive",
+      "title": "Телефонное приветствие автомобильного бренда",
+      "route_id": "ivr_voice_production",
+      "task_id": null,
+      "capability_ids": [
+        "CAP-035",
+        "CAP-036"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-121"
+      ],
+      "query_ids": [
+        "CQ-057",
+        "CQ-058",
+        "CQ-059",
+        "CQ-063"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Определить сценарий звонка, часы работы и следующее действие; для иностранного имени согласовать произношение.",
+      "acceptance": "Проверить реплику на целевом телефонном тракте.",
+      "limit": "HANKOOK — подпись приветствия; масштаб, язык и текущие отношения неизвестны.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C08",
+        "AUTH-C34"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "realty_radio",
+      "sector_id": "realty",
+      "title": "Реклама жилого комплекса",
+      "route_id": "radio_advertising_production",
+      "task_id": "radio_spot",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-070"
+      ],
+      "case_ids": [
+        "CASE-001"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-026",
+        "MEDIA-SRCMEDIA-027",
+        "MEDIA-SRCMEDIA-028",
+        "MEDIA-SRCMEDIA-029",
+        "MEDIA-SRCMEDIA-037",
+        "MEDIA-SRCMEDIA-038",
+        "MEDIA-SRCMEDIA-039",
+        "MEDIA-SRCMEDIA-044",
+        "MEDIA-SRCMEDIA-066",
+        "MEDIA-SRCMEDIA-067",
+        "MEDIA-SRCMEDIA-068",
+        "MEDIA-SRCMEDIA-069",
+        "MEDIA-SRCMEDIA-076"
+      ],
+      "query_ids": [
+        "CQ-001",
+        "CQ-011",
+        "CQ-014",
+        "CQ-016"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Утвердить название, адрес, условия и актуальную редакцию предложения до записи.",
+      "acceptance": "Проверить смысл после одного прослушивания и утверждённые числа; оговорки должны оставаться понятными.",
+      "limit": "Не обещать продажи, сроки сдачи или награду конкретного файла Глобус Групп до сверки.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C17",
+        "AUTH-C33"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "realty_video",
+      "sector_id": "realty",
+      "title": "Видеоролик о недвижимости",
+      "route_id": "video_production",
+      "task_id": "full_video",
+      "capability_ids": [
+        "CAP-056",
+        "CAP-060"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-163",
+        "MEDIA-SRCMEDIA-181"
+      ],
+      "query_ids": [
+        "CQ-089",
+        "CQ-090",
+        "CQ-092"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Определить наличие готовых рендеров/съёмки, графики, сценария и речи; различить визуализации и фактические материалы.",
+      "acceptance": "Сопоставить финал с утверждёнными объектом, условиями и версией визуализации.",
+      "limit": "ЖК Грани и Кстовские дворики — подписи разделов, не доказательство конкретных работ над моделями.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C24",
+        "AUTH-C25",
+        "AUTH-C35"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "retail_radio",
+      "sector_id": "retail",
+      "title": "Реклама магазинов и торговых центров",
+      "route_id": "radio_advertising_production",
+      "task_id": "radio_spot",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-070",
+        "CAP-071"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-061",
+        "MEDIA-SRCMEDIA-062",
+        "MEDIA-SRCMEDIA-063",
+        "MEDIA-SRCMEDIA-070",
+        "MEDIA-SRCMEDIA-071",
+        "MEDIA-SRCMEDIA-072",
+        "MEDIA-SRCMEDIA-073"
+      ],
+      "query_ids": [
+        "CQ-121",
+        "CQ-123",
+        "CQ-125",
+        "CQ-128"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Отделить эфирный ролик от сообщения в зале; согласовать акцию, длительность, фон и повтор.",
+      "acceptance": "На согласованном тракте сравнить понимание сообщения и частоту повторов.",
+      "limit": "Фильтры Retail/Mall — контекст, не доказательство трансляции или изменения покупок.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C32"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "retail_programs",
+      "sector_id": "retail",
+      "title": "Программы корпоративного радио",
+      "route_id": "jingle_production",
+      "task_id": "corporate_radio",
+      "capability_ids": [
+        "CAP-055",
+        "CAP-071"
+      ],
+      "case_ids": [
+        "CASE-026"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-214"
+      ],
+      "query_ids": [
+        "CQ-121",
+        "CQ-122",
+        "CQ-124",
+        "CQ-126"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Согласовать рубрики, обновления, ID, тексты и музыкальные разрешения; передать файлы оператору сети.",
+      "acceptance": "Проверить понимание и техническую совместимость в согласованной зоне; отделить полевой тест от студийного микса.",
+      "limit": "Не обещать монтаж сети, закупку прав, комфорт при любой громкости или гарантированный рост продаж.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C32"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "horeca_radio",
+      "sector_id": "horeca",
+      "title": "Реклама ресторана или кофейни",
+      "route_id": "radio_advertising_production",
+      "task_id": "radio_spot",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-070"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-045",
+        "MEDIA-SRCMEDIA-046",
+        "MEDIA-SRCMEDIA-048",
+        "MEDIA-SRCMEDIA-049",
+        "MEDIA-SRCMEDIA-050",
+        "MEDIA-SRCMEDIA-054",
+        "MEDIA-SRCMEDIA-055",
+        "MEDIA-SRCMEDIA-074"
+      ],
+      "query_ids": [
+        "CQ-001",
+        "CQ-004",
+        "CQ-008",
+        "CQ-123"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Уточнить предложение, адрес, время действия, носитель и тон; отделить эфир от сообщения в помещении.",
+      "acceptance": "Проверить произношение, условия и одно понятное действие.",
+      "limit": "Фильтр и логотип не подтверждают действующую акцию, продажи или работу всей сети.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C17"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "horeca_greeting",
+      "sector_id": "horeca",
+      "title": "Телефонное приветствие гостевого бизнеса",
+      "route_id": "ivr_voice_production",
+      "task_id": null,
+      "capability_ids": [
+        "CAP-035",
+        "CAP-036",
+        "CAP-017"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-129"
+      ],
+      "query_ids": [
+        "CQ-058",
+        "CQ-059",
+        "CQ-060",
+        "CQ-061"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Согласовать языки по аудитории, часы работы, бронирование и маршрут к оператору.",
+      "acceptance": "Проверить понимание следующего действия на телефонном тракте; локали отдельно.",
+      "limit": "DUO — один подписанный пример кафе; не доказательство гостиничного IVR или его многоязычности.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C09",
+        "AUTH-C34"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "pharma_ad",
+      "sector_id": "pharma",
+      "title": "Озвучка рекламы аптечной сети",
+      "route_id": "radio_advertising_production",
+      "task_id": "radio_spot",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-070"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-057",
+        "MEDIA-SRCMEDIA-058",
+        "MEDIA-SRCMEDIA-059",
+        "MEDIA-SRCMEDIA-060"
+      ],
+      "query_ids": [
+        "CQ-008",
+        "CQ-011",
+        "CQ-016",
+        "CQ-029"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Получить текст, утверждённый профильным специалистом клиента; закрепить термины, числа и оговорки без изменения смысла.",
+      "acceptance": "Сверить мастер пословно с согласованным текстом; содержательные утверждения принимает специалист клиента.",
+      "limit": "Четыре пути АптекаПлюс не доказывают язык, медицинскую лицензию, юридическое соответствие или лечение.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C17",
+        "AUTH-C31",
+        "AUTH-C33"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "pharma_translation",
+      "sector_id": "pharma",
+      "title": "Перевод специального текста до записи",
+      "route_id": "multilingual_localization",
+      "task_id": "written_translation",
+      "capability_ids": [
+        "CAP-007",
+        "CAP-008",
+        "CAP-009"
+      ],
+      "case_ids": [],
+      "object_ids": [],
+      "query_ids": [
+        "CQ-076",
+        "CQ-079",
+        "CQ-108"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Определить предмет, тип документа, терминологию, локаль и предметного редактора; голос отдельно.",
+      "acceptance": "Сверить единицы, числа и термины с утверждённым исходником и профильным рецензентом.",
+      "limit": "Метод и релевантная услуга не равны доказанному фармацевтическому кейсу. Не использовать аптечную рекламу как доказательство перевода.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C02",
+        "AUTH-C03",
+        "AUTH-C31"
+      ],
+      "evidence_class": "METHOD_OR_SERVICE_ONLY",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "learning_audio",
+      "sector_id": "education",
+      "title": "Озвучка обучающих курсов",
+      "route_id": "audiobook_production",
+      "task_id": "training_audio",
+      "capability_ids": [
+        "CAP-047"
+      ],
+      "case_ids": [
+        "CASE-018",
+        "CASE-019",
+        "CASE-020",
+        "CASE-021"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-208",
+        "MEDIA-SRCMEDIA-209",
+        "MEDIA-SRCMEDIA-210",
+        "MEDIA-SRCMEDIA-211"
+      ],
+      "query_ids": [
+        "CQ-105",
+        "CQ-107",
+        "CQ-108",
+        "CQ-110",
+        "CQ-111",
+        "CQ-112"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Составить карту учебных действий и модулей, произношения терминов и версий; определить паузы и текстовую альтернативу.",
+      "acceptance": "На согласованной группе проверить выполнение действия и ошибки понимания; отдельно принять мастер и комплект файлов.",
+      "limit": "Не обещать учебный эффект и LMS-интеграцию; класс курса физики требует сверки.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C02",
+        "AUTH-C28",
+        "AUTH-C31"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "learning_video",
+      "sector_id": "education",
+      "title": "Голос к обучающему видео",
+      "route_id": "video_voiceover_production",
+      "task_id": "picture_voiceover",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-047"
+      ],
+      "case_ids": [
+        "CASE-030"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-236"
+      ],
+      "query_ids": [
+        "CQ-089",
+        "CQ-091",
+        "CQ-106",
+        "CQ-107"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Привязать инструкции к экранным действиям, согласовать термины, последовательность, паузы и субтитры по задаче.",
+      "acceptance": "Проверить, что речь не опережает обязательный визуальный шаг; предметная приёмка отдельно.",
+      "limit": "SpeedFit — озвучка технического видео, не создание всего курса или сертификация инструкции.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C23",
+        "AUTH-C24",
+        "AUTH-C25",
+        "AUTH-C28",
+        "AUTH-C35"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "books",
+      "sector_id": "publishing",
+      "title": "Аудиокнига или многоголосая запись",
+      "route_id": "audiobook_production",
+      "task_id": null,
+      "capability_ids": [
+        "CAP-042",
+        "CAP-043"
+      ],
+      "case_ids": [
+        "CASE-035",
+        "CASE-036"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-195",
+        "MEDIA-SRCMEDIA-196",
+        "MEDIA-SRCMEDIA-200",
+        "MEDIA-SRCMEDIA-201",
+        "MEDIA-SRCMEDIA-202",
+        "MEDIA-SRCMEDIA-203",
+        "MEDIA-SRCMEDIA-204",
+        "MEDIA-SRCMEDIA-212"
+      ],
+      "query_ids": [
+        "CQ-097",
+        "CQ-098",
+        "CQ-099",
+        "CQ-100",
+        "CQ-102",
+        "CQ-104"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Зафиксировать рукопись, права, персонажей, список имён и частей; разделить начитку и драматизацию.",
+      "acceptance": "Сверить по главам текст, последовательность, исправления, произношение и профиль выдачи.",
+      "limit": "Фрагменты не подтверждают права на весь текст, полную запись или новый договор.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C27",
+        "AUTH-C30"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "summaries",
+      "sector_id": "publishing",
+      "title": "Серия бизнес-саммари",
+      "route_id": "audiobook_production",
+      "task_id": null,
+      "capability_ids": [
+        "CAP-044"
+      ],
+      "case_ids": [
+        "CASE-013",
+        "CASE-037"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-197",
+        "MEDIA-SRCMEDIA-198",
+        "MEDIA-SRCMEDIA-199"
+      ],
+      "query_ids": [
+        "CQ-097",
+        "CQ-099",
+        "CQ-101",
+        "CQ-102"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Отдельно принять редакцию сокращённого текста и речевое производство; определить карточки серий, порядок частей и права.",
+      "acceptance": "Проверить полноту утверждённых тезисов, согласованность голосов и файлов.",
+      "limit": "Архивный объём MBS не является текущей скоростью или доказательством самостоятельного сокращения всех текстов.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C27",
+        "AUTH-C30"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "museum_guides",
+      "sector_id": "culture",
+      "title": "Аудиогиды и языковые версии экскурсии",
+      "route_id": "audiobook_production",
+      "task_id": "museum_audioguide",
+      "capability_ids": [
+        "CAP-045",
+        "CAP-046"
+      ],
+      "case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-205",
+        "MEDIA-SRCMEDIA-206",
+        "MEDIA-SRCMEDIA-207"
+      ],
+      "query_ids": [
+        "CQ-113",
+        "CQ-114",
+        "CQ-115",
+        "CQ-116",
+        "CQ-117",
+        "CQ-119",
+        "CQ-120"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Согласовать кураторский текст, ID экспонатов, маршрут, локали и произношение; права до записи.",
+      "acceptance": "На реальном маршруте проверить соответствие объекта реплике, понятность указаний и версии; язык записи отдельно.",
+      "limit": "Три подписанных примера не доказывают иностранные языки, приложение или принадлежность к НГХМ.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C29"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "culture_video",
+      "sector_id": "culture",
+      "title": "Видеоконтент музея и выставки",
+      "route_id": "video_production",
+      "task_id": "full_video",
+      "capability_ids": [
+        "CAP-061",
+        "CAP-062",
+        "CAP-068"
+      ],
+      "case_ids": [
+        "CASE-011"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-186"
+      ],
+      "query_ids": [
+        "CQ-089",
+        "CQ-090",
+        "CQ-095",
+        "CQ-096"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Определить формат: серия бесед, видеоподкаст, клип, интервью; согласовать кураторскую задачу, образы, музыку и права.",
+      "acceptance": "Сверить с утверждённым сценарием/монтажом и технической выдачей; проверка доступности отдельно.",
+      "limit": "Музейный кейс не доказывает любые форматы, аудиоописание или производство этих аудиогидов.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C24",
+        "AUTH-C25",
+        "AUTH-C35"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "game_voices",
+      "sector_id": "games",
+      "title": "Реплики персонажей и озвучка игры",
+      "route_id": "video_voiceover_production",
+      "task_id": "game_character_voice",
+      "capability_ids": [
+        "CAP-069",
+        "CAP-022"
+      ],
+      "case_ids": [
+        "CASE-022"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-220"
+      ],
+      "query_ids": [
+        "CQ-019",
+        "CQ-030",
+        "CQ-089",
+        "CQ-092"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Запросить character_id, line_id, эмоциональный контекст, референс, произношение, варианты и профиль импорта.",
+      "acceptance": "Проверить комплектность, совпадение ID, версии, контекст и технический формат; импорт проверяет разработчик.",
+      "limit": "Бельтион подтверждает описанное персонажное озвучивание, не разработку игры, перевод или интеграцию движка.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C24",
+        "AUTH-C25",
+        "AUTH-C35"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "game_text",
+      "sector_id": "games",
+      "title": "Перевод игровых строк",
+      "route_id": "multilingual_localization",
+      "task_id": "written_translation",
+      "capability_ids": [
+        "CAP-013",
+        "CAP-007"
+      ],
+      "case_ids": [],
+      "object_ids": [],
+      "query_ids": [
+        "CQ-076",
+        "CQ-078",
+        "CQ-079"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Передать ключи строк, контекст, лимиты и переменные; утвердить терминологию до записи.",
+      "acceptance": "Проверить сохранность ключей, переменных и смысла на сборке с разработчиком.",
+      "limit": "Услуга текстовой локализации и кейс RPG не доказывают перевод этой игры.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C02",
+        "AUTH-C03",
+        "AUTH-C04"
+      ],
+      "evidence_class": "METHOD_OR_SERVICE_ONLY",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "telecom_messages",
+      "sector_id": "telecom",
+      "title": "Автоинформаторы и телефонные реплики",
+      "route_id": "ivr_voice_production",
+      "task_id": null,
+      "capability_ids": [
+        "CAP-035",
+        "CAP-036",
+        "CAP-033",
+        "CAP-037"
+      ],
+      "case_ids": [
+        "CASE-014",
+        "CASE-002"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-144",
+        "MEDIA-SRCMEDIA-145",
+        "MEDIA-SRCMEDIA-146",
+        "MEDIA-SRCMEDIA-147",
+        "MEDIA-SRCMEDIA-148",
+        "MEDIA-SRCMEDIA-149"
+      ],
+      "query_ids": [
+        "CQ-057",
+        "CQ-063",
+        "CQ-066",
+        "CQ-069",
+        "CQ-071",
+        "CQ-072"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Утвердить карту сообщений, ID, профиль кодека и правила замены, отделив голосовой файл от логики системы.",
+      "acceptance": "Тестовые вызовы с интегратором: корректная последовательность, отсутствие неверных и потерянных сообщений.",
+      "limit": "НСС — исторический автоинформатор, ABBYY — смежный контекст IVR; не доказательство текущей интеграции.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C07",
+        "AUTH-C08",
+        "AUTH-C09",
+        "AUTH-C12"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "streaming_mix",
+      "sector_id": "streaming",
+      "title": "Речевой микс и громкость для подкаста/медиа",
+      "route_id": null,
+      "task_id": null,
+      "capability_ids": [
+        "CAP-027",
+        "CAP-031"
+      ],
+      "case_ids": [],
+      "object_ids": [],
+      "query_ids": [
+        "CQ-007",
+        "CQ-033",
+        "CQ-038",
+        "CQ-101"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Уточнить требования платформы, состав дорожек, разборчивость и уровень прослушивания; не переносить эфирный профиль на любую платформу.",
+      "acceptance": "Сравнить одинаковый контент при выровненном уровне, проверить слышимость речи и экспорт по спецификации получателя.",
+      "limit": "Методический ответ, не подтверждённый подкаст-кейс и не универсальная цель громкости.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C11",
+        "AUTH-C18",
+        "AUTH-C19",
+        "AUTH-C27"
+      ],
+      "evidence_class": "METHOD_OR_SERVICE_ONLY",
+      "route_status": "HOLD_NO_SCOPED_ORDER_ROUTE",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "industry_ads",
+      "sector_id": "industry",
+      "title": "Рекламные аудиоверсии промышленного предприятия",
+      "route_id": "radio_advertising_production",
+      "task_id": "radio_spot",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-070"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-014",
+        "MEDIA-SRCMEDIA-015",
+        "MEDIA-SRCMEDIA-016",
+        "MEDIA-SRCMEDIA-030",
+        "MEDIA-SRCMEDIA-031",
+        "MEDIA-SRCMEDIA-032",
+        "MEDIA-SRCMEDIA-033",
+        "MEDIA-SRCMEDIA-034",
+        "MEDIA-SRCMEDIA-035",
+        "MEDIA-SRCMEDIA-064",
+        "MEDIA-SRCMEDIA-065"
+      ],
+      "query_ids": [
+        "CQ-001",
+        "CQ-008",
+        "CQ-016",
+        "CQ-029"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Утвердить названия продукции, параметры и рынки, отдельно выделить неизменяемые термины и версионные отличия.",
+      "acceptance": "Сверить произношение, числа и согласованный текст; маркеры rus/kaz проверить по аудио и заказу.",
+      "limit": "Фильтр Industry не доказывает страну или язык записи, техническую экспертизу или результаты кампании.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C17",
+        "AUTH-C31",
+        "AUTH-C33"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "industry_training",
+      "sector_id": "industry",
+      "title": "Озвучка технического обучения и инструктажа",
+      "route_id": "audiobook_production",
+      "task_id": "training_audio",
+      "capability_ids": [
+        "CAP-047"
+      ],
+      "case_ids": [
+        "CASE-018",
+        "CASE-019"
+      ],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-208",
+        "MEDIA-SRCMEDIA-209"
+      ],
+      "query_ids": [
+        "CQ-105",
+        "CQ-107",
+        "CQ-108",
+        "CQ-110"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Получить утверждённую инженером редакцию, словарь, единицы и порядок действий; подготовить манифест по модулям.",
+      "acceptance": "Проверить точность речи и выполнение инструкции на согласованном сценарии; техническую безопасность принимает заказчик.",
+      "limit": "Пример Axalta и Иркутскэнерго не означает авторство инструкции, сертификацию или результат обучения.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C02",
+        "AUTH-C28",
+        "AUTH-C31"
+      ],
+      "evidence_class": "FIRST_PARTY_CASE_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "industry_video",
+      "sector_id": "industry",
+      "title": "Корпоративное видео и презентационный фильм",
+      "route_id": "video_production",
+      "task_id": "full_video",
+      "capability_ids": [
+        "CAP-056",
+        "CAP-059"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-156",
+        "MEDIA-SRCMEDIA-159"
+      ],
+      "query_ids": [
+        "CQ-089",
+        "CQ-090",
+        "CQ-091",
+        "CQ-095"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Утвердить предмет, сценарий, доступ на площадку, безопасность съёмки, исходники и фактическую роль команды.",
+      "acceptance": "Сверить изображение и речевой текст с утверждёнными данными; согласовать монтаж и права.",
+      "limit": "Подписи Лукойл/ТМК в корпоративной рубрике не доказывают полный цикл или текущие отношения.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C24",
+        "AUTH-C25",
+        "AUTH-C35"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "industry_anthem",
+      "sector_id": "industry",
+      "title": "Гимн или песня для предприятия",
+      "route_id": "corporate_song_anthem_production",
+      "task_id": "corporate_song",
+      "capability_ids": [
+        "CAP-051"
+      ],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-002",
+        "MEDIA-SRCMEDIA-003",
+        "MEDIA-SRCMEDIA-004",
+        "MEDIA-SRCMEDIA-006"
+      ],
+      "query_ids": [
+        "CQ-045",
+        "CQ-054",
+        "CQ-129",
+        "CQ-135"
+      ],
+      "case_reference_route_id": null,
+      "brief": "Уточнить историю, адресата, повод, язык, оригинальную композицию или разрешённую переработку; согласовать текст и музыку.",
+      "acceptance": "Проверить понятность текста и соответствие брифу, версии мастера и права каждого элемента.",
+      "limit": "Именные музыкальные карточки не являются независимым подтверждением заказчика или авторства; отраслевая ассоциация редакционная.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [
+        "AUTH-C22"
+      ],
+      "evidence_class": "SOURCE_PORTFOLIO_CONTEXT",
+      "route_status": "CANDIDATE_SCOPE_REVIEW_REQUIRED",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "smb_separate_product",
+      "sector_id": "smb_product",
+      "title": "Типовой короткий заказ: сначала условия продукта",
+      "route_id": null,
+      "task_id": null,
+      "capability_ids": [],
+      "case_ids": [],
+      "object_ids": [
+        "MEDIA-SRCMEDIA-111",
+        "MEDIA-SRCMEDIA-112",
+        "MEDIA-SRCMEDIA-113",
+        "MEDIA-SRCMEDIA-114",
+        "MEDIA-SRCMEDIA-115",
+        "MEDIA-SRCMEDIA-116",
+        "MEDIA-SRCMEDIA-117",
+        "MEDIA-SRCMEDIA-118"
+      ],
+      "query_ids": [],
+      "case_reference_route_id": null,
+      "brief": "Уточнить тип клиента и ожидаемый результат, проверить актуальную оферту и ограничения заказа; сложный проект отдельно.",
+      "acceptance": "До обещаний проверить текущий продуктовый маршрут и договорные условия; не смешивать статистику двух сайтов.",
+      "limit": "Восемь исторических образцов Audio+ не подтверждают B2B-допуск, текущую цену, срок, оплату или право повторной публикации.",
+      "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+      "authority_topic_ids": [],
+      "evidence_class": "SEPARATE_PRODUCT_HOLD",
+      "route_status": "HOLD_NO_SCOPED_ORDER_ROUTE",
+      "claim_scope": "CONTEXT_NOT_PROOF_OF_ALL_OPERATIONS",
+      "current_terms_verified": false,
+      "live_verified": false,
+      "ready_to_publish": false
+    }
+  ],
+  "unassigned_literal_sector_objects": [
+    {
+      "id": "MEDIA-SRCMEDIA-036",
+      "sector": "Другое",
+      "reason": "Literal Service/Other filter is not a sufficiently specific industry attribution"
+    },
+    {
+      "id": "MEDIA-SRCMEDIA-042",
+      "sector": "Другое",
+      "reason": "Literal Service/Other filter is not a sufficiently specific industry attribution"
+    },
+    {
+      "id": "MEDIA-SRCMEDIA-043",
+      "sector": "Другое",
+      "reason": "Literal Service/Other filter is not a sufficiently specific industry attribution"
+    },
+    {
+      "id": "MEDIA-SRCMEDIA-051",
+      "sector": "Другое",
+      "reason": "Literal Service/Other filter is not a sufficiently specific industry attribution"
+    },
+    {
+      "id": "MEDIA-SRCMEDIA-052",
+      "sector": "Другое",
+      "reason": "Literal Service/Other filter is not a sufficiently specific industry attribution"
+    },
+    {
+      "id": "MEDIA-SRCMEDIA-056",
+      "sector": "Service",
+      "reason": "Literal Service/Other filter is not a sufficiently specific industry attribution"
+    },
+    {
+      "id": "MEDIA-SRCMEDIA-075",
+      "sector": "Другое",
+      "reason": "Literal Service/Other filter is not a sufficiently specific industry attribution"
+    }
+  ]
+}
