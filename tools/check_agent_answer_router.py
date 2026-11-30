@@ -105,9 +105,11 @@ def rebuild(questions: dict, anchors: dict, sources: dict) -> tuple[list[dict], 
 
 SECTOR_PACK = "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json"
 SECTOR_AUDIT = "knowledge/EDU_MUSEUM_RETAIL_DESK_AUDIT.v1.json"
+MUSEUM_EVIDENCE = "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json"
+MUSEUM_EVIDENCE_DOC = "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
 SECTOR_SITE_EVIDENCE = {
     "EDU": "COURSE_VOICEOVER_EXPLICIT_LMS_UNVERIFIED",
-    "MUSEUM": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+    "MUSEUM": "MUSEUM_AUDIOGUIDES_PUBLIC_SAMPLES_MULTILINGUAL_OWNER_ATTESTED_NGHM_VIDEO",
     "RETAIL": "RETAIL_MALL_AUDIO_PRODUCTION_LISTED_PA_UNVERIFIED",
 }
 
@@ -117,6 +119,7 @@ def check_sector_review(
     router: dict | None = None,
     pack_data: dict | None = None,
     audit_data: dict | None = None,
+    museum_evidence_data: dict | None = None,
 ) -> list[str]:
     """Fail closed on false evidence/approval in the 24-question desk review.
 
@@ -164,6 +167,59 @@ def check_sector_review(
         if not isinstance(evidence, dict) or not evidence.get("url", "").startswith("https://www.audio-reclama.ru/"):
             issues.append("sector official service URL invalid for " + cluster)
 
+    museum = by_cluster.get("MUSEUM", {})
+    if not isinstance(museum, dict) or museum.get("url") != "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html":
+        issues.append("museum audioguide source URL missing")
+    if not isinstance(museum, dict) or museum.get("audioguide_prod_scope") != "FIRST_PARTY_STUDIO_PORTFOLIO_DOCUMENTED":
+        issues.append("museum audioguide production evidence lost")
+    if not isinstance(museum, dict) or museum.get("multilingual_production") != "OWNER_ATTESTED_PROJECT_LOCALES_NOT_SPECIFIED":
+        issues.append("museum multilingual proof scope overstated")
+    if not isinstance(museum, dict) or museum.get("museum_video_case_url") != "https://www.audio-reclama.ru/project/nghm.html":
+        issues.append("NGHM project source URL missing")
+    if not isinstance(museum, dict) or museum.get("museum_guides_for_NGHM") != "NOT_ESTABLISHED":
+        issues.append("NGHM audioguide credit invented")
+    if not isinstance(museum, dict) or museum.get("onsite_acoustic_tests") != "NOT_ESTABLISHED":
+        issues.append("museum acoustic tests invented")
+    if not isinstance(museum, dict) or museum.get("navigation_app_delivery") != "NOT_ESTABLISHED":
+        issues.append("museum guide app delivery invented")
+    if not isinstance(museum, dict) or museum.get("evidence_manifest") != MUSEUM_EVIDENCE:
+        issues.append("museum evidence manifest link lost")
+    if not safe_path(root, MUSEUM_EVIDENCE) or not safe_path(root, MUSEUM_EVIDENCE_DOC):
+        issues.append("museum evidence source files missing")
+
+    try:
+        if museum_evidence_data is None:
+            museum_evidence_data = json.loads((root / MUSEUM_EVIDENCE).read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, ValueError) as exc:
+        issues.append("museum evidence JSON invalid: " + str(exc))
+        museum_evidence_data = {}
+    if museum_evidence_data.get("schema") != "studio-kb/museum-project-evidence/1":
+        issues.append("museum proof schema changed")
+    if museum_evidence_data.get("status") != "DOCUMENTED_AUDIOGUIDES_AND_MUSEUM_VIDEO_WITH_UNSPECIFIED_DELIVERY_DETAILS":
+        issues.append("museum proof falsely promoted")
+    sources = {x.get("id"): x for x in museum_evidence_data.get("sources", []) if isinstance(x, dict)}
+    portfolio = sources.get("MUS-SRC-001", {})
+    examples = portfolio.get("observed_examples", [])
+    sample_titles = {"Аудиогид - Зоопарк", "Аудиогид - Музейный город", "Аудиогид - Вашингтон"}
+    if portfolio.get("url") != "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html":
+        issues.append("audioguide samples source link changed")
+    if not isinstance(examples, list) or len(examples) != 3 or {x.get("title") for x in examples if isinstance(x, dict)} != sample_titles:
+        issues.append("audioguide public sample evidence incomplete")
+    owner = sources.get("MUS-SRC-003", {})
+    if owner.get("kind") != "OWNER_DIRECT_TESTIMONY" or owner.get("attestation") != "аудиогиды делались и не раз и не только на русском языке.":
+        issues.append("multilingual owner attestation missing")
+    if owner.get("public_case_linkage") != "NOT_SPECIFIED":
+        issues.append("multilingual audioguide client linkage invented")
+    video = sources.get("MUS-SRC-002", {})
+    if video.get("url") != "https://www.audio-reclama.ru/project/nghm.html":
+        issues.append("NGHM video case attribution link missing")
+    assertions = {x.get("id"): x for x in museum_evidence_data.get("assertions", []) if isinstance(x, dict)}
+    for claim_id in ("MUS-CLAIM-004", "MUS-CLAIM-005"):
+        if assertions.get(claim_id, {}).get("status") != "NOT_ESTABLISHED_DO_NOT_INFER":
+            issues.append("museum client or installation overclaimed: " + claim_id)
+    if assertions.get("MUS-CLAIM-002", {}).get("status") != "OWNER_ATTESTED_SPECIFIC_PROJECT_METADATA_MISSING":
+        issues.append("museum owner multilingual claim misclassified")
+
     answers = pack_data.get("answers")
     reviews = audit_data.get("reviews")
     if not isinstance(answers, list) or not isinstance(reviews, list):
@@ -204,6 +260,13 @@ def check_sector_review(
         refs = a.get("source_refs")
         if not isinstance(refs, list) or not refs or any(not safe_path(root, x) for x in refs):
             issues.append(qid + ": source refs missing or not resolvable")
+        if cluster == "MUSEUM":
+            if MUSEUM_EVIDENCE_DOC not in a.get("source_refs", []):
+                issues.append(qid + ": audioguide evidence not linked")
+            if a.get("capability_evidence_manifest") != MUSEUM_EVIDENCE:
+                issues.append(qid + ": capability evidence manifest missing")
+            if a.get("multilingual_locales") != "NOT_SPECIFIED_FOR_INDIVIDUAL_ARCHIVE_EXAMPLES":
+                issues.append(qid + ": invented archive audioguide localizations")
         if qid == "CQ-106" and "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html" not in a.get("primary_source_urls", []):
             issues.append(qid + ": missing W3C caption scope")
         row = router_map.get(qid)
