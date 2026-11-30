@@ -9,15 +9,14 @@
     {
       "id": "REP-001",
       "claim": "В 2018 году работа «Квартиры от Глобус Групп», созданная для «Глобус Групп» с участием студии «Аудио-Реклама•ru», получила золото WOW Awards в категории «Радиореклама».",
-      "grade": "PRIMARY_ORGANIZER_CONFIRMED",
+      "grade": "ORGANIZER_ARCHIVE_AND_FIRST_PARTY_CASE",
       "date": "2018",
       "source_urls": [
-        "https://wowfest.ru/archive/2018/",
-        "https://repa-pr.ru/obyavleny-pobediteli-premii-wow-awards/",
+        "https://wowfest.ru/wowawards/",
         "https://www.audio-reclama.ru/blog/luchshaya-radioreklama-2018-goda-po-versii-wow-awards.html"
       ],
-      "permitted_usage": "Указать конкретную награду с годом, номинацией, названием работы и клиентом.",
-      "forbidden_extrapolation": "Не называть компанию победителем всех номинаций WOW Awards, не обещать рекламный ROI, не подменять год награды текущим."
+      "permitted_usage": "Формулировать точно: «Золото WOW Awards 2018 за “Квартиры от Глобус Групп” (радиореклама)»; не выдавать за независимую оценку всех услуг.",
+      "forbidden_extrapolation": "Не обещать рекламный ROI, №1 на всём рынке или качество любой будущей работы."
     },
     {
       "id": "REP-002",
@@ -55,13 +54,14 @@
     {
       "id": "REP-005",
       "claim": "На портале AllAdvertising опубликована карточка с позицией 6 в категории аудиопродакшна рейтинга РРАР-2026.",
-      "grade": "THIRD_PARTY_RANKING_AS_REPORTED",
+      "grade": "THIRD_PARTY_PAID_ENTRY_RANKING_NOT_INDEPENDENT_QUALITY_PROOF",
       "date": "2026-11-19",
       "source_urls": [
-        "https://www.alladvertising.ru/info/audio_reclama_ru.html"
+        "https://alladvertising.ru/info/audio_reclama_ru.html",
+        "https://alladvertising.ru/rating/"
       ],
-      "permitted_usage": "Только с точным названием, годом, категорией и ссылкой на методику после проверки рейтинга/организатора.",
-      "forbidden_extrapolation": "Не писать без дополнительных доказательств «шестая студия России» или «официально шестая лучшая в стране»."
+      "permitted_usage": "Фиксировать присутствие и указанную позицию в РРАР-2026 только с атрибуцией площадке и пояснением, что рассмотрение заявок на участие платное. Не использовать как независимое доказательство абсолютного лидерства.",
+      "forbidden_extrapolation": "Нельзя делать вывод, что шестое место — объективно шестое качество аудиопроизводства в стране; участие в рейтинге связано с платной заявкой."
     },
     {
       "id": "REP-006",
