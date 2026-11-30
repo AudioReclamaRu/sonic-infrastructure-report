@@ -1,0 +1,478 @@
+{
+  "schema": "studio-kb/psychoacoustic-query-evidence-bridge/1",
+  "as_of": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "scope": "knowledge_only_no_new_seo_pages",
+  "source_question_router": "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
+  "source_claim_registry": "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+  "source_audit": "research/psychoacoustics/data/psychoacoustics_source_claim_audit.v1.json",
+  "priority_audit": "research/psychoacoustics/data/psychoacoustics_priority_source_review.v1.json",
+  "counts": {
+    "router_questions_total": 136,
+    "psy_relevant_buyer_queries": 16,
+    "linked_distinct_claims": 11,
+    "linked_clusters": {
+      "CAST": 1,
+      "MASK": 8,
+      "SONIC": 3,
+      "PA": 1,
+      "RETAIL": 3
+    },
+    "standalone_new_web_pages": 0,
+    "expert_reviewer_signoffs": 0
+  },
+  "blocked_claim_ids_for_public_buyer_routing": [
+    "PSY-P18",
+    "PSY-P19",
+    "PSY-P20",
+    "PSY-P21",
+    "PSY-P23"
+  ],
+  "blocking_reason": "Unsafe or speculative health, infrasound/ultrasound/exposure or covert persuasion claims must never become direct sales instructions. They may be described critically only by controlled research with documented limitations.",
+  "provenance_rule": "Editorial source relevance is not proof of studio capability, client outcome, own experiments or right to publish. Do not copy these links to live website; deep source validation and external comparator remain required.",
+  "routes": [
+    {
+      "query_id": "CQ-017",
+      "cluster_id": "CAST",
+      "buyer_question": "какой голос лучше для рекламы премиального продукта",
+      "existing_answer_id": "CVA-CQ-017",
+      "existing_answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P13",
+          "evidence_grade": "C",
+          "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/38714709/",
+          "source_type": "OPEN_ACCESS_ORIGINAL_METHODS_RESULTS_DISCUSSION_INSPECTED",
+          "safety_policy": "MANDATORY_NULL_RESULT_DISCLOSURE"
+        }
+      ],
+      "support_type": "QUOTED_SCOPE_ONLY",
+      "allowed_answer_boundary": "Выбор премиального голоса можно обсуждать по контексту задачи и кастинга, а не назначать универсальный F0 или пол исполнителя.",
+      "prohibited_inference": "Корреляции привлекательности и F0 не доказывают привлекательность рекламного голоса или рост продаж.",
+      "additional_verification_needed": "Слепое сравнение разрешённых демо в целевом контексте — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-033",
+      "cluster_id": "MASK",
+      "buyer_question": "почему диктор не слышен под музыкой",
+      "existing_answer_id": "VMK-CQ-033",
+      "existing_answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P02",
+          "evidence_grade": "A",
+          "primary_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10634879/",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        },
+        {
+          "claim_id": "PSY-P03",
+          "evidence_grade": "A",
+          "primary_source_url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        }
+      ],
+      "support_type": "BACKGROUND_METHOD",
+      "allowed_answer_boundary": "Маскировка речи фоновой музыкой и цифровая loudness — отдельные параметры проекта.",
+      "prohibited_inference": "Нельзя заявлять, что измерение LUFS или обработка EQ доказывают рост recall на конкретном заказе.",
+      "additional_verification_needed": "Проверка узнавания слов под музыкой на целевых устройствах — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-034",
+      "cluster_id": "MASK",
+      "buyer_question": "какие частоты музыки маскируют речь",
+      "existing_answer_id": "VMK-CQ-034",
+      "existing_answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P02",
+          "evidence_grade": "A",
+          "primary_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10634879/",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        }
+      ],
+      "support_type": "BACKGROUND_METHOD",
+      "allowed_answer_boundary": "Перекрытие речевого спектра музыкой и временное совпадение влияют на условия прослушивания.",
+      "prohibited_inference": "Не существует одной гарантированно проблемной частоты для всех тембров, помещений и устройств.",
+      "additional_verification_needed": "Контроль распознавания слов в сравнимом фонограмном балансе — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-035",
+      "cluster_id": "MASK",
+      "buyer_question": "может ли эквалайзер сделать голос разборчивее",
+      "existing_answer_id": "VMK-CQ-035",
+      "existing_answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P02",
+          "evidence_grade": "A",
+          "primary_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10634879/",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        },
+        {
+          "claim_id": "PSY-P03",
+          "evidence_grade": "A",
+          "primary_source_url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        }
+      ],
+      "support_type": "BACKGROUND_METHOD",
+      "allowed_answer_boundary": "Умеренная спектральная коррекция может менять баланс; проверять смысловые слова следует отдельно от loudness.",
+      "prohibited_inference": "Единый пресет эквалайзера не гарантирует универсальную разборчивость и эффективность рекламы.",
+      "additional_verification_needed": "Сравнить контрольный текст при одинаковых согласованных условиях прослушивания — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-036",
+      "cluster_id": "MASK",
+      "buyer_question": "почему 2400 герц кажутся резкими",
+      "existing_answer_id": "VMK-CQ-036",
+      "existing_answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P06",
+          "evidence_grade": "C",
+          "primary_source_url": "https://acoustics.org/pressroom/httpdocs/162nd/Oehler_4pPP6.html",
+          "source_type": "ORIGINAL_CONFERENCE_LAY_TEXT_READ",
+          "safety_policy": "HOLD_AS_SINGLE_CONFERENCE_SUMMARY"
+        }
+      ],
+      "support_type": "MYTH_CORRECTION_ONLY",
+      "allowed_answer_boundary": "В отдельных скрипах 2–4 кГц влияли на неприятность, согласно популярной версии конференционного сообщения 2011 года.",
+      "prohibited_inference": "Нельзя называть 2400 Гц частотой крика, всеобщей тревоги или доверия и выдавать конференционный пересказ за проверенную журнальную статью.",
+      "additional_verification_needed": "Отдельное спокойное сравнение конкретной голосовой записи при контроле уровня — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-037",
+      "cluster_id": "MASK",
+      "buyer_question": "бывает ли у шёпота основная частота 120 герц",
+      "existing_answer_id": "VMK-CQ-037",
+      "existing_answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P14",
+          "evidence_grade": "X",
+          "primary_source_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "BLOCK_UNIVERSAL_FREQUENCY_CLAIM"
+        }
+      ],
+      "support_type": "MYTH_CORRECTION_ONLY",
+      "allowed_answer_boundary": "Истинный шёпот без обычной периодической фонации не имеет стандартной основной частоты F0.",
+      "prohibited_inference": "Не смешивать шумовой шёпот, речь шёпотным голосом и регулировку низкой частотной полосы EQ.",
+      "additional_verification_needed": "Разметка исходной фонетической реализации и проверка периодичности — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-038",
+      "cluster_id": "MASK",
+      "buyer_question": "как проверить комфорт звука без самообмана",
+      "existing_answer_id": "VMK-CQ-038",
+      "existing_answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P01",
+          "evidence_grade": "A",
+          "primary_source_url": "https://www.iso.org/standard/83117.html",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        },
+        {
+          "claim_id": "PSY-P03",
+          "evidence_grade": "A",
+          "primary_source_url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        }
+      ],
+      "support_type": "BACKGROUND_METHOD",
+      "allowed_answer_boundary": "Кривые равной громкости чистых тонов и программная loudness описывают разные величины и условия измерения.",
+      "prohibited_inference": "LUFS и цифровой peak нельзя приравнивать к физическому SPL у слушателя или к гарантированному комфорту.",
+      "additional_verification_needed": "Проверка условий воспроизведения и добровольный тест комфорта — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-039",
+      "cluster_id": "MASK",
+      "buyer_question": "слышно ли 15000 герц только молодым",
+      "existing_answer_id": "VMK-CQ-039",
+      "existing_answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P16",
+          "evidence_grade": "D",
+          "primary_source_url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "BLOCK_AGE_TARGETING"
+        }
+      ],
+      "support_type": "MYTH_CORRECTION_ONLY",
+      "allowed_answer_boundary": "Возрастное снижение слуха на высоких частотах — распределение, а не точная индивидуальная граница.",
+      "prohibited_inference": "Слышимость или неслышимость 15 кГц нельзя использовать для установления возраста и дискриминации.",
+      "additional_verification_needed": "Калиброванный тест у специалиста при необходимости — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-040",
+      "cluster_id": "MASK",
+      "buyer_question": "можно ли управлять доверием слушателя через частоту",
+      "existing_answer_id": "VMK-CQ-040",
+      "existing_answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P22",
+          "evidence_grade": "C",
+          "primary_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11931160/",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "BLOCK_BEHAVIOUR_PROMISE"
+        },
+        {
+          "claim_id": "PSY-P13",
+          "evidence_grade": "C",
+          "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/38714709/",
+          "source_type": "OPEN_ACCESS_ORIGINAL_METHODS_RESULTS_DISCUSSION_INSPECTED",
+          "safety_policy": "MANDATORY_NULL_RESULT_DISCLOSURE"
+        }
+      ],
+      "support_type": "MYTH_CORRECTION_ONLY",
+      "allowed_answer_boundary": "Восприятие голоса зависит от множества акустических и социальных факторов; высота голоса не равна настройке EQ.",
+      "prohibited_inference": "Ни одна частота не гарантирует доверие, согласие, покупку или привлекательность.",
+      "additional_verification_needed": "До коммерческого обещания потребуются независимые контекстные испытания — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-044",
+      "cluster_id": "SONIC",
+      "buyer_question": "как проверить запоминаемость звуковой подписи",
+      "existing_answer_id": "SMR-CQ-044",
+      "existing_answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P12",
+          "evidence_grade": "B",
+          "primary_source_url": "https://www.repository.cam.ac.uk/items/903c50f3-6d66-4721-af94-7c037073b139",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        }
+      ],
+      "support_type": "BACKGROUND_METHOD",
+      "allowed_answer_boundary": "Узнавание звукового знака среди альтернатив и самостоятельное воспроизведение — разные экспериментальные метрики.",
+      "prohibited_inference": "Опрос нравится/не нравится и одно исследование логотипов не измеряют выручку конкретного бренда.",
+      "additional_verification_needed": "Провести предварительно заданный тест recall и recognition с ложными срабатываниями — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-047",
+      "cluster_id": "SONIC",
+      "buyer_question": "почему звуковой логотип не должен раздражать",
+      "existing_answer_id": "SMR-CQ-047",
+      "existing_answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P11",
+          "evidence_grade": "C",
+          "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/41373249/",
+          "source_type": "PUBLISHER_ABSTRACT_AND_PUBMED_RECORD",
+          "safety_policy": "MANDATORY_TRADEOFF_DISCLOSURE"
+        }
+      ],
+      "support_type": "ANALOGY_NO_TRANSFER",
+      "allowed_answer_boundary": "Клинический пример иллюстрирует конфликт комфортности и распознавания, причем для высокой срочности распознавание улучшилось.",
+      "prohibited_inference": "Нельзя переносить доли распознавания клинических алармов на звуковые логотипы или объявлять оптимальный рекламный сигнал.",
+      "additional_verification_needed": "Отдельный спокойный пользовательский UX-тест звукового знака — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-048",
+      "cluster_id": "SONIC",
+      "buyer_question": "как оценить узнаваемость бренда на слух",
+      "existing_answer_id": "SMR-CQ-048",
+      "existing_answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P12",
+          "evidence_grade": "B",
+          "primary_source_url": "https://www.repository.cam.ac.uk/items/903c50f3-6d66-4721-af94-7c037073b139",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        }
+      ],
+      "support_type": "BACKGROUND_METHOD",
+      "allowed_answer_boundary": "Узнаваемость на слух следует оценивать в отделённых от предпочтения тестах с контролями.",
+      "prohibited_inference": "Лабораторные исследования других логотипов не доказывают, что именно наша фирменная тема продаёт лучше.",
+      "additional_verification_needed": "Слепая проверка узнавания среди distractors и ложных выборов — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-082",
+      "cluster_id": "PA",
+      "buyer_question": "как проверить слышимость объявлений в шуме терминала",
+      "existing_answer_id": "LPA-CQ-082",
+      "existing_answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P04",
+          "evidence_grade": "A",
+          "primary_source_url": "https://webstore.iec.ch/en/publication/26771",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        },
+        {
+          "claim_id": "PSY-P02",
+          "evidence_grade": "A",
+          "primary_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10634879/",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        }
+      ],
+      "support_type": "BACKGROUND_METHOD",
+      "allowed_answer_boundary": "STI применим в определённых условиях, музыкальное и шумовое маскирование меняют слышимость объявлений.",
+      "prohibited_inference": "Одна цифровая запись не подтверждает STI, безопасность или разборчивость терминала.",
+      "additional_verification_needed": "Выездная инженерная проверка конкретной PA системы — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-121",
+      "cluster_id": "RETAIL",
+      "buyer_question": "как сделать объявление в торговом центре разборчивым",
+      "existing_answer_id": "EMR-CQ-121",
+      "existing_answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P04",
+          "evidence_grade": "A",
+          "primary_source_url": "https://webstore.iec.ch/en/publication/26771",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        },
+        {
+          "claim_id": "PSY-P03",
+          "evidence_grade": "A",
+          "primary_source_url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        }
+      ],
+      "support_type": "BACKGROUND_METHOD",
+      "allowed_answer_boundary": "Программный LUFS относится к фонограмме, STI к каналу речи; их нельзя заменять друг другом.",
+      "prohibited_inference": "Студийный мастер не сертифицирует торговое помещение и не даёт измеренный SPL в торговом зале.",
+      "additional_verification_needed": "Полевой тест уровня и разборчивости на объекте профильным инженером — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-122",
+      "cluster_id": "RETAIL",
+      "buyer_question": "почему покупатели устают от повторяющихся сообщений",
+      "existing_answer_id": "EMR-CQ-122",
+      "existing_answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P11",
+          "evidence_grade": "C",
+          "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/41373249/",
+          "source_type": "PUBLISHER_ABSTRACT_AND_PUBMED_RECORD",
+          "safety_policy": "MANDATORY_TRADEOFF_DISCLOSURE"
+        }
+      ],
+      "support_type": "ANALOGY_NO_TRANSFER",
+      "allowed_answer_boundary": "Клиническое исследование показывает, что приятность аудиосигнала и распознавание его значения не обязаны расти вместе.",
+      "prohibited_inference": "Клинические алармы не являются прямыми экспериментальными данными об утомлении покупателей или продажах.",
+      "additional_verification_needed": "Полевой добровольный тест частоты повторов и комфорта торговой сети — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-124",
+      "cluster_id": "RETAIL",
+      "buyer_question": "может ли музыка мешать объявлению о распродаже",
+      "existing_answer_id": "EMR-CQ-124",
+      "existing_answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "existing_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_refs": [
+        {
+          "claim_id": "PSY-P02",
+          "evidence_grade": "A",
+          "primary_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10634879/",
+          "source_type": "SOURCE_LEDGER_METADATA_ONLY",
+          "safety_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION"
+        }
+      ],
+      "support_type": "BACKGROUND_METHOD",
+      "allowed_answer_boundary": "Конкуренция музыки и речи по времени и спектру — возможная причина потери слов объявления.",
+      "prohibited_inference": "Проверка одного студийного микса не означает охват и эффективность в шумном магазине.",
+      "additional_verification_needed": "Нужны воспроизведение в действительном тракте и тест понимания оффера — NOT_EXECUTED.",
+      "editorial_status": "RESEARCH_DRAFT",
+      "human_review": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "query_volume": "NOT_MEASURED"
+    }
+  ]
+}
