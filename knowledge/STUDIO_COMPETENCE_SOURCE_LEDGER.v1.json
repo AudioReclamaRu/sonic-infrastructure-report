@@ -1,0 +1,315 @@
+{
+  "schema": "studio/competence-source-ledger/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "status": "CURATED_FIRST_PARTY_SNAPSHOT_AND_OWNER_TESTIMONY_NOT_COMPREHENSIVE_CRAWL",
+  "method": {
+    "retrieval": "Official-site indexed pages and cached page text; GitHub canonical source ledgers; owner's direct statement in conversation.",
+    "http_status_tested": false,
+    "full_site_crawl_completed": false,
+    "dynamic_media_verified": false,
+    "contract_scope_confirmed": false,
+    "rights_for_republication_confirmed": false,
+    "site_source_read_only": true,
+    "dzen_full_article_content_review_completed": false,
+    "limitation": "Official first-party project descriptions verify what studio published, not independent endorsement or current signed contract."
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "kind": "SITE_HOME",
+      "url": "https://www.audio-reclama.ru",
+      "locator": "Главная страница и блок WORKS",
+      "observation": "SNAPSHOT",
+      "limitation": "12+ избранных направлений и проектов; состав услуг и динамические числа могут меняться",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-002",
+      "kind": "SERVICE_RADIO",
+      "url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "locator": "Запись аудиороликов: сценарии, кастинг, звуковой дизайн, музыка, отраслевое портфолио",
+      "observation": "SNAPSHOT",
+      "limitation": "FMCG, HoReCa, Retail, Industry, Realty, Mall, Service, финансовый и фармацевтический сегменты — рубрики портфолио",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-003",
+      "kind": "SERVICE_IVR",
+      "url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "locator": "Телефонные приветствия, IVR, автоинформаторы и демо",
+      "observation": "SNAPSHOT",
+      "limitation": "Запись голосовых файлов в разных языках, отдельные примеры банковского IVR; не интеграция АТС",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-004",
+      "kind": "SERVICE_VIDEO_VOICE",
+      "url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "locator": "Закадр, lipsync, шумы, авторская музыка, кастинг",
+      "observation": "SNAPSHOT",
+      "limitation": "Демонстрации Avansa, IGLA (французский), JokaSafe, SpeedFit",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-005",
+      "kind": "SERVICE_AUDIOBOOKS",
+      "url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "locator": "Аудиокниги, аудиоспектакли, обучение, аудиогиды, саммари",
+      "observation": "SNAPSHOT",
+      "limitation": "Три демонстрации аудиогидов и четыре образца курсов перечислены отдельно",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-006",
+      "kind": "SERVICE_JINGLE",
+      "url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "locator": "Джинглы, нестандартное аудио и звуковое сопровождение",
+      "observation": "SNAPSHOT",
+      "limitation": "Корпоративное радио, персонажи RPG, саундтрек фильма, EXEN и вокальные динглы представлены как примеры",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-007",
+      "kind": "SERVICE_CORPORATE_SONGS",
+      "url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+      "locator": "Гимны, корпоративные песни, тематические переделки",
+      "observation": "SNAPSHOT",
+      "limitation": "Сервис и раздел портфолио доступны; перечень конкретных заказчиков не извлечён",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-008",
+      "kind": "SERVICE_PRESENTATIONS",
+      "url": "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html",
+      "locator": "Озвучивание презентаций и портфолио",
+      "observation": "SEARCH_INDEX",
+      "limitation": "Содержит примеры MaxClean, Easy Ride, CentrSvet Group, DHL",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-009",
+      "kind": "SERVICE_VIDEO_PRODUCTION",
+      "url": "https://www.audio-reclama.ru/video/videoroliki-zakaz.html",
+      "locator": "Видеоролики: видеосъёмка, монтаж, анимация, субтитры",
+      "observation": "SEARCH_INDEX",
+      "limitation": "Кеш прямого открытия недоступен; сведения взяты из индексной карточки и подтверждаемых видеокейсов",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-010",
+      "kind": "SERVICE_COPYWRITING",
+      "url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "locator": "Сценарии для радио, видео и автоответчиков",
+      "observation": "SNAPSHOT",
+      "limitation": "Страница содержит реальные примеры написанных сценариев",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-011",
+      "kind": "SERVICE_TRANSLATION",
+      "url": "https://www.audio-reclama.ru/perevodchiki/",
+      "locator": "Письменный перевод, ПО/мобильные приложения, сайты, игры, мультимедиа, e-learning, иностранные голоса",
+      "observation": "SNAPSHOT",
+      "limitation": "Текстовая переводческая компетенция самостоятельна; страница приводит Braun с шестью целевыми рынками",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-012",
+      "kind": "SERVICE_VOICE_CATALOG",
+      "url": "https://www.audio-reclama.ru/diktoryi/",
+      "locator": "Каталог голосов, персональный кастинг, актёры дубляжа, онлайн-сессии",
+      "observation": "SNAPSHOT",
+      "limitation": "Языки и численность дикторов динамичны, точная доступность отдельного исполнителя требует проверки",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-013",
+      "kind": "FAQ",
+      "url": "https://www.audio-reclama.ru/faq.html",
+      "locator": "Процесс брифа, произношение чисел, права и правки",
+      "observation": "SEARCH_INDEX",
+      "limitation": "Процесс и условия из FAQ — снимок, не юридическая гарантия сегодняшнего договора",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-014",
+      "kind": "CALCULATOR",
+      "url": "https://www.audio-reclama.ru/kalkulyator-tsen.html",
+      "locator": "Компоненты цены: производство и гонорар диктора",
+      "observation": "SEARCH_INDEX",
+      "limitation": "Схема расчёта не фиксирует текущую цену и не переносится на Audio+",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-015",
+      "kind": "PROJECT_VNUKOVO",
+      "url": "https://www.audio-reclama.ru/project/vnukovo.html",
+      "locator": "Внуково: 11 языков, более 7000 треков, подготовка файлов к загрузке",
+      "observation": "SNAPSHOT",
+      "limitation": "Масштаб производственных файлов по заявлению страницы; не аэропортовая система безопасности",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-016",
+      "kind": "PROJECT_ABBYY",
+      "url": "https://www.audio-reclama.ru/project/abbyy.html",
+      "locator": "ABBYY: IVR 4 языка, 214 готовых файлов",
+      "observation": "SNAPSHOT",
+      "limitation": "Дикторы русского, французского, английского и немецкого; произведённые файлы в указанном формате",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-017",
+      "kind": "PROJECT_RZD",
+      "url": "https://www.audio-reclama.ru/project/rzhd.html",
+      "locator": "РЖД: объявления для Стриж и Сапсан по-русски и по-английски",
+      "observation": "SNAPSHOT",
+      "limitation": "Кастинг, запись, обработка, файлы для загрузки; не управление поездной аппаратурой",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-018",
+      "kind": "PROJECT_GLOBUS",
+      "url": "https://www.audio-reclama.ru/project/globus-group.html",
+      "locator": "Глобус Групп: радиоролик и сообщение о WOW Awards 2018",
+      "observation": "SNAPSHOT",
+      "limitation": "Описание Halloween и награды на странице; точное имя награждённой работы расходится с исследовательской записью, требует сверки",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-019",
+      "kind": "PROJECT_PEG_PEREGO",
+      "url": "https://www.audio-reclama.ru/project/pegperego.html",
+      "locator": "Peg Perego: сценарий, актёрский кастинг, видеосъёмка, лицензионная музыка",
+      "observation": "SNAPSHOT",
+      "limitation": "Публичный кейс производства видеорекламы",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-020",
+      "kind": "PROJECT_MBS",
+      "url": "https://www.audio-reclama.ru/project/moscow-business-school.html",
+      "locator": "Moscow Business School: 48 книг-саммари",
+      "observation": "SNAPSHOT",
+      "limitation": "Запись, обработка, кастинг, фирменный стиль, передача прав — согласно кейсу",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-021",
+      "kind": "PROJECT_MERCEDES",
+      "url": "https://www.audio-reclama.ru/project/mercedes-benz.html",
+      "locator": "Mercedes-Benz: англоязычный фирменный пэкшот",
+      "observation": "SNAPSHOT",
+      "limitation": "В кейсе указан кастинг и организация записи на BBC London; студия не обязана владеть лондонской площадкой",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-022",
+      "kind": "PROJECT_NGHM",
+      "url": "https://www.audio-reclama.ru/project/nghm.html",
+      "locator": "Нижегородский государственный художественный музей: 29 выпусков и видеопродакшн",
+      "observation": "SNAPSHOT",
+      "limitation": "Art, Please, По следам Евы, клип и онлайн-концерт; из этого нельзя вывести именно аудиогид НГХМ",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-023",
+      "kind": "EDITORIAL_SOUND",
+      "url": "https://www.audio-reclama.ru/blog/kak-zvukovoe-napolnenie-vliyaet-na-podachu-informatsii.html",
+      "locator": "Редакционная статья об аудио и внимании",
+      "observation": "SNAPSHOT",
+      "limitation": "Это редакционная позиция, не собственное экспериментальное доказательство психологического эффекта",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-024",
+      "kind": "EDITORIAL_TRANSLATION",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "locator": "Редакционный архив о письменных переводах и локализации",
+      "observation": "SEARCH_INDEX",
+      "limitation": "Публикации подтверждают тематику; коммерческий объём подтверждает отдельная страница перевода",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-025",
+      "kind": "REPO_ROUTES",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+      "locator": "Реестр существующих коммерческих маршрутов",
+      "observation": "INTERNAL",
+      "limitation": "Маршруты не равны проверке live HTTP, формы и текущего договора",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-026",
+      "kind": "REPO_CASES",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/geo/knowledge/case-studies.json",
+      "locator": "Ограниченные рабочие описания части кейсов",
+      "observation": "INTERNAL",
+      "limitation": "Старый реестр покрывает не все примеры на сайте; не использовать отсутствие записи как отсутствие компетенции",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-027",
+      "kind": "REPO_REPUTATION",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/authority/reputation_evidence_2026-11-30.json",
+      "locator": "Архив наград и сторонних упоминаний с ограничениями",
+      "observation": "INTERNAL",
+      "limitation": "Кейс и награждённый ролик должны быть привязаны к правильной работе, без подмены названия",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-028",
+      "kind": "OWNER_AUDIOGUIDES",
+      "url": null,
+      "locator": "Прямое сообщение владельца 2026-11-30: неоднократно выпускались аудиогиды не только на русском",
+      "observation": "OWNER_ATTESTED",
+      "limitation": "Языки, названия проектов и права на повторное использование не перечислены",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-029",
+      "kind": "REPO_EDITORIAL",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/DZEN_V2_SOURCE_RECOVERY_2026-11-30.md",
+      "locator": "Найден первичный архив Дзен: 153 статьи и 202 видео/shorts без полной транскрипции",
+      "observation": "INTERNAL",
+      "limitation": "Редакционный архив не доказывает наличие каждой описанной в нём услуги",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-030",
+      "kind": "SITE_REVIEWS",
+      "url": "https://www.audio-reclama.ru/feedbacks.html",
+      "locator": "Официальная страница отзывов и наград",
+      "observation": "INTERNAL_OBSERVATION",
+      "limitation": "Отдельные письма и клиентские логотипы требуют прав и проверки",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-031",
+      "kind": "SITE_VOICEOVER_BLOG",
+      "url": "https://www.audio-reclama.ru/blog/ozvuchivanie-reklamnyh-rolikov-osobennosti-i-osnovnye-oshibki.html",
+      "locator": "Редакционная статья о записи речи и частых ошибках",
+      "observation": "SNAPSHOT",
+      "limitation": "Не доказательство универсальной нормы акустики помещения и качества любой студии",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "SRC-032",
+      "kind": "PROJECTS_MAIN_NAV",
+      "url": "https://www.audio-reclama.ru",
+      "locator": "Главная: Microsoft HoloLens, Ренессанс Кредит, Сбербанк, НСС, Нижний 800, Braun",
+      "observation": "SNAPSHOT",
+      "limitation": "Для части карточек URL проекта был виден, но тело страницы недоступно; точные роли не реконструировать",
+      "observed_on": "2026-11-30"
+    }
+  ],
+  "remaining_unresolved": [
+    "All possible deep project and blog URLs are not exhaustively enumerated by a live sitemap crawl.",
+    "The video page and several project page bodies returned cache misses; homepage cards / indexed snippets are substituted and explicitly labelled.",
+    "The actual audio waveform of embedded demos and rights to republish have not been independently tested.",
+    "Current staff availability, offer price, guarantee, order flow, individual voice availability and client approvals are not verified.",
+    "The Dzen primary archive contains historical materials not all inspected or tied to competence claims."
+  ]
+}
