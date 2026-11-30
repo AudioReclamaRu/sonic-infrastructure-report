@@ -388,8 +388,93 @@ function runWindows(plan){
   }finally{fs.rmSync(tmp,{recursive:true,force:true});}
   return collectResearch(plan,receipts);
 }
+// Compare supplied full document text, never search snippets. No network or state writes.
+function compareDocuments(before,after,hashText){
+  const validTime=s=>typeof s==="string"&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString()===s;
+  const validURL=s=>typeof s==="string"&&s.length<=4096&&/^https?:\/\/[A-Za-z0-9][A-Za-z0-9.-]*(?:\/[^\s\\#]*)?$/.test(s);
+  const label=s=>typeof s==="string"&&s.trim()===s&&s.length>0&&s.length<=200;
+  const sha=s=>typeof s==="string"&&/^[a-f0-9]{64}$/.test(s);
+  const kinds=["SOURCE_FILE_TEXT_UTF8","EXTRACTED_FULL_TEXT"];
+  function check(x){
+    if(!x||x.schema!=="kg-editorial-document-observation/1"||x.editorial_research_only!==true||x.publication_authorized!==false||x.commercial_routing_authorized!==false)throw Error("Expected research-only document observation");
+    if(!validURL(x.source_url)||!validURL(x.resolved_url)||!validTime(x.observed_at_utc)||!label(x.capture_method)||!label(x.scope_id)||!kinds.includes(x.representation))throw Error("Invalid source identity, representation, or observation time");
+    if(x.source_version!==null&&!label(x.source_version))throw Error("Invalid source version");
+    if(!["CAPTURED","ACCESS_FAILED","TIMEOUT","NOT_FOUND","PARTIAL","UNVERIFIED"].includes(x.capture_status))throw Error("Invalid capture status");
+    if(x.capture_status==="CAPTURED"){
+      if(typeof x.content!=="string"||!x.content.trim()||x.content.length>2097152||x.content.includes("\uFFFD")||x.content.includes("\u0000"))throw Error("Missing, invalid or oversized document text");
+      // An unpaired surrogate would be silently replaced by UTF-8 encoding.
+      if(/[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/u.test(x.content))throw Error("Invalid Unicode document text");
+    }else if(x.content!==null)throw Error("Unavailable observation must not carry content");
+  }
+  check(before);check(after);
+  function metadata(x){
+    const digest=x.capture_status==="CAPTURED"&&typeof hashText==="function"?hashText(x.content):null;
+    if(digest!==null&&!sha(digest))throw Error("Invalid computed text digest");
+    return {source_url:x.source_url,resolved_url:x.resolved_url,source_version:x.source_version,observed_at_utc:x.observed_at_utc,representation:x.representation,capture_method:x.capture_method,scope_id:x.scope_id,capture_status:x.capture_status,text_utf8_sha256:digest};
+  }
+  const out={schema:"kg-editorial-document-comparison/1",editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,coverage:"NOT_PROVEN",event_geo:"UNDETERMINED",source_language:"UNDETERMINED",source_published_at:null,source_change_at:null,editorial_significance:"UNASSESSED",document_revision:"UNKNOWN",status:"REVIEW_REQUIRED",before:metadata(before),after:metadata(after)};
+  if(before.source_url!==after.source_url){out.status="DIFFERENT_SOURCE_IDENTITIES";return out;}
+  if(before.resolved_url!==after.resolved_url||before.capture_method!==after.capture_method||before.representation!==after.representation||before.scope_id!==after.scope_id){out.status="INCOMPARABLE_REPRESENTATIONS";return out;}
+  if(before.observed_at_utc>after.observed_at_utc){out.status="REVERSED_OBSERVATIONS";return out;}
+  if(before.capture_status!=="CAPTURED"||after.capture_status!=="CAPTURED"){out.status="CAPTURE_UNAVAILABLE_NOT_REMOVAL";return out;}
+  const same=before.content===after.content;
+  const bothVersioned=before.source_version!==null&&after.source_version!==null;
+  if(bothVersioned&&before.source_version===after.source_version&&!same){out.status="SAME_VERSION_DIFFERENT_TEXT_REVIEW";return out;}
+  if(before.observed_at_utc===after.observed_at_utc&&!bothVersioned){out.status="OBSERVATION_ORDER_UNVERIFIED";return out;}
+  // Exact text comparison, not hash equality alone. A full-source-text claim
+  // is still supplied provenance, not proof of authenticity or raw wire bytes.
+  out.status=before.representation==="SOURCE_FILE_TEXT_UTF8"?(same?"SAME_SOURCE_TEXT_IN_PAIR":"SOURCE_TEXT_DIFFERENT_REVIEW"):(same?"SAME_EXTRACTED_TEXT_IN_PAIR":"EXTRACTED_TEXT_DIFFERENT_REVIEW");
+  out.document_revision=before.representation==="SOURCE_FILE_TEXT_UTF8"&&!same&&bothVersioned&&before.source_version!==after.source_version?"DISTINCT_SUPPLIED_SOURCE_TEXT_VERSIONS":"UNKNOWN";
+  return out;
+}
+
+function documentSelfTest(){
+  const tests=[],test=(name,fn)=>{if(!fn())throw Error("FAIL document "+name);tests.push(name)};
+  const x={schema:"kg-editorial-document-observation/1",editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,source_url:"https://example.org/voice",resolved_url:"https://example.org/voice",source_version:"revision-a",observed_at_utc:"2026-11-30T20:00:00.000Z",capture_method:"git-source-text/1",scope_id:"docs/voices.md",representation:"SOURCE_FILE_TEXT_UTF8",capture_status:"CAPTURED",content:"Language list\nArabic"};
+  const y={...x,source_version:"revision-b",observed_at_utc:"2026-11-30T21:00:00.000Z"};
+  const c=(a=x,b=y,h)=>compareDocuments(a,b,h);
+  const throws=f=>{try{f();return false}catch{return true}};
+  test("same exact source text",()=>c().status==="SAME_SOURCE_TEXT_IN_PAIR");
+  test("version labels alone do not prove text change",()=>c().document_revision==="UNKNOWN");
+  test("same source changed text",()=>c(x,{...y,content:"Language list\n<span>Arabic</span>"}).status==="SOURCE_TEXT_DIFFERENT_REVIEW");
+  test("distinct supplied version pair only",()=>c(x,{...y,content:"Changed"}).document_revision==="DISTINCT_SUPPLIED_SOURCE_TEXT_VERSIONS");
+  test("no asserted change date or editorial value",()=>{const r=c(x,{...y,content:"Changed"});return r.source_change_at===null&&r.source_published_at===null&&r.editorial_significance==="UNASSESSED"});
+  test("same version conflict",()=>c(x,{...y,source_version:x.source_version,content:"Changed"}).status==="SAME_VERSION_DIFFERENT_TEXT_REVIEW");
+  test("no source version not certified revision",()=>c({...x,source_version:null},{...y,source_version:null,content:"Changed"}).document_revision==="UNKNOWN");
+  test("exact URL identity",()=>c(x,{...y,source_url:"https://example.org/Voice"}).status==="DIFFERENT_SOURCE_IDENTITIES");
+  test("redirect target change not comparable",()=>c(x,{...y,resolved_url:"https://example.org/new"}).status==="INCOMPARABLE_REPRESENTATIONS");
+  test("extractor version change not comparable",()=>c(x,{...y,capture_method:"git-source-text/2"}).status==="INCOMPARABLE_REPRESENTATIONS");
+  test("scope mismatch not comparable",()=>c(x,{...y,scope_id:"summary"}).status==="INCOMPARABLE_REPRESENTATIONS");
+  test("full source vs extracted not comparable",()=>c(x,{...y,representation:"EXTRACTED_FULL_TEXT"}).status==="INCOMPARABLE_REPRESENTATIONS");
+  test("extraction change not document revision",()=>{const r=c({...x,representation:"EXTRACTED_FULL_TEXT"},{...y,representation:"EXTRACTED_FULL_TEXT",content:"Changed"});return r.status==="EXTRACTED_TEXT_DIFFERENT_REVIEW"&&r.document_revision==="UNKNOWN"});
+  test("same extracted text",()=>c({...x,representation:"EXTRACTED_FULL_TEXT"},{...y,representation:"EXTRACTED_FULL_TEXT"}).status==="SAME_EXTRACTED_TEXT_IN_PAIR");
+  test("missing source not removed",()=>c(x,{...y,capture_status:"NOT_FOUND",content:null}).status==="CAPTURE_UNAVAILABLE_NOT_REMOVAL");
+  test("partial source not compared",()=>c(x,{...y,capture_status:"PARTIAL",content:null}).status==="CAPTURE_UNAVAILABLE_NOT_REMOVAL");
+  test("failed fetch not compared",()=>c(x,{...y,capture_status:"ACCESS_FAILED",content:null}).status==="CAPTURE_UNAVAILABLE_NOT_REMOVAL");
+  test("reversed timestamps",()=>c(y,x).status==="REVERSED_OBSERVATIONS");
+  test("unversioned same-time pair unproven order",()=>c({...x,source_version:null},{...x,source_version:null,content:"Changed"}).status==="OBSERVATION_ORDER_UNVERIFIED");
+  test("historical version pair can be read together",()=>c(x,{...y,observed_at_utc:x.observed_at_utc,content:"Changed"}).document_revision==="DISTINCT_SUPPLIED_SOURCE_TEXT_VERSIONS");
+  test("malformed calendar rejected",()=>throws(()=>c(x,{...y,observed_at_utc:"2026-02-30T00:00:00.000Z"})));
+  test("search snippet refused",()=>throws(()=>c(x,{...y,representation:"SEARCH_SNIPPET"})));
+  test("untrusted legacy payload refused",()=>throws(()=>c({items:[]},y)));
+  test("publication authorization refused",()=>throws(()=>c(x,{...y,publication_authorized:true})));
+  test("commercial authorization refused",()=>throws(()=>c(x,{...y,commercial_routing_authorized:true})));
+  test("non-web source rejected",()=>throws(()=>c(x,{...y,source_url:"file:///etc/passwd"})));
+  test("credential URL rejected",()=>throws(()=>c(x,{...y,source_url:"https://u@example.org/"})));
+  test("empty text rejected",()=>throws(()=>c(x,{...y,content:" "})));
+  test("unavailable with content rejected",()=>throws(()=>c(x,{...y,capture_status:"PARTIAL"})));
+  test("malformed Unicode rejected",()=>throws(()=>c(x,{...y,content:"abc\uD800"})));
+  test("replacement character rejected",()=>throws(()=>c(x,{...y,content:"abc\uFFFD"})));
+  test("no silent whitespace normalization",()=>c(x,{...y,content:x.content+"\n"}).status==="SOURCE_TEXT_DIFFERENT_REVIEW");
+  test("digest does not substitute for equality",()=>{const r=c(x,{...y,content:"Changed"},()=>"a".repeat(64));return r.status==="SOURCE_TEXT_DIFFERENT_REVIEW"&&r.after.text_utf8_sha256==="a".repeat(64)});
+  test("digest format checked",()=>throws(()=>c(x,y,()=>"bad")));
+  test("raw content absent from output",()=>!Object.prototype.hasOwnProperty.call(c().before,"content"));
+  test("unknown geo, language, coverage, no route",()=>{const r=c();return r.event_geo==="UNDETERMINED"&&r.source_language==="UNDETERMINED"&&r.coverage==="NOT_PROVEN"&&!r.publication_authorized&&!r.commercial_routing_authorized});
+  return tests;
+}
+
 function main(args){
-  if(args.length===1&&args[0]==="--self-test"){const t=selfTest();console.log(JSON.stringify({passed:t.length,tests:t},null,2));return 0;}
+  if(args.length===1&&args[0]==="--self-test"){const t=[...selfTest(),...documentSelfTest()];console.log(JSON.stringify({passed:t.length,tests:t},null,2));return 0;}
   if(args.length===1&&args[0]==="--plan"){console.log(JSON.stringify(makePlan(new Date().toISOString().slice(0,10)),null,2));return 0;}
   if(args.length===1&&args[0]==="--run"){
     const report=runWindows(makePlan(new Date().toISOString().slice(0,10)));
@@ -401,9 +486,16 @@ function main(args){
     const read=p=>{const s=fs.statSync(p);if(!s.isFile()||s.size>8388608)throw Error("Invalid report file");return JSON.parse(fs.readFileSync(p,"utf8").replace(/^\uFEFF/,""));};
     console.log(JSON.stringify(compareResearch(read(args[1]),read(args[2])),null,2));return 0;
   }
-  throw Error("Usage: node tools/editorial_research_scan.cjs --self-test | --plan | --run | --compare before.json after.json");
+  if(args.length===3&&args[0]==="--compare-documents"){
+    const fs=require("node:fs"),crypto=require("node:crypto");
+    const {TextDecoder}=require("node:util");
+    const read=p=>{const s=fs.statSync(p);if(!s.isFile()||s.size>8388608)throw Error("Invalid document observation file");return JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(fs.readFileSync(p)));};
+    const hash=s=>crypto.createHash("sha256").update(s,"utf8").digest("hex");
+    console.log(JSON.stringify(compareDocuments(read(args[1]),read(args[2]),hash),null,2));return 0;
+  }
+  throw Error("Usage: node tools/editorial_research_scan.cjs --self-test | --plan | --run | --compare before.json after.json | --compare-documents before.json after.json");
 }
-module.exports={makePlan,collectResearch,compareResearch,selfTest};
+module.exports={makePlan,collectResearch,compareResearch,compareDocuments,selfTest,documentSelfTest};
 if(require.main===module){
   try{process.exitCode=main(process.argv.slice(2));}
   catch(e){console.error(e.message);process.exitCode=2;}
