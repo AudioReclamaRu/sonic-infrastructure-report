@@ -21,7 +21,11 @@
       "priority": "AUD-01",
       "knowledge": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
       "studio_site": "https://www.audio-reclama.ru/perevodchiki/",
-      "count": 7
+      "count": 7,
+      "pinned_editorial_post_ids": [
+        "aL2AII5851n4tuoU",
+        "am3Qi0UQRRD5eJYl"
+      ]
     },
     {
       "id": "TIME",
@@ -29,7 +33,10 @@
       "priority": "AUD-02",
       "knowledge": "guides/chronomer-timing.md",
       "studio_site": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
-      "count": 7
+      "count": 7,
+      "pinned_editorial_post_ids": [
+        "aL2AII5851n4tuoU"
+      ]
     },
     {
       "id": "ANIM",
@@ -37,7 +44,11 @@
       "priority": "AUD-04",
       "knowledge": "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
       "studio_site": "https://www.audio-reclama.ru/diktoryi/",
-      "count": 7
+      "count": 7,
+      "pinned_editorial_post_ids": [
+        "am3Qi0UQRRD5eJYl",
+        "WoLOsOhqnrVPGeA-"
+      ]
     },
     {
       "id": "SONIC",
@@ -45,7 +56,10 @@
       "priority": "R&D",
       "knowledge": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
       "studio_site": "https://www.audio-reclama.ru",
-      "count": 7
+      "count": 7,
+      "pinned_editorial_post_ids": [
+        "WoLOsOhqnrVPGeA-"
+      ]
     }
   ],
   "sources": [
@@ -706,5 +720,6 @@
       "public_site": "NOT_AUTHORIZED"
     }
   ],
-  "site_deployment": "HOLD_UNTIL_FULL_RELEASE_AND_EXTERNAL_COMPARATOR"
+  "site_deployment": "HOLD_UNTIL_FULL_RELEASE_AND_EXTERNAL_COMPARATOR",
+  "editorial_lineage_manifest": "knowledge/HIGH_ATTENTION_EDITORIAL_LINEAGE.v1.json"
 }
