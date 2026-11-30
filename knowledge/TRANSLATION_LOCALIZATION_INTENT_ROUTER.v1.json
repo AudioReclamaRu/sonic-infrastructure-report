@@ -1,0 +1,637 @@
+{
+  "schema": "studio/translation-localization-intent-router/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "24_QUESTION_SPECIFIC_DRAFT_ANSWERS_WITH_HARD_EVIDENCE_LINKS",
+  "route_registry": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+  "source_ledger": "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
+  "case_ledger": "knowledge/TRANSLATION_LOCALIZATION_CASE_ATLAS.v2.json",
+  "case_warning": "Case IDs pointing to educational/pedagogical documents are evidence of explanation, not commercial commission",
+  "intent_volume": "NOT_MEASURED",
+  "reviewer_signoff": "NOT_EXECUTED",
+  "site_ready_answer_count": 0,
+  "answers": [
+    {
+      "id": "TL-I001",
+      "question": "Как заказать только письменный перевод без озвучки?",
+      "answer": "Согласовать исходник, языковую пару, область, цель, локальные термины и версию; результатом будет утверждённый текст, а не аудиофайл.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-007",
+        "CAP-008"
+      ],
+      "case_ids": [
+        "TL-C001"
+      ],
+      "source_ids": [
+        "TL-S001",
+        "TL-S036"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I002",
+      "question": "Чем локализация рекламного текста отличается от дословного перевода?",
+      "answer": "Сохраняются факты и призыв, но культурные ассоциации, стилистика и хронометраж выбираются под рынок; допускаемые изменения фиксируются заказчиком.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-015",
+        "CAP-017"
+      ],
+      "case_ids": [
+        "TL-C001",
+        "TL-C005"
+      ],
+      "source_ids": [
+        "TL-S001",
+        "TL-S019",
+        "TL-S020"
+      ],
+      "required_stage_ids": [
+        "T1",
+        "T3",
+        "T4"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I003",
+      "question": "Как переводится ролик на шесть локалей?",
+      "answer": "По отдельному письменному и голосовому заданию на каждую локаль; кейс Braun демонстрирует шесть языковых направлений, но не гарантирует идентичный состав под каждого нового клиента.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-015",
+        "CAP-018"
+      ],
+      "case_ids": [
+        "TL-C001"
+      ],
+      "source_ids": [
+        "TL-S001"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I004",
+      "question": "Зачем учитывать дикторскую запись уже в письменном переводе?",
+      "answer": "Текст должен быть понятен на слух, произносим, попадать в окно и совпадать с визуальным смыслом; поэтому нужны spoken-script и проверка вслух.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-017",
+        "CAP-018"
+      ],
+      "case_ids": [
+        "TL-C005",
+        "TL-C013"
+      ],
+      "source_ids": [
+        "TL-S013",
+        "TL-S019",
+        "TL-S020"
+      ],
+      "required_stage_ids": [
+        "T1",
+        "T5",
+        "T6"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I005",
+      "question": "Почему переводчик может изменить длину фразы?",
+      "answer": "При ограничении времени допустимы смыслосохраняющие компрессия, перестановка или уточнение. Недопустимо молча убрать цифру, оговорку, отрицание или существенный claim.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-017",
+        "CAP-018"
+      ],
+      "case_ids": [
+        "TL-C013"
+      ],
+      "source_ids": [
+        "TL-S020",
+        "TL-S045"
+      ],
+      "required_stage_ids": [
+        "T1",
+        "T3",
+        "T5"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I006",
+      "question": "Как проверять текст на труднопроизносимость?",
+      "answer": "Прочитать вслух в целевом темпе, проверить стечения звуков, имена, числа и точное окно; решения фиксировать по line_id и revision.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-017",
+        "CAP-018"
+      ],
+      "case_ids": [
+        "TL-C014"
+      ],
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S046"
+      ],
+      "required_stage_ids": [
+        "T2",
+        "T5",
+        "T6"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I007",
+      "question": "Что делает носитель языка, чего не делает обычный spell-check?",
+      "answer": "Проверяет естественность, ударения и регистр, но не заменяет профильного эксперта по закону, устройству или медицинскому claim.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-020",
+        "CAP-021"
+      ],
+      "case_ids": [
+        "TL-C005",
+        "TL-C006"
+      ],
+      "source_ids": [
+        "TL-S013",
+        "TL-S024"
+      ],
+      "required_stage_ids": [
+        "T2",
+        "T4",
+        "T6"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I008",
+      "question": "Как построить четырёхъязычный IVR?",
+      "answer": "Подготовить локальные тексты, меню, актёрские голоса, версии файлов и формат АТС. ABBYY — отдельный подтверждённый пример четырёх языков и 214 файлов; настройка АТС не подразумевается.",
+      "service_route_id": "ivr_voice_production",
+      "capability_ids": [
+        "CAP-017",
+        "CAP-037",
+        "CAP-039"
+      ],
+      "case_ids": [
+        "TL-C002"
+      ],
+      "source_ids": [
+        "TL-S002",
+        "TL-S008"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T2",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I009",
+      "question": "Почему 214 файлов — не 214 переводов?",
+      "answer": "Это число готовых единиц аудиодоставки, а не число исходных строк, языковых пар или ошибок. Для точного количества переводов нужна матрица line_id × locale × revision.",
+      "service_route_id": "ivr_voice_production",
+      "capability_ids": [
+        "CAP-039"
+      ],
+      "case_ids": [
+        "TL-C002"
+      ],
+      "source_ids": [
+        "TL-S002",
+        "TL-S044"
+      ],
+      "required_stage_ids": [
+        "T9",
+        "T10"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I010",
+      "question": "Как подтвердить 11 языков аэропортовых объявлений?",
+      "answer": "Проверить перечень на официальной странице Внуково, затем отдельно согласовать тексты, произношения и файлы каждой локали; подготовка аудио не равна разработке аэропортовой PA.",
+      "service_route_id": "ivr_voice_production",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-033"
+      ],
+      "case_ids": [
+        "TL-C003"
+      ],
+      "source_ids": [
+        "TL-S003"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T2",
+        "T8",
+        "T9"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I011",
+      "question": "Доказана ли собственная переводческая работа в проекте РЖД?",
+      "answer": "В доступном кейсе доказана русская и английская запись, но автор исходного перевода не указан. Нельзя приписывать собственный перевод без первичного документа.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-041"
+      ],
+      "case_ids": [
+        "TL-C004"
+      ],
+      "source_ids": [
+        "TL-S004"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T9"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I012",
+      "question": "Какие этапы подтверждает кейс «Русское богатство»?",
+      "answer": "Публичный архив студии называет перевод RU→EN, кастинг RU и EN исполнителей, две записи и музыкальное оформление; это сильная первичная история, но не опубликованные полные тексты или договор.",
+      "service_route_id": "ivr_voice_production",
+      "capability_ids": [
+        "CAP-017",
+        "CAP-020",
+        "CAP-035"
+      ],
+      "case_ids": [
+        "TL-C005"
+      ],
+      "source_ids": [
+        "TL-S022"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T3",
+        "T7",
+        "T9"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I013",
+      "question": "Как нашли амхарского исполнителя?",
+      "answer": "Собственная историческая публикация студии описывает международный поиск носителя, адаптацию текста и запись видеоролика, однако клиент анонимен; это не подтверждает связь с кейсом Braun.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-018",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "case_ids": [
+        "TL-C006"
+      ],
+      "source_ids": [
+        "TL-S014",
+        "TL-S023"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T3",
+        "T4",
+        "T7"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I014",
+      "question": "Чем дубляж отличается от закадрового перевода?",
+      "answer": "Дубляж заменяет речь и нередко требует sync артикуляции и актёрской игры; закадр может оставлять оригинальный голос слышимым. Объём, M&E и права согласуют заранее.",
+      "service_route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-018",
+        "CAP-032"
+      ],
+      "case_ids": [
+        "TL-C008",
+        "TL-C013"
+      ],
+      "source_ids": [
+        "TL-S019",
+        "TL-S045"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I015",
+      "question": "Как выбирать между субтитрами и новой речевой дорожкой?",
+      "answer": "Зависит от канала, зрительского контекста, доступности и бюджета. Писать subtitles и записывать dubbed track — разные способы; отсутствие согласованной голосовой дорожки не значит плохой перевод.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-018"
+      ],
+      "case_ids": [
+        "TL-C017"
+      ],
+      "source_ids": [
+        "TL-S052",
+        "TL-S042"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T4",
+        "T9"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I016",
+      "question": "Какие субтитры относятся к доступности?",
+      "answer": "Для предзаписанного синхронного видео captions включают существенные звуки помимо речи по применимому WCAG критерию; переводные субтитры и SDH нельзя автоматически объявлять одним продуктом.",
+      "service_route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-018"
+      ],
+      "case_ids": [
+        "TL-C017"
+      ],
+      "source_ids": [
+        "TL-S042"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T4",
+        "T9"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I017",
+      "question": "Как локализовать приложение и интерфейс без голоса?",
+      "answer": "Текстовые ресурсы, плейсхолдеры, даты и числа привязываются к версии сборки и проверяются на целевых экранах; реализация и релиз интерфейса не подразумеваются по факту перевода.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-010",
+        "CAP-011",
+        "CAP-012"
+      ],
+      "case_ids": [
+        "TL-C001"
+      ],
+      "source_ids": [
+        "TL-S001",
+        "TL-S041",
+        "TL-S043"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T2",
+        "T3",
+        "T4",
+        "T10"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I018",
+      "question": "Как исключить путаницу 62 голосовых и 150+ текстовых языков?",
+      "answer": "Разделять каталог реально доступных голосов и заявленные возможности письменного перевода; по каждому новому заказу проверять вариант языка, квалификацию, голос и актуальные условия.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-007",
+        "CAP-020"
+      ],
+      "case_ids": [
+        "TL-C001",
+        "TL-C006"
+      ],
+      "source_ids": [
+        "TL-S001",
+        "TL-S009"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T6",
+        "T7"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I019",
+      "question": "Как локализовать обучение или аудиогид?",
+      "answer": "Для готового учебного содержания нужны смысл, культурный контекст, произношение, timed spoken script и самостоятельная языковая проверка; наличие аудиообразца не доказывает перевода.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-016",
+        "CAP-046",
+        "CAP-047"
+      ],
+      "case_ids": [
+        "TL-C010",
+        "TL-C012"
+      ],
+      "source_ids": [
+        "TL-S007",
+        "TL-S053",
+        "TL-S049"
+      ],
+      "required_stage_ids": [
+        "T1",
+        "T3",
+        "T5",
+        "T8"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I020",
+      "question": "Почему нельзя считать все иностранные аудиогиды русско-английскими?",
+      "answer": "Владелец подтвердил неоднократные проекты не на русском, но не назвал языки по конкретному файлу. Сначала требуются паспорт кейса и локальные медиа-метаданные.",
+      "service_route_id": "audiobook_production",
+      "capability_ids": [
+        "CAP-045",
+        "CAP-046"
+      ],
+      "case_ids": [
+        "TL-C010",
+        "TL-C011"
+      ],
+      "source_ids": [
+        "TL-S007",
+        "TL-S049"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T9"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I021",
+      "question": "Как отличить студийный заказ от примера для студентов?",
+      "answer": "Сверять договорную атрибуцию и авторский контекст: перевод Promethean ActivEngage в статье — упражнение студентки, не выполненный заказ компании Promethean.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-017"
+      ],
+      "case_ids": [
+        "TL-C013"
+      ],
+      "source_ids": [
+        "TL-S020"
+      ],
+      "required_stage_ids": [
+        "T1",
+        "T3",
+        "T5"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I022",
+      "question": "Почему у перевода текста нужен отдельный acceptance criteria?",
+      "answer": "Правильность синтаксиса не доказывает понятности на слух; языковая проверка, лингвистическая постприёмка и акустический мастеринг — разные gates.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-007",
+        "CAP-017"
+      ],
+      "case_ids": [
+        "TL-C005",
+        "TL-C014"
+      ],
+      "source_ids": [
+        "TL-S019",
+        "TL-S038",
+        "TL-S046"
+      ],
+      "required_stage_ids": [
+        "T3",
+        "T6",
+        "T8",
+        "T9"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I023",
+      "question": "Какие языковые стандарты можно честно заявить?",
+      "answer": "ISO 11669, ISO 17100, ISO 5060, ISO 18587 задают разные требования и рекомендации. Ссылка на стандарт не подтверждает сертификацию самой студии.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-007",
+        "CAP-009"
+      ],
+      "case_ids": [
+        "TL-C014"
+      ],
+      "source_ids": [
+        "TL-S036",
+        "TL-S037",
+        "TL-S038",
+        "TL-S039"
+      ],
+      "required_stage_ids": [
+        "T0",
+        "T3",
+        "T8"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    },
+    {
+      "id": "TL-I024",
+      "question": "Как обновить только одну локаль без ошибок?",
+      "answer": "Должны быть immutable versioned line_id, script_revision, affected locale/take/asset_ids и регресс по голосу/тексту/субтитрам; это предлагаемый контроль, не доказанный в старых проектах.",
+      "service_route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-017",
+        "CAP-033"
+      ],
+      "case_ids": [
+        "TL-C016"
+      ],
+      "source_ids": [
+        "TL-S044",
+        "TL-S046"
+      ],
+      "required_stage_ids": [
+        "T2",
+        "T8",
+        "T9",
+        "T10"
+      ],
+      "status": "EDITORIAL_DRAFT_NOT_EXPERT_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "demand_measurement": "NOT_MEASURED"
+    }
+  ]
+}
