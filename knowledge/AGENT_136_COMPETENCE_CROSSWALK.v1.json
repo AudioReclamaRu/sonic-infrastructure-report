@@ -10,7 +10,7 @@
   "studio_sources": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
   "translation_cases": "knowledge/TRANSLATION_LOCALIZATION_CASE_ATLAS.v2.json",
   "service_routes": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
-  "method": "Curated query-cluster mappings with question-specific overrides; all case refs contextual only. Each exact factual claim still requires its own inspected source and human review. URL routing is a candidate, no live UX or production QA. Additional invariant: every contextual studio case must share at least one directly linked atlas capability, even when used only for contextual illustration.",
+  "method": "Curated query-cluster mappings with question-specific overrides; all case refs contextual only. Each exact factual claim still requires its own inspected source and human review. URL routing is a candidate, no live UX or production QA. Additional invariant: every contextual studio case must share at least one directly linked atlas capability, even when used only for contextual illustration. Same overlap invariant applies to translation cases.",
   "count": {
     "query_links": 136,
     "clusters": 17,
@@ -1990,8 +1990,7 @@
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
-        "TL-C002",
-        "TL-C005"
+        "TL-C002"
       ],
       "source_ids": [
         "SRC-003",
@@ -2023,8 +2022,7 @@
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
-        "TL-C002",
-        "TL-C005"
+        "TL-C002"
       ],
       "source_ids": [
         "SRC-003",
@@ -2056,8 +2054,7 @@
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
-        "TL-C002",
-        "TL-C005"
+        "TL-C002"
       ],
       "source_ids": [
         "SRC-003",
@@ -2089,8 +2086,7 @@
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
-        "TL-C002",
-        "TL-C005"
+        "TL-C002"
       ],
       "source_ids": [
         "SRC-003",
@@ -2122,8 +2118,7 @@
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
-        "TL-C002",
-        "TL-C005"
+        "TL-C002"
       ],
       "source_ids": [
         "SRC-003",
@@ -2155,8 +2150,7 @@
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
-        "TL-C002",
-        "TL-C005"
+        "TL-C002"
       ],
       "source_ids": [
         "SRC-003",
@@ -2188,8 +2182,7 @@
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
-        "TL-C002",
-        "TL-C005"
+        "TL-C002"
       ],
       "source_ids": [
         "SRC-003",
@@ -2220,8 +2213,7 @@
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
-        "TL-C002",
-        "TL-C005"
+        "TL-C002"
       ],
       "source_ids": [
         "SRC-003",
@@ -2252,9 +2244,7 @@
         "CASE-003"
       ],
       "contextual_translation_case_ids": [
-        "TL-C001",
-        "TL-C002",
-        "TL-C005"
+        "TL-C001"
       ],
       "source_ids": [
         "SRC-004",
@@ -2383,7 +2373,6 @@
       ],
       "contextual_translation_case_ids": [
         "TL-C001",
-        "TL-C002",
         "TL-C005"
       ],
       "source_ids": [
@@ -2413,9 +2402,7 @@
         "CASE-003"
       ],
       "contextual_translation_case_ids": [
-        "TL-C001",
-        "TL-C002",
-        "TL-C005"
+        "TL-C001"
       ],
       "source_ids": [
         "SRC-011",
@@ -2642,8 +2629,7 @@
         "CASE-004"
       ],
       "contextual_translation_case_ids": [
-        "TL-C003",
-        "TL-C004"
+        "TL-C003"
       ],
       "source_ids": [
         "SRC-015",
@@ -2738,8 +2724,7 @@
         "CASE-004"
       ],
       "contextual_translation_case_ids": [
-        "TL-C003",
-        "TL-C004"
+        "TL-C003"
       ],
       "source_ids": [
         "SRC-015",
