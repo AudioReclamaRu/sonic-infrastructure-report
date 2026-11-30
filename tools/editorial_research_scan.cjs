@@ -709,8 +709,123 @@ function sourceCaptureSelfTest(){
   return tests;
 }
 
+function classifyPiperVoiceList(before,after){
+  // Narrow, source-specific evidence triage. Never suppress a change or
+  // assert that documented support is implemented. No generic HTML stripping.
+  const unmark=s=>s.replace(/^\* <span dir="rtl">العربية<\/span>, Jordan \(Arabic, ar_JO\)(?=\r?$)/gm,"* العربية, Jordan (Arabic, ar_JO)").replace(/^\* <span dir="rtl">فارسی<\/span>, Iran \(Farsi, fa_IR\)(?=\r?$)/gm,"* فارسی, Iran (Farsi, fa_IR)");
+  const base={classification:"OTHER_SOURCE_TEXT_CHANGE_REVIEW",priority:"REVIEW",locale_delta:null,scope:"PIPER_DOCUMENTATION_ONLY",capability_verified:false,editorial_significance:"UNASSESSED",automatic_suppression:false};
+  if(typeof before!=="string"||typeof after!=="string"||!before.trim()||!after.trim()||before.length>1048576||after.length>1048576)throw Error("Invalid source text");
+  if(before===after)return {...base,classification:"EXACT_TEXT_UNCHANGED",priority:"NO_TEXT_DELTA_IN_PAIR"};
+  const a=unmark(before),b=unmark(after);
+  if(a===b)return {...base,classification:"KNOWN_RTL_MARKUP_ONLY_REVIEW",priority:"LOWER_REVIEW_PRIORITY"};
+  function split(s){
+    const start="Supported languages:\n\n",end="\n\n## Models\n";
+    const i=s.indexOf(start),j=s.indexOf(end);
+    if(i<0||j<i+start.length||s.indexOf(start,i+1)>=0||s.indexOf(end,j+1)>=0)return null;
+    const rows=s.slice(i+start.length,j).split("\n"),map=new Map();
+    if(rows.length>500)return null;
+    for(const line of rows){
+      const m=/^\* [^<>\r\n]+ \([^<>()\r\n]+, ([a-z]{2,3}_[A-Z]{2})\)$/.exec(line);
+      if(!m||map.has(m[1]))return null;
+      map.set(m[1],line);
+    }
+    return {prefix:s.slice(0,i+start.length),suffix:s.slice(j),map};
+  }
+  const x=split(a),y=split(b);
+  if(!x||!y||x.prefix!==y.prefix||x.suffix!==y.suffix)return base;
+  const added=[...y.map.keys()].filter(k=>!x.map.has(k)),removed=[...x.map.keys()].filter(k=>!y.map.has(k)),changed=[...x.map.keys()].filter(k=>y.map.has(k)&&x.map.get(k)!==y.map.get(k));
+  const commonA=[...x.map.keys()].filter(k=>y.map.has(k)),commonB=[...y.map.keys()].filter(k=>x.map.has(k));
+  if(JSON.stringify(commonA)!==JSON.stringify(commonB))return base;
+  if(!added.length&&!removed.length&&!changed.length)return base;
+  return {...base,classification:"DOCUMENTED_LANGUAGE_LIST_DELTA_REVIEW",priority:"CAPABILITY_FOLLOWUP",locale_delta:{added:added.sort(),removed:removed.sort(),entry_text_changed:changed.sort()}};
+}
+
+function bindSourceDiscovery(report,source,beforeTime){
+  // Only link exact previously supplied search observations. This does not
+  // authenticate the provider, prove worldwide coverage, or authorize a fetch.
+  if(report===null)return {status:"NO_SEARCH_REPORT_SUPPLIED",query_ids:[]};
+  compareResearch(report,report);
+  const hits=report.items.filter(x=>x.url===source);
+  if(hits.length!==1)return {status:"NO_EXACT_SOURCE_MATCH",query_ids:[]};
+  const plan=makePlan(report.plan_day),ids=new Set();
+  for(const o of hits[0].observations){
+    const q=plan.queries.find(x=>x.id===o.query_id);
+    const attempts=Array.isArray(report.attempts)?report.attempts.filter(x=>x.query_id===o.query_id):[];
+    if(!q||attempts.length!==1||!["RETURNED_RESULTS_UNVERIFIED","PARTIAL_ROWS"].includes(attempts[0].status)||attempts[0].observed_at_utc!==o.observed_at_utc||q.planned_zone!==o.planned_zone||q.query_language!==o.query_language||q.theme!==o.theme||o.observed_at_utc>beforeTime||o.observed_at_utc.slice(0,10)<plan.day)continue;
+    ids.add(q.id);
+  }
+  return {status:ids.size?"EXACT_SUPPLIED_SEARCH_REFERENCE_MATCH":"SEARCH_PROVENANCE_UNVERIFIED",query_ids:[...ids].sort()};
+}
+
+function reviewSourcePair(before,after,searchReport=null){
+  const crypto=require("node:crypto");
+  const hash=s=>crypto.createHash("sha256").update(s,"utf8").digest("hex");
+  // Existing comparator rejects unsupported schemas, unsafe routing flags,
+  // malformed dates and invalid source text. Review can never be a WIN gate.
+  const c=compareDocuments(before,after,hash);
+  const result={schema:"kg-editorial-source-review/1",editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,coverage:"NOT_PROVEN",editorial_verdict:"UNASSESSED",source_publication_date:null,source_change_date:null,source_comparison:c,discovery:bindSourceDiscovery(searchReport,c.before.source_url,c.before.observed_at_utc),triage:{classification:"HOLD_UNVERIFIED_SOURCE_PAIR",priority:"REVIEW",capability_verified:false,automatic_suppression:false},provenance:"SUPPLIED_CAPTURE_NOT_INDEPENDENT_TRANSPORT_AUTHENTICATION"};
+  if(!["SAME_SOURCE_TEXT_IN_PAIR","SOURCE_TEXT_DIFFERENT_REVIEW"].includes(c.status))return result;
+  function verify(x){
+    if(x.status!=="GIT_BLOB_TEXT_CAPTURED"||x.capture_status!=="CAPTURED"||x.http_status!==200||x.curl_exit!==0||typeof x.content!=="string")return false;
+    try{
+      const p=sourceCapturePlan(x.capture_url,x.expected_git_blob_sha1);
+      if(p.kind!=="GIT_TEXT")return false;
+      const bytes=Buffer.from(x.content,"utf8");
+      const r=sourceReceipt(p,{observed_at_utc:x.observed_at_utc,curl_exit:0,http_status:200,content_type:"text/plain",effective_url:p.url,download_bytes:bytes.length},bytes);
+      return r.status==="GIT_BLOB_TEXT_CAPTURED"&&["schema","source_url","resource_url","source_version","capture_method","scope_id","representation","expected_git_blob_sha1","git_blob_sha1","raw_sha256","bytes","content"].every(k=>r[k]===x[k]);
+    }catch{return false;}
+  }
+  if(!verify(before)||!verify(after))return result;
+  result.provenance="SUPPLIED_UTF8_BYTES_REVALIDATED_AGAINST_EXPECTED_GIT_BLOBS";
+  result.triage=classifyPiperVoiceList(before.content,after.content);
+  return result;
+}
+
+function reviewSelfTest(){
+  const crypto=require("node:crypto"),tests=[];
+  const test=(n,f)=>{if(!f())throw Error("FAIL source review "+n);tests.push(n)};
+  const text=(rows,tail="Original note.")=>"Title\n\nSupported languages:\n\n"+rows.join("\n")+"\n\n## Models\n\n"+tail+"\n";
+  const ar="* العربية, Jordan (Arabic, ar_JO)",fa="* فارسی, Iran (Farsi, fa_IR)",te="* తెలుగు, India (Telugu, te_IN)",en="* English, Great Britain (English, en_GB)";
+  const rtlAr='* <span dir="rtl">العربية</span>, Jordan (Arabic, ar_JO)',rtlFa='* <span dir="rtl">فارسی</span>, Iran (Farsi, fa_IR)';
+  const orig=text([ar,en,fa]),rtl=text([rtlAr,en,rtlFa]),newLang=text([ar,en,fa,te]),classify=classifyPiperVoiceList;
+  test("known RTL changes only",()=>classify(orig,rtl).classification==="KNOWN_RTL_MARKUP_ONLY_REVIEW");
+  test("exact unchanged text",()=>classify(orig,orig).classification==="EXACT_TEXT_UNCHANGED");
+  test("language added in documentation",()=>JSON.stringify(classify(orig,newLang).locale_delta.added)==='["te_IN"]');
+  test("language removed not proven lost capability",()=>{const r=classify(newLang,orig);return r.locale_delta.removed[0]==="te_IN"&&!r.capability_verified});
+  test("license text change not masked by markup",()=>classify(orig,text([rtlAr,en,rtlFa],"New license.")).classification==="OTHER_SOURCE_TEXT_CHANGE_REVIEW");
+  test("meaning outside list prevents narrow classification",()=>classify(orig,text([ar,en,fa,te],"New license.")).locale_delta===null);
+  test("unknown markup not normalized",()=>classify(orig,text(['* <b>العربية</b>, Jordan (Arabic, ar_JO)',en,fa])).classification==="OTHER_SOURCE_TEXT_CHANGE_REVIEW");
+  test("duplicate locale ambiguous",()=>classify(orig,text([ar,en,fa,ar])).classification==="OTHER_SOURCE_TEXT_CHANGE_REVIEW");
+  test("reordering held",()=>classify(orig,text([fa,en,ar])).classification==="OTHER_SOURCE_TEXT_CHANGE_REVIEW");
+  test("entry text change distinguished from added language",()=>classify(orig,text([ar,en.replace("Great Britain","United Kingdom"),fa])).locale_delta.entry_text_changed[0]==="en_GB");
+  test("mixed recognized markup and new entry",()=>classify(orig,text([rtlAr,en,rtlFa,te])).locale_delta.added[0]==="te_IN");
+  test("no automatic suppression",()=>!classify(orig,rtl).automatic_suppression);
+  function capture(s,ref,t){
+    const b=Buffer.from(s),blob=crypto.createHash("sha1").update("blob "+b.length+"\0","ascii").update(b).digest("hex"),url="https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/"+ref.repeat(40)+"/docs/VOICES.md";
+    const p=sourceCapturePlan(url,blob);
+    return sourceReceipt(p,{observed_at_utc:t,curl_exit:0,http_status:200,content_type:"text/plain",effective_url:url,download_bytes:b.length},b);
+  }
+  const a=capture(orig,"a","2026-11-30T20:01:00.000Z"),b=capture(rtl,"b","2026-11-30T20:02:00.000Z");
+  const plan=makePlan("2026-11-30"),q=plan.queries[0],stamp="2026-11-30T20:00:00.000Z";
+  const report=collectResearch(plan,[{query_id:q.id,observed_at_utc:stamp,transport:"OK",rows:[{url:a.source_url,title:"Fixture title",snippet:"Fixture snippet"}]}]);
+  const run=(x=a,y=b,r=null)=>reviewSourcePair(x,y,r);
+  test("actual hash-bound supplied text eligible for narrow triage",()=>run().triage.classification==="KNOWN_RTL_MARKUP_ONLY_REVIEW");
+  test("altered stored hash held",()=>run(a,{...b,raw_sha256:"0".repeat(64)}).triage.classification==="HOLD_UNVERIFIED_SOURCE_PAIR");
+  test("altered source content held",()=>run(a,{...b,content:newLang}).triage.classification==="HOLD_UNVERIFIED_SOURCE_PAIR");
+  test("false expected blob held",()=>run(a,{...b,expected_git_blob_sha1:"0".repeat(40)}).triage.classification==="HOLD_UNVERIFIED_SOURCE_PAIR");
+  test("different capture method held",()=>run(a,{...b,capture_method:"invented"}).triage.classification==="HOLD_UNVERIFIED_SOURCE_PAIR");
+  test("missing capture not removal",()=>run(a,{...b,capture_status:"NOT_FOUND",content:null}).triage.classification==="HOLD_UNVERIFIED_SOURCE_PAIR");
+  test("no search report not claimed as linked",()=>run().discovery.status==="NO_SEARCH_REPORT_SUPPLIED");
+  test("exact search reference linked without authenticating it",()=>run(a,b,report).discovery.status==="EXACT_SUPPLIED_SEARCH_REFERENCE_MATCH");
+  test("wrong search source not linked",()=>run(a,b,collectResearch(plan,[])).discovery.status==="NO_EXACT_SOURCE_MATCH");
+  test("query attribution mismatch held",()=>{const r=JSON.parse(JSON.stringify(report));r.items[0].observations[0].theme="invented";return run(a,b,r).discovery.status==="SEARCH_PROVENANCE_UNVERIFIED"});
+  test("future discovery not treated as original source",()=>{const r=JSON.parse(JSON.stringify(report));r.items[0].observations[0].observed_at_utc="2026-11-30T20:03:00.000Z";r.attempts[0].observed_at_utc=r.items[0].observations[0].observed_at_utc;return run(a,b,r).discovery.status==="SEARCH_PROVENANCE_UNVERIFIED"});
+  test("no publication, commercial use, verified capability or editorial verdict",()=>{const r=run();return !r.publication_authorized&&!r.commercial_routing_authorized&&!r.triage.capability_verified&&r.editorial_verdict==="UNASSESSED"&&r.source_change_date===null});
+  return tests;
+}
+
 function main(args){
-  if(args.length===1&&args[0]==="--self-test"){const t=[...selfTest(),...documentSelfTest(),...transportSelfTest(),...sourceCaptureSelfTest()];console.log(JSON.stringify({passed:t.length,tests:t},null,2));return 0;}
+  if(args.length===1&&args[0]==="--self-test"){const t=[...selfTest(),...documentSelfTest(),...transportSelfTest(),...sourceCaptureSelfTest(),...reviewSelfTest()];console.log(JSON.stringify({passed:t.length,tests:t},null,2));return 0;}
   if(args.length===1&&args[0]==="--plan"){console.log(JSON.stringify(makePlan(new Date().toISOString().slice(0,10)),null,2));return 0;}
   if(args.length===1&&args[0]==="--run"){
     const report=runWindows(makePlan(new Date().toISOString().slice(0,10)));
@@ -734,9 +849,14 @@ function main(args){
     console.log(JSON.stringify(report,null,2));
     return ["GIT_BLOB_TEXT_CAPTURED","HTTP_BODY_CAPTURED_REVIEW"].includes(report.status)?0:1;
   }
-  throw Error("Usage: node tools/editorial_research_scan.cjs --self-test | --plan | --run | --compare before.json after.json | --compare-documents before.json after.json | --capture-source approved-url [expected-git-blob]");
+  if((args.length===3||args.length===4)&&args[0]==="--review-source"){
+    const fs=require("node:fs"),{TextDecoder}=require("node:util");
+    const read=p=>{const s=fs.statSync(p);if(!s.isFile()||s.size>8388608)throw Error("Invalid review input");return JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(fs.readFileSync(p)));};
+    console.log(JSON.stringify(reviewSourcePair(read(args[1]),read(args[2]),args.length===4?read(args[3]):null),null,2));return 0;
+  }
+  throw Error("Usage: node tools/editorial_research_scan.cjs --self-test | --plan | --run | --compare before.json after.json | --compare-documents before.json after.json | --capture-source approved-url [expected-git-blob] | --review-source before.json after.json [research.json]");
 }
-module.exports={makePlan,collectResearch,compareResearch,compareDocuments,parseSearchTransport,selfTest,documentSelfTest,transportSelfTest,sourceCapturePlan,sourceReceipt,runSourceCapture,sourceCaptureSelfTest};
+module.exports={makePlan,collectResearch,compareResearch,compareDocuments,parseSearchTransport,selfTest,documentSelfTest,transportSelfTest,sourceCapturePlan,sourceReceipt,runSourceCapture,sourceCaptureSelfTest,classifyPiperVoiceList,bindSourceDiscovery,reviewSourcePair,reviewSelfTest};
 if(require.main===module){
   try{process.exitCode=main(process.argv.slice(2));}
   catch(e){console.error(e.message);process.exitCode=2;}
