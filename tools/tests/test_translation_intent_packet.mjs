@@ -1,0 +1,46 @@
+#!/usr/bin/env node
+import {buildGraph,loadSources,localFile,ROOT,main} from "../translation_intent_packet.mjs";
+function runRegressions(build,data,exists){
+ const clone=x=>JSON.parse(JSON.stringify(x));
+ const baseline=build(data,exists);const checks=[];
+ const verify=(name,fn)=>{if(!fn())throw new Error(`positive regression failed: ${name}`);checks.push(name);};
+ const rejects=(name,mutation)=>{const x=clone(data);mutation(x);let rejected=false;try{build(x,exists);}catch(e){rejected=true;}if(!rejected)throw new Error(`negative regression escaped: ${name}`);checks.push(name);};
+ verify("complete 24 packets",()=>Object.keys(baseline.packets).length===24);
+ verify("all 55 gates reversible",()=>Object.keys(baseline.qa_reverse).length===55&&Object.values(baseline.qa_reverse).every(x=>x.length));
+ verify("all release gates closed",()=>Object.values(baseline.packets).every(x=>x.release.ready_to_publish===false&&x.release.automatic_client_reply_permitted===false));
+ verify("text-only request remains text-only",()=>["TL-I001","TL-I017"].every(x=>baseline.packets[x].service.text_only_no_voice_required&&!baseline.packets[x].required_source_stages.some(s=>["T5","T6","T7","T8"].includes(s))));
+ verify("direct and contextual sources separated",()=>baseline.packets["TL-I001"].source_records.some(s=>s.roles.includes("qa_context")&&!s.roles.includes("direct_answer")));
+ verify("historical exact overlap",()=>baseline.summary.archive_overlap.overlap===22&&baseline.summary.archive_overlap.october_only===94&&baseline.summary.archive_overlap.audit_only===18);
+ rejects("duplicate intent",x=>x.intents.answers[1].id=x.intents.answers[0].id);
+ rejects("missing intent",x=>x.intents.answers.pop());
+ rejects("unknown direct source",x=>x.intents.answers[0].source_ids=["TL-S999"]);
+ rejects("duplicate direct source",x=>x.intents.answers[0].source_ids.push(x.intents.answers[0].source_ids[0]));
+ rejects("unknown case",x=>x.intents.answers[0].case_ids=["TL-C999"]);
+ rejects("unknown capability",x=>x.intents.answers[0].capability_ids=["CAP-999"]);
+ rejects("foreign product route",x=>x.routes.routes.find(y=>y.id==="multilingual_localization").destination_url="https://audio.plus/offer.html");
+ rejects("false answer approval",x=>x.intents.answers[0].status="APPROVED");
+ rejects("measured demand invention",x=>x.intents.answers[0].demand_measurement="MEASURED");
+ rejects("source scope removed",x=>x.sources.sources[0].limit="");
+ rejects("internal traversal",x=>x.sources.sources.find(y=>y.repo_path).repo_path="../secret");
+ rejects("testimony fake URL",x=>x.sources.sources.find(y=>y.grade==="OWNER_DIRECT_TESTIMONY").url="https://example.org/");
+ rejects("archive blob mismatch",x=>x.inventory.entries[0].source_blob_sha="0".repeat(40));
+ rejects("metadata promoted",x=>x.inventory.entries.find(y=>y.type==="video").text_scope="article_body");
+ rejects("archive unpinned",x=>x.sources.sources.find(y=>y.grade==="PINNED_FIRST_PARTY_DZEN_ARTICLE").immutable_commit="0".repeat(40));
+ rejects("archive crosswalk lost",x=>x.bridge.posts.find(y=>y.old_october_listing_id===x.old.articles[0].id).old_october_listing_id=null);
+ rejects("case rights invented",x=>x.cases.entries[0].rights_for_republication="CLEARED");
+ rejects("student example made client",x=>x.cases.entries.find(y=>y.id==="TL-C013").classification="CLIENT_CASE_FIRST_PARTY");
+ rejects("translation authorship invented",x=>x.cases.entries.find(y=>y.id==="TL-C004").translation_proof="CONFIRMED");
+ rejects("QA marked executed",x=>x.qa.checks[0].state="PASS");
+ rejects("QA automatic approval",x=>x.qa.checks[0].automatic_approval=true);
+ rejects("QA source missing",x=>x.qa.checks[0].source_ids=["TL-S999"]);
+ rejects("focus outside stage",x=>x.plan.entries[0].focus_gate_ids=["TL-QA-040"]);
+ rejects("mode silently changed",x=>x.plan.entries[0].mode="AVT_OR_VOICE");
+ rejects("text-only voice stage injected",x=>x.intents.answers[0].required_stage_ids.push("T7"));
+ rejects("plan published",x=>x.plan.entries[0].site_publication="AUTHORIZED");
+ rejects("review prematurely passed",x=>x.plan.entries[0].review_state="PASS");
+ return {passed:checks.length,checks,summary:baseline.summary};
+}
+const result=runRegressions(buildGraph,loadSources(),p=>localFile(ROOT,p));
+for(const name of result.checks)console.log("PASS:",name);
+if(main(["--intent-id","TL-I999"])!==2)throw new Error("unknown intent did not fail closed");
+console.log(`PASS: ${result.passed+1} regression assertions; no site release or actual project verification.`);

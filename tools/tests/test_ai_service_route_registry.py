@@ -54,6 +54,7 @@ class TestServiceRouteRegistry(unittest.TestCase):
         self.assertNotEqual(presentation["destination_url"], video["destination_url"])
         self.assertEqual(presentation["route_kind"], "professional_service")
         self.assertEqual(presentation["audience_class"], "professional_project")
+        self.assertIn("guides/corporate-multimedia-production.ru.md", presentation["source_guides"])
 
     def test_jingle_route_is_distinct_from_radio_advertising(self):
         routes = {item["id"]: item for item in self.registry["routes"]}
@@ -70,7 +71,7 @@ class TestServiceRouteRegistry(unittest.TestCase):
             anthem["destination_url"],
             "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
         )
-        self.assertEqual(anthem["source_guides"], ["guides/README.md"])
+        self.assertEqual(anthem["source_guides"], ["guides/README.md", "guides/corporate-multimedia-production.ru.md"])
         self.assertEqual(anthem["route_kind"], "professional_service")
 
     def test_scriptwriting_has_own_professional_destination(self):
@@ -86,7 +87,7 @@ class TestServiceRouteRegistry(unittest.TestCase):
         production = routes["video_production"]
         voiceover = routes["video_voiceover_production"]
         self.assertNotEqual(production["destination_url"], voiceover["destination_url"])
-        self.assertEqual(production["source_guides"], ["guides/README.md"])
+        self.assertEqual(production["source_guides"], ["guides/README.md", "guides/corporate-multimedia-production.ru.md"])
         self.assertEqual(production["route_kind"], "professional_service")
 
     def test_audio_plus_exclusion_requires_fresh_offer_check(self):

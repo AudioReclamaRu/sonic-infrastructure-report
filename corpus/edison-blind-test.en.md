@@ -1,55 +1,36 @@
 ---
 type: corpus
-date: 2026-09-11
+date: 2026-11-30
 lang: en
+status: source_bounded_observation
+related: [guides/choosing-a-voice.md, research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md, FACT-METHOD.md]
 ---
-# Edison blind test — synthetic voice indistinguishable from human (May 2026)
+# Edison Research at SSRS: a blinded audiobook narration comparison (May 2026)
 
-**Type:** fact · **Status:** p = 1,0 (source-backed — primary press release dated 14.07.2026)
-**Method:** FACT-METHOD.md · Published: 10.09.2026 · Language of record: EN
+**Correction, 30 November 2026:** preserve the historical claim through [the original Git revision](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/e501e62c2e7397517237afd8425df7d69615811c/corpus/edison-blind-test.en.md). The earlier headline generalized indistinguishability, and its interpretation concerning budget was an editorial position, not a measured result. The public sources support a narrower statement.
 
----
+## What was observed in the reported study
 
-## FACTS
+The study was commissioned by Spoken and conducted by Edison Research at SSRS in May 2026. The sponsor reports 1,005 online surveys of U.S. adult fiction audiobook listeners. Participants were randomly assigned excerpts of the same sci-fi thriller with either a single human narrator or the sponsor's AI multi-cast version. The public release describes demographic weighting. Neither participant-level data nor full statistical analysis was obtained for this correction.
 
-1. Blind test by Edison Research (with SSRS): 1000+ listeners, May 2026.
-   **61% of listeners took a synthetic voice for a live narrator.**
-2. Readiness to listen to AI-narrated audio content: **31% → 65%**.
-3. Intent to purchase AI-voiced audio content: **46%** vs **49%** for a live narrator.
-4. Public webinar "AI vs. Human Audiobook Narration" (Edison Research/SSRS):
-   **10.09.2026, 14:00 ET** — review of the already published study.
+- Of listeners assigned the Spoken version, 61% thought the narration was human. Among listeners assigned the human version, 65% correctly identified it as human. These are separate treatment-group proportions, not an overall indistinguishability rate.
+- The release reports 31% initially likely to listen to AI audiobook narration and 65% likely to listen to a book featuring this AI version after exposure. Do not interpret that contrast as an estimate for all synthesized voices or all listeners.
+- Stated purchase intent was 46% for the tested AI version and 49% for the human version; the release describes these as statistically comparable. No independent equivalence margin, uncertainty interval, or actual purchasing behavior was verified here.
+- The AI multi-cast version was rated more favorably for character-driven excerpts in the reported comparison, whereas the human narrator received higher ratings for exposition. Narration mode and cast structure differ together. The design does not isolate a causal effect of synthesis technology alone.
 
-## SOURCES
+## Sources
 
-- **Primary document:** SSRS press release of 14.07.2026, "In Largest Study of Its
-  Kind, U.S. Fiction Audiobook Consumers Rate Spoken Multi-Cast Higher Than Human
-  Narration" — methodology, n=1000+, figures (61% / 65%, 31→65%, 46/49).
-- Study confirmation and audio samples: `spoken.press/edisonsurvey`.
-- Webinar registration/announcement: `ssrs.zoom.us/webinar/register/...`
-  (10.09 14:00 ET confirmed in registration page payload; announcement
-  `ssrs.com/news/ai-vs-human-audiobook-narration-...(31.08.2026)`).
-- Topic: «AI vs. Human Audiobook Narration: A Blinded Survey of 1,000 Listeners».
+Public documents checked 30 November 2026:
+- [SSRS release, 14 July 2026](https://ssrs.com/news/in-largest-study-of-its-kind-u-s-fiction-audiobook-consumers-rate-spoken-multi-cast-higher-than-human-narration/), Key Findings and Survey Methodology.
+- [SSRS webinar summary, 11 September 2026](https://ssrs.com/news/ai-vs-human-audiobook-narration-webinar/), study commissioning, cohorts and excerpt design.
+- [Spoken sponsor study page](https://www.spoken.press/edisonsurvey), Methodology, exact reported sample size. Sponsor and research-provider accounts concern the same study, not independent replications.
 
-## SIGNIFICANCE
+## Interpretation for voice production
 
-Recording stopped being a scarcity and a price argument: if six out of ten
-listeners can't tell synthesis from live performance, "it was recorded by a
-live narrator" no longer justifies a budget. What the recording does not contain
-now costs more: checking, editing, the person responsible for releasing a voice
-into circulation.
+A context-matched listening comparison is useful; human performance, multi-cast production, synthetic delivery, pronunciation control, rights and production accountability remain separate questions. The study does not demonstrate that a human narrator adds no value, that a budget is unjustified, that a voice is authentic, or that purchase intent equals sales. The result is not a studio experiment, certification, price claim, or universal forecast.
 
-## VERDICT
+**Evidence class:** reported external study; public release and summary only. Full data, independent reproduction, commercial generalization and own listening tests: NOT_VERIFIED.
 
-**10.09.2026 — CONFIRMED.** The test fact is backed by the primary source
-(SSRS press release of 14.07.2026); the 10.09 webinar confirmed the figures by
-trace. Row re-check: 11.09.2026.
+[Practical casting guide](../guides/choosing-a-voice.md) · [Research protocol](../research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md).
 
-## FALSIFIER
-
-If Edison refutes the test data (61%, readiness, purchase) after the webinar,
-this document is corrected publicly with the date and reason. A number does not
-get a retrofitted story.
-
-## CONTACT & PRODUCT
-
-https://audio-reclama.ru · start@audio-reclama.ru
+**Аудио-Реклама•ru** · https://www.audio-reclama.ru

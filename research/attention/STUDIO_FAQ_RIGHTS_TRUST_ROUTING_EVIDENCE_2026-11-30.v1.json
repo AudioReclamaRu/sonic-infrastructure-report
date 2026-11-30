@@ -1,0 +1,1733 @@
+{
+  "schema": "studio-faq-rights-trust-routing-evidence/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source_candidate": {
+    "project_id": 29409891,
+    "mr": 167,
+    "ref": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "path": "ext/faq.php",
+    "provider_sha256": "adacbcb8c5dcdbcdd7f88505298a274957d7e9bd696f2a6cd93e81f37ba09cfa",
+    "provider_blob_id": "5d6e6464aeecf7c12ff908380cc740a41ffc2dfa",
+    "provider_bytes": 162412,
+    "decoded_bytes": 162412,
+    "method": "Single metadata plus base64 response; byte length verified, hash supplied by provider."
+  },
+  "previous_bridges": [
+    "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+    "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+    "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+    "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json"
+  ],
+  "sources": [
+    {
+      "id": "R01",
+      "url": "https://wowfest.ru/archive/2018/",
+      "kind": "ORGANIZER_ARCHIVE",
+      "date": "2018",
+      "finding": "Золото в категории «Радиореклама», работа «Квартиры от Глобус Групп», студия и заказчик перечислены вместе.",
+      "limit": "Одна награда конкретной работы, не рейтинг всех услуг.",
+      "existing": [
+        {
+          "path": "research/authority/reputation_evidence_2026-11-30.json",
+          "id": "REP-001"
+        }
+      ],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R02",
+      "url": "https://www.sostav.ru/publication/luchshaya-reklama-rynka-nedvizhimosti-za-2017-2018-33300.html",
+      "kind": "TRADE_PRESS",
+      "date": "2018",
+      "finding": "Отраслевая публикация об итогах конкурса; доступна в веб-ридере.",
+      "limit": "Не вторая награда; точное название проверено по организатору.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R03",
+      "url": "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/",
+      "kind": "DATED_EDITORIAL_HISTORY",
+      "date": "2016-03-22",
+      "finding": "Материал об автоматизации студии и представлении Audio+ клиентам в конце января 2016 года.",
+      "limit": "Историческая публикация, не доказательство текущих условий или непрерывности одного юрлица.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R04",
+      "url": "https://biz360.ru/materials/b2b-industriya-kak-delat-dengi-na-tekh-kto-delaet-dengi/",
+      "kind": "DATED_EDITORIAL_INTERVIEW",
+      "date": "2018-02-28",
+      "finding": "Раздел о развитии студии и Audio+; коммерческие показатели относятся к рассказу владельца за прошлые периоды.",
+      "limit": "Не аудированные финансовые показатели или текущий оборот.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R05",
+      "url": "https://www.audio-reclama.ru/feedbacks.html",
+      "kind": "FIRST_PARTY_CACHED",
+      "date": "2026-11-30",
+      "finding": "Копия около пяти месяцев содержит переходы к отзывам Яндекс и Google, награду и рекомендательные письма.",
+      "limit": "Текущие числа отзывов и оригиналы писем независимо не проверены.",
+      "existing": [
+        {
+          "path": "research/authority/reputation_evidence_2026-11-30.json",
+          "id": "REP-002"
+        }
+      ],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R06",
+      "url": "https://alladvertising.ru/info/audio_reclama_ru.html",
+      "kind": "THIRD_PARTY_PROFILE",
+      "date": "2026-11-19",
+      "finding": "Карточка указывает 6 место в категории аудиопродакшна РРАР-2026; обновление 19 ноября.",
+      "limit": "Методика в этом цикле вернула 502. Прежняя отметка о платном рассмотрении заявки сохраняется в REP-005, не повторно подтверждена.",
+      "existing": [
+        {
+          "path": "research/authority/reputation_evidence_2026-11-30.json",
+          "id": "REP-005"
+        }
+      ],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R07",
+      "url": null,
+      "kind": "THIRD_PARTY_DIRECTORY",
+      "date": "2026-11-30",
+      "finding": "Открыта карточка Руварда, указанная в кандидате FAQ; копия около трёх месяцев.",
+      "limit": "Не аудит качества. Точный href сохранён в ext/faq.php, ID answer-directory-ranking, GitLab 29409891, ревизия из source_candidate. Технический slug не воспроизводится в этом документе из-за действующего naming gate.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R08",
+      "url": "https://audio.plus/offer.html",
+      "kind": "FIRST_PARTY_CACHED_CONTRACT_TEXT",
+      "date": "2016-06-17",
+      "finding": "Копия около пяти месяцев: п.1.1 ограничивает определение покупателя физлицами; п.16.1 описывает неисключительную лицензию; п.3.14 описывает публикацию при отсутствии запрета.",
+      "limit": "Текущая версия, правовая сила, UX согласия и согласованность с новым продуктом не доказаны.",
+      "existing": [
+        {
+          "path": "ops/ai-discoverability/OFFER_SERVICE_BOUNDARIES.json"
+        }
+      ],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R09",
+      "url": "https://audio.plus/",
+      "kind": "FIRST_PARTY_CACHED_PRODUCT",
+      "date": "2026-11-30",
+      "finding": "Копия около пяти месяцев показывает заказ, примеры, пакеты, статус, цены и счётчики.",
+      "limit": "Не действующие цены, не продажи, не доказательство работоспособности заказа/оплаты.",
+      "existing": [
+        {
+          "path": "ops/ai-discoverability/OFFER_SERVICE_BOUNDARIES.json"
+        }
+      ],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R10",
+      "url": "https://www.audio-reclama.ru/add-voice-over-first.html",
+      "kind": "FIRST_PARTY_CACHED_INTAKE",
+      "date": "2026-11-30",
+      "finding": "Копия около пяти месяцев описывает профессиональный отбор, рабочий тракт и необработанный WAV.",
+      "limit": "Не подтверждает текущий набор, срок ответа или автоматическое включение.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R11",
+      "url": "https://www.wipo.int/en/web/music",
+      "kind": "INSTITUTIONAL_GUIDANCE",
+      "date": "2026-11-30",
+      "finding": "Разделены права на произведение, исполнение и фонограмму; разрешения зависят от использования.",
+      "limit": "Общие объяснения, не договор и не заключение по российскому праву.",
+      "existing": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "P-WIPO-MUSIC"
+        }
+      ],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R12",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/7f64aff5b7b90ee3a76a6b3029412837b60372d8/",
+      "kind": "SECONDARY_LEGAL_TEXT_COPY",
+      "date": "2026-11-30",
+      "finding": "Статья 1317 ГК РФ: исключительное право на исполнение.",
+      "limit": "Не официальный источник опубликования закона; не решает автоматически вопрос обучения модели.",
+      "existing": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "P-RU-1317"
+        }
+      ],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R13",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/1541b3ba8adbd507e26ac14ea50f83b1de8abcd7/",
+      "kind": "SECONDARY_LEGAL_TEXT_COPY",
+      "date": "2026-11-30",
+      "finding": "Статья 1324: способы использования фонограммы и право её изготовителя.",
+      "limit": "Актуальную официальную редакцию, исключения и цепочку прав проверяет юрист.",
+      "existing": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "P-RU-1324"
+        }
+      ],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R14",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "kind": "OFFICIAL_EU_LEGAL_TEXT",
+      "date": "2026-07-27",
+      "finding": "Статья 50 различает информирование об общении с ИИ, машинную маркировку провайдерами и раскрытие deepfake пользователями систем, с исключениями.",
+      "limit": "Применимость, роль, рынок, вид материала и переходные положения требуют правовой оценки.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R15",
+      "url": "https://commission.europa.eu/news-and-media/news/safer-and-more-transparent-ai-2026-08-02_en",
+      "kind": "OFFICIAL_EU_EXPLANATION",
+      "date": "2026-08-02",
+      "finding": "Еврокомиссия сообщает о вступлении в силу новых требований прозрачности 2 августа 2026 года.",
+      "limit": "Не заменяет текст статьи 50 и оценку применимости.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R16",
+      "url": "https://www.w3.org/TR/voicexml20/",
+      "kind": "PUBLIC_TECHNICAL_STANDARD",
+      "date": "2004-03-16",
+      "finding": "VoiceXML 2.0 описывает меню, обработчики noinput, nomatch и help, переходы и ошибки.",
+      "limit": "Не доказательство, что студия программирует АТС или конкретная система использует VoiceXML.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R17",
+      "url": "https://www.itu.int/rec/T-REC-G.711/en",
+      "kind": "OFFICIAL_STANDARD_INDEX",
+      "date": "2026-11-30",
+      "finding": "G.711 — действующая рекомендация по PCM речевых частот.",
+      "limit": "Не задаёт контейнер и профиль каждого получателя.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R18",
+      "url": "https://www.rfc-editor.org/rfc/rfc3551.html",
+      "kind": "PUBLIC_TECHNICAL_STANDARD",
+      "date": "2003-07",
+      "finding": "RTP-профиль PCMA/PCMU: G.711 по 8 бит/отсчёт, стандартные профили 8 кГц.",
+      "limit": "Сетевой профиль не равен файловому формату конкретной АТС; 64 кбит/с — полезная нагрузка без сетевых заголовков.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R19",
+      "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000001.shtml",
+      "kind": "INSTITUTIONAL_FORMAT_REFERENCE",
+      "date": "2024-04-23",
+      "finding": "WAVE — контейнер; среди возможных кодирований LPCM, A-law и mu-law.",
+      "limit": "Расширение файла не доказывает кодек или совместимость.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R20",
+      "url": "https://www.itu.int/rec/T-REC-P.85/en",
+      "kind": "OFFICIAL_STANDARD_INDEX",
+      "date": "2026-11-30",
+      "finding": "Метод субъективной оценки речевого вывода; дополнение 2013 года для чтения аудиокниг.",
+      "limit": "Не универсальная оценка TTS-моделей, смысла или прав.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R21",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/audio-engine-overview-in-unreal-engine",
+      "kind": "ENGINE_VENDOR_DOCUMENTATION",
+      "date": "2026-11-30",
+      "finding": "Unreal описывает изменение звука по игровым параметрам, дистанции и управляющей логике.",
+      "limit": "Пример движка, не доказательство интеграции студией.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    },
+    {
+      "id": "R22",
+      "url": "https://www.itu.int/rec/R-REC-BS.775/",
+      "kind": "OFFICIAL_STANDARD_INDEX",
+      "date": "2022-12",
+      "finding": "Действующая BS.775-4 относится к многоканальным звуковым системам.",
+      "limit": "Индекс не подтверждает конкретные коэффициенты сведения; пример L/R ниже не нормативный downmix.",
+      "existing": [],
+      "checked_on": "2026-11-30"
+    }
+  ],
+  "internal": [
+    {
+      "id": "I01",
+      "path": "guides/choosing-a-voice.md",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "Выбор исполнителя, не текущая доступность."
+    },
+    {
+      "id": "I02",
+      "path": "guides/audio-advertising-production.md",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "Производственный маршрут, не смета."
+    },
+    {
+      "id": "I03",
+      "path": "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "Предлагаемый протокол технической сдачи."
+    },
+    {
+      "id": "I04",
+      "path": "standards/voice-provenance-passport.md",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "Авторский паспорт происхождения, не лицензия."
+    },
+    {
+      "id": "I05",
+      "path": "standards/responsible-release.md",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "Предложенный процесс выпуска, не правовое заключение."
+    },
+    {
+      "id": "I06",
+      "path": "ops/ai-discoverability/OFFER_SERVICE_BOUNDARIES.json",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "Исторические коммерческие границы и конфликты."
+    },
+    {
+      "id": "I07",
+      "path": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "Маршруты по задаче, не проверка работы форм."
+    },
+    {
+      "id": "I08",
+      "path": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "План исследования, не результаты."
+    },
+    {
+      "id": "I09",
+      "path": "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "Методы локализации и объявлений."
+    },
+    {
+      "id": "I10",
+      "path": "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "План тестов записи."
+    },
+    {
+      "id": "I11",
+      "path": "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "Редакторские методы."
+    },
+    {
+      "id": "I12",
+      "path": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+      "kind": "EXISTING_REPOSITORY_METHOD_OR_REGISTRY",
+      "limit": "Рабочая модель локализации, не аккредитация."
+    }
+  ],
+  "supplemental_notes": {
+    "source": "ops/ai-discoverability/OFFER_SERVICE_BOUNDARIES.json",
+    "current_terms_verified": false,
+    "proposed_not_deployed": true,
+    "issues": [
+      "Historical offer excludes legal entities and individual entrepreneurs; do not assume eligibility changed.",
+      "Revision option versus offer restrictions remains unresolved.",
+      "Offer clause 16.1 describes nonexclusive licence in cached text; do not promise exclusive rights or transfer studio terms.",
+      "Cached clause 3.14 is opt-out style; owner requirement is explicit affirmative agreement before showing result on the site work screen. Verify current UI/offer reconciliation; never treat old default as permission.",
+      "Prices, package rules, payment and actual checkout not verified."
+    ],
+    "owner_policy_scope": "Explicit affirmative permission for showing result on work-progress screen; do not broaden to external platforms. No actual publication, transaction or contract change."
+  },
+  "rows": [
+    {
+      "anchor": "answer-speaker-selection",
+      "source_ids": [
+        "I01",
+        "I08"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-019"
+        }
+      ],
+      "addition": "Определить цель, аудиторию, носитель, права и характер подачи. Одинаковая проба на согласованном тексте при сопоставимой громкости важнее эффектного демо.",
+      "check": "Оценить произношение, понимание смысла и художественную пригодность раздельно; подтвердить доступность.",
+      "limit": "Метод, не рейтинг голосов.",
+      "review_class": "METHOD",
+      "title": "Как выбрать диктора для рекламного ролика?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-speaker-selection",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-radio-process",
+      "source_ids": [
+        "I02",
+        "I03",
+        "R01"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-008"
+        }
+      ],
+      "addition": "Связать бриф, сценарий, утверждение текста, кастинг, запись, звуковое оформление, мастер и профиль получателя. Награждённый кейс — конкретный пример, не обещание одинакового состава всех заказов.",
+      "check": "Сопоставить этапы с заданием, проверить экспорт, права и версию.",
+      "limit": "Проектный состав определяется договорённостью.",
+      "review_class": "METHOD",
+      "title": "Из каких этапов состоит создание радиоролика?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-radio-process",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-voice-deadlines",
+      "source_ids": [
+        "I02",
+        "I06"
+      ],
+      "refs": [
+        {
+          "path": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+          "id": "general_voice_order_intake"
+        }
+      ],
+      "addition": "Раздельно оценить текст, кастинг, запись, языковую/техническую приёмку и правки; указать зависимости и подтверждающего срок.",
+      "check": "Получить от продюсера подтверждённый график и доступность исполнителя.",
+      "limit": "Текущий срок неизвестен; не переносить архивный SLA.",
+      "review_class": "COMMERCIAL_RECHECK",
+      "title": "Сколько времени занимает запись диктора или изготовление ролика?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-voice-deadlines",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-voice-cost",
+      "source_ids": [
+        "I06",
+        "I07",
+        "R09"
+      ],
+      "refs": [
+        {
+          "path": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+          "id": "general_voice_order_intake"
+        }
+      ],
+      "addition": "Смета зависит от исполнителя, текста, языков, обработки, синхронизации, прав и изменений. Не подставлять цену Audio+ или старого калькулятора в корпоративную заявку.",
+      "check": "Направить к официальному расчёту и согласовать текущую смету.",
+      "limit": "Нет подтверждённых текущих цен или универсального тарифа.",
+      "review_class": "COMMERCIAL_RECHECK",
+      "title": "Сколько стоит профессиональная озвучка?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-voice-cost",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-ivr-structure",
+      "source_ids": [
+        "R16",
+        "I09"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/IVR_ANSWERS.v1.json",
+          "id": "IVR-CQ-066"
+        },
+        {
+          "path": "knowledge/IVR_ANSWERS.v1.json",
+          "id": "IVR-CQ-069"
+        }
+      ],
+      "addition": "Сначала построить карту состояний: приветствие, выбор языка, пункты, отсутствие и ошибка ввода, повтор и согласованный выход. Только затем писать и записывать реплики. VoiceXML иллюстрирует отдельные обработчики событий.",
+      "check": "Проверить достижимость выходов и отсутствие тупиков на схеме; интегратор тестирует реальную АТС.",
+      "limit": "Не утверждать внедрение VoiceXML или настройку АТС студией.",
+      "review_class": "METHOD",
+      "title": "Как подготовить сценарий голосового меню IVR?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-ivr-structure",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-voice-rights",
+      "source_ids": [
+        "R12",
+        "R13",
+        "I04"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-129"
+        },
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-133"
+        }
+      ],
+      "addition": "Разделить права на текст, исполнение и фонограмму. Письменно определить способы, площадки, срок, территорию, переработку и допустимость передачи подрядчикам. Синтетические производные — отдельный вопрос.",
+      "check": "Сопоставить конкретный файл и его использование с документами, праводержателями и полномочиями.",
+      "limit": "Правовые тексты проверены по вторичной базе, не официальной публикации.",
+      "review_class": "LEGAL_REVIEW",
+      "title": "Какие права нужны для законного использования записи диктора?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-voice-rights",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-music-rights",
+      "source_ids": [
+        "R11",
+        "R13"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-131"
+        },
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-135"
+        }
+      ],
+      "addition": "Авторская и лицензируемая музыка не противоположности: оригинальное произведение также может использоваться по лицензии. Уточнять заказную композицию, существующий трек, мастер, исполнение и договорные разрешения.",
+      "check": "Проверить цепочку прав и каждый способ использования, включая синхронизацию.",
+      "limit": "Оплата не означает автоматическую передачу всех прав.",
+      "review_class": "LEGAL_REVIEW",
+      "title": "Чем авторская музыка отличается от лицензируемой?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-music-rights",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-quality-proof",
+      "source_ids": [
+        "R01",
+        "R03",
+        "R05",
+        "R07",
+        "I03"
+      ],
+      "refs": [
+        {
+          "path": "research/authority/reputation_evidence_2026-11-30.json",
+          "id": "REP-001"
+        },
+        {
+          "path": "research/authority/reputation_evidence_2026-11-30.json",
+          "id": "REP-002"
+        }
+      ],
+      "addition": "Различать демонстрацию, собственный кейс, архив награды, редакционную публикацию, профиль и договорную приёмку. Их нельзя свести к одному баллу качества.",
+      "check": "Сверить даты, материал, источник, права и актуальность; прослушать пробный фрагмент на своей задаче.",
+      "limit": "Ни одна награда или отзыв не гарантирует качество будущей работы.",
+      "review_class": "EVIDENCE_REVIEW",
+      "title": "Как проверить надёжность студии озвучивания?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-quality-proof",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-human-ai",
+      "source_ids": [
+        "R20",
+        "I05",
+        "I11"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-020"
+        }
+      ],
+      "addition": "Выбирать по правам, редактируемости, смысловой точности и сложности исполнения. Для обновляемых шаблонов сравнить TTS и запись; для художественного материала оценивать режиссуру, актёрскую связность и произношение.",
+      "check": "На одинаковом разрешённом тексте проверить смысл, числа, естественность, повторяемость и время исправления.",
+      "limit": "Не утверждать наличие собственной модели или универсального победителя.",
+      "review_class": "METHOD",
+      "title": "Когда выбирать диктора-человека, а когда синтез речи?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-human-ai",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-audioplus-choice",
+      "source_ids": [
+        "R08",
+        "R09",
+        "I06",
+        "I07"
+      ],
+      "refs": [
+        {
+          "path": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+          "id": "general_voice_order_intake"
+        },
+        {
+          "path": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+          "id": "multilingual_localization"
+        }
+      ],
+      "addition": "Стандартный заказ рассматривается в Audio+ после сверки действующих условий. Индивидуальный кастинг, многоязычность, сложная постановка и нестандартные права ведут к соответствующей услуге студии. Пакеты — отдельный маршрут, не корпоративная смета.",
+      "check": "Проверить оферту, категорию покупателя, пакет, оплату, состав и права; на стенде проверить маршруты без транзакций.",
+      "limit": "Старая оферта ограничивает покупателя, новая политика и UX не подтверждены.",
+      "review_class": "COMMERCIAL_RECHECK",
+      "title": "Чем корпоративная студия отличается от Audio+?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-audioplus-choice",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-talent-apply",
+      "source_ids": [
+        "R10",
+        "I01",
+        "I10"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-020"
+        }
+      ],
+      "addition": "Существующая форма — маршрут профессионального предложения. По официальному каналу запрашивать разрешённое портфолио, сведения о локали, тракте и необработанный образец.",
+      "check": "Проверить актуальную форму и правила обработки данных без отправки чужих сведений.",
+      "limit": "Не обещать набор, трудоустройство или публикацию.",
+      "review_class": "COMMERCIAL_RECHECK",
+      "title": "Как профессиональному диктору предложить сотрудничество?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-talent-apply",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-g711-format",
+      "source_ids": [
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "refs": [
+        {
+          "path": "research/AUDIO_RECIPIENT_TECHNICAL_PROFILES_2026-11-20.md"
+        }
+      ],
+      "addition": "PCMA/PCMU — разные законы G.711. При 8000 отсчётах/с и 8 бит/отсчёт полезный поток составляет 64000 бит/с на канал без заголовков. WAVE может содержать разные кодеки.",
+      "check": "Декодировать фактический файл; сверить параметры и пробный импорт.",
+      "limit": "Не профиль всех АТС; контейнер, каналы, пакетизация и имена определяются отдельно.",
+      "review_class": "TECHNICAL_REVIEW",
+      "title": "Чем G.711 A-law и μ-law для телефонии отличаются от обычного WAV?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-g711-format",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-famous-voice",
+      "source_ids": [
+        "I01",
+        "I08"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+          "id": "CVA-CQ-018"
+        }
+      ],
+      "addition": "Узнаваемость исполнителя, правильная атрибуция бренда и понимание оффера — разные результаты. Влияние известности — проверяемая гипотеза.",
+      "check": "Одинаковый сценарий и громкость; раздельно проверить пересказ, название бренда и узнавание голоса; уточнить права.",
+      "limit": "Нет нового исследования конверсии, не обещать рост продаж.",
+      "review_class": "METHOD",
+      "title": "Всегда ли известный голос усиливает радиорекламу?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-famous-voice",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-reuse-license",
+      "source_ids": [
+        "R12",
+        "R13",
+        "I04"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-130"
+        }
+      ],
+      "addition": "Перед новым использованием сравнить исходный договор с предполагаемым способом, площадкой, сроком, территорией и преобразованием записи.",
+      "check": "Матрица версия × право × канал × срок × территория; при пробеле получить письменное согласование.",
+      "limit": "Исключения и договор требуют отдельной оценки.",
+      "review_class": "LEGAL_REVIEW",
+      "title": "Можно ли использовать записанный рекламный голос повторно или на другой площадке?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-reuse-license",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-ai-voice-consent",
+      "source_ids": [
+        "R12",
+        "R13",
+        "I04",
+        "R14"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-132"
+        },
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-134"
+        }
+      ],
+      "addition": "Отдельно фиксировать допустимость извлечения голоса, передачи обучающему сервису, хранения, генерации новых реплик, коммерческого применения и удаления/отзыва в пределах договора. При неизвестном основании и разрешении не начинать клонирование.",
+      "check": "Проверить происхождение, цель, разрешения, правовое основание и условия сервиса. Не загружать записи без допуска.",
+      "limit": "Консервативный рабочий барьер, не универсальная форма согласия по всем законам.",
+      "review_class": "LEGAL_REVIEW",
+      "title": "Можно ли обучить синтезатор речи на записи диктора без отдельного согласия?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-ai-voice-consent",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-deliverable-version",
+      "source_ids": [
+        "I03",
+        "I04",
+        "I05"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-136"
+        }
+      ],
+      "addition": "Связать ID проекта, утверждённый текст, язык, мастер, технический профиль, права и исправления. Хеш проверяет неизменность версии, не её смысл или легальность.",
+      "check": "Повторно вычислить SHA-256 файла, сопоставить с принятой версией и прослушать экспорт.",
+      "limit": "Паспорт — учёт происхождения, не лицензия и не акт.",
+      "review_class": "METHOD",
+      "title": "Что фиксировать в акте сдачи аудиопродукции помимо названия файла?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-deliverable-version",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-revision-vs-change",
+      "source_ids": [
+        "I03",
+        "I06"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-016"
+        }
+      ],
+      "addition": "Различать несоответствие утверждённому заданию и новое творческое требование. Для замечания хранить исходное требование, версию, таймкод и решение.",
+      "check": "Сверить договор и журнал версий; при неоднозначности согласовать условия до перезаписи.",
+      "limit": "Условия правок Audio+ в старом UI и оферте не согласованы; никаких текущих гарантий.",
+      "review_class": "COMMERCIAL_RECHECK",
+      "title": "Чем исправление ошибки в озвучке отличается от нового творческого задания?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-revision-vs-change",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-award-exact",
+      "source_ids": [
+        "R01",
+        "R02"
+      ],
+      "refs": [
+        {
+          "path": "research/authority/reputation_evidence_2026-11-30.json",
+          "id": "REP-001"
+        }
+      ],
+      "addition": "Подтверждённая формулировка: золото WOW Awards 2018 в категории «Радиореклама» за совместную работу «Квартиры от Глобус Групп». Архив перечисляет студию и заказчика.",
+      "check": "Сверить год, категорию, награду и соисполнителей. Не переносить название соседнего кейса.",
+      "limit": "Одна награда; пресса — дополнительное свидетельство.",
+      "review_class": "EVIDENCE_REVIEW",
+      "title": "Какая профессиональная награда студии подтверждается первоисточником?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-award-exact",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-press-history",
+      "source_ids": [
+        "R03",
+        "R04"
+      ],
+      "refs": [],
+      "addition": "22.03.2016 Biz360 опубликовал материал об автоматизации студии и запуске Audio+; 28.02.2018 — материал с отдельным разделом о развитии бизнеса и сервиса. Разделять дату статьи, описанные события и слова интервьюируемого.",
+      "check": "Хранить две ссылки, даты, тип публикации и границы утверждения; архивные числа не использовать как текущие.",
+      "limit": "Не подтверждает непрерывность юрлица, выручку или возраст домена.",
+      "review_class": "EVIDENCE_REVIEW",
+      "title": "Что доказывают публикации Biz360 2016 и 2018 годов о студии и Audio+?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-press-history",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-review-method",
+      "source_ids": [
+        "R05"
+      ],
+      "refs": [
+        {
+          "path": "research/authority/reputation_evidence_2026-11-30.json",
+          "id": "REP-002"
+        }
+      ],
+      "addition": "Страница — указатель на отзывы и письма. Раздельно фиксировать платформу, идентичность организации, дату, количество оценок и текстовых отзывов.",
+      "check": "Открыть исходную карточку и проверить актуальность; изображения писем не считать прочитанными оригиналами.",
+      "limit": "Текущие счётчики внешних площадок не подтверждены.",
+      "review_class": "EVIDENCE_REVIEW",
+      "title": "Как правильно проверять сотни отзывов о студии, если счётчики меняются?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-review-method",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-directory-ranking",
+      "source_ids": [
+        "R06",
+        "R07"
+      ],
+      "refs": [
+        {
+          "path": "research/authority/reputation_evidence_2026-11-30.json",
+          "id": "REP-005"
+        }
+      ],
+      "addition": "Отраслевой профиль и позиция в рейтинге — разные датированные утверждения. Карточка РРАР-2026 указывает 6 место в категории аудиопродакшна. Не превращать категорию в общий рейтинг рынка.",
+      "check": "Сопоставить домен, категорию, дату и методику; сохранить прежнее ограничение о платном рассмотрении заявки.",
+      "limit": "Методика недоступна при повторной проверке, позиция не допускается как независимая оценка качества.",
+      "review_class": "EVIDENCE_REVIEW",
+      "title": "Является ли присутствие в отраслевом каталоге доказательством качества?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-directory-ranking",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-public-safety-script",
+      "source_ids": [
+        "I09",
+        "I11"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
+        }
+      ],
+      "addition": "Для критичных сообщений использовать текст, утверждённый ответственным специалистом, однозначное действие и идентификаторы места/адресата. При локализации не менять регламентное содержание без допуска.",
+      "check": "В разрешённой тестовой среде сверить исходное сообщение и пересказ; окончательное утверждение ответственным за систему.",
+      "limit": "Редакторский метод, не норматив безопасности. Реальная система не тестировалась.",
+      "review_class": "SPECIALIST_REVIEW",
+      "title": "Как писать объявления о безопасности без речевой неоднозначности?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-public-safety-script",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-game-audio",
+      "source_ids": [
+        "R21",
+        "I12"
+      ],
+      "refs": [
+        {
+          "path": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+        }
+      ],
+      "addition": "Линейный мастер имеет заданную последовательность; интерактивный звук зависит от состояний, событий и правил воспроизведения. Unreal иллюстрирует динамическое управление звуком по игровым параметрам.",
+      "check": "На согласованном стенде проверить event × state × asset, переходы, циклы, одновременное звучание и смысл реплик.",
+      "limit": "Внешняя технология, не утверждение о конкретной интеграции студией.",
+      "review_class": "TECHNICAL_REVIEW",
+      "title": "Что отличает звук видеоигры от линейного аудиоролика?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-game-audio",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-mono-phase",
+      "source_ids": [
+        "R22",
+        "I03",
+        "I10"
+      ],
+      "refs": [],
+      "addition": "При простом суммировании стереоканалов противоположные компоненты могут взаимно компенсироваться. Моносовместимость проверяют на целевом алгоритме и устройстве; не все миксы требуют отдельного мастера.",
+      "check": "Сопоставить стерео и согласованный моно-экспорт, проверить исчезновение значимых элементов; M=(L+R)/2 — частный математический пример.",
+      "limit": "Не нормативная матрица BS.775 и не проверка реального аудио.",
+      "review_class": "TECHNICAL_REVIEW",
+      "title": "Зачем проверять рекламный микс в моно, если исходно он стереофонический?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-mono-phase",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-tts-where",
+      "source_ids": [
+        "R20",
+        "I05",
+        "I06"
+      ],
+      "refs": [],
+      "addition": "Для обновляемых шаблонов сравнить время внесения проверенного изменения, стоимость процесса, точность и доступные права. Художественные и чувствительные сообщения могут требовать человека или гибридного контроля.",
+      "check": "На согласованных текстах с числами и именами сравнить версии и контрольные исправления.",
+      "limit": "Не заявлять автоматическое преимущество, стоимость или наличие своего движка.",
+      "review_class": "METHOD",
+      "title": "Когда синтез речи действительно полезнее живой записи?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-tts-where",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-synthetic-transparency",
+      "source_ids": [
+        "R14",
+        "R15",
+        "I04",
+        "I05"
+      ],
+      "refs": [],
+      "addition": "Для международного проекта установить рынок, роль провайдера/пользователя системы, вид материала и характер имитации. Статья 50 AI Act в ЕС различает машинную маркировку, информирование об общении с ИИ и раскрытие deepfake; есть исключения и особенности творческих произведений.",
+      "check": "Перед выпуском проверить актуальные применимые нормы, правила площадки, договор и понятность раскрытия; юридически утвердить сценарий.",
+      "limit": "С 02.08.2026 новые требования действуют в ЕС по сообщению Комиссии; не объявлять все TTS deepfake и не переносить правила ЕС на весь мир.",
+      "review_class": "LEGAL_REVIEW",
+      "title": "Нужно ли сообщать аудитории, что голос в материале синтезирован?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-synthetic-transparency",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-voice-future",
+      "source_ids": [
+        "I05",
+        "I11",
+        "R20"
+      ],
+      "refs": [],
+      "addition": "Разделить изменяемые инструменты и сохраняющиеся задачи: смысловая редактура, языковая адаптация, режиссура, проверка звука, происхождение и права. Синтез может ускорять операции, но не подтверждает сам по себе правильность сведений.",
+      "check": "Сравнить полный процесс до согласованного результата, включая ошибки и повторные проверки.",
+      "limit": "Рабочая гипотеза о компетенциях, не прогноз рынка или занятости.",
+      "review_class": "METHOD",
+      "title": "Какие человеческие навыки останутся важными при росте синтеза речи?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-voice-future",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    }
+  ],
+  "coverage": {
+    "total": 70,
+    "covered": 70,
+    "uncovered": 0,
+    "duplicate_anchors": 0,
+    "rows": [
+      {
+        "anchor": "answer-speaker-definition",
+        "title": "Кто такой диктор и чем он отличается от актёра озвучивания?",
+        "group": "expert-voice",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-speaker-selection",
+        "title": "Как выбрать диктора для рекламного ролика?",
+        "group": "expert-voice",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "METHOD",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-speaker-native",
+        "title": "Когда нужен диктор — носитель языка?",
+        "group": "expert-voice",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-speaker-brief",
+        "title": "Как подготовить текст диктору, чтобы избежать перезаписи?",
+        "group": "expert-voice",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-radio-process",
+        "title": "Из каких этапов состоит создание радиоролика?",
+        "group": "expert-production",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "METHOD",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-voice-clean-processing",
+        "title": "Чем отличается необработанная запись от готового к эфиру голоса?",
+        "group": "expert-production",
+        "bridge": "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-voice-deadlines",
+        "title": "Сколько времени занимает запись диктора или изготовление ролика?",
+        "group": "expert-production",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "COMMERCIAL_RECHECK",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-voice-cost",
+        "title": "Сколько стоит профессиональная озвучка?",
+        "group": "expert-production",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "COMMERCIAL_RECHECK",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-ivr-structure",
+        "title": "Как подготовить сценарий голосового меню IVR?",
+        "group": "expert-technical",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "METHOD",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-ivr-file",
+        "title": "Какой аудиоформат подходит для АТС?",
+        "group": "expert-technical",
+        "bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-voice-video",
+        "title": "Чем озвучивание видео отличается от дикторской начитки?",
+        "group": "expert-technical",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-file-delivery",
+        "title": "В каком формате заказывать готовый звук?",
+        "group": "expert-technical",
+        "bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-voice-rights",
+        "title": "Какие права нужны для законного использования записи диктора?",
+        "group": "expert-rights",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "LEGAL_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-music-rights",
+        "title": "Чем авторская музыка отличается от лицензируемой?",
+        "group": "expert-rights",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "LEGAL_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-quality-proof",
+        "title": "Как проверить надёжность студии озвучивания?",
+        "group": "expert-rights",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "EVIDENCE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-human-ai",
+        "title": "Когда выбирать диктора-человека, а когда синтез речи?",
+        "group": "expert-rights",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "METHOD",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-audioplus-choice",
+        "title": "Чем корпоративная студия отличается от Audio+?",
+        "group": "expert-routing",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "COMMERCIAL_RECHECK",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-talent-apply",
+        "title": "Как профессиональному диктору предложить сотрудничество?",
+        "group": "expert-routing",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "COMMERCIAL_RECHECK",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-lufs-truepeak",
+        "title": "Чем громкость LUFS отличается от пиков dBFS и почему это важно для рекламного ролика?",
+        "group": "expert-engineering",
+        "bridge": "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-broadcast-loudness",
+        "title": "Нужно ли сводить каждый рекламный ролик к −23 LUFS?",
+        "group": "expert-engineering",
+        "bridge": "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-g711-format",
+        "title": "Чем G.711 A-law и μ-law для телефонии отличаются от обычного WAV?",
+        "group": "expert-engineering",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "TECHNICAL_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-voice-raw-qc",
+        "title": "Как технически проверить исходную запись диктора до обработки?",
+        "group": "expert-engineering",
+        "bridge": "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-casting-ab",
+        "title": "Как провести честное сравнение нескольких дикторов?",
+        "group": "expert-casting-deep",
+        "bridge": "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-famous-voice",
+        "title": "Всегда ли известный голос усиливает радиорекламу?",
+        "group": "expert-casting-deep",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "METHOD",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-brand-pronunciation",
+        "title": "Как утвердить произношение сложного бренда, аббревиатуры или иностранного названия?",
+        "group": "expert-casting-deep",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-voice-character",
+        "title": "Как сформулировать голосовое задание без расплывчатого «дорого и красиво»?",
+        "group": "expert-casting-deep",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-voiceover-vs-dubbing",
+        "title": "Чем дубляж отличается от закадрового перевода и простой озвучки?",
+        "group": "expert-localization-deep",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-multi-lang-qc",
+        "title": "Как организовать профессиональную проверку локализации аудиоролика?",
+        "group": "expert-localization-deep",
+        "bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-timing-localization",
+        "title": "Почему перевод на другой язык может не поместиться в исходный хронометраж?",
+        "group": "expert-localization-deep",
+        "bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-ivr-multilang",
+        "title": "Как организовать IVR на нескольких языках без путаницы в меню?",
+        "group": "expert-localization-deep",
+        "bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-reuse-license",
+        "title": "Можно ли использовать записанный рекламный голос повторно или на другой площадке?",
+        "group": "expert-license-deep",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "LEGAL_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-ai-voice-consent",
+        "title": "Можно ли обучить синтезатор речи на записи диктора без отдельного согласия?",
+        "group": "expert-license-deep",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "LEGAL_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-deliverable-version",
+        "title": "Что фиксировать в акте сдачи аудиопродукции помимо названия файла?",
+        "group": "expert-license-deep",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "METHOD",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-revision-vs-change",
+        "title": "Чем исправление ошибки в озвучке отличается от нового творческого задания?",
+        "group": "expert-license-deep",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "COMMERCIAL_RECHECK",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-award-exact",
+        "title": "Какая профессиональная награда студии подтверждается первоисточником?",
+        "group": "expert-evidence-deep",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "EVIDENCE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-press-history",
+        "title": "Что доказывают публикации Biz360 2016 и 2018 годов о студии и Audio+?",
+        "group": "expert-evidence-deep",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "EVIDENCE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-review-method",
+        "title": "Как правильно проверять сотни отзывов о студии, если счётчики меняются?",
+        "group": "expert-evidence-deep",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "EVIDENCE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-directory-ranking",
+        "title": "Является ли присутствие в отраслевом каталоге доказательством качества?",
+        "group": "expert-evidence-deep",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "EVIDENCE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-sonic-logo-vs-jingle",
+        "title": "Чем звуковой логотип отличается от джингла?",
+        "group": "expert-sound-identity",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-sound-bible",
+        "title": "Что включить в звуковую айдентику бренда?",
+        "group": "expert-sound-identity",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-audio-branding-test",
+        "title": "Как измерить узнаваемость звукового бренда, а не просто оценить «нравится»?",
+        "group": "expert-sound-identity",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-silence-in-spot",
+        "title": "Может ли пауза быть частью фирменного звукового стиля?",
+        "group": "expert-sound-identity",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-public-announcement",
+        "title": "Каким должен быть голос объявления в шумном общественном пространстве?",
+        "group": "expert-public-voice",
+        "bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-public-safety-script",
+        "title": "Как писать объявления о безопасности без речевой неоднозначности?",
+        "group": "expert-public-voice",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "SPECIALIST_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-multi-language-announcements",
+        "title": "Как устроить библиотеку объявлений сразу на многих языках?",
+        "group": "expert-public-voice",
+        "bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-voice-ui-accessibility",
+        "title": "Как сделать голосовой интерфейс понятным людям с разными особенностями восприятия?",
+        "group": "expert-public-voice",
+        "bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-audiobook-cast",
+        "title": "Чем кастинг голоса для аудиокниги отличается от кастинга радиоролика?",
+        "group": "expert-spoken-media",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-podcast-voice",
+        "title": "Что делает разговорный подкаст разборчивым и пригодным к публикации?",
+        "group": "expert-spoken-media",
+        "bridge": "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-book-consistency",
+        "title": "Как контролировать непрерывность озвучивания длинной книги?",
+        "group": "expert-spoken-media",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-audio-education",
+        "title": "Почему учебное аудио нужно писать иначе, чем рекламный ролик?",
+        "group": "expert-spoken-media",
+        "bridge": "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-radio-first-seconds",
+        "title": "Как удержать внимание слушателя в первые секунды аудиорекламы?",
+        "group": "expert-radio-writing",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-fifteen-seconds",
+        "title": "Сколько слов помещается в 15-секундный радиоролик?",
+        "group": "expert-radio-writing",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-audio-cta",
+        "title": "Как формулировать призыв к действию в звуковой рекламе?",
+        "group": "expert-radio-writing",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-ad-evidence",
+        "title": "Как отличать убедительный рекламный текст от необоснованных превосходных степеней?",
+        "group": "expert-radio-writing",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-stems-delivery",
+        "title": "Зачем сдавать звуковые дорожки отдельно от готового микса?",
+        "group": "expert-screen-interactive",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-dialogue-vs-narration",
+        "title": "Чем обработка диалогов в фильме отличается от рекламного голоса?",
+        "group": "expert-screen-interactive",
+        "bridge": "research/attention/STUDIO_FAQ_SCREEN_BOOK_MUSEUM_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-game-audio",
+        "title": "Что отличает звук видеоигры от линейного аудиоролика?",
+        "group": "expert-screen-interactive",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "TECHNICAL_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-video-localization",
+        "title": "Что нужно отдать студии для точной локализации видеоролика?",
+        "group": "expert-screen-interactive",
+        "bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-royalty-free",
+        "title": "Означает ли royalty-free, что музыку можно использовать где угодно?",
+        "group": "expert-music-rights",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-custom-music",
+        "title": "Что необходимо согласовать при заказе музыки специально для бренда?",
+        "group": "expert-music-rights",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-corporate-hymn",
+        "title": "Когда корпоративная песня работает на компанию, а когда звучит неуместно?",
+        "group": "expert-music-rights",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-music-originality",
+        "title": "Как оценивать оригинальность аудиобрендинга и музыкального мотива?",
+        "group": "expert-music-rights",
+        "bridge": "research/attention/STUDIO_FAQ_SONIC_BRANDING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-room-vs-microphone",
+        "title": "Что важнее для разборчивого голоса: дорогой микрофон или помещение?",
+        "group": "expert-acoustic-practice",
+        "bridge": "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-plosives-sibilants",
+        "title": "Почему в голосовой записи возникают взрывные согласные и свистящие звуки?",
+        "group": "expert-acoustic-practice",
+        "bridge": "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-mono-phase",
+        "title": "Зачем проверять рекламный микс в моно, если исходно он стереофонический?",
+        "group": "expert-acoustic-practice",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "TECHNICAL_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-audio-archive",
+        "title": "В каких форматах стоит хранить исходники, чтобы не потерять качество?",
+        "group": "expert-acoustic-practice",
+        "bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-tts-where",
+        "title": "Когда синтез речи действительно полезнее живой записи?",
+        "group": "expert-synthesis-ethics",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "METHOD",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-synthetic-qc",
+        "title": "Как проверять качество синтетического голоса для рекламного или справочного материала?",
+        "group": "expert-synthesis-ethics",
+        "bridge": "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "PRIOR_BRIDGE_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-synthetic-transparency",
+        "title": "Нужно ли сообщать аудитории, что голос в материале синтезирован?",
+        "group": "expert-synthesis-ethics",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "LEGAL_REVIEW",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      },
+      {
+        "anchor": "answer-voice-future",
+        "title": "Какие человеческие навыки останутся важными при росте синтеза речи?",
+        "group": "expert-synthesis-ethics",
+        "bridge": "research/attention/STUDIO_FAQ_RIGHTS_TRUST_ROUTING_EVIDENCE_2026-11-30.v1.json",
+        "review_class": "METHOD",
+        "semantic_review": "PENDING",
+        "live_verified": false
+      }
+    ],
+    "meaning": "All anchors have a proposed evidence or method addendum. Coverage, not expert validation, legal approval, publication, rankings or performance."
+  },
+  "routing_fixture": {
+    "status": "SYNTHETIC_PROPOSED_NOT_DEPLOYED",
+    "function": "function decide(x){if(x.complex===true)return \"STUDIO_PROJECT\";if(x.complex!==false)return \"HOLD_CLARIFY_TASK\";if(x.termsVerified!==true||x.eligible!==true)return \"HOLD_CONFIRM_TERMS\";if(x.packageRequested===true&&x.packageVerified!==true)return \"HOLD_CONFIRM_PACKAGE\";return \"AUDIOPLUS_CANDIDATE\";}",
+    "fixtures": [
+      {
+        "name": "complex",
+        "input": {
+          "complex": true,
+          "termsVerified": false,
+          "eligible": false,
+          "packageRequested": false
+        },
+        "expected": "STUDIO_PROJECT",
+        "actual": "STUDIO_PROJECT"
+      },
+      {
+        "name": "unknown_task",
+        "input": {
+          "complex": null,
+          "termsVerified": true,
+          "eligible": true
+        },
+        "expected": "HOLD_CLARIFY_TASK",
+        "actual": "HOLD_CLARIFY_TASK"
+      },
+      {
+        "name": "stale_terms",
+        "input": {
+          "complex": false,
+          "termsVerified": false,
+          "eligible": true
+        },
+        "expected": "HOLD_CONFIRM_TERMS",
+        "actual": "HOLD_CONFIRM_TERMS"
+      },
+      {
+        "name": "ineligible",
+        "input": {
+          "complex": false,
+          "termsVerified": true,
+          "eligible": false
+        },
+        "expected": "HOLD_CONFIRM_TERMS",
+        "actual": "HOLD_CONFIRM_TERMS"
+      },
+      {
+        "name": "unknown_eligibility",
+        "input": {
+          "complex": false,
+          "termsVerified": true,
+          "eligible": null
+        },
+        "expected": "HOLD_CONFIRM_TERMS",
+        "actual": "HOLD_CONFIRM_TERMS"
+      },
+      {
+        "name": "unverified_package",
+        "input": {
+          "complex": false,
+          "termsVerified": true,
+          "eligible": true,
+          "packageRequested": true,
+          "packageVerified": false
+        },
+        "expected": "HOLD_CONFIRM_PACKAGE",
+        "actual": "HOLD_CONFIRM_PACKAGE"
+      },
+      {
+        "name": "verified_package",
+        "input": {
+          "complex": false,
+          "termsVerified": true,
+          "eligible": true,
+          "packageRequested": true,
+          "packageVerified": true
+        },
+        "expected": "AUDIOPLUS_CANDIDATE",
+        "actual": "AUDIOPLUS_CANDIDATE"
+      },
+      {
+        "name": "verified_simple",
+        "input": {
+          "complex": false,
+          "termsVerified": true,
+          "eligible": true,
+          "packageRequested": false
+        },
+        "expected": "AUDIOPLUS_CANDIDATE",
+        "actual": "AUDIOPLUS_CANDIDATE"
+      }
+    ],
+    "limits": "Synthetic route classification only. No current offer eligibility, package availability, purchase or destination functionality verified. Candidate status is not permission to charge. Complex project routed to studio for clarification; no automatic data transfer."
+  },
+  "mono_arithmetic": {
+    "status": "SYNTHETIC_NUMERIC_ONLY",
+    "examples": [
+      {
+        "L": 1,
+        "R": 1,
+        "expected": 1,
+        "actual": 1
+      },
+      {
+        "L": 1,
+        "R": -1,
+        "expected": 0,
+        "actual": 0
+      },
+      {
+        "L": 1,
+        "R": 0,
+        "expected": 0.5,
+        "actual": 0.5
+      }
+    ],
+    "limit": "Not real signal or standard downmix test."
+  },
+  "qa": {
+    "new_anchors": 27,
+    "prior_anchors": 43,
+    "external_source_records": 22,
+    "internal_method_records": 12,
+    "review_classes": {
+      "METHOD": 8,
+      "COMMERCIAL_RECHECK": 5,
+      "LEGAL_REVIEW": 5,
+      "EVIDENCE_REVIEW": 5,
+      "TECHNICAL_REVIEW": 3,
+      "SPECIALIST_REVIEW": 1
+    },
+    "all_record_references_resolved": true,
+    "synthetic_routing_tests": 8,
+    "synthetic_mono_examples": 3,
+    "actual_browser_tests": 0,
+    "actual_audio_tests": 0,
+    "legal_review": "PENDING",
+    "semantic_review": "PENDING",
+    "live_verified": false
+  },
+  "release": "HOLD"
+}

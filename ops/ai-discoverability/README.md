@@ -37,6 +37,10 @@ related:
 
 Действующие полномочия зафиксированы в [PUBLISHING_AUTHORITY_2026-11-25.md](PUBLISHING_AUTHORITY_2026-11-25.md). Разрешены только существующие канонические репозитории GitHub/GitLab. Для текущей базы знаний целевой проект — `AudioReclamaRu/sonic-infrastructure-report`. Сайты https://www.audio-reclama.ru и https://audio.plus/ read-only; GitHub Pages, автозеркала и любые CMS/серверные изменения запрещены.
 
+## Реально наблюдаемая поисковая выдача и связка с CQ
+
+[Read-only GSC-CQ-001: 10 страниц услуг, 1–26.11.2026](GSC_CQ_001_READONLY_MEASURED_JOIN_2026-11-30.md) · [машинный снимок](GSC_CQ_ROUTE_BASELINE_2026-11-26.v1.json) · [`tools/check_cq_search_evidence.py`](../../tools/check_cq_search_evidence.py). Источник — Google Search Console / Windsor.ai: 1 221 показ и 46 кликов **только по десяти выбранным URL**, 121 возвращённая строка запроса и 25 конкретных примеров. Инструмент связывает эти страницы со 136 редакционными CQ по точным URL, но **не** назначает показ/клик отдельному CQ и не выдумывает AI-цитаты. Более широкий снимок всего сайта за другой интервал — [GSC 1–25.11](../../research/attention/GSC_NOVEMBER_2026_AND_AI_READINESS.v1.json), суммы не объединять. OpenSEO AI tracker `NOT_CONFIGURED`; без разрешения платный прогон не запускается.
+
 ## Проверки
 
 Из корня репозитория выполнить: python tools/ai_discoverability_contract.py validate и python -m unittest tools.tests.test_ai_discoverability_contract -v.

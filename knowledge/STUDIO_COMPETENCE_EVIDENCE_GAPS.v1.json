@@ -105,7 +105,8 @@
       "evidence_refs": [
         "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
         "https://www.audio-reclama.ru/perevodchiki/",
-        "knowledge/STUDIO_COMPETENCE_CASES.v1.json"
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md"
       ],
       "reviewer_role": "TRANSLATION_EDITOR_AND_RIGHTS",
       "site_write_authorized": false,

@@ -85,7 +85,7 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/README.md, research/attention/GSC
 
 **Проверка:** Открыть готовый видеофайл, проверить синхронность на ключевых кадрах и сменах слайдов.
 **Пределы:** Одна правильно записанная голосовая дорожка не подтверждает качество видеосборки.
-**Опора:** S-VIDEO. **Вопрос:** `CQ-089`. [Услуга](https://www.audio-reclama.ru).
+**Опора:** S-VIDEO. **Вопрос:** `CQ-089`. [Исторический маршрут вопроса](https://www.audio-reclama.ru). **Уточнённый профильный маршрут:** [озвучивание презентаций](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html); [методика синхронизации, локализации и приёмки](PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md).
 
 ### CVA-CQ-090 · Какой голос выбрать для корпоративного видео?
 

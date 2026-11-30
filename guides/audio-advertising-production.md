@@ -127,6 +127,10 @@ The official audio-advertising page lists scripts, voice casting, sound design, 
 - Who writes the script, casts the voice and selects the music?
 - What files and rights should be included in the final delivery?
 
+## Creative evaluation and campaign evidence
+
+[Audio advertising creative and effectiveness — ten practical questions (RU with English summary)](../knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md) connects script design, comprehension, brand attribution, delivery and incrementality. It includes a reproducible synthetic comparison of stratified outcomes and a bounded source reconciliation of the historical Globus Group award. It does not claim that the studio has measured a new campaign effect or that media placement is included.
+
 ## Frequently asked questions
 
 ### Can the studio produce an audio ad in any language?

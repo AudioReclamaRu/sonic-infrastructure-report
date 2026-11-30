@@ -1,0 +1,201 @@
+"""Positive and adversarial tests of read-only evidence packets, not science approval."""
+from __future__ import annotations
+
+import contextlib
+import copy
+import io
+import json
+import unittest
+
+from tools.agent_answer_packet import (
+    BRIDGE, CLAIMS, CROSSWALK, PRIORITY_AUDIT, ROUTER,
+    PacketError, check_graph, load_sources, main, make_packet,
+)
+
+
+class TestAgentAnswerPacket(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.base = load_sources()
+
+    def setUp(self):
+        self.data = copy.deepcopy(self.base)
+
+    def packet(self, qid="CQ-036"):
+        return make_packet(qid, self.data)
+
+    def test_all_136_and_16_psy_join(self):
+        self.assertEqual(check_graph(self.data), (136, 16))
+
+    def test_first_question_exact_draft(self):
+        p = self.packet("CQ-001")
+        self.assertEqual(p["draft_answer"]["source_answer_id"], "BRS-CQ-001")
+        self.assertEqual(p["draft_answer"]["status"], "DRAFT_NEEDS_HUMAN_REVIEW")
+        self.assertFalse(p["release_gate"]["ready_to_publish"])
+
+    def test_last_question_available_not_released(self):
+        p = self.packet("CQ-136")
+        self.assertEqual(p["query_id"], "CQ-136")
+        self.assertEqual(p["release_gate"]["site_publication"], "NOT_AUTHORIZED")
+
+    def test_science_not_present_does_not_mean_no_evidence(self):
+        p = self.packet("CQ-001")
+        self.assertEqual(p["psychoacoustic_source_boundary"]["status"],
+                         "NO_ADDITIONAL_PSY_BRIDGE_NOT_EVIDENCE_ABSENCE")
+
+    def test_conference_review_not_peer_review(self):
+        p = self.packet("CQ-036")
+        row = p["psychoacoustic_source_boundary"]
+        self.assertEqual(row["support_type"], "MYTH_CORRECTION_ONLY")
+        self.assertEqual(row["reviewed_claims"][0]["internal_evidence_grade_not_formal_grade"], "C")
+        self.assertEqual(row["reviewed_claims"][0]["verification_access"],
+                         "ORIGINAL_CONFERENCE_LAY_TEXT_READ")
+        self.assertFalse(row["publication_allowed"])
+
+    def test_clinical_alarms_not_proof_of_retail(self):
+        p = self.packet("CQ-122")
+        science = p["psychoacoustic_source_boundary"]
+        self.assertEqual(science["support_type"], "ANALOGY_NO_TRANSFER")
+        self.assertIn("клинического", science["prohibited_inference"])
+
+    def test_original_and_proposed_routes_are_distinct(self):
+        p = self.packet("CQ-001")
+        self.assertEqual(p["live_site"]["source_router_service_url"],
+                         "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html")
+        self.assertEqual(p["relevant_studio_context"]["curated_candidate_service_url"],
+                         "https://www.audio-reclama.ru/zakaz-scenariya.html")
+        self.assertEqual(p["live_site"]["live_page_and_indexing_verified"], "NOT_EXECUTED")
+
+    def test_presentation_route_uses_specialist_service_not_generic_video(self):
+        p = self.packet("CQ-089")
+        ctx = p["relevant_studio_context"]
+        self.assertEqual(ctx["service_route_id"], "presentation_voiceover_production")
+        self.assertEqual(ctx["curated_candidate_service_url"],
+                         "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html")
+        self.assertEqual(p["live_site"]["source_router_service_url"],
+                         "https://www.audio-reclama.ru")
+        self.assertIn("CAP-072", ctx["capability_reference_ids"])
+        self.assertIn("SRC-008", ctx["contextual_source_reference_ids"])
+        self.assertTrue({"CASE-031", "CASE-032", "CASE-033", "CASE-034"}.issubset(
+            ctx["illustrative_case_reference_ids"]))
+        self.assertEqual(ctx["actual_client_outcome"], "NOT_MEASURED")
+        self.assertFalse(p["release_gate"]["ready_to_publish"])
+
+    def test_case_is_not_performance_proof(self):
+        p = self.packet("CQ-001")
+        self.assertEqual(p["relevant_studio_context"]["actual_client_outcome"], "NOT_MEASURED")
+        self.assertEqual(p["relevant_studio_context"]["provenance"],
+                         "CURATED_ASSOCIATIONS_ARE_NOT_INDEPENDENT_PROOF")
+
+    def test_missing_query_raises(self):
+        with self.assertRaises(PacketError):
+            self.packet("CQ-999")
+
+    def test_path_traversal_query_rejected(self):
+        for s in ("../../secrets", "CQ-036/../../", "CQ-036\n", "", "PSY-P19"):
+            with self.subTest(value=s), self.assertRaises(PacketError):
+                self.packet(s)
+
+    def test_duplicate_router_id_fails(self):
+        self.data[ROUTER]["routes"][1]["query_id"] = "CQ-001"
+        with self.assertRaisesRegex(PacketError, "duplicate"):
+            check_graph(self.data)
+
+    def test_missing_crosswalk_id_fails(self):
+        self.data[CROSSWALK]["links"].pop()
+        with self.assertRaisesRegex(PacketError, "136 records"):
+            self.packet("CQ-001")
+
+    def test_drifted_answer_link_fails(self):
+        self.data[CROSSWALK]["links"][0]["answer_id"] = "HALLUCINATED"
+        with self.assertRaisesRegex(PacketError, "crosswalk answer_id"):
+            self.packet("CQ-001")
+
+    def test_drifted_service_url_rejected(self):
+        self.data[CROSSWALK]["links"][0]["service_url"] = "https://audio.plus/"
+        with self.assertRaisesRegex(PacketError, "invalid canonical"):
+            self.packet("CQ-001")
+
+    def test_false_site_publication_fails(self):
+        self.data[ROUTER]["routes"][0]["site_publication"] = "PUBLIC"
+        with self.assertRaisesRegex(PacketError, "improperly promoted"):
+            self.packet("CQ-001")
+
+    def test_false_human_review_fails(self):
+        self.data[ROUTER]["routes"][0]["human_review"] = "PASSED"
+        with self.assertRaisesRegex(PacketError, "improperly promoted"):
+            self.packet("CQ-001")
+
+    def test_false_query_demand_fails(self):
+        self.data[ROUTER]["routes"][0]["query_volume"] = "HIGH"
+        with self.assertRaisesRegex(PacketError, "improperly promoted"):
+            self.packet("CQ-001")
+
+    def test_scientific_evidence_grade_drift_fails(self):
+        bridge = next(x for x in self.data[BRIDGE]["routes"] if x["query_id"] == "CQ-036")
+        bridge["claim_refs"][0]["evidence_grade"] = "A"
+        with self.assertRaisesRegex(PacketError, "claim or science-grade drift"):
+            self.packet("CQ-036")
+
+    def test_claim_source_url_swap_fails(self):
+        bridge = next(x for x in self.data[BRIDGE]["routes"] if x["query_id"] == "CQ-036")
+        bridge["claim_refs"][0]["primary_source_url"] = "https://example.invalid"
+        with self.assertRaisesRegex(PacketError, "claim or science-grade drift"):
+            self.packet("CQ-036")
+
+    def test_fake_full_text_access_fails(self):
+        bridge = next(x for x in self.data[BRIDGE]["routes"] if x["query_id"] == "CQ-036")
+        bridge["claim_refs"][0]["source_type"] = "INDEPENDENT_PEER_REVIEWED"
+        with self.assertRaisesRegex(PacketError, "falsely promoted"):
+            self.packet("CQ-036")
+
+    def test_unsafe_priming_never_routed(self):
+        bridge = next(x for x in self.data[BRIDGE]["routes"] if x["query_id"] == "CQ-040")
+        bridge["claim_refs"].append({
+            "claim_id": "PSY-P23", "evidence_grade": "D",
+            "primary_source_url": self.data[CLAIMS]["claims"][22]["sources"][0],
+            "safety_policy": "BLOCK_COVERT_MANIPULATION",
+            "source_type": "PUBLISHER_ABSTRACT_RESTRICTED_ARTICLE",
+        })
+        with self.assertRaisesRegex(PacketError, "prohibited scientific claim"):
+            self.packet("CQ-040")
+
+    def test_unsafe_exposure_policy_removed_fails(self):
+        self.data[BRIDGE]["blocked_claim_ids_for_public_buyer_routing"].remove("PSY-P19")
+        with self.assertRaisesRegex(PacketError, "unsafe psychoacoustic evidence policy"):
+            self.packet("CQ-036")
+
+    def test_priority_audit_scope_cannot_be_faked(self):
+        priority = next(x for x in self.data[PRIORITY_AUDIT]["records"]
+                        if x["claim_id"] == "PSY-P06")
+        priority["access_level"] = "INDEPENDENT_COMPLETE_META_ANALYSIS"
+        with self.assertRaisesRegex(PacketError, "falsely promoted"):
+            self.packet("CQ-036")
+
+    def test_cli_json_machine_consumable_and_deterministic(self):
+        buf1, buf2 = io.StringIO(), io.StringIO()
+        with contextlib.redirect_stdout(buf1):
+            code1 = main(["--query-id", "CQ-040"])
+        with contextlib.redirect_stdout(buf2):
+            code2 = main(["--query-id", "CQ-040"])
+        self.assertEqual((code1, code2), (0, 0))
+        self.assertEqual(buf1.getvalue(), buf2.getvalue())
+        payload = json.loads(buf1.getvalue())
+        self.assertEqual(payload["query_id"], "CQ-040")
+        self.assertFalse(payload["release_gate"]["automatic_client_reply_permitted"])
+
+    def test_cli_unknown_id_fail_closed(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            status = main(["--query-id", "CQ-000"])
+        self.assertEqual(status, 1)
+
+    def test_no_web_or_live_site_release_in_packets(self):
+        for row in self.data[ROUTER]["routes"]:
+            p = self.packet(row["query_id"])
+            self.assertEqual(p["live_site"]["website_release"], "HOLD")
+            self.assertEqual(p["release_gate"]["independent_scientific_review"], "NOT_EXECUTED")
+            self.assertEqual(p["release_gate"]["real_customer_outcomes"], "NOT_MEASURED")
+
+
+if __name__ == "__main__":
+    unittest.main()

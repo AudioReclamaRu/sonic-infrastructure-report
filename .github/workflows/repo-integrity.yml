@@ -47,6 +47,11 @@ jobs:
             test "$status" -eq 1
           fi
 
+      - name: Multilingual IVR audio package manifest and synthetic byte regressions
+        run: python -m unittest tools.tests.test_ivr_localization_package -v
+      - name: Multilingual IVR audio package synthetic fixture
+        run: python tools/ivr_localization_package.py tools/ivr_localization_package/examples/synthetic-package
+
       - name: character-voice passport safeguards
         run: python tools/check_character_voice_passport.py
 
@@ -76,6 +81,49 @@ jobs:
       - name: Megabrain AI Discoverability regression tests
         run: python -m unittest tools.tests.test_ai_discoverability_contract -v
 
+      - name: Industry authority topic dedup and negative regressions
+        run: |
+          python tools/check_authority_topic_dedup.py validate
+          python -m unittest tools.tests.test_authority_topic_dedup -v
+
+      - name: Synthetic E3 masking laboratory and anti-fabrication regression tests
+        run: |
+          python -m unittest tools.tests.test_psy_masking_ab_lab -v
+
+      - name: Read-only GSC source joins without invented per-CQ demand or AI citations
+        run: |
+          python tools/check_cq_search_evidence.py --check
+          python -m unittest tools.tests.test_cq_search_evidence -v
+
+      - name: Assemble complete 136-CQ evidence packets without false site release
+        run: |
+          python tools/agent_answer_packet.py --check
+          python -m unittest tools.tests.test_agent_answer_packet -v
+
+      - name: Explicit portfolio task routing and case evidence boundaries
+        run: |
+          python tools/portfolio_task_router.py --check
+          python -m unittest tools.tests.test_portfolio_task_router -v
+          python tools/portfolio_semantic_catalog.py --check
+          python -m unittest tools.tests.test_portfolio_semantic_catalog -v
+          python tools/sector_deliverable_bridge.py --check
+          python -m unittest tools.tests.test_sector_deliverable_bridge -v
+
+      - name: Source-bounded psychoacoustic evidence in 136-question buyer router
+        run: |
+          python tools/check_psy_buyer_query_bridge.py validate
+          python -m unittest tools.tests.test_psy_buyer_query_bridge -v
+
+      - name: Priority psychoacoustic source reading and counterevidence regressions
+        run: |
+          python tools/check_psy_priority_source_review.py validate
+          python -m unittest tools.tests.test_psy_priority_source_review -v
+
+      - name: Psychoacoustic source claims, negative findings and safety blockers
+        run: |
+          python tools/check_psy_source_claim_audit.py validate
+          python -m unittest tools.tests.test_psy_source_claim_audit -v
+
       - name: Evidence-led authority coverage contract
         run: |
           python tools/check_expert_coverage.py
@@ -90,6 +138,22 @@ jobs:
         run: |
           python tools/check_translation_localization_kb.py validate
           python -m unittest tools.tests.test_translation_localization_kb -v
+
+      - name: Translation intent evidence packets and conditional review plans
+        run: |
+          node tools/translation_intent_packet.mjs --check
+          node tools/tests/test_translation_intent_packet.mjs
+
+      - name: Translation artifact bytes, dependency and private-scope checks
+        run: |
+          node tools/translation_artifact_manifest.mjs --case-gaps
+          node --test tools/tests/test_translation_artifact_manifest.mjs
+
+      - name: Spoken localization semantic fidelity fixtures
+        run: node --test tools/tests/test_spoken_localization_numeric_fixtures.mjs
+
+      - name: Five-domain audio diagnostic counterexamples and knowledge navigation
+        run: node --test tools/tests/test_audio_diagnostic_counterexamples.mjs
 
       - name: First-party November organic attention and anti-fabrication gate
         run: |
@@ -146,10 +210,26 @@ jobs:
           python tools/check_editorial_live_sources.py validate
           python -m unittest tools.tests.test_editorial_live_sources -v
 
+      - name: Audio advertising stratified outcomes and evidence safeguards
+        run: python -m unittest tools.tests.test_audio_ad_stratified_outcomes -v
+
+      - name: Music motif and E4 plan regressions at the exact source commit
+        env:
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          source_dir="$(mktemp -d)"
+          git worktree add --detach "$source_dir" "$SOURCE_SHA"
+          trap 'git worktree remove "$source_dir"' EXIT
+          test "$(git -C "$source_dir" rev-parse HEAD)" = "$SOURCE_SHA"
+          (cd "$source_dir" && PYTHONDONTWRITEBYTECODE=1 python -m unittest tools.tests.test_music_motif_compare tools.tests.test_e4_motif_plan -v)
+
       - name: Buyer audiobook / radio / script knowledge
         run: |
           python tools/check_buyer_knowledge.py validate
           python -m unittest tools.tests.test_buyer_knowledge -v
+
+      - name: Voice casting first exposure and missing-outcome regressions
+        run: python -m unittest tools.tests.test_voice_casting_first_exposure -v
 
       - name: Casting and video buyer knowledge with GSC attention bridges
         run: |
@@ -167,6 +247,12 @@ jobs:
           python tools/check_high_attention_deep.py validate
           python -m unittest tools.tests.test_high_attention_deep -v
 
+      - name: Speech timing budget and out-of-envelope regressions
+        run: python -m unittest tools.tests.test_speech_timing_budget -v
+
+      - name: AVT revision impact and fail-closed review planning
+        run: python -m unittest tools.tests.test_avt_revision_impact -v
+
       - name: AV translation cue-sheet tool and synthetic regressions
         run: |
           python tools/avt_cue_sheet_lint.py tools/examples/avt_cue_sheet.synthetic.json
@@ -177,6 +263,9 @@ jobs:
           python tools/check_agent_answer_router.py validate
           python tools/rebuild_agent_answer_router.py --check
           python -m unittest tools.tests.test_agent_answer_router tools.tests.test_router_rebuild -v
+
+      - name: PCM WAVE byte-level inspection and synthetic regressions
+        run: python -m unittest tools.tests.test_pcm_wave_inspect -v
 
       - name: Voice capture and psychoacoustic masking knowledge
         run: |

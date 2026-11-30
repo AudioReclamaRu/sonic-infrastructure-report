@@ -1,0 +1,158 @@
+{
+  "schema": "studio-psy/priority-source-reading/1",
+  "as_of": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "scope": "RESEARCH_ONLY_NO_WEBSITE_CHANGE",
+  "prior_documentary_audit": "research/psychoacoustics/data/psychoacoustics_source_claim_audit.v1.json",
+  "source_claim_registry": "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+  "reviewer_type": "AI_SECOND_PASS_DOCUMENTARY_READER_NOT_INDEPENDENT_DOMAIN_EXPERT",
+  "objective": "Preserve source-level design and null findings; verify what is visible without inventing closed full-text access.",
+  "counts": {
+    "priority_claims": 7,
+    "article_primary_main_text_inspected": 2,
+    "conference_lay_text_inspected": 1,
+    "abstract_or_excerpts_only": 4,
+    "independent_expert_reviews": 0,
+    "independent_raw_data_replications": 0,
+    "participants_recruited_by_studio": 0
+  },
+  "records": [
+    {
+      "claim_id": "PSY-P06",
+      "source_id": "S12",
+      "source_url": "https://acoustics.org/pressroom/httpdocs/162nd/Oehler_4pPP6.html",
+      "doi": null,
+      "access_level": "ORIGINAL_CONFERENCE_LAY_TEXT_READ",
+      "publication_kind": "POPULAR_REPORT_OF_2011_CONFERENCE_PAPER",
+      "method_scope": "Two unpleasant scraping/squeaking sounds were selected and manipulated in frequency regions; listeners rated unpleasantness with physiological measures and different origin labels.",
+      "supported_inference": "For two selected scraping sounds, attenuation of 2–4 kHz changed unpleasantness; contextual labeling also affected evaluations.",
+      "negative_or_null_finding": "The write-up does not support a universal 2.4 kHz effect for voices, advertisements, emotion or trust.",
+      "precise_limitation": "Conference lay-language text, not independently verified peer-reviewed full paper; sample size and detailed analysis unavailable here.",
+      "marketing_policy": "HOLD_AS_SINGLE_CONFERENCE_SUMMARY",
+      "scientific_status": "PARTIAL_SOURCE_REVIEW_NOT_PEER_SIGNOFF"
+    },
+    {
+      "claim_id": "PSY-P09",
+      "source_id": "S16",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9712589/",
+      "doi": "10.1002/wcs.1610",
+      "access_level": "INDEXED_ARTICLE_ABSTRACT_AND_EXCERPTS",
+      "publication_kind": "AUDITORY_ATTENTION_NARRATIVE_REVIEW",
+      "method_scope": "Review of bottom-up, top-down and auditory object-based attention, not a primary commercial audio experiment.",
+      "supported_inference": "The review describes prioritization of unexpected events and competition for limited attention.",
+      "negative_or_null_finding": "It reports no experimentally verified conversion, brand-recall or universal sonic-onset effect for studio advertisements.",
+      "precise_limitation": "Indexed article excerpts and bibliographic record checked; direct full-text retrieval was blocked, so no complete methods/results audit.",
+      "marketing_policy": "HOLD_DIRECT_EFFECT_UNVERIFIED",
+      "scientific_status": "PARTIAL_SOURCE_REVIEW_NOT_PEER_SIGNOFF"
+    },
+    {
+      "claim_id": "PSY-P11",
+      "source_id": "S19",
+      "source_url": "https://www.mdpi.com/2227-9032/13/23/3033",
+      "doi": "10.3390/healthcare13233033",
+      "access_level": "PUBLISHER_ABSTRACT_AND_PUBMED_RECORD",
+      "publication_kind": "SINGLE_CENTER_CLINICAL_PRE_POST",
+      "method_scope": "77 clinicians completed both phases of a pre/post monitoring-alarm study; the primary outcome was subjective sound appeal.",
+      "supported_inference": "Sound appeal improved (+0.51, 95% CI 0.37 to 0.64); low-priority recognition traditional 95.2% vs refined 87.5%, medium 81.1% vs 62.0%, high 81.4% vs 89.0%.",
+      "negative_or_null_finding": "The safety-relevant trade-off is bidirectional: recognition decreased for low and medium priority, but improved for high priority.",
+      "precise_limitation": "Publisher abstract checked, main full text was inaccessible due to HTTP 429; pre-post association cannot establish universally causal alarm safety.",
+      "marketing_policy": "MANDATORY_TRADEOFF_DISCLOSURE",
+      "scientific_status": "PARTIAL_SOURCE_REVIEW_NOT_PEER_SIGNOFF",
+      "measurements": {
+        "participants": 77,
+        "appeal_mean_difference": 0.51,
+        "appeal_ci95": [
+          0.37,
+          0.64
+        ],
+        "recognition_percentage": {
+          "low": {
+            "traditional": 95.2,
+            "refined": 87.5
+          },
+          "medium": {
+            "traditional": 81.1,
+            "refined": 62
+          },
+          "high": {
+            "traditional": 81.4,
+            "refined": 89
+          }
+        }
+      }
+    },
+    {
+      "claim_id": "PSY-P13",
+      "source_id": "S22",
+      "source_url": "https://www.nature.com/articles/s41598-024-61064-9",
+      "doi": "10.1038/s41598-024-61064-9",
+      "access_level": "OPEN_ACCESS_ORIGINAL_METHODS_RESULTS_DISCUSSION_INSPECTED",
+      "publication_kind": "THREE_EXPERIMENT_PSYCHOPHYSICAL_STUDY",
+      "method_scope": "Three separate studies; averaging of 32 male and 32 female voice stimuli was manipulated, and attractiveness and distinctiveness judgments and F0/formants associations assessed.",
+      "supported_inference": "Voice averaging significantly lowered distinctiveness, but did not significantly increase attractiveness. Lower male F0 and higher female F0 correlated with attractiveness; formant associations were not significant.",
+      "negative_or_null_finding": "Null attractiveness effect of averaging and non-significant formant relation are mandatory alongside F0 correlations.",
+      "precise_limitation": "Open-access publisher Methods/Results/Discussion checked for central inference, not an independent analysis of shared OSF data; no automatic equalizer prescription.",
+      "marketing_policy": "MANDATORY_NULL_RESULT_DISCLOSURE",
+      "scientific_status": "PARTIAL_SOURCE_REVIEW_NOT_PEER_SIGNOFF"
+    },
+    {
+      "claim_id": "PSY-P19",
+      "source_id": "S27",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42976015/",
+      "doi": "10.4103/nah.nah_117_26",
+      "access_level": "PUBMED_SYSTEMATIC_REVIEW_ABSTRACT",
+      "publication_kind": "SYSTEMATIC_REVIEW_HETEROGENEOUS_DESIGNS",
+      "method_scope": "2026 systematic review of 39 publications across real-world and lab environments; only three randomized trials, high overall risk of bias and heterogeneous exposure/outcomes.",
+      "supported_inference": "Evidence certainty moderate only for annoyance and sensitivity with infrasound/low-frequency noise; very low for sleep, cardiovascular, cognitive and general health outcomes.",
+      "negative_or_null_finding": "The evidence does not establish universal physiological or medical effects, nor justify exposure experiments.",
+      "precise_limitation": "Only publication metadata and abstract verified, not individual study tables or full systematic-review methods; no clinical or acoustic-exposure claims allowed.",
+      "marketing_policy": "BLOCK_EXPOSURE_EXPERIMENTS",
+      "scientific_status": "PARTIAL_SOURCE_REVIEW_NOT_PEER_SIGNOFF"
+    },
+    {
+      "claim_id": "PSY-P23",
+      "source_id": "S25",
+      "source_url": "https://journals.sagepub.com/doi/10.1177/17470218261442535",
+      "doi": "10.1177/17470218261442535",
+      "access_level": "PUBLISHER_ABSTRACT_RESTRICTED_ARTICLE",
+      "publication_kind": "TWO_CONTEXT_SPECIFIC_ADVERTISING_EXPERIMENTS",
+      "method_scope": "Two studies with 370 Chinese undergraduates, focused on situational motivation and brand preference; original publisher full text restricted.",
+      "supported_inference": "The reported small preference effects were contingent on pre-existing motivation, not general changes to consumer behavior.",
+      "negative_or_null_finding": "Within the auditory study, the abstract reports no statistically significant difference between more and fewer repetitions.",
+      "precise_limitation": "Abstract only: full procedures, inference robustness, raw data and independent replication not audited; covert priming is outside permissible client methods.",
+      "marketing_policy": "BLOCK_COVERT_MANIPULATION",
+      "scientific_status": "PARTIAL_SOURCE_REVIEW_NOT_PEER_SIGNOFF"
+    },
+    {
+      "claim_id": "PSY-P24",
+      "source_id": "S34",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12568907/",
+      "doi": "10.3758/s13414-025-03129-z",
+      "access_level": "OPEN_ACCESS_ORIGINAL_METHODS_RESULTS_DISCUSSION_INSPECTED",
+      "publication_kind": "CONTROLLED_MULTISENSORY_LANGUAGE_TASK",
+      "method_scope": "Separate studies of visual elevation, lightness, and size changes paired with synthesized ambiguous 'your car' intonation; follow-up replications investigated size.",
+      "supported_inference": "Visual elevation and lightness shifted question/statement judgments (p=0.015 and p=0.006); visual size did not (p=0.168), nor two size follow-up tasks (p=0.132; p=0.594).",
+      "negative_or_null_finding": "Repeated size condition was null; the article could not exclude decisional response bias instead of perceptual pitch change.",
+      "precise_limitation": "Single English utterance, college-student samples and constructed speech; no demonstrated generic effect on other languages, interface UX, brand attitudes or emotions.",
+      "marketing_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "scientific_status": "PARTIAL_SOURCE_REVIEW_NOT_PEER_SIGNOFF",
+      "measurements": {
+        "p_value_elevation": 0.015,
+        "p_value_lightness": 0.006,
+        "p_value_size": 0.168,
+        "p_value_size_replication_1": 0.132,
+        "p_value_size_replication_2": 0.594
+      }
+    }
+  ],
+  "gates": {
+    "site_publication": "HOLD",
+    "independent_domain_expert": "NOT_EXECUTED",
+    "original_studio_study": "NOT_EXECUTED",
+    "full_text_of_all_34": "NOT_EXECUTED",
+    "commercial_health_promise": "BLOCKED",
+    "covert_priming": "BLOCKED",
+    "unsafe_sound_exposure": "BLOCKED"
+  }
+}

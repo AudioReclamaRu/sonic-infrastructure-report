@@ -184,7 +184,10 @@
         "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md",
         "knowledge/TRANSLATION_LOCALIZATION_QUALITY_GATES.v2.json",
         "knowledge/TRANSLATION_LOCALIZATION_DZEN_INVENTORY.v2.json",
-        "knowledge/TRANSLATION_LOCALIZATION_INTENT_ROUTER.v1.json"
+        "knowledge/TRANSLATION_LOCALIZATION_INTENT_ROUTER.v1.json",
+        "knowledge/TRANSLATION_INTENT_EVIDENCE_PACKETS.md",
+        "knowledge/TRANSLATION_INTENT_REVIEW_PLAN.v1.json",
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md"
       ],
       "open_gap": "Глубокая карта источников и профессиональных решений подготовлена; нет клиентских source/target/spoken/take masters и разрешений на новые публикации. 55 QA пунктов НЕ выполнялись как реальные тесты. Подтверждена авторская подпись Калинина в двух Дзен-статьях; третья без явной подписи. Нужна экспертная приёмка и конечная медиа/договорная сверка.",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -245,7 +248,8 @@
       "coverage_type": "research_draft",
       "primary_repo_assets": [
         "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
-        "research/industry-authority/AUTH-002_CONTENT_BACKLOG.md"
+        "research/industry-authority/AUTH-002_CONTENT_BACKLOG.md",
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md"
       ],
       "open_gap": "Нужны испытания на узнаваемость и права на демонстрации",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -301,7 +305,8 @@
       "coverage_type": "method",
       "primary_repo_assets": [
         "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
-        "standards/verification-chain.md"
+        "standards/verification-chain.md",
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md"
       ],
       "open_gap": "Отдельные дорожные карты и критерии под каждого получателя",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -358,9 +363,11 @@
       "primary_repo_assets": [
         "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
         "canon/field-of-belonging.md",
-        "standards/x11-editorial-height.md"
+        "standards/x11-editorial-height.md",
+        "knowledge/DZEN_20261126_V2_SOURCE_BRIDGE.v1.json",
+        "knowledge/TRANSLATION_LOCALIZATION_DZEN_INVENTORY.v2.json"
       ],
-      "open_gap": "40 текстов картированы, полный архив оригиналов не подтверждён как импортированный",
+      "open_gap": "Закреплённый архив 2026-11-26 содержит 153 тела статей и метаданные 172 видео/30 shorts; полный смысловой review всех статей и транскрипты 202 медиа не подтверждены. Оригиналы не дублируются в KB; редакционные позиции отделяются от научных фактов и проверяются по источникам.",
       "publication_status": "KNOWLEDGE_ONLY",
       "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
     },

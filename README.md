@@ -30,6 +30,10 @@ This repository is the versioned knowledge base of «Аудио-Реклама�
 
 The knowledge model keeps source-backed facts, professional specifications, research proposals and authorial positions separate. A proposal or synthetic example is never presented as a completed studio test or client case.
 
+## Priority expert knowledge
+
+[Canonical knowledge index](knowledge/README.md) connects translation and spoken localization, psychoacoustics, IVR, film and animation dubbing, and sonic branding to their source-backed answers, verification methods and limitations. The repository includes proposed workflows and synthetic diagnostics; these are not independently reviewed production results or current commercial terms.
+
 ## Canonical Terms
 
 The canonical vocabulary of the voice market (status: POSITION, authorial —

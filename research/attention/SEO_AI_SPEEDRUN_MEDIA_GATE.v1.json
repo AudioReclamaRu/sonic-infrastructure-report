@@ -1,0 +1,544 @@
+{
+  "schema": "seo-ai-speedrun-media-gate/1",
+  "date": "2026-11-30",
+  "baseline_repository_sha": "8318fed1ca859651dfa0c03d1605576fe3d07498",
+  "status": "PARTIAL_TEXT_OBSERVATIONS_ONLY",
+  "scope": {
+    "studio": "https://www.audio-reclama.ru",
+    "audio_plus": "https://audio.plus/"
+  },
+  "source_access_date": "2026-11-30",
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://web.dev/articles/vitals",
+      "section": "Core Web Vitals thresholds and field percentile",
+      "kind": "primary_guidance"
+    },
+    {
+      "id": "S02",
+      "url": "https://web.dev/articles/optimize-lcp",
+      "section": "LCP breakdown and resource discovery",
+      "kind": "primary_guidance"
+    },
+    {
+      "id": "S03",
+      "url": "https://html.spec.whatwg.org/multipage/media.html#dom-media-play",
+      "section": "Media playback, pending play promises, preload",
+      "kind": "web_standard"
+    },
+    {
+      "id": "S04",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/preload",
+      "section": "Preload is a browser hint",
+      "kind": "implementation_reference"
+    },
+    {
+      "id": "S05",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play",
+      "section": "Promise rejection, policy and actual playback",
+      "kind": "implementation_reference"
+    },
+    {
+      "id": "S06",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features",
+      "section": "Eligibility, textual content, no special AI files or schema",
+      "kind": "primary_guidance"
+    },
+    {
+      "id": "S07",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading",
+      "section": "Load relevant content without user interaction",
+      "kind": "primary_guidance"
+    },
+    {
+      "id": "S08",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+      "section": "Crawlable links, rendering and indexing",
+      "kind": "primary_guidance"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.audio-reclama.ru",
+      "section": "Extracted public homepage text, two voice catalogue counters",
+      "kind": "first_party_observation",
+      "recheck_2026_11_30": {
+        "method": "web_reader_cached_text",
+        "reported_crawl_age": "about 3 months",
+        "live_verified": false
+      }
+    },
+    {
+      "id": "S10",
+      "url": "https://www.audio-reclama.ru/faq.html",
+      "section": "Extracted public FAQ, audio format and product payment questions",
+      "kind": "first_party_observation",
+      "recheck_2026_11_30": {
+        "method": "search_indexed_excerpt",
+        "reported_crawl_age": "about 1 week",
+        "direct_open": "CACHE_MISS",
+        "live_verified": false
+      }
+    },
+    {
+      "id": "S11",
+      "url": "https://audio.plus/",
+      "section": "Extracted public homepage text, examples, packages and order entry",
+      "kind": "first_party_observation",
+      "recheck_2026_11_30": {
+        "method": "web_reader_cached_text",
+        "reported_crawl_age": "about 5 months",
+        "live_verified": false
+      }
+    },
+    {
+      "id": "S12",
+      "url": "https://developers.google.com/search/updates",
+      "section": "May 8, June 15 and November 27 2026 documentation updates",
+      "kind": "primary_guidance",
+      "recheck_2026_11_30": {
+        "method": "web_reader",
+        "reported_crawl_age": "today"
+      }
+    },
+    {
+      "id": "S13",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "section": "Indexing, snippet eligibility and Search generative AI inclusion",
+      "kind": "primary_guidance",
+      "access_date": "2026-11-30"
+    },
+    {
+      "id": "S14",
+      "url": "https://support.google.com/webmasters/answer/16908024",
+      "section": "Effective Search generative AI control, default and inheritance",
+      "kind": "primary_guidance",
+      "access_date": "2026-11-30"
+    },
+    {
+      "id": "S15",
+      "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+      "section": "Independent controls for Search inclusion, model training and previews",
+      "kind": "primary_guidance",
+      "access_date": "2026-11-30"
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-01",
+      "entity": "studio",
+      "source_ids": [
+        "S09"
+      ],
+      "status": "CONFLICT_REPRODUCED_IN_CACHED_TEXT",
+      "description": "Повторное чтение поискового снимка главной обнаружило 622 в блоке статистики и 620 в заголовке каталога. В родительском коммите были записаны 620 и 618; те значения повторно не воспроизведены. Возраст снимка по инструменту — около трёх месяцев; текущий размер каталога UNKNOWN.",
+      "action": "Установить источник и единое определение счётчика; до сверки не переносить число в AI-ответы или JSON-LD.",
+      "previous_report": {
+        "description": "Один текстовый снимок главной содержит 620 дикторов в одном блоке и 618 в другом. Это конфликт отображаемых счётчиков, а не проверка фактического размера каталога.",
+        "status": "REPORTED_IN_PARENT_COMMIT_NOT_INDEPENDENTLY_REPRODUCED",
+        "commit": "9149a1d1db4dc6397ac3cb249bf6ccc8ff272350"
+      },
+      "recheck": {
+        "date": "2026-11-30",
+        "access_method": "web_reader_cached_text",
+        "reported_crawl_age": "about 3 months",
+        "observed_counters": [
+          622,
+          620
+        ],
+        "live_catalogue_count": null
+      }
+    },
+    {
+      "id": "OBS-02",
+      "entity": "studio",
+      "source_ids": [
+        "S10"
+      ],
+      "status": "OBSERVED_NEEDS_REVIEW",
+      "description": "FAQ описывает MP3 одновременно через битность 16 bit, частоту и битрейт. Битность исходного PCM и параметры сжатого MP3 нельзя считать одним обязательным набором.",
+      "action": "Развести параметры исходника и требования к файлу доставки; сверить с AUDIO_MASTER_QC_AND_DELIVERY и текущими условиями, не менять коммерческое обещание без подтверждения."
+    },
+    {
+      "id": "OBS-03",
+      "entity": "studio",
+      "source_ids": [
+        "S10",
+        "S11"
+      ],
+      "status": "OBSERVED_NEEDS_REVIEW",
+      "description": "В студийном FAQ остались сведения о платёжном механизме Audio+ и будущих возможностях. На продуктовой главной отдельно описаны пакеты и обращение в поддержку. Текущая оплата и правовая сила старого текста не проверены.",
+      "action": "Проверить продуктовые условия по актуальному источнику; не превращать старое обещание в современный факт."
+    },
+    {
+      "id": "OBS-04",
+      "entity": "studio",
+      "source_ids": [
+        "S09",
+        "S10"
+      ],
+      "status": "CACHED_TEXT_RETRIEVED",
+      "description": "Получены поисковый снимок главной, меню услуг и ссылки на кейсы; FAQ получен через поисковую выдачу после cache miss прямого открытия. Это не raw HTML, браузерный DOM, индексирование текущей версии или тест JavaScript.",
+      "action": "Сохранить семантический каркас в кандидате и проверить его отдельными raw/rendered тестами."
+    },
+    {
+      "id": "OBS-05",
+      "entity": "audio_plus",
+      "source_ids": [
+        "S11"
+      ],
+      "status": "CACHED_TEXT_RETRIEVED",
+      "description": "Получены заголовки заказа, примеры, пакеты и маршрут оформления. Цены не переносятся из снимка в универсальное предложение.",
+      "action": "Сохранить полезные текстовые маршруты и сравнить с кандидатным HTML, а не только с визуальным макетом."
+    },
+    {
+      "id": "OBS-06",
+      "entity": "studio",
+      "source_ids": [
+        "S10"
+      ],
+      "status": "OBSERVED_UNIT_AMBIGUITY",
+      "description": "Индексированный FAQ в примерах форматов АТС содержит запись 11025 kHz. Если предполагалась частота 11025 Hz, эквивалент — 11,025 кГц; исходное написание отличается по масштабу в тысячу раз. Намерение автора и реальный профиль устройства не проверены.",
+      "action": "Сверить с исходным ТЗ или профилем принимающей АТС; после подтверждения исправить единицу и отдельно обозначить контейнер, кодек, частоту дискретизации, каналы, а для применимых форматов — разрядность. Не объявлять единый универсальный формат."
+    }
+  ],
+  "inaccessible": [
+    {
+      "url": "https://www.audio-reclama.ru/robots.txt",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    },
+    {
+      "url": "https://www.audio-reclama.ru/llms.txt",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    },
+    {
+      "url": "https://www.audio-reclama.ru/en/project/abbyy.html",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    },
+    {
+      "url": "https://www.audio-reclama.ru/en/project/braun.html",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    },
+    {
+      "url": "https://audio.plus/robots.txt",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    },
+    {
+      "url": "https://audio.plus/llms.txt",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    }
+  ],
+  "field_targets": {
+    "lcp_ms": 2500,
+    "inp_ms": 200,
+    "cls": 0.1,
+    "percentile": 75,
+    "segments": [
+      "mobile",
+      "desktop"
+    ],
+    "source_id": "S01",
+    "actual": null
+  },
+  "gates": [
+    {
+      "id": "G01",
+      "entity": "both",
+      "dimension": "CRAWL",
+      "check": "Сравнить raw HTML и DOM без клика/скролла: статус/редиректы, canonical, robots meta, hreflang, заголовок, текст, ссылки, соответствие JSON-LD видимому содержимому.",
+      "evidence": "URL, HTTP headers, raw and rendered snapshots, diff; Google URL Inspection only when available",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S08",
+        "S12"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G02",
+      "entity": "both",
+      "dimension": "LCP",
+      "check": "Разложить LCP на TTFB, задержку обнаружения ресурса, загрузку и задержку отрисовки. Оптимизировать реальный LCP-элемент, а не произвольное изображение.",
+      "evidence": "fixed mobile/desktop trace, LCP element and waterfall, repeat measurements",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G03",
+      "entity": "both",
+      "dimension": "MEDIA_ORIGINAL",
+      "check": "Запустить оригинальный согласованный пример по реальному клику/клавиатуре. Проверить идентичность источника, play() promise, playing, продвижение currentTime, отсутствие error и фактически слышимый звук.",
+      "evidence": "asset ID/hash or approved stream fingerprint, currentSrc, network/media events, independent listening",
+      "source_ids": [
+        "S03",
+        "S05"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G04",
+      "entity": "both",
+      "dimension": "MEDIA_STRESS",
+      "check": "Переключить два образца, pause/resume, seek (если поддерживается), повтор после ошибки и переход между страницами; не допускать двух параллельных звуков.",
+      "evidence": "browser traces and real listening, no silent fallback",
+      "source_ids": [
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G05",
+      "entity": "both",
+      "dimension": "PRELOAD",
+      "check": "Сравнить исходную стратегию загрузки с выборочной none/metadata для неактивных примеров; preload не гарантия фактической загрузки. Учитывать задержку click-to-playing.",
+      "evidence": "pre-interaction bytes, requests, click-to-playing, failure rate, matching source identities",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G06",
+      "entity": "studio",
+      "dimension": "DESIGN_REGRESSION",
+      "check": "Утверждённые визуальные и функциональные сценарии: первый экран RU/EN, каталог и прослушивание, FAQ, перевод, кейсы, контакты, форма. Cormorant Medium проверять по реально загруженному шрифту и отсутствию layout shift.",
+      "evidence": "screenshots, computed styles, font load status, link checks, staging form test",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G07",
+      "entity": "audio_plus",
+      "dimension": "ORDER_REGRESSION",
+      "check": "Проверить выбор услуги/диктора/музыки, оригинальный пример, форму, пакеты, статус заказа, оплату и маршрутизацию сложной задачи только в разрешённой песочнице.",
+      "evidence": "staging end-to-end receipts, no real orders or payments, redirect checks",
+      "source_ids": [
+        "S03",
+        "S05"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G08",
+      "entity": "both",
+      "dimension": "FIELD_VITALS",
+      "check": "Отдельно оценить реальные полевые p75 на мобильных и desktop по LCP, INP, CLS. Не подменять полевые метрики Lighthouse/TBT или лабораторным средним.",
+      "evidence": "CrUX/RUM origin or URL scope, dates, sample coverage, p75 or NO_DATA",
+      "source_ids": [
+        "S01"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G09",
+      "entity": "both",
+      "dimension": "AI_ELIGIBILITY",
+      "check": "Проверить каноническую сущность, доступный текст, индексируемость и независимые ссылки. Измерять упоминания и цитаты только по фактическим ответам и датированным ссылкам; не принимать llms.txt за обязательное условие Google AI. Для Google отдельно проверить три необходимых условия: URL уже индексируется, имеет право на показ со сниппетом, а эффективное разрешение Search generative AI для свойства Search Console подтверждено с учётом наследования. UNKNOWN не считать PASS. Google-Extended не подменяет этот параметр.",
+      "evidence": "URL Inspection where available, exact neutral prompts, raw answers, source URLs, dates and locale; indexed URL and snippet eligibility evidence; dated effective Search generative AI property setting with inheritance, or UNKNOWN",
+      "source_ids": [
+        "S06",
+        "S08",
+        "S12",
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G10",
+      "entity": "both",
+      "dimension": "RELEASE",
+      "check": "Привязать доказательства к точному baseline SHA и candidate SHA; сравнить одинаковые сценарии, исключить потери, приложить rollback и внешнюю приёмку. До этого HOLD.",
+      "evidence": "commit, artifacts with checksums, actual functional proof, comparator decision",
+      "source_ids": [],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    }
+  ],
+  "limitations": [
+    "No direct HTTP headers or raw HTML captured by the web reader.",
+    "No real browser playback or staging end-to-end tests executed.",
+    "No field or lab speed measurements; no actual AI response tests.",
+    "No official-site writes, pricing publication, merge, or deploy.",
+    "Cached or indexed source text is not the current live HTML; reported crawl age preserved. Previous 620/618 counter observation was not independently reproduced in recheck.",
+    "Search policy updates are documented guidance, not site test results."
+  ],
+  "release": "HOLD",
+  "search_policy_updates": [
+    {
+      "id": "POL-01",
+      "date": "2026-05-07",
+      "documentation_date": "2026-05-08",
+      "source_id": "S12",
+      "status": "DOCUMENTED",
+      "fact": "Google Search discontinued FAQ rich results starting May 7, 2026; documentation was removed June 15.",
+      "application": "Keep useful visible FAQ and answer links; do not set a Google FAQ rich-result KPI. Do not remove useful content or markup merely because the feature was discontinued.",
+      "not_proven": "Effect on search traffic or citations for either site."
+    },
+    {
+      "id": "POL-02",
+      "date": "2026-06-15",
+      "source_id": "S12",
+      "status": "DOCUMENTED",
+      "fact": "Google clarified that llms.txt is not needed for Google Search and does not affect its visibility or rankings.",
+      "application": "Maintain a truthful optional machine-readable index when useful to other agents. Prioritize crawlable, indexable, helpful content and actual citation evidence.",
+      "not_proven": "Use of llms.txt by any particular non-Google agent or a citation effect."
+    },
+    {
+      "id": "POL-03",
+      "date": "2026-11-27",
+      "source_id": "S12",
+      "status": "DOCUMENTED_CLARIFICATION",
+      "fact": "Google ported prior guidance into current docs: nested sitemap indexes are unsupported and HTML sitemaps cannot be submitted through Search Console. Its 404 guide was also expanded.",
+      "application": "Verify sitemap index references actual XML sitemaps rather than nested index files. Keep HTML navigation for people. For genuinely removed URLs evaluate intended 404/410 or a relevant replacement, and remove obsolete sitemap entries; avoid blanket redirects to the homepage or masking 404 with robots.txt.",
+      "not_proven": "Existence of nested indexes, removed-URL defects or improved crawl results on either site."
+    }
+  ],
+  "recheck_2026_11_30": {
+    "status": "CACHED_TEXT_AND_PRIMARY_GUIDANCE",
+    "parent_commit": "9149a1d1db4dc6397ac3cb249bf6ccc8ff272350",
+    "failed_ci": {
+      "run_id": 46409153622,
+      "job_id": 141815190623,
+      "reason": "Technical GitLab project path triggered canonical naming regex; reference changed to numeric project ID and item number."
+    },
+    "policy_source": "S12",
+    "direct_faq_open": "CACHE_MISS",
+    "faq_alternative": "INDEXED_TEXT_RETRIEVED",
+    "technical_routes_rechecked": 6,
+    "http_statuses_known": 0,
+    "actual_browser_tests": 0
+  },
+  "google_search_ai_prerequisites": {
+    "id": "google:search-genai:effective-property-control:v1",
+    "gate_id": "G09",
+    "status": "DOCUMENTED_RULE_SITE_STATE_UNKNOWN",
+    "source_ids": [
+      "S13",
+      "S14",
+      "S15"
+    ],
+    "checked_on": "2026-11-30",
+    "decision_order": [
+      "If any input is false: PREREQUISITES_NOT_MET",
+      "Else if all three are true: PREREQUISITES_MET",
+      "Else: UNKNOWN"
+    ],
+    "inputs": {
+      "indexed": "Actual indexed URL; crawl permission alone insufficient",
+      "snippet_eligible": "Eligible for Search with a snippet; inspect effective page/header preview controls",
+      "effective_search_ai_included": "Observed effective Search Console setting, including inheritance; default alone is not proof"
+    },
+    "site_observations": [
+      {
+        "site": "https://www.audio-reclama.ru/",
+        "effective_search_ai_included": null,
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "site": "https://audio.plus/",
+        "effective_search_ai_included": null,
+        "status": "NOT_EXECUTED"
+      }
+    ],
+    "separate_control": "Google-Extended affects specified training/grounding uses; its state is not a substitute for Search generative AI inclusion.",
+    "not_proven": "Ranking, actual AI placement or citation, traffic, effective site settings, release readiness. Other gates unchanged.",
+    "fixture_test": {
+      "kind": "synthetic_isolated_rule_test_not_site_measurement",
+      "baseline": "Two-input illustrative classifier (index + snippet); not a replay of earlier production or tool execution.",
+      "baseline_pass": 6,
+      "expanded_pass": 8,
+      "total": 8,
+      "fixtures": [
+        {
+          "id": "all_true",
+          "indexed": true,
+          "snippet_eligible": true,
+          "effective_search_ai_included": true,
+          "expected": "PREREQUISITES_MET"
+        },
+        {
+          "id": "site_excluded",
+          "indexed": true,
+          "snippet_eligible": true,
+          "effective_search_ai_included": false,
+          "expected": "PREREQUISITES_NOT_MET"
+        },
+        {
+          "id": "site_unknown",
+          "indexed": true,
+          "snippet_eligible": true,
+          "effective_search_ai_included": null,
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "not_indexed",
+          "indexed": false,
+          "snippet_eligible": true,
+          "effective_search_ai_included": true,
+          "expected": "PREREQUISITES_NOT_MET"
+        },
+        {
+          "id": "snippet_ineligible",
+          "indexed": true,
+          "snippet_eligible": false,
+          "effective_search_ai_included": true,
+          "expected": "PREREQUISITES_NOT_MET"
+        },
+        {
+          "id": "index_unknown",
+          "indexed": null,
+          "snippet_eligible": true,
+          "effective_search_ai_included": true,
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "snippet_unknown",
+          "indexed": true,
+          "snippet_eligible": null,
+          "effective_search_ai_included": true,
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "known_fail_and_unknown",
+          "indexed": false,
+          "snippet_eligible": true,
+          "effective_search_ai_included": null,
+          "expected": "PREREQUISITES_NOT_MET"
+        }
+      ]
+    }
+  }
+}

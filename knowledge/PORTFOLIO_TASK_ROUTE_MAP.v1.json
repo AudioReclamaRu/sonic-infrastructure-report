@@ -1,0 +1,433 @@
+{
+  "schema": "studio-kb/portfolio-task-route-map/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "CURATED_NOT_LIVE",
+  "sources": {
+    "atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+    "cases": "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+    "source_ledger": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
+    "route_registry": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json"
+  },
+  "method": "Explicit task IDs or exact normalized example phrases. Unknown or mixed requests HOLD. Case rows and limitations are resolved from existing ledgers. Routes are candidates for clarification, not commercial promises.",
+  "policy": {
+    "ready_to_publish": false,
+    "commercial_terms_verified": false,
+    "rights_for_republication_verified": false,
+    "automatic_client_reply_permitted": false,
+    "actual_client_outcomes": "NOT_MEASURED",
+    "site_publication": "NOT_AUTHORIZED"
+  },
+  "tasks": [
+    {
+      "id": "written_translation",
+      "aliases": [
+        "нужно перевести текст без озвучки",
+        "перевести техническую инструкцию"
+      ],
+      "route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-007",
+        "CAP-008"
+      ],
+      "case_ids": [],
+      "evidence_mode": "NO_NAMED_CASE",
+      "deliverable": "Письменный перевод, голос — отдельная опция.",
+      "brief": "Предмет, исходник, целевая локаль, формат, терминология, редактор.",
+      "limit": "Отдельного именного кейса в атласе нет; не обещать сертификацию.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "localized_video",
+      "aliases": [
+        "перевести и озвучить ролик для другой страны",
+        "нужны языковые версии готового видео"
+      ],
+      "route_id": "multilingual_localization",
+      "capability_ids": [
+        "CAP-015",
+        "CAP-018"
+      ],
+      "case_ids": [
+        "CASE-003",
+        "CASE-027"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Языковая адаптация и речевая дорожка к согласованному видео.",
+      "brief": "Монтаж, сценарий, локали, синхронизация, права, проверка смысла.",
+      "limit": "Не переносить языки и состав Braun на IGLA.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "multilingual_ivr",
+      "aliases": [
+        "записать меню телефона на нескольких языках",
+        "нужны фразы для голосового меню"
+      ],
+      "route_id": "ivr_voice_production",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-039"
+      ],
+      "case_ids": [
+        "CASE-002",
+        "CASE-007"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Комплект реплик, не настройка АТС.",
+      "brief": "Карта состояний, тексты, локали, ID сообщений, формат получателя, интегратор.",
+      "limit": "Не обещать интеграцию или переносить объём ABBYY на новый заказ.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "radio_spot",
+      "aliases": [
+        "сделать рекламный ролик для радио",
+        "нужна звуковая реклама с диктором"
+      ],
+      "route_id": "radio_advertising_production",
+      "capability_ids": [
+        "CAP-025"
+      ],
+      "case_ids": [
+        "CASE-001"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Рекламный аудиоролик по согласованному сценарию.",
+      "brief": "Аудитория, смысл, длительность, голос, музыка, права, профиль получателя.",
+      "limit": "Не обещать закупку эфира; не связывать название CASE-001 с наградой до устранения расхождения.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "presentation_narration",
+      "aliases": [
+        "озвучить презентацию",
+        "нужен голос к слайдам"
+      ],
+      "route_id": "presentation_voiceover_production",
+      "capability_ids": [
+        "CAP-072"
+      ],
+      "case_ids": [
+        "CASE-006",
+        "CASE-029",
+        "CASE-031",
+        "CASE-032",
+        "CASE-033",
+        "CASE-034"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Голосовая дорожка для презентации; синхронизация, монтаж и перевод согласуются отдельно.",
+      "brief": "Слайды или видеоряд, текст по слайдам, числа, темп, паузы, формат.",
+      "limit": "Не считать озвучку созданием исходной презентации или независимой рекомендацией бренда.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "full_video",
+      "aliases": [
+        "снять рекламное видео с нуля",
+        "нужен готовый видеоролик со съемкой и монтажом"
+      ],
+      "route_id": "video_production",
+      "capability_ids": [
+        "CAP-056",
+        "CAP-057",
+        "CAP-058",
+        "CAP-059"
+      ],
+      "case_ids": [
+        "CASE-005",
+        "CASE-011"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Согласованный видеопродакшн, не только запись голоса.",
+      "brief": "Цель, концепция, сценарий, площадка, участники, исходники, монтаж, звук, права.",
+      "limit": "Исторические кейсы не гарантируют доступность оборудования, любой формат, размещение или срок.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "picture_voiceover",
+      "aliases": [
+        "озвучить уже снятое видео",
+        "есть готовый видеоряд нужен диктор"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-031"
+      ],
+      "case_ids": [
+        "CASE-028",
+        "CASE-029",
+        "CASE-030"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Речь к готовому изображению; отдельный бриф для дубляжа.",
+      "brief": "Версия монтажа, текст, таймкоды, голос, произношение, дорожки.",
+      "limit": "Не подменять озвучку полным видеопроизводством.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "game_character_voice",
+      "aliases": [
+        "озвучить персонажей игры",
+        "записать реплики для компьютерной игры"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-069",
+        "CAP-022"
+      ],
+      "case_ids": [
+        "CASE-022"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Кастинг и запись персонажных реплик; маршрут для обсуждения нестандартного звукового заказа.",
+      "brief": "Персонажи, контекст, ID, реакции, глоссарий, права, профиль от разработчика.",
+      "limit": "Портфолио RPG не означает разработку движка, игры или всей локализации.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "documentary_soundtrack",
+      "aliases": [
+        "создать звуковую дорожку документального фильма",
+        "нужны шумы музыка и голос к фильму"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-028",
+        "CAP-030",
+        "CAP-031",
+        "CAP-053"
+      ],
+      "case_ids": [
+        "CASE-023"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Звуковое сопровождение фильма по согласованному составу речи, музыки и эффектов.",
+      "brief": "Монтаж, референсы, исходный звук, события, M&E при наличии, права, сдача.",
+      "limit": "Кейс Князь описывает фонограмму; не право на фильм или кинопрокат.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "corporate_radio",
+      "aliases": [
+        "создать аудиопрограммы для магазинов",
+        "нужен контент для корпоративного радио"
+      ],
+      "route_id": "jingle_production",
+      "capability_ids": [
+        "CAP-055",
+        "CAP-071"
+      ],
+      "case_ids": [
+        "CASE-026"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Производство программ и сообщений; точка входа — раздел нестандартного аудио.",
+      "brief": "Сетка материалов, сценарии, ID, длительность, обновления, требования получателя, права.",
+      "limit": "Не обещать монтаж сети, управление трансляцией или разрешение на публичное исполнение.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "sonic_logo",
+      "aliases": [
+        "нужен фирменный звук бренда",
+        "создать короткую звуковую заставку"
+      ],
+      "route_id": "jingle_production",
+      "capability_ids": [
+        "CAP-052"
+      ],
+      "case_ids": [
+        "CASE-024"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Фирменная звуковая подпись и согласованные варианты.",
+      "brief": "Функция, носители, референсы, длительность, варианты, исходники, права.",
+      "limit": "EXEN — пример заставки, не регистрация товарного знака или доказательство узнаваемости.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "jingle",
+      "aliases": [
+        "сделать музыкальный джингл",
+        "записать пропевку названия"
+      ],
+      "route_id": "jingle_production",
+      "capability_ids": [
+        "CAP-049",
+        "CAP-050"
+      ],
+      "case_ids": [
+        "CASE-025"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Музыкальная фраза или заставка.",
+      "brief": "Слоган, музыкальный характер, вокал, длительность, назначение, права.",
+      "limit": "Не считать повторы CAAS отдельными заказами.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "corporate_song",
+      "aliases": [
+        "написать гимн компании",
+        "создать корпоративную песню",
+        "корпоративный гимн",
+        "заказать корпоративный гимн",
+        "гимн компании",
+        "корпоративная песня",
+        "заказать корпоративную песню",
+        "песня для юбилея компании",
+        "переделка песни для корпоратива",
+        "corporate anthem",
+        "corporate song production"
+      ],
+      "route_id": "corporate_song_anthem_production",
+      "capability_ids": [
+        "CAP-051"
+      ],
+      "case_ids": [],
+      "evidence_mode": "NO_NAMED_CASE",
+      "deliverable": "Корпоративная песня или гимн; оригинал либо отдельно разрешённая адаптация.",
+      "brief": "История, повод, адресат, текст, стиль, исполнение, диапазон и тесситура целевого состава, версии для фонограммы и живого исполнения, способы использования и права. Адаптация чужого материала — отдельная проверка разрешений.",
+      "limit": "Девять именных карточек гимнов и песен обнаружены в закреплённом исходнике; это отдельный источник портфолио, не подтверждённые договорные кейсы. См. knowledge/STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json. Не присваивать EXEN или CAAS этому классу работ.",
+      "scope_review": "REQUIRED",
+      "source_inventory_ref": {
+        "path": "knowledge/STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json",
+        "source_contexts": [
+          "ANTHEM_CARD",
+          "SONG_CARD"
+        ],
+        "evidence_scope": "NAMED_TEMPLATE_CARDS_NOT_CANONICAL_CASES_NOT_LIVE_VERIFIED",
+        "canonical_case_count": 0
+      }
+    },
+    {
+      "id": "museum_audioguide",
+      "aliases": [
+        "озвучить экскурсию по музею",
+        "записать аудиогид по экспонатам"
+      ],
+      "route_id": "audiobook_production",
+      "capability_ids": [
+        "CAP-045"
+      ],
+      "case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Запись экскурсионных текстов с привязкой к объектам.",
+      "brief": "ID экспонатов, маршрут, кураторский текст, произношение, последовательность, формат и права.",
+      "limit": "Названия демо не доказывают языки, заказчиков или разработку приложения. НГХМ — отдельный видеокейс.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "multilingual_audioguide",
+      "aliases": [
+        "записать аудиогид на нескольких языках",
+        "нужны иностранные версии музейной экскурсии"
+      ],
+      "route_id": "audiobook_production",
+      "capability_ids": [
+        "CAP-046"
+      ],
+      "case_ids": [],
+      "evidence_mode": "OWNER_ATTESTATION_NO_NAMED_CASE",
+      "deliverable": "Многоязычный аудиогид: подтверждённый владельцем опыт, детали заказа согласуются.",
+      "brief": "Экспонаты, локали, редакции перевода, произношение, права, манифест, прослушивание.",
+      "limit": "Языки и названия прошлых иностранных гидов неизвестны; не выдавать демонстрации за доказанный иноязычный кейс.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "training_audio",
+      "aliases": [
+        "озвучить учебный курс",
+        "записать голос для обучения сотрудников"
+      ],
+      "route_id": "audiobook_production",
+      "capability_ids": [
+        "CAP-047"
+      ],
+      "case_ids": [
+        "CASE-018",
+        "CASE-019",
+        "CASE-020",
+        "CASE-021",
+        "CASE-030"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Озвученные учебные материалы с согласованным комплектом файлов.",
+      "brief": "Программа, модули, термины, локали, манифест, понимание и профиль получателя.",
+      "limit": "Не обещать LMS-интеграцию или измеренный педагогический эффект.",
+      "scope_review": "REQUIRED"
+    }
+  ],
+  "holds": [
+    {
+      "id": "pbx_integration",
+      "aliases": [
+        "настроить атс",
+        "установить колл центр под ключ"
+      ],
+      "reason": "Подтверждена запись реплик, не внедрение АТС."
+    },
+    {
+      "id": "game_development",
+      "aliases": [
+        "разработать игру целиком",
+        "интегрировать звук в игровой движок"
+      ],
+      "reason": "Кейс RPG не подтверждает разработку игры."
+    },
+    {
+      "id": "broadcast_network",
+      "aliases": [
+        "установить сеть вещания в магазинах",
+        "настроить оборудование корпоративного радио"
+      ],
+      "reason": "Производство программ не подтверждает монтаж сети."
+    },
+    {
+      "id": "museum_app",
+      "aliases": [
+        "разработать приложение аудиогида",
+        "установить оборудование музея"
+      ],
+      "reason": "Записи аудиогидов не доказывают разработку приложения."
+    },
+    {
+      "id": "airtime",
+      "aliases": [
+        "купить эфирное время на радио",
+        "разместить рекламу в радиоэфире"
+      ],
+      "reason": "Создание ролика не подтверждает закупку эфира."
+    },
+    {
+      "id": "rights_unknown",
+      "aliases": [
+        "клонировать чужой голос без разрешения",
+        "переделать чужую песню без разрешения"
+      ],
+      "reason": "Нет подтверждённого разрешения на исходный материал."
+    },
+    {
+      "id": "product_terms",
+      "aliases": [
+        "купить пакет аудио+",
+        "оплатить заказ audio+"
+      ],
+      "reason": "Условия Audio+ и право заказа не подтверждены текущим чтением."
+    },
+    {
+      "id": "trademark",
+      "aliases": [
+        "зарегистрировать звуковой товарный знак"
+      ],
+      "reason": "Звуковая заставка не подтверждает юридическую услугу регистрации."
+    }
+  ]
+}
