@@ -224,6 +224,9 @@ jobs:
       - name: Speech timing budget and out-of-envelope regressions
         run: python -m unittest tools.tests.test_speech_timing_budget -v
 
+      - name: AVT revision impact and fail-closed review planning
+        run: python -m unittest tools.tests.test_avt_revision_impact -v
+
       - name: AV translation cue-sheet tool and synthetic regressions
         run: |
           python tools/avt_cue_sheet_lint.py tools/examples/avt_cue_sheet.synthetic.json
