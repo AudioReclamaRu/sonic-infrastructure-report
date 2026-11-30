@@ -66,7 +66,7 @@ class TestPrioritySourceReview(unittest.TestCase):
 
     def test_voice_averaging_null_locked(self):
         self.record("PSY-P13")["negative_or_null_finding"] = "No distinct result was obtained for auditory samples"
-        self.assertTrue(any("required counter-evidence" in x for x in self.errors()))
+        self.assertTrue(any("mandatory negative-result disclosure" in x for x in self.errors()))
 
     def test_infrasound_rct_limit_locked(self):
         self.record("PSY-P19")["method_scope"] = "A large conclusive clinical experiment repeated with no problems."
