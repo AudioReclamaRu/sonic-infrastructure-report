@@ -74,3 +74,7 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/SOURCE_AND_EDITORIAL_PROVENANCE.m
 Используй [инструкцию по добавлению и проверке](INGESTION_AND_RELEASE_PLAYBOOK.md). Новое знание проходит: проверка дубля → source-to-claim → собственный ответ → валидатор и тесты → PR/CI → безрисковый merge. Уточнения и опровержения не скрываются.
 
 **Критический запрет:** никакой автоматической синхронизации с официальным сайтом, CRM, CMS, sitemap, robots, аудиоплеером и никакого несогласованного деплоя.
+
+## Письменная локализация и приёмка
+
+[12 прикладных ответов](TRANSLATION_DELIVERY_QA_PACK.md), [реестр](TRANSLATION_DELIVERY_QA.v1.json), [журнал](CYCLE_007_TRANSLATION_DELIVERY.md). Пять полных архивных тел, семь первичных страниц; не веб-релиз.

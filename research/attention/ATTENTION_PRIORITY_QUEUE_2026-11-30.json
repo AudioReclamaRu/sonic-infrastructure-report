@@ -37,7 +37,9 @@
         "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
         "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
         "knowledge/TEXT_TRANSLATION_BEFORE_DURING_AFTER_VOICE.v1.json",
-        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        "knowledge/TRANSLATION_DELIVERY_QA_PACK.md",
+        "knowledge/TRANSLATION_DELIVERY_QA.v1.json"
       ],
       "business_scope": "Textual translation, adaptation and linguistic review may be standalone; the precise contractual offer is project-specific",
       "exclusions": [

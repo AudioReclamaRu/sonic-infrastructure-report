@@ -1,0 +1,446 @@
+{
+  "schema": "studio-kb/translation-delivery-qa/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "release": "HOLD_FOR_COMPARATOR",
+  "source_repository": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+  "source_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+  "baseline": "af0299e87b2435479fdf931e0208f10124bf37d7",
+  "crosswalk": [
+    116,
+    172,
+    40,
+    22,
+    94,
+    18,
+    355,
+    288,
+    40
+  ],
+  "editorial_live": {
+    "source_id": "CULTURE_OF_VOICE",
+    "direct_access": "ACCESS_FAILED_THIS_RUN",
+    "new_posts_verified": "NOT_EXECUTED",
+    "n52": "SEPARATE_MONITOR_NOT_DUPLICATED"
+  },
+  "academic_current_profile": "DIRECT_PAGE_TIMEOUT; HISTORICAL_UNIVERSITY_NOTICE_CHECKED",
+  "readings": [
+    {
+      "id": "TR-READ-01",
+      "post_id": "aMajflt5JBk27TN2",
+      "blob_sha": "fe9db17c519ee0efbfb1c5185f39756cf0011646",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aMajflt5JBk27TN2.md",
+      "url": "https://dzen.ru/a/aMajflt5JBk27TN2",
+      "source_date": "2025-09-14T19:31:18.307Z",
+      "attribution": "SIGNED_BODY_BYLINE",
+      "author": "Кирилл Калинин",
+      "kind": "PROFESSIONAL_POSITION",
+      "summary": "Сжатие формулировки, устранение речевых препятствий, чтение вместе с видео.",
+      "locator": "Тайм-код; Постпереводческий анализ; подпись автора",
+      "limit": "Учебные примеры не доказывают эффект рекламы.",
+      "read_state": "FULL_ARCHIVED_BODY_READ_END_CHECKED",
+      "live_equivalence": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-READ-02",
+      "post_id": "aL2AII5851n4tuoU",
+      "blob_sha": "6b408fe015880fee85f36f5ff2cdc30841f46621",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md",
+      "url": "https://dzen.ru/a/aL2AII5851n4tuoU",
+      "source_date": "2025-09-07T13:53:59.154Z",
+      "attribution": "SIGNED_BODY_BYLINE",
+      "author": "Кирилл Калинин",
+      "kind": "PROFESSIONAL_POSITION",
+      "summary": "Текст рассматривается вместе с изображением, звуком, временем и артикуляцией.",
+      "locator": "Хронометраж; Благозвучие; Липсинк; подпись автора",
+      "limit": "Не превращать проценты расширения и категорические оценки скорости в универсальные нормы.",
+      "read_state": "FULL_ARCHIVED_BODY_READ_END_CHECKED",
+      "live_equivalence": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-READ-03",
+      "post_id": "aJi_cLOUSC_OwHVH",
+      "blob_sha": "220ee438433ff3eac5ea382abe1fe50dbfdb487d",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aJi_cLOUSC_OwHVH.md",
+      "url": "https://dzen.ru/a/aJi_cLOUSC_OwHVH",
+      "source_date": "2025-09-09T16:20:01.839Z",
+      "attribution": "CROSS_REFERENCE_NO_DIRECT_BODY_BYLINE",
+      "author": "Кирилл Калинин",
+      "kind": "PROFESSIONAL_POSITION",
+      "summary": "Перевод и дикторская работа сопоставлены по цели, адресату, анализу формы и оценке готового сообщения.",
+      "locator": "Сквозное действие; Думая о других; Сделать недоступное доступным; списки работ в двух подписанных статьях",
+      "limit": "Нет прямой подписи в теле; авторство подтверждается перекрёстными указателями, аналогия не научный закон.",
+      "read_state": "FULL_ARCHIVED_BODY_READ_END_CHECKED",
+      "live_equivalence": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-READ-04",
+      "post_id": "aq44gmJSZDo2fGUv",
+      "blob_sha": "4b878080bf5bee0c5e0a3a97b0d53e10563ac710",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aq44gmJSZDo2fGUv.md",
+      "url": "https://dzen.ru/a/aq44gmJSZDo2fGUv",
+      "source_date": "2026-09-19T07:53:50.978Z",
+      "attribution": "PUBLISHER_ONLY",
+      "author": "UNKNOWN_PER_ARTICLE",
+      "kind": "EDITORIAL_POSITION",
+      "summary": "Перекур как метафора социальных разрешений; сопоставление с записью, сценарием, локализацией, телефонной речью.",
+      "locator": "Право выйти; Право оставить след; Последнее",
+      "limit": "Не медицинская опора, не доказательство эффективности и сроков производства.",
+      "read_state": "FULL_ARCHIVED_BODY_READ_END_CHECKED",
+      "live_equivalence": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-READ-05",
+      "post_id": "apPJlcnPKxt-VPh7",
+      "blob_sha": "7b0b3f3193a896ac337c4308b93f993dbbabf2a9",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/apPJlcnPKxt-VPh7.md",
+      "url": "https://dzen.ru/a/apPJlcnPKxt-VPh7",
+      "source_date": "2026-09-02T11:23:23.431Z",
+      "attribution": "PUBLISHER_ONLY",
+      "author": "UNKNOWN_PER_ARTICLE",
+      "kind": "FICTION",
+      "summary": "Слух и акустика как метафора взаимного внимания в рассказе.",
+      "locator": "Заключительная сцена",
+      "limit": "Не биография, клиентский кейс или исследование; авторство не следует из эпиграфа.",
+      "read_state": "FULL_ARCHIVED_BODY_READ_END_CHECKED",
+      "live_equivalence": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED"
+    }
+  ],
+  "sources": [
+    {
+      "id": "TR-QA-S01",
+      "url": "https://www.iso.org/standard/59149.html",
+      "date": "2015-05",
+      "locator": "Abstract; General information",
+      "claim": "ISO 17100:2015 определяет требования к переводческим процессам и ресурсам; необработанный машинный перевод с постредактированием и устный перевод исключены.",
+      "limit": "Проверена открытая аннотация, не закрытый стандарт и не сертификат студии.",
+      "checked_on": "2026-11-30",
+      "status": "PRIMARY_PAGE_CHECKED",
+      "falsifier": "Указанный раздел не поддерживает утверждение либо редакция изменилась."
+    },
+    {
+      "id": "TR-QA-S02",
+      "url": "https://www.w3.org/International/questions/qa-i18n",
+      "date": "NOT_STATED_IN_ACCESSED_TEXT",
+      "locator": "Localization; Internationalization",
+      "claim": "W3C различает адаптацию продукта под рынок и проектирование продукта, облегчающее адаптацию.",
+      "limit": "Рабочие определения, не аудит продукта.",
+      "checked_on": "2026-11-30",
+      "status": "PRIMARY_PAGE_CHECKED",
+      "falsifier": "Указанный раздел не поддерживает утверждение либо редакция изменилась."
+    },
+    {
+      "id": "TR-QA-S03",
+      "url": "https://www.w3.org/International/articles/article-text-size/",
+      "date": "NOT_STATED_IN_ACCESSED_TEXT",
+      "locator": "Introduction; Complicating factors",
+      "claim": "Размер локализованного текста и требования к размещению могут отличаться от оригинала.",
+      "limit": "Не применять фиксированный коэффициент к речи или всем языкам.",
+      "checked_on": "2026-11-30",
+      "status": "PRIMARY_PAGE_CHECKED",
+      "falsifier": "Указанный раздел не поддерживает утверждение либо редакция изменилась."
+    },
+    {
+      "id": "TR-QA-S04",
+      "url": "https://www.w3.org/International/articles/strings-and-bidi/",
+      "date": "NOT_STATED_IN_ACCESSED_TEXT",
+      "locator": "Presented in English/Arabic; Language-direction lookup",
+      "claim": "Контекст направления может изменить визуальный порядок знаков и чисел; язык и направление имеют различные функции.",
+      "limit": "Иллюстративные примеры, не полная инструкция реализации.",
+      "checked_on": "2026-11-30",
+      "status": "PRIMARY_PAGE_CHECKED",
+      "falsifier": "Указанный раздел не поддерживает утверждение либо редакция изменилась."
+    },
+    {
+      "id": "TR-QA-S05",
+      "url": "https://www.rfc-editor.org/rfc/rfc5646",
+      "date": "2009-09",
+      "locator": "Abstract; sections 2.1–2.2",
+      "claim": "RFC 5646 задаёт структуру языковых тегов.",
+      "limit": "Тег не доказывает правильность перевода или выбор рынка.",
+      "checked_on": "2026-11-30",
+      "status": "PRIMARY_PAGE_CHECKED",
+      "falsifier": "Указанный раздел не поддерживает утверждение либо редакция изменилась."
+    },
+    {
+      "id": "TR-QA-S06",
+      "url": "https://www.audio-reclama.ru/perevodchiki/",
+      "date": "NOT_STATED_IN_ACCESSED_TEXT",
+      "locator": "Услуги перевода; локализация сайтов, ПО, мобильных приложений, мультимедиа, электронное обучение",
+      "claim": "На странице студии перечислены письменные переводы и направления локализации отдельно от озвучивания.",
+      "limit": "Первичная коммерческая страница, не доказательство качества, стоимости, сроков или доступности каждого языка.",
+      "checked_on": "2026-11-30",
+      "status": "PRIMARY_PAGE_CHECKED",
+      "falsifier": "Указанный раздел не поддерживает утверждение либо редакция изменилась."
+    },
+    {
+      "id": "TR-QA-S07",
+      "url": "https://legacy.lunn.ru/news/zavkafedroy-teorii-i-praktiki-francuzskogo-yazyka-i-perevoda-nglu-kirill-kalinin-prepodaet-v",
+      "date": "2022-04-29",
+      "locator": "Новость НГЛУ о визите в МГЛУ",
+      "claim": "НГЛУ сообщал о преподавании Калининым теории устного перевода и участии в мастер-классах по аудиовизуальному переводу в апреле 2022 года.",
+      "limit": "Не подтверждает текущую должность или участие в новом пакете.",
+      "checked_on": "2026-11-30",
+      "status": "PRIMARY_PAGE_CHECKED",
+      "falsifier": "Указанный раздел не поддерживает утверждение либо редакция изменилась."
+    }
+  ],
+  "answers": [
+    {
+      "id": "TR-QA-001",
+      "stage": "text",
+      "question": "Что передать для оценки письменного технического перевода?",
+      "answer": "Редактируемый оригинал с редакцией, назначением, целевой локалью, терминологией, таблицами, иллюстрациями и критичными числами. Назначить профильного согласующего; запись не требуется при отсутствии аудиопродукта.",
+      "verification": "Сверить состав, владельцев терминов, числа и единицы.",
+      "limit": "Не обещать сертификацию или точность без профильного согласования.",
+      "source_ids": [
+        "TR-QA-S01",
+        "TR-QA-S06"
+      ],
+      "reading_ids": [],
+      "parent_answer": "TXT-CQ-003",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-002",
+      "stage": "text",
+      "question": "Как принимать перевод инструкции с предупреждениями?",
+      "answer": "Сопоставить шаги и предупреждения с исходником; проверить отрицания, обязательность, условия, обозначения деталей, числа и единицы. Критичное расхождение блокирует приёмку.",
+      "verification": "Матрица обязательных значений и решение предметного специалиста по конфликтам.",
+      "limit": "Предложенный метод, не инструкция по эксплуатации и не проверка безопасности.",
+      "source_ids": [
+        "TR-QA-S01"
+      ],
+      "reading_ids": [],
+      "parent_answer": "TXT-CQ-004",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-003",
+      "stage": "text",
+      "question": "Почему локализованный текст не помещается на кнопке?",
+      "answer": "Длина, ширина знаков и переносы могут отличаться; согласовать смысл строки в контексте и гибкое размещение вместо механической обрезки.",
+      "verification": "Проверить длинные и короткие строки, масштаб и переносы на тестовой сборке.",
+      "limit": "Не обещать исправление кода студией или универсальный коэффициент расширения.",
+      "source_ids": [
+        "TR-QA-S02",
+        "TR-QA-S03"
+      ],
+      "reading_ids": [],
+      "parent_answer": "TXT-CQ-002",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-004",
+      "stage": "text",
+      "question": "Как передать переводчику переменные интерфейса?",
+      "answer": "Указать ID строки, назначение каждого плейсхолдера и допустимую перестановку. Сохранять токены и не склеивать фрагменты без контекста.",
+      "verification": "Сравнить мультимножество токенов; проверить реальные подстановки, ноль и множественное число.",
+      "limit": "Простой тест ниже не парсит ICU и экранированные скобки.",
+      "source_ids": [
+        "TR-QA-S02"
+      ],
+      "reading_ids": [],
+      "parent_answer": "TXT-CQ-002",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-005",
+      "stage": "text",
+      "question": "Почему при арабской локализации меняется видимый порядок знаков?",
+      "answer": "Проверить направление фрагментов отдельно от языка; смешанные строки могут отображаться неверно из-за контекста направления.",
+      "verification": "В тестовом интерфейсе проверить сочетания названия, суммы, кода и пунктуации в LTR и RTL.",
+      "limit": "Не выводить направление только из языка; интеграция не проверена.",
+      "source_ids": [
+        "TR-QA-S04",
+        "TR-QA-S05"
+      ],
+      "reading_ids": [],
+      "parent_answer": "TXT-CQ-002",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-006",
+      "stage": "text",
+      "question": "Чем приёмка перевода сайта отличается от приёмки файлов?",
+      "answer": "Согласовать языковую поставку, затем проверить отображение меню, форм, ошибок и переключение локали. За программную интеграцию отвечает согласованная сторона.",
+      "verification": "Зафиксировать build ID, locale, string ID и дефект в закрытом проектном журнале.",
+      "limit": "Не обещать изменение или сопровождение сайта в рамках одного перевода.",
+      "source_ids": [
+        "TR-QA-S02",
+        "TR-QA-S06"
+      ],
+      "reading_ids": [],
+      "parent_answer": "TXT-CQ-001",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-007",
+      "stage": "prevoice",
+      "question": "Как согласовать сокращённую реплику, не помещающуюся в кадр?",
+      "answer": "Разделить обязательные смысловые элементы и допустимые преобразования. Сначала предложить компактную формулировку, затем сравнить пробное чтение с временным окном и изображением.",
+      "verification": "Указать start/end, смысловые опоры, редакции до и после, одобрение изменения.",
+      "limit": "Не удалять обязательные факты ради времени.",
+      "source_ids": [],
+      "reading_ids": [
+        "TR-READ-01",
+        "TR-READ-02"
+      ],
+      "parent_answer": "TXT-CQ-012",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-008",
+      "stage": "prevoice",
+      "question": "Как обнаружить неудобные звуковые сочетания до сессии?",
+      "answer": "Прочитать реплику вслух. Отметить стыки слов, трудные согласные, двусмысленные границы и паузы; предложить варианты без изменения критического значения.",
+      "verification": "Проверить две устные версии в контексте с языковым редактором.",
+      "limit": "Профессиональная методика, не установленный эффект каждого сочетания.",
+      "source_ids": [],
+      "reading_ids": [
+        "TR-READ-01",
+        "TR-READ-02"
+      ],
+      "parent_answer": "TXT-CQ-009",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-009",
+      "stage": "duringvoice",
+      "question": "Что делать при конфликте актёрской подачи и буквальной точности?",
+      "answer": "Уточнить цель, роль и адресата реплики. При смысловом изменении согласовать вариант; актёрская проба не заменяет утверждение перевода.",
+      "verification": "Сохранить исходную и предложенную реплики, основание правки, дубль и ответственного.",
+      "limit": "Не приписывать новое правило автору архивной статьи.",
+      "source_ids": [],
+      "reading_ids": [
+        "TR-READ-02",
+        "TR-READ-03"
+      ],
+      "parent_answer": "TXT-CQ-016",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-010",
+      "stage": "postvoice",
+      "question": "Как принять локализованный курс после замены одной инструкции?",
+      "answer": "Связать новую редакцию со всеми зависимыми субтитрами, экранными строками, речевыми файлами и контрольными вопросами. Убедиться, что в сборке нет старой версии.",
+      "verification": "Проверить манифест зависимостей, затем проиграть изменённый фрагмент на тестовой сборке.",
+      "limit": "Файловый QC не подтверждает педагогический эффект; реальный курс не проверен.",
+      "source_ids": [
+        "TR-QA-S02",
+        "TR-QA-S06"
+      ],
+      "reading_ids": [
+        "TR-READ-02"
+      ],
+      "parent_answer": "TXT-CQ-018",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-011",
+      "stage": "postvoice",
+      "question": "Как принять переведённую техническую речь после технического PASS?",
+      "answer": "Назначить отдельный языковой контроль: значения, локаль и соответствие утверждённому речевому тексту. Ошибку исправить в исходной версии и затронутых дублях.",
+      "verification": "Сверить критичные строки с техническим согласующим и прослушать итоговый экспорт.",
+      "limit": "Акустический PASS не означает лингвистический PASS.",
+      "source_ids": [
+        "TR-QA-S01"
+      ],
+      "reading_ids": [
+        "TR-READ-03"
+      ],
+      "parent_answer": "TXT-CQ-017",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TR-QA-012",
+      "stage": "text",
+      "question": "Как выбрать перевод, постредактирование или локализацию?",
+      "answer": "Определить результат: письменный текст, доработанный машинный черновик или локализованный продукт. Согласовать способ производства, ответственность, критерии; запись отдельна.",
+      "verification": "Записать способ, цель, набор версий, требование клиента и принимающего эксперта.",
+      "limit": "Ограничение области ISO 17100 не является оценкой качества машинного перевода.",
+      "source_ids": [
+        "TR-QA-S01",
+        "TR-QA-S02",
+        "TR-QA-S06"
+      ],
+      "reading_ids": [],
+      "parent_answer": "TXT-CQ-007",
+      "kind": "PROPOSED_METHOD_NOT_HUMAN_REVIEWED",
+      "service": "https://www.audio-reclama.ru/perevodchiki/",
+      "demand": "NOT_MEASURED",
+      "expert_approval": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    }
+  ],
+  "methods": [
+    "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+    "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+    "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+    "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+    "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+    "knowledge/EDITORIAL_LIVE_SOURCES.v1.json",
+    "research/attention/TRANSLATION_AUTHOR_SOURCE_PROVENANCE.v1.json"
+  ],
+  "tests_performed": {
+    "real_project": "NOT_EXECUTED",
+    "linguist": "NOT_EXECUTED",
+    "site": "NOT_EXECUTED"
+  },
+  "routing": {
+    "commercial": "BUY-01",
+    "attention": "UNCHANGED",
+    "ai_visibility": "NOT_MEASURED",
+    "conversions": "NOT_MEASURED"
+  }
+}

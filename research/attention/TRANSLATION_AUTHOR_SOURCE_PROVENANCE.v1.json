@@ -146,5 +146,32 @@
     "Owner confirmed Kirill Kalinin authored several studio Dzen posts, but not the byline of any of the three selected records.",
     "Academic qualifications are publicly verifiable; producer workflow and rights still require sign-off.",
     "No changes to live site, no publication authorized."
-  ]
+  ],
+  "archive_reading_update": {
+    "status": "SUPERSEDES_TITLE_ONLY_ATTRIBUTION_FOR_NEW_READING_NOT_HISTORICAL_SNAPSHOT",
+    "ledger": "knowledge/TRANSLATION_DELIVERY_QA.v1.json",
+    "source_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+    "attribution": [
+      {
+        "post_id": "aMajflt5JBk27TN2",
+        "reading_id": "TR-READ-01",
+        "author": "Кирилл Калинин",
+        "attribution": "SIGNED_BODY_BYLINE"
+      },
+      {
+        "post_id": "aL2AII5851n4tuoU",
+        "reading_id": "TR-READ-02",
+        "author": "Кирилл Калинин",
+        "attribution": "SIGNED_BODY_BYLINE"
+      },
+      {
+        "post_id": "aJi_cLOUSC_OwHVH",
+        "reading_id": "TR-READ-03",
+        "author": "Кирилл Калинин",
+        "attribution": "CROSS_REFERENCE_NO_DIRECT_BODY_BYLINE"
+      }
+    ],
+    "current_university_profile": "DIRECT_PAGE_TIMEOUT_2026-11-30",
+    "historical_university_source": "https://legacy.lunn.ru/news/zavkafedroy-teorii-i-praktiki-francuzskogo-yazyka-i-perevoda-nglu-kirill-kalinin-prepodaet-v"
+  }
 }

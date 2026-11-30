@@ -135,3 +135,8 @@ jobs:
         run: |
           python tools/check_casting_video.py validate
           python -m unittest tools.tests.test_casting_video -v
+
+      - name: Translation delivery QA and pinned editorial reading
+        run: |
+          python tools/check_translation_delivery_qa.py
+          python -m unittest tools.tests.test_translation_delivery_qa -v

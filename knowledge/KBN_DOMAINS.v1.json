@@ -85,7 +85,8 @@
       "coverage_type": "method_and_template",
       "primary_repo_assets": [
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
-        "problem-solutions/PRONUNCIATION_BRIEF_TEMPLATE.md"
+        "problem-solutions/PRONUNCIATION_BRIEF_TEMPLATE.md",
+        "knowledge/TRANSLATION_DELIVERY_QA_PACK.md"
       ],
       "open_gap": "Нужны лингвистически одобренные примеры",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -176,9 +177,10 @@
         "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
         "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
         "knowledge/TEXT_TRANSLATION_BEFORE_DURING_AFTER_VOICE.v1.json",
-        "research/attention/TRANSLATION_AUTHOR_SOURCE_PROVENANCE.v1.json"
+        "research/attention/TRANSLATION_AUTHOR_SOURCE_PROVENANCE.v1.json",
+        "knowledge/TRANSLATION_DELIVERY_QA_PACK.md"
       ],
-      "open_gap": "18 новых ответов, T0–T10 и историческая связь с Калининым имеют статус редакторских/инженерных кандидатов; требуется его профессиональная проверка и отдельная атрибуция конкретных статей Дзена",
+      "open_gap": "18 исходных и 12 прикладных ответов; две прямые подписи Калинина и одна перекрёстная атрибуция сверены в архиве. Нужна экспертная проверка новых методов и реальные проекты.",
       "publication_status": "KNOWLEDGE_ONLY",
       "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
     },
@@ -190,7 +192,8 @@
       "coverage_type": "guide_and_template",
       "primary_repo_assets": [
         "guides/video-voiceover.md",
-        "problem-solutions/VIDEO_VOICEOVER_CLIENT_BRIEF.md"
+        "problem-solutions/VIDEO_VOICEOVER_CLIENT_BRIEF.md",
+        "knowledge/TRANSLATION_DELIVERY_QA_PACK.md"
       ],
       "open_gap": "Нужны контрольные экспортные профили",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -218,7 +221,8 @@
       "coverage_type": "editorial_draft",
       "primary_repo_assets": [
         "research/industry-authority/AUTH-003_READY_FAQ_DRAFTS.md",
-        "research/industry-authority/AUTH-001_INDUSTRY_EVIDENCE_ATLAS.md"
+        "research/industry-authority/AUTH-001_INDUSTRY_EVIDENCE_ATLAS.md",
+        "knowledge/TRANSLATION_DELIVERY_QA_PACK.md"
       ],
       "open_gap": "Нужны самостоятельные методические карточки по типам задач",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -345,9 +349,10 @@
       "primary_repo_assets": [
         "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
         "canon/field-of-belonging.md",
-        "standards/x11-editorial-height.md"
+        "standards/x11-editorial-height.md",
+        "knowledge/TRANSLATION_DELIVERY_QA_PACK.md"
       ],
-      "open_gap": "40 текстов картированы, полный архив оригиналов не подтверждён как импортированный",
+      "open_gap": "Архив 153 полнотекстовых статей доступен по закреплённому SHA; пять тел прочитаны в цикле 007. Остальные не считать прочитанными; 202 видео/Shorts без транскриптов.",
       "publication_status": "KNOWLEDGE_ONLY",
       "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
     },
