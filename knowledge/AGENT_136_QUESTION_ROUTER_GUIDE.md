@@ -67,7 +67,8 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/README.md, research/authority/EXP
 Проверка:
 ```bash
 python tools/check_agent_answer_router.py validate
-python -m unittest tools.tests.test_agent_answer_router -v
+python tools/rebuild_agent_answer_router.py --check
+python -m unittest tools.tests.test_agent_answer_router tools.tests.test_router_rebuild -v
 ```
 
 Контроль данных — не сертификат истины. Перед публичным ответом нужна независимая проверка конкретной технической опоры; перед веб-релизом — полный регресс двух сайтов и внешний компаратор.
