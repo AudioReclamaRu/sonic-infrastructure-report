@@ -1,0 +1,376 @@
+{
+  "schema": "studio-canonical-kb/index/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "completion": "PARTIAL_CURATED_INDEX_NOT_FULL_KNOWLEDGE_BASE",
+  "source_policy": "See knowledge/SOURCE_AND_EDITORIAL_PROVENANCE.md",
+  "release_policy": "GitHub knowledge only; no website edits before combined release and external comparator",
+  "domains": [
+    {
+      "id": "KB-001",
+      "topic": "Физика звука и психоакустика",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "research_index",
+      "primary_repo_assets": [
+        "research/psychoacoustics/README.md",
+        "research/psychoacoustics/data/psychoacoustics_claims.v1.json"
+      ],
+      "open_gap": "Проверить полные тексты научных источников и результаты собственных опытов",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-002",
+      "topic": "Запись диктора и акустика помещения",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "method_and_protocol",
+      "primary_repo_assets": [
+        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "open_gap": "Добавить реальные разрешённые записи с измерениями",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-003",
+      "topic": "Сведение, динамика, EQ и мастеринг",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "method_and_protocol",
+      "primary_repo_assets": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/AUDIO_RECIPIENT_TECHNICAL_PROFILES_2026-11-20.md"
+      ],
+      "open_gap": "Нужны профили конкретных получателей и A/B",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-004",
+      "topic": "Разборчивость речи и маскировка",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "research_index",
+      "primary_repo_assets": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "problem-solutions/IVR_DESIGN_STANDARD.md"
+      ],
+      "open_gap": "Нет выполненного собственного слушательского эксперимента",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-005",
+      "topic": "Дикторы, голос и кастинг",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "guide_and_protocol",
+      "primary_repo_assets": [
+        "guides/choosing-a-voice.md",
+        "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md"
+      ],
+      "open_gap": "Нужны разрешённые демо и слепое сравнение",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-006",
+      "topic": "Произношение, числа и редактирование речи",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "method_and_template",
+      "primary_repo_assets": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "problem-solutions/PRONUNCIATION_BRIEF_TEMPLATE.md"
+      ],
+      "open_gap": "Нужны лингвистически одобренные примеры",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-007",
+      "topic": "Сценарии, хронометраж и подача",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "guide_and_template",
+      "primary_repo_assets": [
+        "guides/chronomer-timing.md",
+        "problem-solutions/VIDEO_VOICEOVER_CLIENT_BRIEF.md"
+      ],
+      "open_gap": "Нужны типовые кейсы с хронометражем",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-008",
+      "topic": "Радиореклама и рекламные аудиоролики",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "guide_and_draft",
+      "primary_repo_assets": [
+        "guides/audio-advertising-production.md",
+        "research/industry-authority/AUTH-004_PRODUCTION_PLAYBOOKS.md"
+      ],
+      "open_gap": "Проверить реальные мастер-файлы и условия площадок",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-009",
+      "topic": "IVR, телефония, call-flow",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "method_and_tool",
+      "primary_repo_assets": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "tools/ivr_flow_linter/README.md"
+      ],
+      "open_gap": "Линтер не проверяет живую АТС; нужен интеграционный тест",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-010",
+      "topic": "Автоинформаторы и сообщения ожидания",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "guide_and_protocol",
+      "primary_repo_assets": [
+        "guides/bank-voice-menu.md",
+        "problem-solutions/IVR_DESIGN_STANDARD.md"
+      ],
+      "open_gap": "Кейс-классы и кодеки телефонии нужно уточнить по платформам",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-011",
+      "topic": "Многоязычные речевые библиотеки транспорта",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "guide_and_method",
+      "primary_repo_assets": [
+        "guides/airport-announcements.md",
+        "guides/multilingual-ivr-voice-production.md"
+      ],
+      "open_gap": "Не выдавать запись за сертификацию систем безопасности",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-012",
+      "topic": "Локализация, перевод и дубляж",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "draft_framework",
+      "primary_repo_assets": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "guides/international-voice.md"
+      ],
+      "open_gap": "Методика ожидает экспертного ревью и разрешённых примеров",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-013",
+      "topic": "Озвучивание видео и AV-синхронизация",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "guide_and_template",
+      "primary_repo_assets": [
+        "guides/video-voiceover.md",
+        "problem-solutions/VIDEO_VOICEOVER_CLIENT_BRIEF.md"
+      ],
+      "open_gap": "Нужны контрольные экспортные профили",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-014",
+      "topic": "Аудиокниги и длинная речь",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "guide",
+      "primary_repo_assets": [
+        "guides/audiobook-production.md",
+        "guides/audiobook-production.ru.md"
+      ],
+      "open_gap": "Нужны согласованные правила секций и спецификаций платформ",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-015",
+      "topic": "Образование, аудиокурсы и музейные аудиогиды",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "editorial_draft",
+      "primary_repo_assets": [
+        "research/industry-authority/AUTH-003_READY_FAQ_DRAFTS.md",
+        "research/industry-authority/AUTH-001_INDUSTRY_EVIDENCE_ATLAS.md"
+      ],
+      "open_gap": "Нужны самостоятельные методические карточки по типам задач",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-016",
+      "topic": "Звуковой брендинг, музыка и джинглы",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "research_draft",
+      "primary_repo_assets": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "research/industry-authority/AUTH-002_CONTENT_BACKLOG.md"
+      ],
+      "open_gap": "Нужны испытания на узнаваемость и права на демонстрации",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-017",
+      "topic": "Доступность звуковых интерфейсов",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "research_draft",
+      "primary_repo_assets": [
+        "research/industry-authority/AUTH-004_PRODUCTION_PLAYBOOKS.md",
+        "standards/responsible-release.md"
+      ],
+      "open_gap": "Сверить WCAG/площадку и провести реальные UX-тесты",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-018",
+      "topic": "Права, согласия и происхождение голоса",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "method",
+      "primary_repo_assets": [
+        "standards/voice-provenance-passport.md",
+        "standards/responsible-release.md"
+      ],
+      "open_gap": "Юридическая применимость зависит от договора и юрисдикции",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-019",
+      "topic": "Синтетическая речь, TTS, AI и актёрская идентичность",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "research_draft",
+      "primary_repo_assets": [
+        "research/RU_TTS_QUALITY_BENCHMARK_PLAN_2026-11-14.md",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "open_gap": "Нет полного теста TTS и утверждённого паспорта персонажа",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-020",
+      "topic": "QA, выпуск и клиентская приёмка",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "method",
+      "primary_repo_assets": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "standards/verification-chain.md"
+      ],
+      "open_gap": "Отдельные дорожные карты и критерии под каждого получателя",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-021",
+      "topic": "Отрасли: связь задачи и компетенции",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "indexed_not_demand_measurement",
+      "primary_repo_assets": [
+        "research/industry-authority/AUTH-001_INDUSTRY_EVIDENCE_ATLAS.md",
+        "research/authority/EXPERT_QUERY_COVERAGE_2026-11-30.json"
+      ],
+      "open_gap": "Гипотезы спроса, не подтверждённая частотность",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-022",
+      "topic": "Награды, отзывы и портфолио",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "bounded_first_party_or_archival",
+      "primary_repo_assets": [
+        "research/authority/reputation_evidence_2026-11-30.json",
+        "entity/audio-reclama-studio.md"
+      ],
+      "open_gap": "Уточнить право использования кейсов и точность дат",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-023",
+      "topic": "Первоисточники, рыночные факты и коррекция ошибок",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "method_and_corpus",
+      "primary_repo_assets": [
+        "FACT-METHOD.md",
+        "corpus/state-of-voice-2026.md"
+      ],
+      "open_gap": "Факты должны иметь точную первичную опору, дату и фальсификатор",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-024",
+      "topic": "Культура Голоса: редакция, язык, профессиональная философия",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "editorial_map_and_position",
+      "primary_repo_assets": [
+        "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+        "canon/field-of-belonging.md",
+        "standards/x11-editorial-height.md"
+      ],
+      "open_gap": "40 текстов картированы, полный архив оригиналов не подтверждён как импортированный",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-025",
+      "topic": "Коммерческие ответы, FAQ, сроки, цены",
+      "scope": "studio",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "dated_observation",
+      "primary_repo_assets": [
+        "knowledge/faq/faq.json",
+        "knowledge/pricing/prices.json"
+      ],
+      "open_gap": "Прайс и FAQ могут устареть; перед публикацией сверять live без записи",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    },
+    {
+      "id": "KB-026",
+      "topic": "Audio+: отдельный продуктовый слой (после студии)",
+      "scope": "audio_plus_deferred",
+      "coverage_status": "INDEXED_NOT_CERTIFIED_COMPLETE",
+      "coverage_type": "deferred_scope_boundary",
+      "primary_repo_assets": [
+        "entity/audio-plus.ru.md",
+        "entity/audio-plus.jsonld"
+      ],
+      "open_gap": "Не наследовать автоматически цены, пакеты и SLA из студии; продуктовая база будет отдельно",
+      "publication_status": "KNOWLEDGE_ONLY",
+      "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
+    }
+  ]
+}
