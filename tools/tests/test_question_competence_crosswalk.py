@@ -69,7 +69,7 @@ class TestQuestionCompetenceCrosswalk(unittest.TestCase):
 
     def test_wrong_buyer_route_rejected(self):
         self.link("CQ-115")["service_route_id"] = "not-a-studio-service"
-        self.assertTrue(any("buyer route is not a real studio professional route" in e for e in self.errors()))
+        self.assertTrue(any("buyer route is not an allowed existing studio route" in e for e in self.errors()))
 
     def test_website_release_claim_rejected(self):
         self.link("CQ-115")["site_publication"] = "PUBLISHED"
