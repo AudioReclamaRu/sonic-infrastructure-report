@@ -68,7 +68,7 @@
     "Cluster anchor is not an answer to every specific query: agent must research and prepare response, not quote it blindly.",
     "Never auto-publish on website from this router; site deployment awaits independent comparator and full regression.",
     "Query volume is unknown for each item; page-level GSC attention must not be re-used as query frequency.",
-    "For CQ-105 to CQ-128, canonical_service_url is a prior editorial candidate, not proof of the advertised scope: course narration is listed, Retail/Mall audio is listed without installed-PA measurement, and museum service was not established on checked site pages. Consult knowledge/EDU_MUSEUM_RETAIL_DESK_AUDIT.v1.json and maintain publication HOLD."
+    "For CQ-105 to CQ-128, canonical_service_url is a prior editorial route that still requires scope validation. COURSE voiceover is listed; RETAIL/MALL production is listed but onsite acoustic calibration is not established; MUSEUM audioguide production has published examples on https://www.audio-reclama.ru/audio/sozdanie-audioknig.html and multilingual execution is OWNER_ATTESTED. Separate NGHM project on https://www.audio-reclama.ru/project/nghm.html documents museum video production, not specifically its audioguides. Consult knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json and knowledge/EDU_MUSEUM_RETAIL_DESK_AUDIT.v1.json. Site publication HOLD."
   ],
   "cluster_coverage": [
     {
@@ -2652,7 +2652,8 @@
       "limits": "Художественная убедительность рассказа не превращает спорную гипотезу в факт.",
       "evidence_refs": [
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
-        "guides/audiobook-production.md"
+        "guides/audiobook-production.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
       "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
@@ -2674,7 +2675,8 @@
       "limits": "Единой обязательной продолжительности рассказа на экспонат нет.",
       "evidence_refs": [
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
-        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
       "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
@@ -2696,7 +2698,8 @@
       "limits": "Список языков не доказывает наличие подрядчиков или прав на запись каждого языка.",
       "evidence_refs": [
         "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
-        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
       "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
@@ -2718,7 +2721,8 @@
       "limits": "Одну реконструкцию спорного имени нельзя автоматически выдавать за единственно верную.",
       "evidence_refs": [
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
-        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
       "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
@@ -2740,7 +2744,8 @@
       "limits": "Простое увеличение громкости не доказывает разборчивости или безопасности.",
       "evidence_refs": [
         "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
-        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
       "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
@@ -2762,7 +2767,8 @@
       "limits": "Подкасты бывают посвящены музейным экспонатам, а аудиогиды — пригодными для самостоятельного прослушивания. Нельзя определять формат только длительностью или голосом.",
       "evidence_refs": [
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
-        "guides/audiobook-production.md"
+        "guides/audiobook-production.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
       "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
@@ -2784,7 +2790,8 @@
       "limits": "Студия не может гарантировать безопасность здания без согласования с музейной службой.",
       "evidence_refs": [
         "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
       "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
@@ -2806,7 +2813,8 @@
       "limits": "Владение экспонатом или скачанным файлом не означает автоматического права на публикацию.",
       "evidence_refs": [
         "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
-        "standards/voice-provenance-passport.md"
+        "standards/voice-provenance-passport.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
       "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
