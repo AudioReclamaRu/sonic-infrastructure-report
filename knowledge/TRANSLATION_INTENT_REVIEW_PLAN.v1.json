@@ -1,0 +1,385 @@
+{
+  "schema": "studio-kb/translation-intent-review-plan/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "PROPOSED_NOT_EXECUTED",
+  "source_intents": "knowledge/TRANSLATION_LOCALIZATION_INTENT_ROUTER.v1.json",
+  "source_qa": "knowledge/TRANSLATION_LOCALIZATION_QUALITY_GATES.v2.json",
+  "rule": "Focus gates are review candidates within the source intent stages, not universal requirements, evidence of completed work or publication approval.",
+  "entries": [
+    {
+      "intent_id": "TL-I001",
+      "mode": "TEXT_ONLY",
+      "focus_gate_ids": [
+        "TL-QA-002",
+        "TL-QA-005",
+        "TL-QA-013",
+        "TL-QA-016",
+        "TL-QA-020",
+        "TL-QA-024"
+      ],
+      "evidence_needed": "Согласованный исходник, целевая версия, словарь и решение языкового редактора; отдельно обозначить формат доставки текста.",
+      "stop_rule": "Не переводить заказ в запись голоса без необходимости; не выдавать черновик или непроверенный термин за принятый текст.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I002",
+      "mode": "CROSS_MODE",
+      "focus_gate_ids": [
+        "TL-QA-007",
+        "TL-QA-010",
+        "TL-QA-016",
+        "TL-QA-021",
+        "TL-QA-023"
+      ],
+      "evidence_needed": "Карта сохраняемых фактов, допустимых культурных изменений и утверждённая целевая редакция.",
+      "stop_rule": "Остановить адаптацию, если изменились условия предложения или появилось новое недоказанное обещание.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I003",
+      "mode": "AVT_OR_VOICE",
+      "focus_gate_ids": [
+        "TL-QA-002",
+        "TL-QA-016",
+        "TL-QA-022",
+        "TL-QA-046",
+        "TL-QA-049"
+      ],
+      "evidence_needed": "Матрица локалей, независимые версии текста и файлов, разрешённые каналы использования.",
+      "stop_rule": "Не превращать исторические шесть языковых направлений в гарантию текущего состава исполнителей.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I004",
+      "mode": "AVT_OR_VOICE",
+      "focus_gate_ids": [
+        "TL-QA-006",
+        "TL-QA-026",
+        "TL-QA-028",
+        "TL-QA-030",
+        "TL-QA-032"
+      ],
+      "evidence_needed": "Spoken script, сцена или задача произнесения и контрольное чтение с зафиксированной редакцией.",
+      "stop_rule": "Не записывать окончательный дубль, если произносимый смысл или длительность ещё не согласованы.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I005",
+      "mode": "AVT_OR_VOICE",
+      "focus_gate_ids": [
+        "TL-QA-007",
+        "TL-QA-010",
+        "TL-QA-016",
+        "TL-QA-019",
+        "TL-QA-028"
+      ],
+      "evidence_needed": "Сопоставление исходной и сокращённой реплики, окно времени и согласование смысловых потерь.",
+      "stop_rule": "Запретить сокращение обязательных чисел, отрицаний, условий и оговорок без явного решения владельца смысла.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I006",
+      "mode": "AVT_OR_VOICE",
+      "focus_gate_ids": [
+        "TL-QA-011",
+        "TL-QA-012",
+        "TL-QA-026",
+        "TL-QA-027",
+        "TL-QA-032",
+        "TL-QA-035"
+      ],
+      "evidence_needed": "Словарь произношений, контрольное чтение и лист исправленных артикуляционных конфликтов.",
+      "stop_rule": "Не принимать труднопроизносимую строку только по формальному числу знаков или по красивому демо.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I007",
+      "mode": "CROSS_MODE",
+      "focus_gate_ids": [
+        "TL-QA-013",
+        "TL-QA-021",
+        "TL-QA-023",
+        "TL-QA-031",
+        "TL-QA-035"
+      ],
+      "evidence_needed": "Отдельные заключения языкового редактора и владельца предметных утверждений; при голосе — контроль произношения.",
+      "stop_rule": "Не подменять компетенцию в праве, технике или медицине статусом носителя языка.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I008",
+      "mode": "AVT_OR_VOICE",
+      "focus_gate_ids": [
+        "TL-QA-002",
+        "TL-QA-015",
+        "TL-QA-036",
+        "TL-QA-040",
+        "TL-QA-041",
+        "TL-QA-046",
+        "TL-QA-047"
+      ],
+      "evidence_needed": "Матрица prompt ID, locale, script revision, take и формат получающей АТС; отдельно тест маршрута.",
+      "stop_rule": "Не утверждать, что поставка записей означает настройку или испытание телефонной системы.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I009",
+      "mode": "CASE_EVIDENCE",
+      "focus_gate_ids": [
+        "TL-QA-046",
+        "TL-QA-051",
+        "TL-QA-052"
+      ],
+      "evidence_needed": "Паспорт единицы поставки и отдельный подсчёт исходных строк, локалей и повторных версий.",
+      "stop_rule": "Не считать число аудиофайлов числом переводов, контрактов или исходных сообщений.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I010",
+      "mode": "CASE_EVIDENCE",
+      "focus_gate_ids": [
+        "TL-QA-002",
+        "TL-QA-011",
+        "TL-QA-042",
+        "TL-QA-046",
+        "TL-QA-047"
+      ],
+      "evidence_needed": "Перечень локалей по первичной карточке проекта и подтверждённая заказчиком терминология.",
+      "stop_rule": "Не заменять историческое название языка кодом без согласования и не обещать сертификацию системы оповещения.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I011",
+      "mode": "CASE_EVIDENCE",
+      "focus_gate_ids": [
+        "TL-QA-005",
+        "TL-QA-046",
+        "TL-QA-049"
+      ],
+      "evidence_needed": "Карточка кейса и документ, прямо фиксирующий авторство перевода, если он имеется.",
+      "stop_rule": "Если доказана только запись на двух языках, оставить авторство перевода неизвестным.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I012",
+      "mode": "CASE_EVIDENCE",
+      "focus_gate_ids": [
+        "TL-QA-005",
+        "TL-QA-016",
+        "TL-QA-020",
+        "TL-QA-036",
+        "TL-QA-046"
+      ],
+      "evidence_needed": "Архивная публикация с зафиксированной языковой парой и перечислением этапов; договор отдельно.",
+      "stop_rule": "Не подменять авторскую историю клиентским договором, полным исходником или правом на повторную публикацию.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I013",
+      "mode": "CASE_EVIDENCE",
+      "focus_gate_ids": [
+        "TL-QA-002",
+        "TL-QA-020",
+        "TL-QA-022",
+        "TL-QA-036",
+        "TL-QA-037"
+      ],
+      "evidence_needed": "Источник анонимного описания, подтверждение локали, адаптации и фактически разрешённого голоса для нового проекта.",
+      "stop_rule": "Не раскрывать или додумывать имя клиента, не связывать разные исторические проекты без опоры.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I014",
+      "mode": "AVT_OR_VOICE",
+      "focus_gate_ids": [
+        "TL-QA-003",
+        "TL-QA-028",
+        "TL-QA-029",
+        "TL-QA-030",
+        "TL-QA-036",
+        "TL-QA-048",
+        "TL-QA-049"
+      ],
+      "evidence_needed": "Зафиксированные тип адаптации, монтажная версия, дорожки, актёрские задачи и разрешения.",
+      "stop_rule": "Не обещать lip-sync, чистый M&E или дубляж всего произведения без согласования исходников и объёма.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I015",
+      "mode": "FORMAT_DECISION",
+      "focus_gate_ids": [
+        "TL-QA-003",
+        "TL-QA-021",
+        "TL-QA-024",
+        "TL-QA-048",
+        "TL-QA-049"
+      ],
+      "evidence_needed": "Выбранный формат, аудитория, способ доступного восприятия, спецификация дорожек и права.",
+      "stop_rule": "Не считать отсутствие голоса дефектом текстовой локализации и не считать субтитры автоматически доступными.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I016",
+      "mode": "FORMAT_DECISION",
+      "focus_gate_ids": [
+        "TL-QA-003",
+        "TL-QA-024",
+        "TL-QA-048",
+        "TL-QA-049"
+      ],
+      "evidence_needed": "Список существенных речевых и неречевых событий и проверка применимого требования доступности.",
+      "stop_rule": "Не заявлять соответствие всему WCAG или эквивалентность captions и любого переводного текста.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I017",
+      "mode": "TEXT_ONLY",
+      "focus_gate_ids": [
+        "TL-QA-002",
+        "TL-QA-014",
+        "TL-QA-015",
+        "TL-QA-019",
+        "TL-QA-024",
+        "TL-QA-025",
+        "TL-QA-051",
+        "TL-QA-052"
+      ],
+      "evidence_needed": "Версия ресурсов интерфейса, целевые строки, плейсхолдеры, правила локали и результаты просмотра экранов.",
+      "stop_rule": "Не выпускать строки с потерянными переменными или обрезанным смыслом; перевод не даёт разрешения изменять приложение.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I018",
+      "mode": "SCOPE_DECISION",
+      "focus_gate_ids": [
+        "TL-QA-002",
+        "TL-QA-003",
+        "TL-QA-031",
+        "TL-QA-035",
+        "TL-QA-036",
+        "TL-QA-037"
+      ],
+      "evidence_needed": "Раздельная датированная проверка письменного направления и актуальной доступности нужной голосовой локали.",
+      "stop_rule": "Не смешивать число языков каталога с числом языков переводческой услуги или обещанием немедленного заказа.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I019",
+      "mode": "AVT_OR_VOICE",
+      "focus_gate_ids": [
+        "TL-QA-006",
+        "TL-QA-007",
+        "TL-QA-016",
+        "TL-QA-026",
+        "TL-QA-028",
+        "TL-QA-041",
+        "TL-QA-044"
+      ],
+      "evidence_needed": "Утверждённая задача обучения или музейный факт, словарь имён, spoken script и итоговая языковая проверка.",
+      "stop_rule": "Не выводить иностранную локаль или авторство перевода из одного опубликованного демо.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I020",
+      "mode": "CASE_EVIDENCE",
+      "focus_gate_ids": [
+        "TL-QA-002",
+        "TL-QA-005",
+        "TL-QA-046",
+        "TL-QA-049"
+      ],
+      "evidence_needed": "Карточка конкретного аудиогида и сведения о фактическом языке, версии и праве на демонстрацию.",
+      "stop_rule": "Не присваивать всем аудиогидам одну языковую пару или считать каждое демо самостоятельным контрактом.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I021",
+      "mode": "CASE_EVIDENCE",
+      "focus_gate_ids": [
+        "TL-QA-006",
+        "TL-QA-007",
+        "TL-QA-016",
+        "TL-QA-020",
+        "TL-QA-028"
+      ],
+      "evidence_needed": "Тип источника и роль автора примера: учебное упражнение, редакционный разбор или документированный заказ.",
+      "stop_rule": "Не называть учебный перевод коммерческим кейсом студии или доказательством клиентского результата.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I022",
+      "mode": "CROSS_MODE",
+      "focus_gate_ids": [
+        "TL-QA-016",
+        "TL-QA-020",
+        "TL-QA-031",
+        "TL-QA-033",
+        "TL-QA-041",
+        "TL-QA-042",
+        "TL-QA-046"
+      ],
+      "evidence_needed": "Раздельные решения о точности письменной версии, естественности речи и соответствии финальной поставки выбранному формату.",
+      "stop_rule": "Не пропускать значимую языковую ошибку из-за хорошего мастеринга; при text-only не требовать аудиофайл.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I023",
+      "mode": "SCOPE_DECISION",
+      "focus_gate_ids": [
+        "TL-QA-003",
+        "TL-QA-005",
+        "TL-QA-016",
+        "TL-QA-020",
+        "TL-QA-044",
+        "TL-QA-045"
+      ],
+      "evidence_needed": "Действующая редакция применимого стандарта, его область, договорный профиль и подтверждение реальных проверок.",
+      "stop_rule": "Не выводить наличие сертификата или соответствие всем требованиям из ссылки на стандарт или его аннотацию.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "intent_id": "TL-I024",
+      "mode": "CROSS_MODE",
+      "focus_gate_ids": [
+        "TL-QA-015",
+        "TL-QA-041",
+        "TL-QA-045",
+        "TL-QA-046",
+        "TL-QA-051",
+        "TL-QA-052",
+        "TL-QA-053",
+        "TL-QA-054",
+        "TL-QA-055"
+      ],
+      "evidence_needed": "Дельта исходника, идентификаторы затронутых локалей и версий, список повторных языковых и технических проверок.",
+      "stop_rule": "Не поставлять смешанные редакции; не обновлять незатронутые локали без причины и не объявлять регресс пройденным без результата.",
+      "review_state": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    }
+  ]
+}

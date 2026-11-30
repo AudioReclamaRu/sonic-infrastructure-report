@@ -125,6 +125,11 @@ jobs:
           python tools/check_translation_localization_kb.py validate
           python -m unittest tools.tests.test_translation_localization_kb -v
 
+      - name: Translation intent evidence packets and conditional review plans
+        run: |
+          node tools/translation_intent_packet.mjs --check
+          node tools/tests/test_translation_intent_packet.mjs
+
       - name: First-party November organic attention and anti-fabrication gate
         run: |
           python tools/check_attention_gsc_november.py validate
