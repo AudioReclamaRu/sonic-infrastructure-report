@@ -31,6 +31,26 @@ class TestCQSearchEvidence(unittest.TestCase):
     def test_baseline_covers_136_answers_but_only_10_pages(self):
         self.assertEqual(check_graph(self.data), (136, 106, 10))
 
+    def test_presentation_route_uses_exact_observed_page_without_claiming_cq_traffic(self):
+        summary = page_summary(self.data)
+        membership = {p["route_id"]: p["linked_question_ids"] for p in summary["pages"]}
+        self.assertEqual(sum(bool(ids) for ids in membership.values()), 8)
+        self.assertEqual(membership["presentation_voiceover_production"], ["CQ-089"])
+        self.assertNotIn("CQ-089", membership["video_voiceover_production"])
+        q = make_search_evidence("CQ-089", self.data)
+        pages = q["organic_search"]["observed_page_associations"]
+        self.assertEqual([p["route_id"] for p in pages], ["presentation_voiceover_production"])
+        self.assertIsNone(q["organic_search"]["question_specific_impressions"])
+        self.assertIsNone(q["organic_search"]["question_specific_clicks"])
+
+    def test_presentation_route_regression_is_rejected(self):
+        crosswalk = "knowledge/AGENT_136_COMPETENCE_CROSSWALK.v1.json"
+        row = next(r for r in self.data["answers"][crosswalk]["links"] if r["query_id"] == "CQ-089")
+        row["service_route_id"] = "video_voiceover_production"
+        row["service_url"] = "https://www.audio-reclama.ru/audio/ozvuchka-video.html"
+        with self.assertRaisesRegex(PacketError, "evidence page/CQ overlap"):
+            check_graph(self.data)
+
     def test_exact_page_aggregate_uses_only_distinct_urls(self):
         page = page_summary(self.data)
         self.assertEqual(page["selected_page_level_totals"]["clicks"], 46)

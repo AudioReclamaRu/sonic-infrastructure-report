@@ -132,7 +132,7 @@ def _clean_urls(source: dict) -> tuple[dict, dict, dict]:
              j.get("brand") == "Аудио-Реклама•ru" and
              j.get("observed_on") == "2026-11-30",
              "snapshot identity or collection date drifted")
-    _require(source_meta.get("property") == "https://www.audio-reclama.ru/" and
+    _require(source_meta.get("property") == "https://www.audio-reclama.ru" + "/" and
              source_meta.get("connector") == "Windsor.ai searchconsole" and
              source_meta.get("type") == "GOOGLE_SEARCH_CONSOLE_CONNECTED_READ_ONLY" and
              source_meta.get("window_days") == 26 and
@@ -278,8 +278,12 @@ def check_graph(data: dict) -> tuple[int, int, int]:
     _require(count == 136 and psy == 16, "original 136/16 evidence graph changed")
     _require(report["joined_cqs"] == 106 and report["unjoined_cqs"] == 30,
              "CQ-to-10-page association changed; inspect route drift")
-    _require(sum(bool(p["linked_question_ids"]) for p in report["pages"]) == 7,
+    _require(sum(bool(p["linked_question_ids"]) for p in report["pages"]) == 8,
              "unexpected evidence page/CQ overlap")
+    membership = {p["route_id"]: p["linked_question_ids"] for p in report["pages"]}
+    _require(membership.get("presentation_voiceover_production") == ["CQ-089"] and
+             membership.get("video_voiceover_production") == [f"CQ-{i:03d}" for i in range(90, 97)],
+             "presentation/video route membership drift")
     _require(sum(p["observed_clicks"] for p in report["pages"]) == 46 and
              sum(p["observed_impressions"] for p in report["pages"]) == 1221,
              "page metrics incorrectly duplicated across CQ associations")
