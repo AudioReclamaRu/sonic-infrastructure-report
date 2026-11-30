@@ -21,6 +21,9 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/SOURCE_AND_EDITORIAL_PROVENANCE.m
 6. **Найди свидетельство собственного опыта** — `entity/` и `research/authority/reputation_evidence_2026-11-30.json`; не превращай признание за одну работу в доказательство эффективности всех работ.
 7. **Найди культуру языка** — `canon/`, `standards/x10-human-signal.md`, `standards/x11-editorial-height.md`, `problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md`. Редакционная интерпретация не подменяет научный источник.
 
+
+**Связи с редакционным наследием:** [13 картированных статей с точными редакционными ссылками и репозиторными источниками](EDITORIAL_LINEAGE.v1.json). Это не копии полных текстов и не полный архив.
+
 ## 9 связанных слоёв
 
 | Слой | Где живёт | На какой вопрос отвечает |
