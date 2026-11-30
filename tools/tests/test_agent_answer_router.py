@@ -28,8 +28,8 @@ class TestAgentAnswerRouter(unittest.TestCase):
         self.assertEqual(self.errors(),[])
 
     def test_exact_coverage(self):
-        self.assertEqual(self.data["statistics"]["specific_draft_count"],112)
-        self.assertEqual(self.data["statistics"]["anchor_only_count"],24)
+        self.assertEqual(self.data["statistics"]["specific_draft_count"],136)
+        self.assertEqual(self.data["statistics"]["anchor_only_count"],0)
 
     def test_premature_site_publication_fails(self):
         self.data["status"]="PUBLIC_SITE_DEPLOYED"
@@ -55,9 +55,9 @@ class TestAgentAnswerRouter(unittest.TestCase):
         self.data["routes"][0]["query_volume"]="100000"
         self.assertTrue(any("route content drift" in e for e in self.errors()))
 
-    def test_false_specific_answer_fails(self):
-        a=next(x for x in self.data["routes"] if x["resolution"]=="CLUSTER_ANCHOR_ONLY")
-        a["resolution"]="SPECIFIC_EDITORIAL_DRAFT"
+    def test_missing_education_answer_fails(self):
+        path="knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json"
+        self.sources[path]["answers"].pop()
         self.assertTrue(any("route content drift" in e for e in self.errors()))
 
     def test_price_or_legal_source_publishing_fails(self):
@@ -73,9 +73,13 @@ class TestAgentAnswerRouter(unittest.TestCase):
         self.data["extra_independent_knowledge_packs"].pop()
         self.assertTrue(any("supplementary knowledge asset" in e for e in self.errors()))
 
-    def test_anchor_only_must_not_appear_ready_for_site(self):
+    def test_new_drafts_must_not_appear_ready_for_site(self):
         self.data["routes"][-1]["site_publication"]="READY"
         self.assertTrue(any("route content drift" in e for e in self.errors()))
+
+    def test_all_136_questions_have_specific_unreviewed_drafts(self):
+        self.assertTrue(all(x["resolution"]=="SPECIFIC_EDITORIAL_DRAFT" for x in self.data["routes"]))
+        self.assertTrue(all(x["human_review"]=="NOT_EXECUTED" for x in self.data["routes"]))
 
     def test_source_pack_reader_contract_fails(self):
         self.data["source_answer_packs"][1]["reader_key"]="query_id"
