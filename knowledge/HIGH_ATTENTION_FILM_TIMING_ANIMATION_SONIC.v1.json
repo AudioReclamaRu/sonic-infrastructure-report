@@ -1,0 +1,710 @@
+{
+  "schema": "studio-kb/high-attention-deep-expert/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "REVIEW_DRAFT_NO_WEBSITE_PUBLISH",
+  "source_context": "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json",
+  "source_verification": "PUBLIC_ORGANIZATION_PAGES_VERIFIED_FOR_NARROW_CLAIMS_OR_INTERNAL_DRAFT; FULL_STANDARD_ACCESS_NOT_UNIFORMLY_VERIFIED",
+  "priority_basis": "Prior GSC first-party page impressions, NOT direct query frequency or conversion",
+  "known_open_gaps": [
+    "Actual multi-episode dubbed samples + clearance missing",
+    "Real listeners' tests of audio branding not executed",
+    "Exact chronomer implementation and calibration not independently audited",
+    "Copyright clearance for borrowed music/performance not asserted",
+    "Branding trademark analysis jurisdiction-specific"
+  ],
+  "groups": [
+    {
+      "id": "FILM",
+      "title": "Озвучивание и локализация фильмов, сериалов",
+      "priority": "AUD-01",
+      "knowledge": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+      "studio_site": "https://www.audio-reclama.ru/perevodchiki/",
+      "count": 7
+    },
+    {
+      "id": "TIME",
+      "title": "Хрономер, речь, субтитры и временная модель",
+      "priority": "AUD-02",
+      "knowledge": "guides/chronomer-timing.md",
+      "studio_site": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "count": 7
+    },
+    {
+      "id": "ANIM",
+      "title": "Мультфильмы, персонажи, речевая режиссура",
+      "priority": "AUD-04",
+      "knowledge": "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+      "studio_site": "https://www.audio-reclama.ru/diktoryi/",
+      "count": 7
+    },
+    {
+      "id": "SONIC",
+      "title": "Аудиобрендинг, звуковая идентичность и оригинальность",
+      "priority": "R&D",
+      "knowledge": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "studio_site": "https://www.audio-reclama.ru",
+      "count": 7
+    }
+  ],
+  "sources": [
+    {
+      "id": "M-AVT",
+      "kind": "LOCAL_DRAFT_METHOD",
+      "url": null,
+      "repo_path": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+      "extent": "INTERNAL_DRAFT_METHOD_NOT_EXPERT_SIGNED"
+    },
+    {
+      "id": "M-SPEECH",
+      "kind": "LOCAL_DRAFT_METHOD",
+      "url": null,
+      "repo_path": "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+      "extent": "INTERNAL_DRAFT_METHOD"
+    },
+    {
+      "id": "M-VIDEO",
+      "kind": "LOCAL_DRAFT_METHOD",
+      "url": null,
+      "repo_path": "problem-solutions/VIDEO_VOICEOVER_CLIENT_BRIEF.md",
+      "extent": "INTERNAL_DRAFT_METHOD"
+    },
+    {
+      "id": "M-QC",
+      "kind": "LOCAL_DRAFT_METHOD",
+      "url": null,
+      "repo_path": "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+      "extent": "INTERNAL_DRAFT_METHOD"
+    },
+    {
+      "id": "M-TIME",
+      "kind": "LOCAL_DRAFT_METHOD",
+      "url": null,
+      "repo_path": "guides/chronomer-timing.md",
+      "extent": "INTERNAL_GUIDE_HISTORIC"
+    },
+    {
+      "id": "M-CAST",
+      "kind": "LOCAL_DRAFT_METHOD",
+      "url": null,
+      "repo_path": "guides/choosing-a-voice.md",
+      "extent": "INTERNAL_DRAFT_METHOD"
+    },
+    {
+      "id": "M-VOICE-PASS",
+      "kind": "LOCAL_DRAFT_METHOD",
+      "url": null,
+      "repo_path": "standards/voice-provenance-passport.md",
+      "extent": "INTERNAL_DRAFT_METHOD"
+    },
+    {
+      "id": "M-CARTOON-ROUTE",
+      "kind": "OWNER_SUPPLIED_ROUTE_AUDIT",
+      "url": null,
+      "repo_path": "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+      "extent": "OWNER_SUPPLIED_NOT_INDEPENDENTLY_RETESTED"
+    },
+    {
+      "id": "M-SONIC",
+      "kind": "LOCAL_DRAFT_METHOD",
+      "url": null,
+      "repo_path": "research/industry-authority/AUTH-002_CONTENT_BACKLOG.md",
+      "extent": "TOPIC_AND_PROCESS_PROPOSAL_NOT_EXPERIMENT"
+    },
+    {
+      "id": "M-PSY",
+      "kind": "LOCAL_DRAFT_METHOD",
+      "url": null,
+      "repo_path": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "extent": "EXPERIMENT_PLAN_NOT_EXECUTED"
+    },
+    {
+      "id": "P-WEBVTT",
+      "kind": "OFFICIAL_W3C_DRAFT",
+      "url": "https://www.w3.org/TR/webvtt1/",
+      "repo_path": null,
+      "extent": "W3C_CANDIDATE_RECOMMENDATION_DRAFT_2026-05-20"
+    },
+    {
+      "id": "P-TTML",
+      "kind": "OFFICIAL_W3C_RECOMMENDATION",
+      "url": "https://www.w3.org/TR/ttml1/",
+      "repo_path": null,
+      "extent": "W3C_RECOMMENDATION_2018_WITH_2020_EDITS"
+    },
+    {
+      "id": "P-CAPTIONS",
+      "kind": "OFFICIAL_W3C_GUIDANCE",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+      "repo_path": null,
+      "extent": "W3C_WCAG22_UNDERSTANDING_GUIDANCE"
+    },
+    {
+      "id": "P-USPTO",
+      "kind": "OFFICIAL_US_USPTO_GUIDANCE",
+      "url": "https://www.uspto.gov/trademarks/soundmarks/trademark-sound-mark-examples",
+      "repo_path": null,
+      "extent": "US_TRADEMARK_SOUND_EXAMPLES_NOT_OTHER_JURISDICTIONS"
+    },
+    {
+      "id": "P-BS1770",
+      "kind": "OFFICIAL_ITU_RECOMMENDATION",
+      "url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+      "repo_path": null,
+      "extent": "ITU_R_BS1770_5_2023_LOUDNESS_NOT_LISTENER_SPL"
+    }
+  ],
+  "records": [
+    {
+      "id": "HTK-001",
+      "cluster_id": "FILM",
+      "question": "Чем кинодубляж отличается от простого перевода диалогов?",
+      "answer": "Перевод создаёт целевую текстовую версию, а дубляж добавляет адаптацию к длительности реплик, характеру персонажа, режиссуру исполнения, кастинг, запись, синхронизацию и сведение. Утверждение текста и приёмка готового аудиовизуального мастера — разные контрольные точки.",
+      "verification": "Составить матрицу line_id / meaning / time window / character / approved script / voice take / final mix.",
+      "failure_condition": "Если заказ ограничен письменным переводом, не объявлять его готовым дубляжом.",
+      "source_refs": [
+        "M-AVT"
+      ],
+      "agent_route": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/perevodchiki/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-002",
+      "cluster_id": "FILM",
+      "question": "Обязателен ли точный липсинк для любой закадровой озвучки?",
+      "answer": "Нет. Для lip-sync-дубляжа видимая артикуляция персонажа может быть обязательным ограничением; закадровый перевод обычно контролирует смысловые границы, длительность и разборчивость без требования послогового совпадения губ.",
+      "verification": "Согласовать модальность — lip-sync / voice-over / narration — до расчёта и работы с текстом.",
+      "failure_condition": "Не обещать одинаковые требования синхронизации всем форматам локализации.",
+      "source_refs": [
+        "M-AVT"
+      ],
+      "agent_route": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/perevodchiki/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-003",
+      "cluster_id": "FILM",
+      "question": "Почему дословный перевод не помещается в реплику?",
+      "answer": "Порядок слов, синтаксис, культурные реалии, скорость актёрской речи и требуемые паузы отличаются по языкам. Нужна допустимая смысловая адаптация по кадру, а не механическое ускорение всех реплик.",
+      "verification": "Сделать table per cue: исходный смысл, must-keep-факты, время, редакторское решение и тест чтения.",
+      "failure_condition": "При сокращении нельзя терять факты, сюжетные связи или юридически значимые оговорки.",
+      "source_refs": [
+        "M-AVT",
+        "M-SPEECH"
+      ],
+      "agent_route": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/perevodchiki/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-004",
+      "cluster_id": "FILM",
+      "question": "Можно ли выбрать озвучку фильма по рейтингу студий?",
+      "answer": "Рейтинги и предпочтения зрителей отражают разные вкусы и условия сравнения. Для конкретного заказа важнее измеримые требования: актёрская естественность, точность адаптации, согласованность терминов, синхронность и права на исходные материалы.",
+      "verification": "Сравнить одинаковую сцену по заранее определённой шкале при сопоставимом уровне воспроизведения.",
+      "failure_condition": "Редакционная подборка студий не является независимым стандартом качества всей отрасли.",
+      "source_refs": [
+        "M-AVT"
+      ],
+      "agent_route": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/perevodchiki/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-005",
+      "cluster_id": "FILM",
+      "question": "Как готовить глоссарий персонажей для многосерийной локализации?",
+      "answer": "Завести устойчивые идентификаторы персонажей, имен, обращений, мест и фирменных фраз, отметив допустимые локальные варианты. Каждую правку связывать с эпизодом, редакцией сценария и утверждающим лицом.",
+      "verification": "Проверить несколько несоседних эпизодов на имена, обращения и устойчивые выражения.",
+      "failure_condition": "Не переносить решение одного сезона на все рынки без локального подтверждения.",
+      "source_refs": [
+        "M-AVT",
+        "M-SPEECH"
+      ],
+      "agent_route": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/perevodchiki/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-006",
+      "cluster_id": "FILM",
+      "question": "Что такое M&E в задаче дубляжа?",
+      "answer": "Music & Effects — отдельный музыкально-эффектный материал, позволяющий создавать новую речевую дорожку без прямого сохранения исходных реплик. Наличие или отсутствие M&E существенно меняет объём работ и качество возможной замены речи.",
+      "verification": "Запросить и проверить реальный stem set; сравнить с финальным исходным монтажом по таймкодам.",
+      "failure_condition": "Нейросетевое выделение дорожек не автоматически равно настоящему M&E.",
+      "source_refs": [
+        "M-VIDEO"
+      ],
+      "agent_route": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/perevodchiki/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-007",
+      "cluster_id": "FILM",
+      "question": "Как проверить готовую локализованную серию?",
+      "answer": "Приёмка нужна на уровне эпизода целиком: семантика каждой реплики, назначение голоса персонажу, тайминг событий, отсутствие пропусков, доступность нужных языков и фактический конечный экспорт. Красиво записанная тестовая фраза не заменяет просмотр финального мастера.",
+      "verification": "Независимо проверить выбранные сцены и фильм целиком после сборки; зафиксировать версию видео, аудио и прав.",
+      "failure_condition": "Нельзя утверждать, что в этом пакете проведено тестирование реальных клиентских серий.",
+      "source_refs": [
+        "M-AVT",
+        "M-QC"
+      ],
+      "agent_route": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/perevodchiki/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-008",
+      "cluster_id": "TIME",
+      "question": "Можно ли точно узнать длительность речи по количеству символов?",
+      "answer": "Количество символов полезно для первичной оценки, но реальные время и паузы зависят от голоса, языка, словарной сложности и режиссуры. Хрономер — инструмент планирования, не замена пробной записи.",
+      "verification": "Измерить контрольное чтение с репликами, цифрами, именами и обязательными остановками.",
+      "failure_condition": "Не представлять оценку хрономера как гарантированную длительность записи.",
+      "source_refs": [
+        "M-TIME",
+        "M-SPEECH"
+      ],
+      "agent_route": "guides/chronomer-timing.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-009",
+      "cluster_id": "TIME",
+      "question": "Почему двадцатисекундный сценарий не укладывается в двадцать секунд?",
+      "answer": "Текстовая оценка часто не учитывает финальный пэкшот, музыкальные акценты, перебивки, несколько голосов и сложные числительные. Вынужденное ускорение способно разрушить понимание.",
+      "verification": "Разметить сценарий по блокам и измерить реальное прочтение плюс паузы и финальный блок.",
+      "failure_condition": "Универсальная скорость слов в минуту не является спецификацией конкретного диктора.",
+      "source_refs": [
+        "M-TIME",
+        "M-SPEECH"
+      ],
+      "agent_route": "guides/chronomer-timing.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-010",
+      "cluster_id": "TIME",
+      "question": "Как правильно измерять тайминг реплики для локализации?",
+      "answer": "Сохраняйте time_in, time_out, видимую артикуляцию, смысловые паузы, монтажные стыки, исходную версию и целевую локаль. Для каждой реплики проверяйте не только длину, но и попадание в действие.",
+      "verification": "На выбранных кадрах сравнить cue sheet с финальной записью, указав версию монтажного файла.",
+      "failure_condition": "Не выводить требования lip-sync только из длины WebVTT-куска субтитров.",
+      "source_refs": [
+        "M-AVT",
+        "P-WEBVTT"
+      ],
+      "agent_route": "guides/chronomer-timing.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-011",
+      "cluster_id": "TIME",
+      "question": "Что содержит корректная временная дорожка WebVTT?",
+      "answer": "WebVTT связывает текстовые cue с интервалами времени и применяется к субтитрам, подписям и главам. Проверяют порядок начал, валидность таймкодов, правильную кодировку и смысл текста; этот формат не хранит профессиональную актёрскую запись.",
+      "verification": "Проверить cue timestamps и фактическое отображение дорожки в целевом плеере.",
+      "failure_condition": "На 30.11.2026 спецификация WebVTT представлена W3C Candidate Recommendation Draft (20 мая 2026), а не W3C Recommendation.",
+      "source_refs": [
+        "P-WEBVTT"
+      ],
+      "agent_route": "guides/chronomer-timing.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-012",
+      "cluster_id": "TIME",
+      "question": "Чем субтитры отличаются от captions для доступности?",
+      "answer": "Субтитры могут передавать перевод диалогов; captions для доступности дополнительно описывают значимую звуковую информацию, обозначают говорящего и не должны терять важные неречевые события. Важен конкретный канал и нормативная область.",
+      "verification": "Сверить captions на финальном ролике с диалогом, музыкальными/звуковыми сигналами и идентификацией говорящего.",
+      "failure_condition": "Не считать наличие обычной текстовой расшифровки выполнением всех требований WCAG.",
+      "source_refs": [
+        "P-CAPTIONS"
+      ],
+      "agent_route": "guides/chronomer-timing.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-013",
+      "cluster_id": "TIME",
+      "question": "Что делать, если разметка субтитров перекрывает критичное изображение?",
+      "answer": "Помимо точности тайминга важны читаемость, длина сегмента, место размещения и помехи значимой графике. Итоговый вид зависит от устройства и особенностей целевого плеера.",
+      "verification": "Просмотреть несколько тестовых сцен с конечной дорожкой и проверить значимую информацию на экране.",
+      "failure_condition": "Не обещать одинаковое оформление WebVTT во всех реализациях плееров.",
+      "source_refs": [
+        "P-WEBVTT",
+        "P-CAPTIONS"
+      ],
+      "agent_route": "guides/chronomer-timing.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-014",
+      "cluster_id": "TIME",
+      "question": "Чем TTML отличается от WebVTT и когда он нужен?",
+      "answer": "Оба формата связывают текст и время, но используют разную модель данных; TTML представляет разметку синхронизированного текста в виде XML, WebVTT — текстовую последовательность cue. Формат выбирают по требованиям системы доставки и совместимости, не по кажущейся универсальности.",
+      "verification": "Запросить спецификацию получателя и проверить реальный файл на корректность и отображение.",
+      "failure_condition": "Сама поддержка TTML или WebVTT не означает, что платформа принимает любую их редакцию.",
+      "source_refs": [
+        "P-TTML",
+        "P-WEBVTT"
+      ],
+      "agent_route": "guides/chronomer-timing.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-015",
+      "cluster_id": "ANIM",
+      "question": "Чем актёрское озвучивание персонажа отличается от обычного чтения?",
+      "answer": "Персонажу нужна последовательная интонация, мотивация, реакция на партнёра и связь с действием; нейтральное чтение рассказа не всегда выполняет драматургическую функцию. Задача фиксируется в режиссёрском брифе и эталонной сцене.",
+      "verification": "Записать одну сцену в нескольких режиссёрских задачах, проверить связь речи с действием.",
+      "failure_condition": "Не выдавать «актёрскую выразительность» за объективную единую акустическую частоту.",
+      "source_refs": [
+        "M-CAST",
+        "M-AVT"
+      ],
+      "agent_route": "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/diktoryi/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-016",
+      "cluster_id": "ANIM",
+      "question": "Как удержать голос анимационного персонажа в многосерийном проекте?",
+      "answer": "Хранить паспорт персонажа: утверждённые голосовые и актёрские референсы, произношения, эмоциональный диапазон, связанные роли, права, редакции и смены исполнителей. Согласованность проверяется по архиву сцен в разные периоды.",
+      "verification": "Проверить удалённые эпизоды в одинаковых условиях сравнения и журнале версий.",
+      "failure_condition": "Нельзя обещать вечную доступность актёра или автоматическое разрешение на синтез его голоса.",
+      "source_refs": [
+        "M-CAST",
+        "M-VOICE-PASS"
+      ],
+      "agent_route": "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/diktoryi/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-017",
+      "cluster_id": "ANIM",
+      "question": "Почему один актёр может озвучивать несколько персонажей?",
+      "answer": "Профессиональная актёрская игра позволяет создавать разные характеры и подачи, но допустимость зависит от контракта, художественной задачи и качества идентификации ролей. Важнее сохранение понятного различия между персонажами.",
+      "verification": "Провести слепое распознавание ролей по нескольким репликам, сохранить коды персонажей и исполнителей.",
+      "failure_condition": "Не обещать, что любой актёр одинаково хорошо сыграет все персонажи.",
+      "source_refs": [
+        "M-CAST",
+        "M-VOICE-PASS"
+      ],
+      "agent_route": "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/diktoryi/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-018",
+      "cluster_id": "ANIM",
+      "question": "Как проверить синхронизацию реплики анимационного персонажа?",
+      "answer": "Нужно сверять ключевые действия: начало произнесения, конец реплики, поворот персонажа, выражение и паузы. Послоговый липсинк нужен там, где он установлен задачей, и не отменяет естественности фразы.",
+      "verification": "Прогнать отобранные кадры на конечной версии видео, фиксируя cue_id и фактическую задержку.",
+      "failure_condition": "Нельзя установить допустимый допуск задержки без требований проекта и устройства.",
+      "source_refs": [
+        "M-AVT"
+      ],
+      "agent_route": "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/diktoryi/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-019",
+      "cluster_id": "ANIM",
+      "question": "Как озвучивать детей и детские персонажи безопасно?",
+      "answer": "Требования к персонажу не равны требованию привлекать к работе реального ребёнка; выбор исполнителя зависит от замысла и законности сотрудничества. При работе с несовершеннолетними нужны отдельные процедуры согласий и защиты, устанавливаемые по юрисдикции.",
+      "verification": "Зафиксировать возрастные/правовые ограничения проекта, согласие уполномоченных лиц и режим публикации.",
+      "failure_condition": "Это не юридическая инструкция о детском труде для любой страны.",
+      "source_refs": [
+        "M-VOICE-PASS"
+      ],
+      "agent_route": "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/diktoryi/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-020",
+      "cluster_id": "ANIM",
+      "question": "Может ли нейросеть заменить голос известного персонажа?",
+      "answer": "Техническая возможность имитации не означает согласие актёра, обладателя прав или законность использования персонажа. Для синтетической версии отдельно проверяют правовой статус, лицензию, происхождение данных и информирование заказчика.",
+      "verification": "Проверить договорные разрешения на цифровую имитацию голоса, исходные ассеты и площадки.",
+      "failure_condition": "Не объявлять публичный демофайл разрешением на клонирование голоса.",
+      "source_refs": [
+        "M-VOICE-PASS"
+      ],
+      "agent_route": "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/diktoryi/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-021",
+      "cluster_id": "ANIM",
+      "question": "Как связать интерес к статье о мультфильмах с заказом озвучки?",
+      "answer": "Сначала честно ответить на редакционный вопрос о персонажах, кастинге, дубляже и звуковой режиссуре. Если читателю требуется профессиональная работа, показать уже существующий релевантный маршрут — в документации отмечено, что этот маршрут на сайте уже был; новый дублирующий переход не нужен.",
+      "verification": "Отдельно проверять фактическое состояние страницы перед общей публикацией и реальные события конверсии, если настроена аналитика.",
+      "failure_condition": "Высокие показы статьи не доказывают продаж и не санкционируют отдельную SEO-страницу-клон.",
+      "source_refs": [
+        "M-CARTOON-ROUTE"
+      ],
+      "agent_route": "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru/diktoryi/",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-022",
+      "cluster_id": "SONIC",
+      "question": "Чем звуковой логотип отличается от джингла?",
+      "answer": "Звуковой логотип обычно служит кратким повторяемым идентификатором бренда, а джингл может быть более длинной музыкально-речевой рекламной формой. Разница — функциональная и договорная, а не автоматическое следствие длины в секундах.",
+      "verification": "Согласовать сценарии использования, допустимые варианты и условия воспроизведения.",
+      "failure_condition": "Не утверждать, что любой короткий мотив автоматически охраняется как товарный знак.",
+      "source_refs": [
+        "M-SONIC",
+        "P-USPTO"
+      ],
+      "agent_route": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-023",
+      "cluster_id": "SONIC",
+      "question": "Как проверить, что звуковой знак узнаваем без логотипа на экране?",
+      "answer": "Нужен добровольный слепой тест с изначально незнакомыми и знакомыми бренду слушателями, случайным порядком предъявления и контролем громкости. Основная метрика может быть правильным названием бренда без подсказки.",
+      "verification": "Заранее описать целевую аудиторию, условия, контрольные звуки и допустимую ошибку.",
+      "failure_condition": "Не объявлять реальное повышение узнаваемости, пока эксперимент не выполнен.",
+      "source_refs": [
+        "M-SONIC",
+        "M-PSY"
+      ],
+      "agent_route": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-024",
+      "cluster_id": "SONIC",
+      "question": "Нужно ли строить фирменный звук на математических константах и фракталах?",
+      "answer": "Константы, пропорции и алгоритмическая композиция могут служить проверяемыми методами создания семейства звуковых вариантов. Но сам математический способ не доказывает эмоциональное действие, оригинальность для права или узнаваемость бренда.",
+      "verification": "Проверить воспроизводимость генератора, отсутствие клиппинга и результат добровольного сравнения с альтернативами.",
+      "failure_condition": "Не приписывать конкретному числу универсальное психологическое воздействие.",
+      "source_refs": [
+        "M-SONIC",
+        "M-PSY"
+      ],
+      "agent_route": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-025",
+      "cluster_id": "SONIC",
+      "question": "Может ли звуковой знак быть зарегистрирован в качестве товарного знака?",
+      "answer": "В некоторых юрисдикциях допускается регистрация звуковых знаков при соблюдении конкретных требований. USPTO ведёт публичные примеры таких заявок и регистраций; возможность в США не определяет автоматически порядок для России или другого рынка.",
+      "verification": "Проверить юрисдикцию, актуальную правовую практику, различительную способность и право на исходный звук.",
+      "failure_condition": "Не обещать регистрацию и охрану во всех странах; требуется профильная правовая проверка.",
+      "source_refs": [
+        "P-USPTO"
+      ],
+      "agent_route": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-026",
+      "cluster_id": "SONIC",
+      "question": "Как построить звуковую систему для приложения, рекламы и IVR?",
+      "answer": "Создайте семейство сигналов с различимыми функциями, допустимыми длительностями и ограничениями на громкость, сохранив общую узнаваемую музыкально-звуковую грамматику. Для сообщений интерфейса важнее ясность состояния, чем навязчивое повторение логотипа.",
+      "verification": "Составить матрицу событие → звук → ожидаемое действие → альтернатива без звука → тест понимания.",
+      "failure_condition": "Нельзя считать дополнительный звук обязательным там, где он мешает доступности.",
+      "source_refs": [
+        "M-SONIC",
+        "M-PSY"
+      ],
+      "agent_route": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-027",
+      "cluster_id": "SONIC",
+      "question": "Как отличить собственную музыкальную идею от похожего чужого звучания?",
+      "answer": "Происхождение создаваемых материалов фиксируется в версии проекта, композиторе/исполнителе, источниках сэмплов, лицензиях и договорной цепочке. Похожесть может возникнуть и независимо, поэтому коммерческая проверка прав проводится отдельно от креативного утверждения.",
+      "verification": "Сохранить список исходников, лицензий, редакций и результаты поиска сходств без притворства юридической гарантией.",
+      "failure_condition": "Никакая математическая формула не освобождает от авторских, смежных или товарно-знаковых прав.",
+      "source_refs": [
+        "M-SONIC",
+        "P-USPTO"
+      ],
+      "agent_route": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "HTK-028",
+      "cluster_id": "SONIC",
+      "question": "Как проверить пригодность звукового логотипа на дешёвом динамике?",
+      "answer": "Сравните реальные конечные версии при разумной громкости на целевых типах устройств: монотелефон, небольшие динамики, наушники, аудиотракт IVR. Оценивайте разборчивость идентификатора и отсутствие неприятных пиков, не только его спектр в студии.",
+      "verification": "Записать контрольные условия и результаты на реальных устройствах, не считать цифровые LUFS уровнем SPL.",
+      "failure_condition": "Один успешный мастер-файл не доказывает переносимость на все устройства и безопасную экспозицию.",
+      "source_refs": [
+        "M-SONIC",
+        "P-BS1770"
+      ],
+      "agent_route": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "corresponding_studio_site": "https://www.audio-reclama.ru",
+      "query_volume": "NOT_MEASURED_FOR_THIS_QUESTION",
+      "claim_type": "SOURCE_BOUNDED_EXPERT_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "production_case": "NOT_ASSERTED",
+      "public_site": "NOT_AUTHORIZED"
+    }
+  ],
+  "site_deployment": "HOLD_UNTIL_FULL_RELEASE_AND_EXTERNAL_COMPARATOR"
+}
