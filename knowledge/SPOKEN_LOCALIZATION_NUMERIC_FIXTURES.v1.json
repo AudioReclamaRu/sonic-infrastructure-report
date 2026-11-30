@@ -1,0 +1,201 @@
+{
+  "schema": "spoken-localization-synthetic-fixtures/1",
+  "date": "2026-11-30",
+  "status": "synthetic_semantic_tests_only",
+  "human_review": "NOT_EXECUTED",
+  "audio_trial": "NOT_EXECUTED",
+  "site_publication": "NOT_AUTHORIZED",
+  "related_gates": [
+    "TL-QA-019",
+    "TL-QA-026",
+    "TL-QA-040",
+    "TL-QA-042"
+  ],
+  "fixtures": [
+    {
+      "id": "N01",
+      "type": "decimal",
+      "input": "1,250",
+      "locale": "en-US",
+      "expected": "1250"
+    },
+    {
+      "id": "N02",
+      "type": "decimal",
+      "input": "1,250",
+      "locale": "de-DE",
+      "expected": "1.250"
+    },
+    {
+      "id": "N03",
+      "type": "decimal",
+      "input": "1,250",
+      "locale": null,
+      "expected": null
+    },
+    {
+      "id": "N04",
+      "type": "date",
+      "input": "04/05/2026",
+      "locale": "en-US",
+      "expected": "2026-04-05"
+    },
+    {
+      "id": "N05",
+      "type": "date",
+      "input": "04/05/2026",
+      "locale": "en-GB",
+      "expected": "2026-05-04"
+    },
+    {
+      "id": "N06",
+      "type": "date",
+      "input": "04/05/2026",
+      "locale": null,
+      "expected": null
+    },
+    {
+      "id": "N07",
+      "type": "currency",
+      "input": "$",
+      "currency": null,
+      "expected": null
+    },
+    {
+      "id": "N08",
+      "type": "currency",
+      "input": "$",
+      "currency": "USD",
+      "expected": "USD"
+    },
+    {
+      "id": "N09",
+      "type": "percentage_points",
+      "input": [
+        5,
+        7
+      ],
+      "expected": 2
+    },
+    {
+      "id": "N10",
+      "type": "relative_percent",
+      "input": [
+        5,
+        7
+      ],
+      "expected": 40
+    },
+    {
+      "id": "N11",
+      "type": "relative_percent",
+      "input": [
+        0,
+        7
+      ],
+      "expected": null
+    },
+    {
+      "id": "N12",
+      "type": "prefix",
+      "input": "mW",
+      "expected": -3
+    },
+    {
+      "id": "N13",
+      "type": "prefix",
+      "input": "MW",
+      "expected": 6
+    },
+    {
+      "id": "N14",
+      "type": "prefix",
+      "input": "kHz",
+      "expected": 3
+    },
+    {
+      "id": "N15",
+      "type": "prefix",
+      "input": "KHz",
+      "expected": null
+    },
+    {
+      "id": "N16",
+      "type": "identifier",
+      "input": "0042",
+      "expected": "0042"
+    },
+    {
+      "id": "N17",
+      "type": "identifier",
+      "input": 42,
+      "expected": null
+    },
+    {
+      "id": "N18",
+      "type": "utc_minutes",
+      "input": [
+        540,
+        120
+      ],
+      "expected": 420
+    },
+    {
+      "id": "N19",
+      "type": "comparison",
+      "input": [
+        "ge",
+        5,
+        5
+      ],
+      "expected": true
+    },
+    {
+      "id": "N20",
+      "type": "comparison",
+      "input": [
+        "gt",
+        5,
+        5
+      ],
+      "expected": false
+    },
+    {
+      "id": "N21",
+      "type": "comparison",
+      "input": [
+        "le",
+        5,
+        6
+      ],
+      "expected": false
+    },
+    {
+      "id": "N22",
+      "type": "placeholders",
+      "input": [
+        "{amount} {currency}",
+        "{currency} {amount}"
+      ],
+      "expected": true
+    },
+    {
+      "id": "N23",
+      "type": "placeholders",
+      "input": [
+        "{amount} {currency}",
+        "{amount}"
+      ],
+      "expected": false
+    },
+    {
+      "id": "N24",
+      "type": "placeholders",
+      "input": [
+        "{amount} {currency}",
+        "{amount} {currency} {currency}"
+      ],
+      "expected": false
+    }
+  ]
+}
