@@ -42,6 +42,12 @@
       "reader_key": "query_id",
       "limitation_key": "limits",
       "publication_key": "publication"
+    },
+    {
+      "path": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "reader_key": "query_id",
+      "limitation_key": "limits",
+      "publication_key": "site_publication"
     }
   ],
   "extra_independent_knowledge_packs": [
@@ -52,8 +58,8 @@
   "statistics": {
     "query_count": 136,
     "cluster_count": 17,
-    "specific_draft_count": 112,
-    "anchor_only_count": 24,
+    "specific_draft_count": 136,
+    "anchor_only_count": 0,
     "ready_for_site_count": 0,
     "real_query_volume_observations": 0
   },
@@ -61,7 +67,8 @@
     "Specific editorial answer is a draft with all sources, limitations and human signoff still required.",
     "Cluster anchor is not an answer to every specific query: agent must research and prepare response, not quote it blindly.",
     "Never auto-publish on website from this router; site deployment awaits independent comparator and full regression.",
-    "Query volume is unknown for each item; page-level GSC attention must not be re-used as query frequency."
+    "Query volume is unknown for each item; page-level GSC attention must not be re-used as query frequency.",
+    "For CQ-105 to CQ-128, canonical_service_url is a prior editorial route that still requires scope validation. COURSE voiceover is listed; RETAIL/MALL production is listed but onsite acoustic calibration is not established; MUSEUM audioguide production has published examples on https://www.audio-reclama.ru/audio/sozdanie-audioknig.html and multilingual execution is OWNER_ATTESTED. Separate NGHM project on https://www.audio-reclama.ru/project/nghm.html documents museum video production, not specifically its audioguides. Consult knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json and knowledge/EDU_MUSEUM_RETAIL_DESK_AUDIT.v1.json. Site publication HOLD."
   ],
   "cluster_coverage": [
     {
@@ -159,22 +166,22 @@
       "cluster_id": "EDU",
       "name": "Электронное обучение и корпоративные курсы",
       "questions": 8,
-      "specific": 0,
-      "anchor_only": 8
+      "specific": 8,
+      "anchor_only": 0
     },
     {
       "cluster_id": "MUSEUM",
       "name": "Музеи, аудиогиды и выставки",
       "questions": 8,
-      "specific": 0,
-      "anchor_only": 8
+      "specific": 8,
+      "anchor_only": 0
     },
     {
       "cluster_id": "RETAIL",
       "name": "Торговля и сообщения в помещениях",
       "questions": 8,
-      "specific": 0,
-      "anchor_only": 8
+      "specific": 8,
+      "anchor_only": 0
     },
     {
       "cluster_id": "RIGHTS",
@@ -2461,17 +2468,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-EDU",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-EDU",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте материал на смысловые блоки, заранее проверяйте термины и сложные сокращения, оставляйте паузы для обработки информации. При необходимости добавляйте доступные текстовые альтернативы.",
-      "validation": "Корректные ответы на содержательные вопросы после прослушивания.",
-      "limits": "Не объявлять улучшение обучения без теста на понимание.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-105",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Разделяйте материал по учебным действиям, а не только на равные отрезки времени; связывайте реплику с экраном и оставляйте паузу для выполнения шага. Добавьте текстовую альтернативу и логичный повтор.",
+      "validation": "Проверьте на целевой аудитории правильность выполнения инструкции после прослушивания, ошибки и потребность в повторе.",
+      "limits": "Разделение на блоки само по себе не доказывает улучшение усвоения.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-106",
@@ -2482,17 +2490,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-EDU",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-EDU",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте материал на смысловые блоки, заранее проверяйте термины и сложные сокращения, оставляйте паузы для обработки информации. При необходимости добавляйте доступные текстовые альтернативы.",
-      "validation": "Корректные ответы на содержательные вопросы после прослушивания.",
-      "limits": "Не объявлять улучшение обучения без теста на понимание.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-106",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Для заранее записанного обучающего видео с синхронным звуком субтитры должны передавать не только речь, но и важные неречевые звуки: это помогает зрителям, которые не слышат аудиодорожку. Для материала только со звуком требуется иная текстовая альтернатива.",
+      "validation": "Сверьте субтитры с утверждённой речью, таймкодами и значимыми звуками в финальном видео.",
+      "limits": "WCAG 2.2 SC 1.2.2 относится к предварительно записанным синхронизированным медиа и содержит исключение для ясно обозначенной медиа-альтернативы тексту. Сами субтитры не доказывают доступность всего курса.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-107",
@@ -2503,17 +2512,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-EDU",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-EDU",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте материал на смысловые блоки, заранее проверяйте термины и сложные сокращения, оставляйте паузы для обработки информации. При необходимости добавляйте доступные текстовые альтернативы.",
-      "validation": "Корректные ответы на содержательные вопросы после прослушивания.",
-      "limits": "Не объявлять улучшение обучения без теста на понимание.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-107",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Проверяйте понимание содержательным вопросом или практическим действием, а не только просьбой оценить приятность диктора. До теста задайте критерий правильности ответа.",
+      "validation": "Попросите выполнить действие без подсказок; запишите ошибки, используемое устройство и условия теста.",
+      "limits": "Без наблюдений на целевых слушателях нельзя заявлять рост эффективности обучения.",
       "evidence_refs": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-108",
@@ -2524,17 +2534,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-EDU",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-EDU",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте материал на смысловые блоки, заранее проверяйте термины и сложные сокращения, оставляйте паузы для обработки информации. При необходимости добавляйте доступные текстовые альтернативы.",
-      "validation": "Корректные ответы на содержательные вопросы после прослушивания.",
-      "limits": "Не объявлять улучшение обучения без теста на понимание.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-108",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Ведите согласованный произносительный глоссарий: письменная и устная формы, ударение, локаль, единицы измерения, сокращения, ответственный редактор и версия.",
+      "validation": "Проверьте все появления терминов по line_id и словарю с профильным экспертом.",
+      "limits": "Спорное произношение не следует объявлять универсальной нормой без подтверждения.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-109",
@@ -2545,17 +2556,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-EDU",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-EDU",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте материал на смысловые блоки, заранее проверяйте термины и сложные сокращения, оставляйте паузы для обработки информации. При необходимости добавляйте доступные текстовые альтернативы.",
-      "validation": "Корректные ответы на содержательные вопросы после прослушивания.",
-      "limits": "Не объявлять улучшение обучения без теста на понимание.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-109",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Подбирайте темп под смысловую сложность, предшествующие знания слушателя и наличие действий на экране. Размечайте смысловые паузы и оставляйте слушателю возможность повтора.",
+      "validation": "Сравните восприятие разных темпов при одинаковом содержании и сопоставимом уровне звука.",
+      "limits": "Единой обязательной нормы слов в минуту для всех курсов нет.",
       "evidence_refs": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-110",
@@ -2566,17 +2578,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-EDU",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-EDU",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте материал на смысловые блоки, заранее проверяйте термины и сложные сокращения, оставляйте паузы для обработки информации. При необходимости добавляйте доступные текстовые альтернативы.",
-      "validation": "Корректные ответы на содержательные вопросы после прослушивания.",
-      "limits": "Не объявлять улучшение обучения без теста на понимание.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-110",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Для обновлений поддерживайте утверждённый текст с module_id, line_id, locale и revision; журнал изменений определяет затронутые фрагменты, повторные записи и экспорт.",
+      "validation": "Сверьте список изменённых реплик, согласования и финальную сборку во всех затронутых версиях.",
+      "limits": "Исправление сценария не доказывает автоматического обновления файлов в LMS.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-111",
@@ -2587,17 +2600,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-EDU",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-EDU",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте материал на смысловые блоки, заранее проверяйте термины и сложные сокращения, оставляйте паузы для обработки информации. При необходимости добавляйте доступные текстовые альтернативы.",
-      "validation": "Корректные ответы на содержательные вопросы после прослушивания.",
-      "limits": "Не объявлять улучшение обучения без теста на понимание.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-111",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Храните аудиокурс по идентификаторам модуля, фрагмента, локали и версии. Свяжите мастер с текстом, исполнителем, правами, датой и контрольной суммой; исходники и экспорт держите раздельно.",
+      "validation": "Для случайно выбранной реплики восстановите мастер, утверждённый текст и журнал правок.",
+      "limits": "Контрольная сумма доказывает идентичность байтов, но не правильность произношения.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-112",
@@ -2608,17 +2622,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-EDU",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-EDU",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте материал на смысловые блоки, заранее проверяйте термины и сложные сокращения, оставляйте паузы для обработки информации. При необходимости добавляйте доступные текстовые альтернативы.",
-      "validation": "Корректные ответы на содержательные вопросы после прослушивания.",
-      "limits": "Не объявлять улучшение обучения без теста на понимание.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-112",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Формат диктуют требования конкретной LMS, способ доставки и доступность: поток, файл, видео, офлайн. Перед экспортом уточните кодек, размер, работу паузы и наличие текстовой альтернативы.",
+      "validation": "Загрузите пробный файл в целевую LMS и проверьте на мобильных и настольных клиентах.",
+      "limits": "Нельзя обещать совместимость любого MP3 со всеми LMS без испытания.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "guides/audiobook-production.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-113",
@@ -2629,17 +2644,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUSEUM",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUSEUM",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте обзор и детали, контролируйте имена, даты, культурный контекст, длину фрагментов и понятность указаний в окружающем шуме. Локализация должна учитывать реальную аудиторию.",
-      "validation": "Успешность маршрута и точность понимания названий экспонатов.",
-      "limits": "Без права на произведение, исполнение и фонограмму не публиковать демонстрационные фрагменты.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-113",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Сначала укажите узнаваемый экспонат и наблюдаемый ориентир, затем объясните одну историческую идею простыми устными фразами. Разделяйте подтверждённое описание и спорные реконструкции.",
+      "validation": "Куратор сверяет имена и датировки; слушатель проверяет текст возле экспоната.",
+      "limits": "Художественная убедительность рассказа не превращает спорную гипотезу в факт.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "guides/audiobook-production.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-114",
@@ -2650,17 +2667,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUSEUM",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUSEUM",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте обзор и детали, контролируйте имена, даты, культурный контекст, длину фрагментов и понятность указаний в окружающем шуме. Локализация должна учитывать реальную аудиторию.",
-      "validation": "Успешность маршрута и точность понимания названий экспонатов.",
-      "limits": "Без права на произведение, исполнение и фонограмму не публиковать демонстрационные фрагменты.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-114",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Длительность назначайте по функции остановки: распознавание объекта, контекст, дальнейшее действие. Для длинного рассказа предусмотрите отдельный необязательный слой.",
+      "validation": "На месте проверьте фактическую длительность остановки и возможность пропустить дополнительный контент.",
+      "limits": "Единой обязательной продолжительности рассказа на экспонат нет.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-115",
@@ -2671,17 +2690,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUSEUM",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUSEUM",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте обзор и детали, контролируйте имена, даты, культурный контекст, длину фрагментов и понятность указаний в окружающем шуме. Локализация должна учитывать реальную аудиторию.",
-      "validation": "Успешность маршрута и точность понимания названий экспонатов.",
-      "limits": "Без права на произведение, исполнение и фонограмму не публиковать демонстрационные фрагменты.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-115",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Сохраните единый идентификатор экспоната, но подготовьте отдельный утверждённый сценарий для каждой локали. Учитывайте культурные пояснения, собственные имена и длину переведённой реплики.",
+      "validation": "Проверьте матрицу line_id × locale × revision и прослушайте финальные языковые версии на маршруте.",
+      "limits": "Список языков не доказывает наличие подрядчиков или прав на запись каждого языка.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-116",
@@ -2692,17 +2713,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUSEUM",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUSEUM",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте обзор и детали, контролируйте имена, даты, культурный контекст, длину фрагментов и понятность указаний в окружающем шуме. Локализация должна учитывать реальную аудиторию.",
-      "validation": "Успешность маршрута и точность понимания названий экспонатов.",
-      "limits": "Без права на произведение, исполнение и фонограмму не публиковать демонстрационные фрагменты.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-116",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Создайте словарь исторических имён: оригинальное написание, язык эпохи, версия чтения, ударение, источник выбора и ответственный куратор. Спорные реконструкции помечайте как варианты.",
+      "validation": "Проведите согласование с куратором и прослушивание каждого вхождения в окончательной записи.",
+      "limits": "Одну реконструкцию спорного имени нельзя автоматически выдавать за единственно верную.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-117",
@@ -2713,17 +2736,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUSEUM",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUSEUM",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте обзор и детали, контролируйте имена, даты, культурный контекст, длину фрагментов и понятность указаний в окружающем шуме. Локализация должна учитывать реальную аудиторию.",
-      "validation": "Успешность маршрута и точность понимания названий экспонатов.",
-      "limits": "Без права на произведение, исполнение и фонограмму не публиковать демонстрационные фрагменты.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-117",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Аудиогид должен быть различим в типичном фоне зала, отражениях и на реальном устройстве посетителя. Сокращайте перегруженные предложения и не маскируйте важные слова музыкой.",
+      "validation": "Проведите добровольный полевой тест понимания с целевым оборудованием в обычных условиях.",
+      "limits": "Простое увеличение громкости не доказывает разборчивости или безопасности.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-118",
@@ -2734,17 +2759,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUSEUM",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUSEUM",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте обзор и детали, контролируйте имена, даты, культурный контекст, длину фрагментов и понятность указаний в окружающем шуме. Локализация должна учитывать реальную аудиторию.",
-      "validation": "Успешность маршрута и точность понимания названий экспонатов.",
-      "limits": "Без права на произведение, исполнение и фонограмму не публиковать демонстрационные фрагменты.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-118",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Подкаст обычно рассчитан на относительно самостоятельное прослушивание без привязки к конкретному месту. Музейный аудиогид чаще связан с экспонатом, точкой остановки и маршрутом; отдельные форматы могут пересекаться.",
+      "validation": "Проверьте, понимает ли посетитель место остановки, содержание и следующее действие.",
+      "limits": "Подкасты бывают посвящены музейным экспонатам, а аудиогиды — пригодными для самостоятельного прослушивания. Нельзя определять формат только длительностью или голосом.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "guides/audiobook-production.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-119",
@@ -2755,17 +2782,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUSEUM",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUSEUM",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте обзор и детали, контролируйте имена, даты, культурный контекст, длину фрагментов и понятность указаний в окружающем шуме. Локализация должна учитывать реальную аудиторию.",
-      "validation": "Успешность маршрута и точность понимания названий экспонатов.",
-      "limits": "Без права на произведение, исполнение и фонограмму не публиковать демонстрационные фрагменты.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-119",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Отделите исторический комментарий от навигационной команды. В указаниях давайте конкретный проверяемый ориентир, учитывайте альтернативные проходы и ограничения доступности.",
+      "validation": "Пройдите настоящий маршрут с финальным аудио и подтвердите ориентиры, переходы и безопасные точки остановки.",
+      "limits": "Студия не может гарантировать безопасность здания без согласования с музейной службой.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-120",
@@ -2776,17 +2805,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUSEUM",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUSEUM",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте обзор и детали, контролируйте имена, даты, культурный контекст, длину фрагментов и понятность указаний в окружающем шуме. Локализация должна учитывать реальную аудиторию.",
-      "validation": "Успешность маршрута и точность понимания названий экспонатов.",
-      "limits": "Без права на произведение, исполнение и фонограмму не публиковать демонстрационные фрагменты.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-120",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Определите права по каждому слою материала: текст и музыка, исполнение, фонограмма, архивный фрагмент, переводы и распространение. Уточните территорию, площадки, срок и переработку.",
+      "validation": "Сопоставьте каждый включённый файл и вид использования с разрешением; спорные случаи отправьте юристу.",
+      "limits": "Владение экспонатом или скачанным файлом не означает автоматического права на публикацию.",
       "evidence_refs": [
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "standards/voice-provenance-passport.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-121",
@@ -2797,17 +2828,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RETAIL",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RETAIL",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте разборчивость в торговом шуме, реальную частоту повторов, соответствие текста текущим условиям предложения и удобство уровня звука для посетителей.",
-      "validation": "Разборчивость и субъективный комфорт при повторном добровольном прослушивании.",
-      "limits": "Не выводить эффективность продаж из одной психоакустической характеристики.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-121",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Для торгового объявления важны короткая фраза, конкретное действие, разборчивость речи на фоне музыки и акустика реального зала. Паузы и микс оценивают на установленной системе.",
+      "validation": "Прослушайте объявление в нескольких точках действующего помещения при типичном шуме.",
+      "limits": "Хороший студийный мастер не гарантирует разборчивость на неисследованной PA-системе.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-122",
@@ -2818,17 +2850,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RETAIL",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RETAIL",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте разборчивость в торговом шуме, реальную частоту повторов, соответствие текста текущим условиям предложения и удобство уровня звука для посетителей.",
-      "validation": "Разборчивость и субъективный комфорт при повторном добровольном прослушивании.",
-      "limits": "Не выводить эффективность продаж из одной психоакустической характеристики.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-122",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Утомление может быть связано с частотой повторов, длительностью, уровнем и неожиданностью сообщения. Ненужные повторы разумно сокращать, но конкретный режим должен определяться измерением.",
+      "validation": "В добровольном сравнении расписаний измерьте понимание и комфорт при контроле громкости.",
+      "limits": "Нельзя объявлять сокращение повторов доказанным ростом продаж или снижением утомления без опыта.",
       "evidence_refs": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
         "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-123",
@@ -2839,17 +2872,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RETAIL",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RETAIL",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте разборчивость в торговом шуме, реальную частоту повторов, соответствие текста текущим условиям предложения и удобство уровня звука для посетителей.",
-      "validation": "Разборчивость и субъективный комфорт при повторном добровольном прослушивании.",
-      "limits": "Не выводить эффективность продаж из одной психоакустической характеристики.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-123",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "В магазинном ролике обозначьте одно предложение, срок, условия и следующий шаг. Текст должен быть понятен человеку в движении, без необходимости видеть рекламный плакат.",
+      "validation": "Сверьте утверждённые условия акции и прослушайте ролик без письменного текста, проверив понимание.",
+      "limits": "Сценарий не заменяет проверку корректности цены, ограничений и юридических условий.",
       "evidence_refs": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
         "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-124",
@@ -2860,17 +2894,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RETAIL",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RETAIL",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте разборчивость в торговом шуме, реальную частоту повторов, соответствие текста текущим условиям предложения и удобство уровня звука для посетителей.",
-      "validation": "Разборчивость и субъективный комфорт при повторном добровольном прослушивании.",
-      "limits": "Не выводить эффективность продаж из одной психоакустической характеристики.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-124",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Музыка может маскировать речь. Проверяйте динамику подложки, временные паузы и спектральное перекрытие в реальной среде, не применяя один универсальный EQ-рецепт.",
+      "validation": "Сравните музыкальную и контрольную версии при сопоставимом воспринимаемом уровне; проверьте распознавание оффера.",
+      "limits": "Универсальная частота усиления голоса и гарантированный эффект на продажи не установлены.",
       "evidence_refs": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
         "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-125",
@@ -2881,17 +2916,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RETAIL",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RETAIL",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте разборчивость в торговом шуме, реальную частоту повторов, соответствие текста текущим условиям предложения и удобство уровня звука для посетителей.",
-      "validation": "Разборчивость и субъективный комфорт при повторном добровольном прослушивании.",
-      "limits": "Не выводить эффективность продаж из одной психоакустической характеристики.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-125",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Выбирайте голос по разборчивости, стилю бренда, произношению и возможности последующих обновлений. Для сети отдельно проверьте варианты по языкам и права на использование.",
+      "validation": "Сравните разрешённые демо на конечном оборудовании в слепом прослушивании.",
+      "limits": "Пол, возраст и тембр не гарантируют продажи; демо не является договором с диктором.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "standards/voice-provenance-passport.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-126",
@@ -2902,17 +2938,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RETAIL",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RETAIL",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте разборчивость в торговом шуме, реальную частоту повторов, соответствие текста текущим условиям предложения и удобство уровня звука для посетителей.",
-      "validation": "Разборчивость и субъективный комфорт при повторном добровольном прослушивании.",
-      "limits": "Не выводить эффективность продаж из одной психоакустической характеристики.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-126",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Отдельно проверяйте цифровой мастер и реальную громкость в помещении: LUFS, пиковые значения и SPL относятся к разным этапам. Контрольные точки выбирайте там, где действительно находятся посетители.",
+      "validation": "Зафиксируйте оборудование, настройки, точки измерения, шумовой фон и понятность реплики.",
+      "limits": "Вещательная громкость не служит мерой безопасного SPL и не заменяет полевую акустическую проверку.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-127",
@@ -2923,17 +2960,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RETAIL",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RETAIL",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте разборчивость в торговом шуме, реальную частоту повторов, соответствие текста текущим условиям предложения и удобство уровня звука для посетителей.",
-      "validation": "Разборчивость и субъективный комфорт при повторном добровольном прослушивании.",
-      "limits": "Не выводить эффективность продаж из одной психоакустической характеристики.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-127",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Каждую языковую версию привязывайте к утверждённому смыслу акции, locale, revision и сроку действия. Учитывайте различную длительность речи и порядок воспроизведения.",
+      "validation": "Лингвист сверяет цены и ограничения; затем слушайте окончательный многоязычный плейлист на установленной системе.",
+      "limits": "Нельзя гарантировать понятность всем посетителям без сведений об аудитории и теста.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-128",
@@ -2944,17 +2982,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RETAIL",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RETAIL",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте разборчивость в торговом шуме, реальную частоту повторов, соответствие текста текущим условиям предложения и удобство уровня звука для посетителей.",
-      "validation": "Разборчивость и субъективный комфорт при повторном добровольном прослушивании.",
-      "limits": "Не выводить эффективность продаж из одной психоакустической характеристики.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "EMR-CQ-128",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "answer_text": "Радиоролик обычно рассчитан на вещательный контекст; магазинное сообщение звучит в помещении с шумом, частыми повторами и частичным вниманием. Поэтому различаются монтаж, паузы, микс и условия проверки.",
+      "validation": "Сравните две версии в их настоящих каналах доставки, а не только на студийных мониторах.",
+      "limits": "Различие контекста не доказывает превосходства одного формата по продажам.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-129",
