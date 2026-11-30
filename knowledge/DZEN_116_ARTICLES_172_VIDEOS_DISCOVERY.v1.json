@@ -1464,7 +1464,7 @@
     {
       "id": "DZA-090",
       "archive_order": 90,
-      "title": "Обзор услуг от Аудио-Реклама·ru",
+      "title": "Обзор услуг от Аудио-Реклама•ru",
       "url": "https://dzen.ru/a/WoLKY3mIXmOZ0ImU",
       "source_evidence": "OWNER_EDITOR_SNAPSHOT_2026-10-01",
       "read_state": "INTRO_EXCERPT_ONLY",
@@ -1474,7 +1474,8 @@
       "topic_labels_from_title_only": [
         "ADVERTISEMENT_COPY"
       ],
-      "old_40_audit_id": null
+      "old_40_audit_id": null,
+      "normalization_note": "Brand typography standardized for GitHub naming gate; original historical spelling remains in owner archive and URL."
     },
     {
       "id": "DZA-091",
