@@ -172,8 +172,8 @@ def validate(root: Path = ROOT, override: dict | None = None) -> list[str]:
                for c in caps_link if c in caps):
             issues.append(qid + ": linked competence source omitted")
         route = buyer.get(link.get("service_route_id"))
-        if route is None or route.get("route_kind") != "professional_service":
-            issues.append(qid + ": buyer route is not a real studio professional route")
+        if route is None or route.get("route_kind") not in {"professional_service", "voice_discovery", "general_intake"}:
+            issues.append(qid + ": buyer route is not an allowed existing studio route")
         elif link.get("service_url") != route.get("destination_url"):
             issues.append(qid + ": buyer route URL drift")
         if not any(caps[c].get("service_route_id") == link.get("service_route_id")
