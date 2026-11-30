@@ -30,6 +30,12 @@
       "reader_key": "query_id",
       "limitation_key": "limits",
       "publication_key": "site_publication"
+    },
+    {
+      "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "reader_key": "query_id",
+      "limitation_key": "limits",
+      "publication_key": "publication"
     }
   ],
   "extra_independent_knowledge_packs": [
@@ -40,8 +46,8 @@
   "statistics": {
     "query_count": 136,
     "cluster_count": 17,
-    "specific_draft_count": 72,
-    "anchor_only_count": 64,
+    "specific_draft_count": 88,
+    "anchor_only_count": 48,
     "ready_for_site_count": 0,
     "real_query_volume_observations": 0
   },
@@ -77,15 +83,15 @@
       "cluster_id": "VOICE",
       "name": "Запись голоса и акустика",
       "questions": 8,
-      "specific": 0,
-      "anchor_only": 8
+      "specific": 8,
+      "anchor_only": 0
     },
     {
       "cluster_id": "MASK",
       "name": "Психоакустика речи и музыки",
       "questions": 8,
-      "specific": 0,
-      "anchor_only": 8
+      "specific": 8,
+      "anchor_only": 0
     },
     {
       "cluster_id": "SONIC",
@@ -694,17 +700,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-VOICE",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-VOICE",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Сначала диагностируйте источник дефекта: помещение, техника чтения, положение микрофона, усиление или постобработка. Удаление шума без контроля артефактов часто меняет тембр; при серьёзном дефекте может потребоваться перезапись.",
-      "validation": "A/B одного материала с фиксированным одним изменённым фактором.",
-      "limits": "Не подразумевать, что студия коммерчески исправляет любые сторонние файлы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-025",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Чистая дикторская запись начинается с тишины помещения и согласованной постановки микрофона, а не с агрессивного шумодава. Проверьте уровень входа без клиппинга, поп-фильтр, движение диктора, фоновые шумы и доступность повторной записи до необратимой обработки.",
+      "validation": "Сделать короткий raw take, прослушать паузы и взрывные согласные, проверить шум и первую/последнюю фонему.",
+      "limits": "Не гарантировать «нулевой шум» на любом оборудовании и не выдавать удалённые алгоритмом артефакты за чистый исходник.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-VOICE",
+        "M-QC"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-026",
@@ -715,17 +722,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-VOICE",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-VOICE",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Сначала диагностируйте источник дефекта: помещение, техника чтения, положение микрофона, усиление или постобработка. Удаление шума без контроля артефактов часто меняет тембр; при серьёзном дефекте может потребоваться перезапись.",
-      "validation": "A/B одного материала с фиксированным одним изменённым фактором.",
-      "limits": "Не подразумевать, что студия коммерчески исправляет любые сторонние файлы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-026",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Микрофон и помещение образуют один тракт записи. Даже дорогой микрофон не отменяет отражения, реверберацию и фоновый шум. ISO 3382-2 описывает измерение времени реверберации обычных помещений, но не гарантирует идеальную акустику студии без проверки конкретной комнаты.",
+      "validation": "Сравнить пробные записи с одним диктором и близкими параметрами, записать расположение микрофона/комнаты и акустические условия.",
+      "limits": "Нельзя вывести универсальную долю влияния «микрофон 30%, комната 70%» без контролируемого измерения.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-VOICE",
+        "P-ISO3382"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-027",
@@ -736,17 +744,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-VOICE",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-VOICE",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Сначала диагностируйте источник дефекта: помещение, техника чтения, положение микрофона, усиление или постобработка. Удаление шума без контроля артефактов часто меняет тембр; при серьёзном дефекте может потребоваться перезапись.",
-      "validation": "A/B одного материала с фиксированным одним изменённым фактором.",
-      "limits": "Не подразумевать, что студия коммерчески исправляет любые сторонние файлы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-027",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Гул может происходить от электропитания и оборудования, а бубнение — от близкого размещения микрофона, комнатных резонансов или свойств голоса. Для диагностики отделяйте спектральный шум паузы от содержимого речи и сравнивайте изменения при смене места/тракта.",
+      "validation": "Записать отдельную паузу с включённым трактом, повторить запись после изменения только одного условия.",
+      "limits": "Не применять произвольный узкий notch-фильтр к голосу, пока источник проблемы не установлен.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-VOICE",
+        "M-QC"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-028",
@@ -757,17 +766,17 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-VOICE",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-VOICE",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Сначала диагностируйте источник дефекта: помещение, техника чтения, положение микрофона, усиление или постобработка. Удаление шума без контроля артефактов часто меняет тембр; при серьёзном дефекте может потребоваться перезапись.",
-      "validation": "A/B одного материала с фиксированным одним изменённым фактором.",
-      "limits": "Не подразумевать, что студия коммерчески исправляет любые сторонние файлы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-028",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Взрывные согласные создают мощный кратковременный поток воздуха у капсюля. Используйте поп-фильтр, согласованную дистанцию и аккуратное направление диктора относительно микрофона; проблемную реплику лучше перезаписать до грубой фильтрации.",
+      "validation": "Сравнить пары реплик с одинаковой подачей и разным расположением микрофона/защиты.",
+      "limits": "Нет универсального расстояния в сантиметрах, которое подойдёт всем микрофонам и голосам.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-VOICE"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-029",
@@ -778,17 +787,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-VOICE",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-VOICE",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Сначала диагностируйте источник дефекта: помещение, техника чтения, положение микрофона, усиление или постобработка. Удаление шума без контроля артефактов часто меняет тембр; при серьёзном дефекте может потребоваться перезапись.",
-      "validation": "A/B одного материала с фиксированным одним изменённым фактором.",
-      "limits": "Не подразумевать, что студия коммерчески исправляет любые сторонние файлы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-029",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Неправильные ударения, числа, названия и аббревиатуры исправляют через утверждённый произносительный словарь и версию сценария. После исправления перезаписывают нужные фразы с достаточным контекстом, а затем проверяют монтажный стык и финальный экспорт.",
+      "validation": "Сверить редакцию текста, список исправлений и фактическую начитку целиком.",
+      "limits": "Синтез речи и автоматическое распознавание не заменяют языковую приёмку без согласованного источника.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-SPEECH",
+        "M-QC"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-030",
@@ -799,17 +809,17 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-VOICE",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-VOICE",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Сначала диагностируйте источник дефекта: помещение, техника чтения, положение микрофона, усиление или постобработка. Удаление шума без контроля артефактов часто меняет тембр; при серьёзном дефекте может потребоваться перезапись.",
-      "validation": "A/B одного материала с фиксированным одним изменённым фактором.",
-      "limits": "Не подразумевать, что студия коммерчески исправляет любые сторонние файлы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-030",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Режиссёр помогает исполнителю удерживать смысл, интонацию, динамику ролей и согласованную подачу между дублями. Его задача — управлять трактовкой, а не только нажимать «запись». В маленьком проекте функции могут совмещаться, но ответственность за контроль остаётся.",
+      "validation": "Сохранить режиссёрские установки, утверждённый duble и лист контрольных правок.",
+      "limits": "Нельзя считать участие режиссёра гарантией художественного успеха без конечного прослушивания.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-VOICE"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-031",
@@ -820,17 +830,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-VOICE",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-VOICE",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Сначала диагностируйте источник дефекта: помещение, техника чтения, положение микрофона, усиление или постобработка. Удаление шума без контроля артефактов часто меняет тембр; при серьёзном дефекте может потребоваться перезапись.",
-      "validation": "A/B одного материала с фиксированным одним изменённым фактором.",
-      "limits": "Не подразумевать, что студия коммерчески исправляет любые сторонние файлы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-031",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Даже идентичная модель микрофона даст разный результат при другом помещении, расстоянии и оси, голосе, предусилителе, настройке тракта и последующей обработке. Сам бренд капсюля не определяет качество конечного файла.",
+      "validation": "При сравнении фиксировать расположение, тракт и одинаковое речевое задание, не изменяя все параметры одновременно.",
+      "limits": "Покупка того же оборудования не гарантирует тот же тембр и качество.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-VOICE",
+        "M-QC"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-032",
@@ -841,17 +852,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-VOICE",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-VOICE",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Сначала диагностируйте источник дефекта: помещение, техника чтения, положение микрофона, усиление или постобработка. Удаление шума без контроля артефактов часто меняет тембр; при серьёзном дефекте может потребоваться перезапись.",
-      "validation": "A/B одного материала с фиксированным одним изменённым фактором.",
-      "limits": "Не подразумевать, что студия коммерчески исправляет любые сторонние файлы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-032",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Исходник проверяют до шумоподавления и сведения: целостность файла, правильный канал, частоту дискретизации, начало/конец фраз, клиппинг, шум, паузы, артикуляцию и утверждённый текст. Это сохраняет возможность исправить проблему у первоисточника.",
+      "validation": "Открыть фактический raw audio, прослушать целиком или контрольную выборку и составить журнал ошибок с таймкодами.",
+      "limits": "Sample peak и измеренная loudness не заменяют прослушивание и не доказывают отсутствие межотсчётных пиков.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-QC",
+        "P-BS1770"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-033",
@@ -862,17 +874,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MASK",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MASK",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Для речи под музыкой проверяйте конкуренцию по спектру и по времени, а не ищите единственную «правильную» частоту. Для эвристик 100/120/140/2400 Гц нужны контролируемые сравнения; совпадение EQ-частоты с частотой основного тона не означает доказанного влияния на эмоцию.",
-      "validation": "Разборчивость и комфорт двух версий с выравниванием воспринимаемой громкости.",
-      "limits": "Исследовательские PSY-001–006 находятся в PR #117; слушательские испытания ещё не проводились.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-033",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Музыка может затруднять понимание речи, когда конкурирует с ней по времени и спектральным компонентам. Исправление часто начинается с аранжировки и автоматизации музыкального уровня на важных словах, а не с общего повышения громкости диктора.",
+      "validation": "Сравнить варианты на одинаковом субъективном уровне, проверить свободный пересказ ключевой фразы после однократного добровольного прослушивания.",
+      "limits": "Без человеческого эксперимента нельзя заявлять улучшение запоминания/продаж на конкретный процент.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-PSY",
+        "M-QC"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-034",
@@ -883,17 +896,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MASK",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MASK",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Для речи под музыкой проверяйте конкуренцию по спектру и по времени, а не ищите единственную «правильную» частоту. Для эвристик 100/120/140/2400 Гц нужны контролируемые сравнения; совпадение EQ-частоты с частотой основного тона не означает доказанного влияния на эмоцию.",
-      "validation": "Разборчивость и комфорт двух версий с выравниванием воспринимаемой громкости.",
-      "limits": "Исследовательские PSY-001–006 находятся в PR #117; слушательские испытания ещё не проводились.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-034",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "У речи и музыкальных источников широкие и меняющиеся спектры. Поэтому нет одной фиксированной частоты музыки, которая всегда «маскирует голос»; значимы интервалы совпадения, тембр, громкость и временная структура. ISO 226 о равной громкости чистых тонов — не прямой рецепт удаления маскировки речи.",
+      "validation": "Проверить реальную запись на нескольких устройствах, сопоставить спектральную и временную нагрузку музыки с гласными и согласными.",
+      "limits": "Нельзя подменять маскировку равногромкостной кривой или обещать действие одной универсальной эквализации.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-PSY",
+        "P-ISO226"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-035",
@@ -904,17 +918,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MASK",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MASK",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Для речи под музыкой проверяйте конкуренцию по спектру и по времени, а не ищите единственную «правильную» частоту. Для эвристик 100/120/140/2400 Гц нужны контролируемые сравнения; совпадение EQ-частоты с частотой основного тона не означает доказанного влияния на эмоцию.",
-      "validation": "Разборчивость и комфорт двух версий с выравниванием воспринимаемой громкости.",
-      "limits": "Исследовательские PSY-001–006 находятся в PR #117; слушательские испытания ещё не проводились.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-035",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Эквалайзер может помочь выделить отдельные компоненты речи или убрать конкуренцию в миксе, если проблема действительно спектральная. При конфликте пауз и событий эффективнее может быть аранжировка, сайдчейн или автоматизация, а не усиление выбранной полосы.",
+      "validation": "Сделать loudness-matched A/B с вариантом без обработки и с альтернативной аранжировкой, раздельно оценить разборчивость и комфорт.",
+      "limits": "Подъём полосы EQ не равен доказанному увеличению продаж или доверия.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-PSY",
+        "M-QC"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-036",
@@ -925,17 +940,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MASK",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MASK",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Для речи под музыкой проверяйте конкуренцию по спектру и по времени, а не ищите единственную «правильную» частоту. Для эвристик 100/120/140/2400 Гц нужны контролируемые сравнения; совпадение EQ-частоты с частотой основного тона не означает доказанного влияния на эмоцию.",
-      "validation": "Разборчивость и комфорт двух версий с выравниванием воспринимаемой громкости.",
-      "limits": "Исследовательские PSY-001–006 находятся в PR #117; слушательские испытания ещё не проводились.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-036",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Полоса около 2,4 кГц может влиять на субъективную резкость конкретного голоса или микса, но «частоты женского крика» как универсальной точки для любых слушателей нет. Важны ширина фильтра, контент, уровень, устройство и слуховой профиль; ISO 226 не содержит маркетинговой инструкции управлять вниманием.",
+      "validation": "Слепо сравнить исходник, мягкий EQ и соседнюю контрольную полосу при выровненных уровнях и безопасной громкости.",
+      "limits": "Не утверждать, что 2400 Гц всегда заставляют повернуть голову или снижают доверие при ослаблении.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-PSY",
+        "P-ISO226"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-037",
@@ -946,17 +962,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MASK",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MASK",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Для речи под музыкой проверяйте конкуренцию по спектру и по времени, а не ищите единственную «правильную» частоту. Для эвристик 100/120/140/2400 Гц нужны контролируемые сравнения; совпадение EQ-частоты с частотой основного тона не означает доказанного влияния на эмоцию.",
-      "validation": "Разборчивость и комфорт двух версий с выравниванием воспринимаемой громкости.",
-      "limits": "Исследовательские PSY-001–006 находятся в PR #117; слушательские испытания ещё не проводились.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-037",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Шёпот часто образуется без устойчивой периодической работы голосовых складок, поэтому приписывать шёпоту универсальный основной тон 120 Гц некорректно. Для некоторых типов шёпотной речи возможны отдельные низкочастотные компоненты, но это не универсальный F0 или параметр привлечения аудитории.",
+      "validation": "Различить по записи выраженную периодическую фонaцию и широкополосную шёпотную компоненту; зафиксировать метод анализа.",
+      "limits": "Не использовать 120/140 Гц как проверенный гендерный пресет привлекательности.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-PSY",
+        "P-ISO226",
+        "P-WHISPER"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-038",
@@ -967,17 +985,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MASK",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MASK",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Для речи под музыкой проверяйте конкуренцию по спектру и по времени, а не ищите единственную «правильную» частоту. Для эвристик 100/120/140/2400 Гц нужны контролируемые сравнения; совпадение EQ-частоты с частотой основного тона не означает доказанного влияния на эмоцию.",
-      "validation": "Разборчивость и комфорт двух версий с выравниванием воспринимаемой громкости.",
-      "limits": "Исследовательские PSY-001–006 находятся в PR #117; слушательские испытания ещё не проводились.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-038",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Комфорт звучания оценивают по заранее обозначенным критериям и условиям. Для честного сравнения нужны разрешённые одинаковые исходники, случайный порядок вариантов, сопоставимая громкость и добровольные ответы слушателей; метрика может включать утомляемость, понятность и резкость раздельно.",
+      "validation": "Подготовить слепой тест с контрольным вариантом, записать условия устройства и распределение ответов.",
+      "limits": "В этом репозитории такой тест описан, но реально на людях не проведён; результат нельзя придумывать.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-PSY",
+        "P-WHO"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-039",
@@ -988,17 +1007,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MASK",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MASK",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Для речи под музыкой проверяйте конкуренцию по спектру и по времени, а не ищите единственную «правильную» частоту. Для эвристик 100/120/140/2400 Гц нужны контролируемые сравнения; совпадение EQ-частоты с частотой основного тона не означает доказанного влияния на эмоцию.",
-      "validation": "Разборчивость и комфорт двух версий с выравниванием воспринимаемой громкости.",
-      "limits": "Исследовательские PSY-001–006 находятся в PR #117; слушательские испытания ещё не проводились.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-039",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Возможность услышать 15 кГц зависит не только от возраста, но и от индивидуального слуха, состояния воспроизводящего устройства, уровня, окружающего шума и условий измерения. Возрастная группа не определяется одним тестовым тоном; ISO 226:2023 описывает равногромкостные кривые только до 12,5 кГц для определённой популяции.",
+      "validation": "Не использовать высокочастотные сигналы для скрытого воздействия; если проверка нужна профессионально, применять безопасный калиброванный аудиометрический протокол.",
+      "limits": "Нельзя объявлять 15 кГц «слышимыми только молодым» или использовать слуховой тест как диагноз без специалиста.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "P-ISO226",
+        "P-WHO",
+        "M-PSY"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-040",
@@ -1009,17 +1030,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MASK",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MASK",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Для речи под музыкой проверяйте конкуренцию по спектру и по времени, а не ищите единственную «правильную» частоту. Для эвристик 100/120/140/2400 Гц нужны контролируемые сравнения; совпадение EQ-частоты с частотой основного тона не означает доказанного влияния на эмоцию.",
-      "validation": "Разборчивость и комфорт двух версий с выравниванием воспринимаемой громкости.",
-      "limits": "Исследовательские PSY-001–006 находятся в PR #117; слушательские испытания ещё не проводились.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "VMK-CQ-040",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "answer_text": "Одна полоса эквалайзера сама по себе не имеет доказанной универсальной способности включать доверие или симпатию. На восприятие влияют содержание, голос, ситуация и слушатель; гипотезы о 120/140/2400 Гц должны проверяться контролируемо и без угрозы слуху.",
+      "validation": "Отдельно задавать гипотезу, контрольную группу, случайный порядок и валидную метрику до предъявления версий; фиксировать отрицательные исходы.",
+      "limits": "Не заявлять намеренное скрытое «управление» доверием или гарантированную конверсию через звуковые частоты.",
       "evidence_refs": [
-        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        "M-PSY",
+        "P-ISO226",
+        "P-WHO"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-041",
