@@ -275,7 +275,7 @@ function collectResearch(plan,receipts){
     if(!r)continue;
     if(!utcStamp(r.observed_at_utc)||r.observed_at_utc.slice(0,10)<plan.day){a.status="INVALID_RECEIPT_TIME";continue}
     a.observed_at_utc=r.observed_at_utc;
-    if(typeof r.diagnostic==="string"&&/^[A-Z_]{1,80}$/.test(r.diagnostic))a.provider_diagnostic=r.diagnostic;
+    if(typeof r.diagnostic==="string"&&/^[A-Z0-9_]{1,80}$/.test(r.diagnostic))a.provider_diagnostic=r.diagnostic;
     if(Number.isInteger(r.http_status)&&r.http_status>=100&&r.http_status<=599)a.http_status=r.http_status;
     if(Number.isInteger(r.curl_exit)&&r.curl_exit>=0&&r.curl_exit<=255)a.curl_exit=r.curl_exit;
     if(r.transport!=="OK"){
@@ -400,15 +400,30 @@ function parseSearchTransport(v,q){
     if(!/^https?:\/\/[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?(?::[0-9]{1,5})?(?:[/?#][^\s\\<>]*)?$/i.test(s)||s.length>4096||s.includes("\uFFFD"))return null;
     return s;
   };
-  const markers=[...html.matchAll(/<div\b([^>]{0,4000})>/gi)].filter(m=>classes(m[1]).includes("result"));
+  // Match a result to its own closing div. Text in surrounding navigation
+  // or in the next result must never become its snippet.
+  const markers=[],stack=[];
+  const divTags=/<\/div\s*>|<div\b((?:[^>"']|"[^"]*"|'[^']*'){0,4000})>/gi;
+  for(const m of html.matchAll(divTags)){
+    if(m[1]!==undefined){
+      const cls=classes(m[1]),isResult=cls.includes("result");
+      if(isResult&&stack.some(x=>x.isResult))return bad("INVALID_RESPONSE","NESTED_RESULT_BLOCK");
+      stack.push({start:m.index+m[0].length,isResult,cls});
+      if(stack.length>128)return bad("INVALID_RESPONSE","EXCESSIVE_NESTING");
+    }else{
+      const open=stack.pop();
+      if(open?.isResult)markers.push({...open,end:m.index});
+    }
+  }
+  if(stack.some(x=>x.isResult))return bad("INVALID_RESPONSE","UNCLOSED_RESULT_BLOCK");
   const empty=[...html.matchAll(/<(?:div|p)\b([^>]{0,4000})>/gi)].some(m=>classes(m[1]).includes("no-results"));
   if(!markers.length)return empty?{transport:"OK",rows:[],diagnostic:"EXPLICIT_EMPTY_UNVERIFIED",http_status:http,curl_exit:exit}:bad("INVALID_RESPONSE","UNRECOGNIZED_LAYOUT");
   if(empty||markers.length>100)return bad("INVALID_RESPONSE","AMBIGUOUS_LAYOUT");
   const rows=[];
   for(let i=0;i<markers.length;i++){
     const m=markers[i];
-    if(classes(m[1]).includes("result--ad"))continue;
-    const chunk=html.slice(m.index+m[0].length,i+1<markers.length?markers[i+1].index:html.length);
+    if(m.cls.includes("result--ad"))continue;
+    const chunk=html.slice(m.start,m.end);
     const links=[...chunk.matchAll(/<a\b([^>]{0,4000})>([\s\S]*?)<\/a\s*>/gi)];
     const titles=links.filter(a=>classes(a[1]).includes("result__a"));
     const snippets=links.filter(a=>classes(a[1]).includes("result__snippet"));
@@ -429,6 +444,10 @@ function transportSelfTest(){
   const v={schema:"kg-search-transport/1",origin:"NATIVE_TRANSPORT",provider:"duckduckgo-html",query:q.query,curl_exit:0,http_status:200,status:"HTTP_OK_UNPARSED",html};
   const run=(o={},qq=q)=>parseSearchTransport({...v,...o},qq);
   test("missing snippet does not shift next result",()=>{const r=run();return r.transport==="OK"&&r.rows.length===2&&r.rows[0].snippet===""&&r.rows[1].snippet==="Second & text"});
+  test("outside snippet is never attached",()=>run({html:item("https://example.org/a","A",null)+'<a class="result__snippet">Navigation</a>'+item("https://example.org/b","B","Actual")}).rows[0].snippet==="");
+  test("nested layout still bound to same result",()=>run({html:'<div class="result"><div><a class="result__a" href="https://example.org/a">A</a></div><div><a class="result__snippet">B</a></div></div>'}).rows[0].snippet==="B");
+  test("unclosed result fails closed",()=>run({html:'<div class="result"><a class="result__a" href="https://example.org/a">A</a>'}).diagnostic==="UNCLOSED_RESULT_BLOCK");
+  test("nested result blocks fail closed",()=>run({html:'<div class="result">'+item("https://example.org/a","A",null)+'</div>'}).diagnostic==="NESTED_RESULT_BLOCK");
   test("preserve query and bound rows",()=>run({}, {...q,max_results:1}).rows.length===1);
   test("mismatched query rejected",()=>run({query:"other"}).diagnostic==="ENVELOPE_IDENTITY");
   test("legacy payload rejected",()=>parseSearchTransport({provider:"duckduckgo-html",query:q.query,results:[]},q).transport==="INVALID_RESPONSE");
