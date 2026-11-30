@@ -151,3 +151,9 @@ jobs:
         run: |
           python tools/avt_cue_sheet_lint.py tools/examples/avt_cue_sheet.synthetic.json
           python -m unittest tools.tests.test_avt_cue_sheet -v
+
+      - name: 136-question agent answer router integrity
+        run: |
+          python tools/check_agent_answer_router.py validate
+          python tools/rebuild_agent_answer_router.py --check
+          python -m unittest tools.tests.test_agent_answer_router tools.tests.test_router_rebuild -v
