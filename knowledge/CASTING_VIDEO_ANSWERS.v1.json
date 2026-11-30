@@ -1,0 +1,437 @@
+{
+  "schema": "studio-kb/casting-video/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "studio",
+  "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+  "query_source": "research/authority/EXPERT_QUERY_COVERAGE_2026-11-30.json",
+  "source_policy": "Internal production methods are not empirical outcomes, WCAG applies to accessible web content only",
+  "sources": [
+    {
+      "id": "S-CAST",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "local_paths": [
+        "guides/choosing-a-voice.md"
+      ],
+      "scope": "Professional casting guidance, not availability or endorsement",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "GITHUB_REPOSITORY_DOC"
+    },
+    {
+      "id": "S-VOICE-RIGHTS",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "local_paths": [
+        "standards/voice-provenance-passport.md"
+      ],
+      "scope": "Provenance and consent checklist, not legal license for every voice",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "GITHUB_REPOSITORY_DOC"
+    },
+    {
+      "id": "S-SPEECH",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "local_paths": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "scope": "Spoken text, pronunciation and approval workflow",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "GITHUB_REPOSITORY_DOC"
+    },
+    {
+      "id": "S-VIDEO",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "local_paths": [
+        "problem-solutions/VIDEO_VOICEOVER_CLIENT_BRIEF.md"
+      ],
+      "scope": "Video voiceover scope, stems, script and delivery",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "GITHUB_REPOSITORY_DOC"
+    },
+    {
+      "id": "S-QC",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "local_paths": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "scope": "Audio master quality assurance checklist",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "GITHUB_REPOSITORY_DOC"
+    },
+    {
+      "id": "S-AVT",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "local_paths": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "scope": "Audiovisual translation/adaptation framework, not issued accreditation",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "GITHUB_REPOSITORY_DOC"
+    },
+    {
+      "id": "P-WCAG-CAPTIONS",
+      "kind": "PRIMARY_PUBLIC_STANDARD",
+      "local_paths": [],
+      "scope": "WCAG 2.2 criterion 1.2.2 prerecorded captions for synchronized media; website applicability must be verified",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "OFFICIAL_PUBLIC_PAGE_AND_SUMMARY"
+    },
+    {
+      "id": "P-BS1770",
+      "kind": "PRIMARY_PUBLIC_STANDARD",
+      "local_paths": [],
+      "scope": "ITU-R BS.1770-5 programme loudness/true-peak, not SPL or casting selection rule",
+      "url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "OFFICIAL_PUBLIC_PAGE_AND_SUMMARY"
+    }
+  ],
+  "answers": [
+    {
+      "id": "CVA-CQ-017",
+      "query_id": "CQ-017",
+      "cluster_id": "CAST",
+      "question": "Как выбрать голос для рекламы премиального продукта?",
+      "source_query": "какой голос лучше для рекламы премиального продукта",
+      "answer": "Сначала определите аудиторию, отношение бренда к слушателю, желаемую эмоцию и требования к произношению. Сравните несколько дикторских исполнений одной реплики на сопоставимой громкости, оценивая понятность и уместность, а не только «дорогой» тембр.",
+      "verification": "Провести слепое сравнение коротких разрешённых проб одного текста и зафиксировать условия.",
+      "limits": "Пол голоса, низкая частота и отдельный тембр не гарантируют доверие или рост продаж.",
+      "source_refs": [
+        "S-CAST"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-018",
+      "query_id": "CQ-018",
+      "cluster_id": "CAST",
+      "question": "Нужен ли известный диктор или профессиональный неизвестный голос?",
+      "source_query": "нужен ли известный диктор или достаточно профессионального",
+      "answer": "Известность может быть частью маркетинговой задачи, но выбор исполнителя зависит от роли, языка, реальной доступности, условий договора и прав на использование записи. Профессиональный голос без публичной известности может лучше соответствовать заданной подаче и бюджету.",
+      "verification": "Проверить законность упоминания исполнителя, доступность на дату заказа и демо под задачу.",
+      "limits": "Наличие имени в каталоге не означает личное одобрение бренда или согласие на любой заказ.",
+      "source_refs": [
+        "S-CAST",
+        "S-VOICE-RIGHTS"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-019",
+      "query_id": "CQ-019",
+      "cluster_id": "CAST",
+      "question": "Как провести профессиональный кастинг голоса?",
+      "source_query": "как провести профессиональный кастинг голоса",
+      "answer": "Составьте короткий бриф: роль, язык, локаль, формат, длительность, примеры настроения и допустимые территории использования. Сравнивайте пробные записи по одним критериям: дикция, естественность, актёрский диапазон и техническая пригодность для целевого канала.",
+      "verification": "Сохранить scorecard нескольких кандидатов и согласованный sample-script.",
+      "limits": "Не выдавать предложенный процесс за уже проведённый кастинг конкретного клиента.",
+      "source_refs": [
+        "S-CAST"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-020",
+      "query_id": "CQ-020",
+      "cluster_id": "CAST",
+      "question": "Как проверить дикцию диктора до записи большого проекта?",
+      "source_query": "как проверить дикцию перед записью",
+      "answer": "Запишите сложные для проекта имена, числа, аббревиатуры и длинные фразы с несколькими смысловыми ударениями. Сверьте правильность с утверждённым словарём, а устойчивость подачи — на контрольном отрывке, а не только на красивой рекламе из демо.",
+      "verification": "Оценить произношение целевых терминов по референсу и журналу исправлений.",
+      "limits": "Отдельное демо не доказывает качество многочасовой сессии.",
+      "source_refs": [
+        "S-CAST",
+        "S-SPEECH"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-021",
+      "query_id": "CQ-021",
+      "cluster_id": "CAST",
+      "question": "Может ли один диктор озвучивать несколько брендов?",
+      "source_query": "может ли один диктор озвучивать несколько брендов",
+      "answer": "Технически и творчески — да, если договорные ограничения, эксклюзивность и конфликты использования не запрещают конкретный проект. Брендовая идентичность зависит также от сценария, режиссуры, музыки, повторяемости и контекста.",
+      "verification": "Проверить условия прав/эксклюзивности конкретной записи и выбранной кампании.",
+      "limits": "Не объявлять всех дикторов свободными от конкурирующих обязательств.",
+      "source_refs": [
+        "S-VOICE-RIGHTS"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-022",
+      "query_id": "CQ-022",
+      "cluster_id": "CAST",
+      "question": "Как выбрать мужской или женский голос для автоответчика?",
+      "source_query": "как выбрать мужской или женский голос для автоответчика",
+      "answer": "Начинать следует с задачи, понятности сообщения и согласованной интонации, а не с предположения об универсальной привлекательности пола голоса. Для многоязычного IVR существенны локаль, произношение и согласованность голосов по всем веткам.",
+      "verification": "Сравнить контрольное приветствие на реальном телефонном тракте и текстовую понятность.",
+      "limits": "«120 или 140 Гц» не научный рецепт выбора пола диктора.",
+      "source_refs": [
+        "S-CAST",
+        "S-SPEECH"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-023",
+      "query_id": "CQ-023",
+      "cluster_id": "CAST",
+      "question": "Как сравнить демо голосов без обмана громкостью?",
+      "source_query": "как сравнить демо голосов без обмана громкостью",
+      "answer": "Выровняйте условия воспроизведения и по возможности используйте один сценарий, одинаковую длительность и сопоставимую воспринимаемую громкость. Записывайте оценку дикции, соответствия роли и удобства длительного прослушивания отдельно от простого предпочтения более громкого файла.",
+      "verification": "Указать исходники, уровень, устройство, порядок предъявления и первичную метрику.",
+      "limits": "LUFS как цифровая метрика не равна уровню SPL у слушателя.",
+      "source_refs": [
+        "S-CAST",
+        "P-BS1770"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-024",
+      "query_id": "CQ-024",
+      "cluster_id": "CAST",
+      "question": "Как закрепить голос бренда на годы?",
+      "source_query": "как закрепить голос бренда на годы",
+      "answer": "Сохраняйте утверждённые референсы диктора и режиссуры, произносительный словарь, спецификацию записи, версии озвученных сообщений и действующие права. Предусмотрите замену исполнителя и процедуру согласования, если исходный голос недоступен.",
+      "verification": "Проверить паспорт голоса и версии реплик при каждом следующем заказе.",
+      "limits": "Нельзя обещать пожизненную доступность человека или права на синтез его голоса.",
+      "source_refs": [
+        "S-VOICE-RIGHTS",
+        "S-CAST"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-089",
+      "query_id": "CQ-089",
+      "cluster_id": "VIDEO",
+      "question": "Как синхронизировать речь и изображение в презентации?",
+      "source_query": "как синхронизировать речь и изображение в презентации",
+      "answer": "До записи разметьте таймкоды смысловых событий, длительность сцен и точки для пауз. После монтажа сравните готовый экспорт с cue sheet: текст должен соответствовать изображению в финальном файле, а не только в монтажном проекте.",
+      "verification": "Открыть готовый видеофайл, проверить синхронность на ключевых кадрах и сменах слайдов.",
+      "limits": "Одна правильно записанная голосовая дорожка не подтверждает качество видеосборки.",
+      "source_refs": [
+        "S-VIDEO"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-090",
+      "query_id": "CQ-090",
+      "cluster_id": "VIDEO",
+      "question": "Какой голос выбрать для корпоративного видео?",
+      "source_query": "какой голос выбрать для корпоративного видео",
+      "answer": "Выбор зависит от роли сообщения: объяснение продукта, обучение, презентация результатов или эмоциональная история требуют разных интонаций и темпа. Оценивайте голос в контексте фактического текста и изображения, с проверкой терминов и прав.",
+      "verification": "Прослушать реальные тестовые реплики поверх монтажного фрагмента.",
+      "limits": "Не приписывать конкретному тембру гарантированную конверсию или доверие.",
+      "source_refs": [
+        "S-VIDEO",
+        "S-CAST"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-091",
+      "query_id": "CQ-091",
+      "cluster_id": "VIDEO",
+      "question": "Какие исходники передать студии для озвучивания видео?",
+      "source_query": "как правильно передать студии видео для озвучивания",
+      "answer": "Нужны утверждённый текст, видео с таймкодами и при наличии раздельные диалоговая, музыкальная и эффектная дорожки, спецификация финального экспорта, языки и права. Если clean M&E отсутствует, объём дополнительной работы нужно оценить отдельно.",
+      "verification": "Сверить список полученных файлов с брифом и возможность собрать финальный мастер без неизвестных дорожек.",
+      "limits": "Нельзя автоматически обещать чистое удаление старого голоса из готового микса.",
+      "source_refs": [
+        "S-VIDEO"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-092",
+      "query_id": "CQ-092",
+      "cluster_id": "VIDEO",
+      "question": "Почему звук отстаёт от видео после экспорта?",
+      "source_query": "почему звук отстаёт от видео после экспорта",
+      "answer": "Смещение может возникать из-за неверных таймкодов, преобразования частоты кадров, некорректного монтажа, кодирования или устройства воспроизведения. Причину устанавливают сравнением исходной дорожки, монтажной временной шкалы и финального файла на нескольких контрольных событиях.",
+      "verification": "Замерить смещение в начале, середине и конце видео, записав фактическую частоту кадров и аудиопараметры.",
+      "limits": "Без фактических файлов нельзя назвать конкретную причину или обещать исправление одним пресетом.",
+      "source_refs": [
+        "S-VIDEO",
+        "S-QC"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-093",
+      "query_id": "CQ-093",
+      "cluster_id": "VIDEO",
+      "question": "Чем voice-over отличается от дубляжа?",
+      "source_query": "чем voice over отличается от дубляжа",
+      "answer": "Voice-over обычно сохраняет характер закадрового наложения речи, а дубляж предполагает замену реплик с более тесной адаптацией к действию и экранной синхронности. Точные значения в контракте нужно определить для проекта: языковая редактура, кастинг, актёрская игра, сведение и M&E могут входить в разные этапы.",
+      "verification": "Согласовать способ адаптации речи, требования к липсинку и конечный результат до перевода.",
+      "limits": "Названия услуг на разных рынках могут использоваться иначе, что требует определения в договоре.",
+      "source_refs": [
+        "S-VIDEO",
+        "S-AVT"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-094",
+      "query_id": "CQ-094",
+      "cluster_id": "VIDEO",
+      "question": "Что делать, если в видеоролике уже записана музыка?",
+      "source_query": "что делать если в видео уже записана музыка",
+      "answer": "Запросите исходные дорожки или отдельный M&E, чтобы новая речь не наслаивалась на старую. Если есть только готовый микс, сначала оцените, можно ли безопасно переработать звук без нежелательных артефактов и правовых ограничений.",
+      "verification": "Проверить наличие clean M&E, шумов, исходного голоса и разрешённость обработки музыки.",
+      "limits": "Автоматическое разделение дорожек не гарантирует идеально чистый результат.",
+      "source_refs": [
+        "S-VIDEO",
+        "S-QC"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-095",
+      "query_id": "CQ-095",
+      "cluster_id": "VIDEO",
+      "question": "Как получить раздельные звуковые дорожки для видео?",
+      "source_query": "как получить раздельные звуковые дорожки для видео",
+      "answer": "На этапе производства заранее согласуйте экспорт диалогов, музыки и эффектов (stems) из проекта. В готовом чужом стереомиксе раздельных оригинальных дорожек может не быть, и восстановление становится отдельной задачей с ограниченной точностью.",
+      "verification": "Проверить имена, синхронность, начало и конец каждого stem и соответствие мастер-файлу.",
+      "limits": "Нельзя считать AI-разделение эквивалентом исходного многодорожечного проекта.",
+      "source_refs": [
+        "S-VIDEO"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    },
+    {
+      "id": "CVA-CQ-096",
+      "query_id": "CQ-096",
+      "cluster_id": "VIDEO",
+      "question": "Как проверить финальный экспорт на телефоне?",
+      "source_query": "как проверить финальный экспорт на телефоне",
+      "answer": "Проверьте начало и конец, разборчивость речи, наличие нужной дорожки/локали, синхронность с изображением, доступность субтитров при необходимости и отсутствие внезапного автовоспроизведения на веб-странице. Отдельно сопоставьте файл с техническим профилем площадки.",
+      "verification": "Открыть фактический конечный файл на целевом устройстве и проверить несколько ключевых моментов.",
+      "limits": "Тест на одном телефоне не заменяет тест на всех платформах и полную проверку доступности.",
+      "source_refs": [
+        "S-VIDEO",
+        "P-WCAG-CAPTIONS"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "performer_rights": "VERIFY_FOR_PROJECT",
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "current_availability": "NOT_VERIFIED"
+    }
+  ],
+  "release_gate": "KNOWLEDGE_ONLY_NO_SITE_OR_PAGES_DEPLOY",
+  "qa": {
+    "expected_answers": 16,
+    "expected_clusters": [
+      "CAST",
+      "VIDEO"
+    ],
+    "official_source_count": 2,
+    "studio_practical_methods": 6
+  }
+}

@@ -130,3 +130,8 @@ jobs:
         run: |
           python tools/check_buyer_knowledge.py validate
           python -m unittest tools.tests.test_buyer_knowledge -v
+
+      - name: Casting and video buyer knowledge with GSC attention bridges
+        run: |
+          python tools/check_casting_video.py validate
+          python -m unittest tools.tests.test_casting_video -v
