@@ -268,6 +268,36 @@ def validate(
             issues.append("case competence linkage invalid: " + str(pid))
         if not isinstance(case.get("scope_limit"), str) or not case["scope_limit"].strip():
             issues.append("case lacks epistemic limit: " + str(pid))
+    # Retain the historical credit uncertainty; a portfolio sample is not legal attribution.
+    game = case_map.get("CASE-022", {})
+    expected_historical = {
+        "status": "UNRESOLVED_PRE_BRAND_CREDIT",
+        "evidence_ref": "research/industry-authority/data/historical_portfolio_evidence.v1.json",
+        "evidence_id": "HIST-004",
+        "original_release_date": "2009-04-16",
+        "brand_name_year_reported": 2010,
+        "legal_successor_verified": False,
+        "original_credits_verified": False,
+    }
+    if game.get("historical_attribution") != expected_historical or "HIST-004" not in game.get("scope_limit", ""):
+        issues.append("historical attribution uncertainty lost: CASE-022")
+    if "HIST-004" not in cap_map.get("CAP-069", {}).get("limitation", ""):
+        issues.append("historical attribution caveat lost: CAP-069")
+    if (root / expected_historical["evidence_ref"]).is_file():
+        historical = read(root, expected_historical["evidence_ref"], issues)
+        hs = historical.get("sources", [])
+        hr = historical.get("records", [])
+        ids = {x.get("id") for x in hs if isinstance(x, dict)}
+        row = next((x for x in hr if isinstance(x, dict) and x.get("id") == "HIST-004"), {})
+        if row.get("state") != "EXISTING_CASE_HISTORICAL_ATTRIBUTION_UNRESOLVED" or row.get("case_ids") != ["CASE-022"] or set(row.get("source_ids", [])) != {"HPS-004", "HPS-005", "HPS-006", "HPS-007"} or not set(row.get("source_ids", [])).issubset(ids):
+            issues.append("historical source record missing or promoted")
+        candidates = [x for x in hr if isinstance(x, dict) and str(x.get("state", "")).startswith("ARCHIVE_CANDIDATE_")]
+        if len(candidates) != 3 or any(x.get("case_ids") != [] or x.get("ready_to_publish") is not False or x.get("contract_verified") is not False for x in candidates):
+            issues.append("archive candidates promoted without evidence")
+        if historical.get("policy", {}).get("production") != "HOLD":
+            issues.append("historical evidence incorrectly authorizes release")
+    else:
+        issues.append("historical evidence ledger missing")
     for cid, fragment in CASE_EXPLICIT_EXAMPLES.items():
         if cid not in case_map or fragment not in case_map[cid].get("name", ""):
             issues.append("named critical project disappeared: " + cid)

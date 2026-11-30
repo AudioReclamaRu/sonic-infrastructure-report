@@ -102,6 +102,9 @@
 
 ## Доказательства и проектные упоминания
 
+- [Historical portfolio attribution and archive recovery](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md): three first-party archive candidates, two existing case contexts, pre-brand credit uncertainty and no new canonical orders.
+
+
 - [External production credits and evidence provenance](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-006_EXTERNAL_PRODUCTION_CREDITS_2026-11-30.md): two historical APEC 2012 voice-over credit candidates from one participating agency, source-family deduplication, award/press/profile limits and unresolved direct retrieval. No direct-contract, AI-visibility or current delivery claim.
 
 

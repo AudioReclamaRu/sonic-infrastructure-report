@@ -437,12 +437,21 @@
         "CAP-022",
         "CAP-069"
       ],
-      "documented_observation": "Портфолио прямо описывает озвучивание персонажей компьютерной RPG.",
-      "scope_limit": "Это не доказательство разработки игры или локализации всей игры.",
+      "documented_observation": "Портфолио описывает персонажное озвучивание компьютерной RPG; историческая принадлежность производственного кредита требует сверки.",
+      "scope_limit": "Историческая атрибуция не установлена: игра выпущена 16.04.2009; неофициальная карточка называет SoundFabrika, а интервью связывает нынешнее название студии с 2010 годом. Это контекст профессиональной истории, не доказательство договора нынешнего бренда, юридического правопреемства, разработки или полной локализации. См. research/industry-authority/data/historical_portfolio_evidence.v1.json (HIST-004).",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "historical_attribution": {
+        "status": "UNRESOLVED_PRE_BRAND_CREDIT",
+        "evidence_ref": "research/industry-authority/data/historical_portfolio_evidence.v1.json",
+        "evidence_id": "HIST-004",
+        "original_release_date": "2009-04-16",
+        "brand_name_year_reported": 2010,
+        "legal_successor_verified": false,
+        "original_credits_verified": false
+      }
     },
     {
       "id": "CASE-023",
