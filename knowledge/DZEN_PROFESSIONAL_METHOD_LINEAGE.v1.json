@@ -1,0 +1,520 @@
+{
+  "schema": "studio-kb/dzen-professional-method-lineage/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source_bridge": "knowledge/DZEN_20261126_V2_SOURCE_BRIDGE.v1.json",
+  "source_repository": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+  "source_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+  "status": "SELECTED_ARTICLE_BODIES_REVIEWED_EDITORIAL_NOT_PRIMARY_SCIENCE",
+  "policy": {
+    "original_text_copied": false,
+    "editor_dashboard_metrics_copied": false,
+    "live_dzen_verified": false,
+    "independent_expert_review": false,
+    "experiment_executed": false,
+    "rights_for_republication_verified": false,
+    "website_release": "HOLD",
+    "automatic_client_reply_permitted": false
+  },
+  "counts": {
+    "archive_articles": 153,
+    "archive_videos_without_transcripts": 172,
+    "archive_shorts_without_transcripts": 30,
+    "articles_reviewed_in_this_pack": 9,
+    "knowledge_units": 18,
+    "distinct_cq_ids": 32
+  },
+  "articles": [
+    {
+      "post_id": "W3VT4vGrfQCpt1LG",
+      "topic": "Выбор тембра",
+      "title": "Как подобрать тембр голоса для своего продукта?",
+      "source_url": "https://dzen.ru/a/W3VT4vGrfQCpt1LG",
+      "source_date": "2018-08-16T10:44:18.723Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/W3VT4vGrfQCpt1LG.md",
+      "archived_blob_sha": "92fa822db93e70ce21e081ff4027e7ef5e7b7ddf",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-001",
+          "source_locator": "Вступление и раздел о выборе под продукт",
+          "editorial_observation": "Авторская рекомендация согласовывать характер голоса, задачу сообщения и аудиторию.",
+          "proposed_production_check": "Записать два варианта одного текста с одинаковым заданием; проверить соответствие роли, понимание и нежелательные ассоциации в контексте.",
+          "cq_ids": [
+            "CQ-017",
+            "CQ-019"
+          ],
+          "domain_ids": [
+            "KB-005"
+          ],
+          "method_asset": "guides/choosing-a-voice.md",
+          "prohibited_transfer": "Не обещать рост продаж от выбора голоса.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-002",
+          "source_locator": "Разделы о высоком и низком голосе",
+          "editorial_observation": "Текст содержит обобщения о доверии к низким голосам и пригодности голоса по категориям продукта.",
+          "proposed_production_check": "Отделять высоту, тембр, интонацию и громкость; сравнить варианты без гендерных и возрастных предписаний, при сопоставимых условиях.",
+          "cq_ids": [
+            "CQ-023",
+            "CQ-040"
+          ],
+          "domain_ids": [
+            "KB-001",
+            "KB-005"
+          ],
+          "method_asset": "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+          "prohibited_transfer": "Не использовать стереотипы и универсальную зависимость доверия или эффективности от высоты голоса; первичная опора в статье не установлена.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoKxfiVtXMflp4Vm",
+      "topic": "Профессиональный кастинг",
+      "title": "Как выбрать подходящего диктора. 5 главных факторов в этой статье.",
+      "source_url": "https://dzen.ru/a/WoKxfiVtXMflp4Vm",
+      "source_date": "2025-10-22T18:29:16.802Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoKxfiVtXMflp4Vm.md",
+      "archived_blob_sha": "0a4cf449ad97314a34d7ef26604b90d8fb226869",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-003",
+          "source_locator": "Пункты 1 и 3 — демо и проект",
+          "editorial_observation": "Общий каталог и демо служат первичным отбором; для конкретного проекта автор советует запросить пробу.",
+          "proposed_production_check": "Задать единый фрагмент, контекст, роль, ограничения и сопоставимые уровни воспроизведения; оценить запись в нужном проекте.",
+          "cq_ids": [
+            "CQ-019",
+            "CQ-023"
+          ],
+          "domain_ids": [
+            "KB-005"
+          ],
+          "method_asset": "guides/choosing-a-voice.md",
+          "prohibited_transfer": "Демо не подтверждает доступность исполнителя или качество будущего заказа.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-004",
+          "source_locator": "Пункты 4 и 5 — опыт и обратная связь",
+          "editorial_observation": "В длинных проектах важны релевантный опыт исполнителя и согласование голоса перед запуском.",
+          "proposed_production_check": "Для длинной записи проверить репрезентативный отрывок и устойчивость подачи; закрепить согласованный вариант и условия повторной записи.",
+          "cq_ids": [
+            "CQ-024",
+            "CQ-019"
+          ],
+          "domain_ids": [
+            "KB-005",
+            "KB-014"
+          ],
+          "method_asset": "guides/audiobook-production.ru.md",
+          "prohibited_transfer": "Согласованный голос не гарантирует удовлетворённость заказчика, отсутствие дублей или коммерческий результат.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLV0qgV8STgUf3W",
+      "topic": "Приёмка рекламного сценария",
+      "title": "Как оценить качество сценария рекламного ролика?",
+      "source_url": "https://dzen.ru/a/WoLV0qgV8STgUf3W",
+      "source_date": "2025-10-22T19:18:35.357Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLV0qgV8STgUf3W.md",
+      "archived_blob_sha": "c90cad5e6159f4fc11b1a52398c598d86459f704",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-005",
+          "source_locator": "Раздел о технике исполнения — связь истории с продуктом",
+          "editorial_observation": "История может запомниться без связи с рекламируемым продуктом; автор выделяет этот риск при оценке сценария.",
+          "proposed_production_check": "После пробного предъявления отдельно спросить, что было сообщено, какой продукт назван и какое действие предложено; не подсказывать ответ.",
+          "cq_ids": [
+            "CQ-001",
+            "CQ-014"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-008"
+          ],
+          "method_asset": "guides/audio-advertising-production.md",
+          "prohibited_transfer": "Запоминание сюжета не равно запоминанию бренда или продажам.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-006",
+          "source_locator": "Раздел о технике исполнения — хронометраж и юмор",
+          "editorial_observation": "Текст предлагает проверять темп и творческую уместность; содержит числовое обещание эффекта юмора.",
+          "proposed_production_check": "Прочитать утверждённый текст в требуемой подаче, измерить длительность с паузами; проверить уместность юмора и связь с продуктом отдельно.",
+          "cq_ids": [
+            "CQ-009",
+            "CQ-010",
+            "CQ-016"
+          ],
+          "domain_ids": [
+            "KB-007"
+          ],
+          "method_asset": "guides/chronomer-timing.md",
+          "prohibited_transfer": "Не переносить историческое обещание 90% запоминания при юморе, гендерные стереотипы или субъективное впечатление как достаточный критерий.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLTCoyL42ijbsGW",
+      "topic": "Качество рекламной записи",
+      "title": "Озвучивание рекламных роликов: особенности и основные ошибки.",
+      "source_url": "https://dzen.ru/a/WoLTCoyL42ijbsGW",
+      "source_date": "2025-10-22T19:05:17.996Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLTCoyL42ijbsGW.md",
+      "archived_blob_sha": "849f7ab588ebcff84e4d562d6ba73d73a71b5643",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-007",
+          "source_locator": "Раздел основных требований и ошибок со стороны заказчика",
+          "editorial_observation": "Автор разводит вклад помещения, диктора, звукорежиссёра и качества исходного сценария.",
+          "proposed_production_check": "До записи провести тест речи в помещении, сверить текст, ударения и числа; после экспорта прослушать итоговый файл и сверить с профилем получателя.",
+          "cq_ids": [
+            "CQ-008",
+            "CQ-025",
+            "CQ-029"
+          ],
+          "domain_ids": [
+            "KB-002",
+            "KB-006",
+            "KB-020"
+          ],
+          "method_asset": "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+          "prohibited_transfer": "Не считать набор оборудования или наличие специалистов гарантией результата.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-008",
+          "source_locator": "Раздел об ошибках звукорежиссёра",
+          "editorial_observation": "Историческая статья упрощённо описывает конфликт голоса и сопровождения через совпадение частот.",
+          "proposed_production_check": "Прослушать микс и голос отдельно, выровнять условия сравнения, проверить разборчивость ключевых фраз и при необходимости изменить баланс или аранжировку.",
+          "cq_ids": [
+            "CQ-033",
+            "CQ-034",
+            "CQ-056"
+          ],
+          "domain_ids": [
+            "KB-003",
+            "KB-004"
+          ],
+          "method_asset": "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не использовать формулу о записи звука и голоса на одной частоте как объяснение всех случаев; почти стопроцентная гарантия качества не доказана.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLLiKhnMWD3x4nn",
+      "topic": "Телефонное приветствие и IVR",
+      "title": "Проблемы, которые могут возникнуть при озвучивании голосовых приветствий и IVR, и способы их решения.",
+      "source_url": "https://dzen.ru/a/WoLLiKhnMWD3x4nn",
+      "source_date": "2025-10-22T18:49:17.556Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLLiKhnMWD3x4nn.md",
+      "archived_blob_sha": "df0dc3a2b7d05b9f36c684f6f3ed4a6879a72506",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-009",
+          "source_locator": "Раздел проблем — различие исходной и телефонной записи",
+          "editorial_observation": "Автор описывает несовпадение впечатления от исходного файла и результата в телефонном тракте.",
+          "proposed_production_check": "Согласовать профиль конкретной АТС, сохранить отдельный исходник и целевую версию, проверить воспроизведение в согласованном тракте с фактическим кодированием.",
+          "cq_ids": [
+            "CQ-063",
+            "CQ-070"
+          ],
+          "domain_ids": [
+            "KB-009",
+            "KB-010",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/IVR_REFERENCE_PACK_2026-11-30.md",
+          "prohibited_transfer": "Не утверждать, что любой приглушённый файл хорош для телефона, или что все телефонные каналы имеют одинаковую полосу.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-010",
+          "source_locator": "Раздел решений — темп, интонация и две версии файла",
+          "editorial_observation": "В статье выделены параметры речевой подачи и необходимость показать клиенту разницу между версиями.",
+          "proposed_production_check": "Сравнить на реальном или согласованном тестовом звонке понимание реплики, выбора и следующего действия; различать исходную запись и доставляемый файл.",
+          "cq_ids": [
+            "CQ-058",
+            "CQ-062",
+            "CQ-063"
+          ],
+          "domain_ids": [
+            "KB-009",
+            "KB-010"
+          ],
+          "method_asset": "problem-solutions/IVR_DESIGN_STANDARD.md",
+          "prohibited_transfer": "Не предписывать ограничение исходного спектра до записи без профиля и проверки; не подменять запись внедрением АТС.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLL01eQaoZ9_k7f",
+      "topic": "Озвучивание презентаций",
+      "title": "Что важно учитывать при озвучении презентаций",
+      "source_url": "https://dzen.ru/a/WoLL01eQaoZ9_k7f",
+      "source_date": "2025-10-22T19:01:12.147Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLL01eQaoZ9_k7f.md",
+      "archived_blob_sha": "06dd1a664c2b4dedd1f443ed3284ef090e8a7e29",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-011",
+          "source_locator": "Раздел особенностей — порядок производства",
+          "editorial_observation": "Описаны два производственных порядка: изображение после начитки и начитка по готовому изображению.",
+          "proposed_production_check": "Зафиксировать, какой элемент уже утверждён; описать временные окна, ревизии изображения и речи и проверить события в финальной версии.",
+          "cq_ids": [
+            "CQ-089",
+            "CQ-091"
+          ],
+          "domain_ids": [
+            "KB-013",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md",
+          "prohibited_transfer": "Ни один порядок не универсален; объём производства изображения и озвучки согласуется отдельно.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-012",
+          "source_locator": "Раздел особенностей — перевод и совместное выступление",
+          "editorial_observation": "Статья рассматривает иностранные версии и сочетание записанного голоса с живым докладчиком.",
+          "proposed_production_check": "Согласовать локализованный сценарий, числа и термины; отдельно проверить сценарий паузы и возобновления показа с докладчиком.",
+          "cq_ids": [
+            "CQ-089",
+            "CQ-090"
+          ],
+          "domain_ids": [
+            "KB-012",
+            "KB-013"
+          ],
+          "method_asset": "knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md",
+          "prohibited_transfer": "Не переносить числовую оценку трудозатрат 5–10 раз, гарантии влияния или правила выбора пола голоса на все проекты.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "XaAqLPc9nXn4_pwk",
+      "topic": "Акустика помещения для подкаста",
+      "title": "Новое модное слово — подкаст (часть 3). Акустическая подготовка помещения",
+      "source_url": "https://dzen.ru/a/XaAqLPc9nXn4_pwk",
+      "source_date": "2025-10-22T20:12:55.565Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/XaAqLPc9nXn4_pwk.md",
+      "archived_blob_sha": "4feeb7f92fdf6a0587d040f9380d29604c9f07e0",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-013",
+          "source_locator": "Вступление и описание неудачной записи в помещении",
+          "editorial_observation": "Публикация связывает слышимость отражений и фоновых звуков с условиями записи, а не только ценой микрофона.",
+          "proposed_production_check": "Записать одинаковую реплику в нескольких положениях микрофона, отдельно оценить фон и отражения, сравнить без подмены акустической обработки звукоизоляцией.",
+          "cq_ids": [
+            "CQ-025",
+            "CQ-026",
+            "CQ-031"
+          ],
+          "domain_ids": [
+            "KB-002"
+          ],
+          "method_asset": "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+          "prohibited_transfer": "Не обещать невозможность или безусловную возможность удаления отражений после записи; эффект обработки зависит от ситуации.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-014",
+          "source_locator": "Разделы о поролоне и самодельных панелях",
+          "editorial_observation": "Исторический текст предлагает бытовые способы изменения отражений, содержит универсальные проценты покрытия и утверждения о безопасности материалов.",
+          "proposed_production_check": "Сначала диагностировать проблемы конкретного помещения; подбирать решения по измерениям, характеристикам материалов и инструкции изготовителя, сравнить до и после.",
+          "cq_ids": [
+            "CQ-026",
+            "CQ-027"
+          ],
+          "domain_ids": [
+            "KB-002"
+          ],
+          "method_asset": "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+          "prohibited_transfer": "Не переиздавать рекомендации о 50/80% покрытия, ненужности низкочастотной обработки, отсутствии риска материалов или бытовом монтаже как техническую или медицинскую норму.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoK4f3fQ5n7NVsk8",
+      "topic": "Сценарий полного видеопроизводства",
+      "title": "Как написать сценарий видеоролика: пошаговая инструкция.",
+      "source_url": "https://dzen.ru/a/WoK4f3fQ5n7NVsk8",
+      "source_date": "2025-10-22T18:38:19.325Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoK4f3fQ5n7NVsk8.md",
+      "archived_blob_sha": "829e6dd4b29ca75cf7336347c70385b3b39d6dab",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-015",
+          "source_locator": "Этапы идеи и концепции",
+          "editorial_observation": "Архивный текст описывает генерацию и отбор идей с учётом задачи, аудитории, продукта и ограничений.",
+          "proposed_production_check": "Согласовать одно главное сообщение, обязательные сведения и концепцию до съёмки; проверить, не вытесняет ли зрелищность продукт.",
+          "cq_ids": [
+            "CQ-009",
+            "CQ-014"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-013"
+          ],
+          "method_asset": "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+          "prohibited_transfer": "Редакционная схема не гарантирует коммерческий результат и не задаёт универсальную длительность.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-016",
+          "source_locator": "Этапы сценария и доработки",
+          "editorial_observation": "Раскадровка связывает действие, объекты в кадре, реплики и звуковое сопровождение; предлагается получить обратную связь до финализации.",
+          "proposed_production_check": "Для ключевых сцен проверить связку кадр–смысл–речь–звук и согласовать правки до съёмки; затем проверить конечный экспорт по карте событий.",
+          "cq_ids": [
+            "CQ-089",
+            "CQ-091",
+            "CQ-096"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-013"
+          ],
+          "method_asset": "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+          "prohibited_transfer": "Мнение знакомых не заменяет репрезентативную пользовательскую проверку; структура сюжета не обязательна для всех форматов.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoK5whqoDEhZTADj",
+      "topic": "Обучающее видео",
+      "title": "Важные составляющие обучающих видео.",
+      "source_url": "https://dzen.ru/a/WoK5whqoDEhZTADj",
+      "source_date": "2025-10-22T18:41:53.768Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoK5whqoDEhZTADj.md",
+      "archived_blob_sha": "7e04fef69e2f4ec556f17e34876ece961cdac2ba",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-017",
+          "source_locator": "Раздел о целевой аудитории, структуре и тезисах",
+          "editorial_observation": "Автор предлагает исследовать вопросы аудитории, структурировать объяснение, выделять основные этапы и итоги.",
+          "proposed_production_check": "Проверить понятность учебной цели и обязательных действий на небольшом задании после просмотра; отдельно контролировать термины и последовательность.",
+          "cq_ids": [
+            "CQ-105",
+            "CQ-107",
+            "CQ-108"
+          ],
+          "domain_ids": [
+            "KB-015"
+          ],
+          "method_asset": "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не выдавать структурирование за доказанный рост усвоения или доверия к бренду.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-018",
+          "source_locator": "Разделы о длительности, спикере, фоне и звуке",
+          "editorial_observation": "В тексте предложены смысловые блоки, подготовка эксперта к камере и контроль звуковых условий; присутствуют универсальные эвристики о цвете и внимании.",
+          "proposed_production_check": "Проверить разборчивость речи, соответствие графики объяснению и понимание на целевой аудитории; делить материал по смыслу и задаче, а не по произвольному таймеру.",
+          "cq_ids": [
+            "CQ-105",
+            "CQ-106",
+            "CQ-109"
+          ],
+          "domain_ids": [
+            "KB-013",
+            "KB-015"
+          ],
+          "method_asset": "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не переносить правило 3–5 минут, универсальные цветовые ассоциации или утверждение, что плохой звук всегда исключает просмотр.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    }
+  ]
+}
