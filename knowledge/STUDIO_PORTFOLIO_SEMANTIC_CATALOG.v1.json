@@ -37,13 +37,15 @@
     "separate_product_objects": 8,
     "explicit_language_labels": 8,
     "language_player_attributes": 6,
-    "declared_duration_attributes": 11,
+    "declared_duration_attributes": 12,
     "sector_labeled_objects": 65,
     "case_context_objects": 53,
     "distinct_case_context_ids": 28,
     "flagged_objects": 30,
     "actual_playback_tests": 0,
-    "independent_client_confirmations": 0
+    "independent_client_confirmations": 0,
+    "series_groups": 25,
+    "series_member_objects": 89
   },
   "topics": [
     {
@@ -179,11 +181,9 @@
         "CAP-037",
         "CAP-038"
       ],
-      "task_ids": [
-        "multilingual_ivr"
-      ],
+      "task_ids": [],
       "buyer_context": "Связанные фрагменты телефонного меню; проверять карту состояний, ID и формат.",
-      "limit": "Не выводить языковой состав конкретного образца или конфигурацию банка.",
+      "limit": "Не выводить языковой состав конкретного образца или конфигурацию банка. Для запроса многоязычности не использовать эту серию как доказательство языков.",
       "relation_kind": "TOPICAL_CONTEXT_NOT_CASE_PROOF"
     },
     {
@@ -1183,7 +1183,7 @@
         "SRCMEDIA-020"
       ],
       "topic_id": "radio_industry",
-      "group_label": "Логотип «Букет Чувашии»",
+      "group_label": "Букет Чувашии — одноимённые подписи",
       "source_label": "Логотип «Букет Чувашии»",
       "label_evidence": "LOGO_ALT",
       "description": "Логотип «Букет Чувашии». В закреплённом исходнике — отраслевой рекламный аудиоролик. Отраслевой фильтр: FMCG.",
@@ -1213,7 +1213,7 @@
         "SRCMEDIA-021"
       ],
       "topic_id": "radio_industry",
-      "group_label": "Логотип «Букет Чувашии»",
+      "group_label": "Букет Чувашии — одноимённые подписи",
       "source_label": "Логотип «Букет Чувашии»",
       "label_evidence": "LOGO_ALT",
       "description": "Логотип «Букет Чувашии». В закреплённом исходнике — отраслевой рекламный аудиоролик. Отраслевой фильтр: FMCG.",
@@ -1243,7 +1243,7 @@
         "SRCMEDIA-022"
       ],
       "topic_id": "radio_industry",
-      "group_label": "Логотип «Букет Чувашии»",
+      "group_label": "Букет Чувашии — одноимённые подписи",
       "source_label": "Логотип «Букет Чувашии»",
       "label_evidence": "LOGO_ALT",
       "description": "Логотип «Букет Чувашии». В закреплённом исходнике — отраслевой рекламный аудиоролик. Отраслевой фильтр: FMCG.",
@@ -1273,7 +1273,7 @@
         "SRCMEDIA-023"
       ],
       "topic_id": "radio_industry",
-      "group_label": "Логотип воды «Букет Чувашии»",
+      "group_label": "Букет Чувашии — вода",
       "source_label": "Логотип воды «Букет Чувашии»",
       "label_evidence": "LOGO_ALT",
       "description": "Логотип воды «Букет Чувашии». В закреплённом исходнике — отраслевой рекламный аудиоролик. Отраслевой фильтр: FMCG.",
@@ -1303,7 +1303,7 @@
         "SRCMEDIA-024"
       ],
       "topic_id": "radio_industry",
-      "group_label": "Логотип воды «Букет Чувашии»",
+      "group_label": "Букет Чувашии — вода",
       "source_label": "Логотип воды «Букет Чувашии»",
       "label_evidence": "LOGO_ALT",
       "description": "Логотип воды «Букет Чувашии». В закреплённом исходнике — отраслевой рекламный аудиоролик. Отраслевой фильтр: FMCG.",
@@ -1333,7 +1333,7 @@
         "SRCMEDIA-025"
       ],
       "topic_id": "radio_industry",
-      "group_label": "Логотип воды «Букет Чувашии»",
+      "group_label": "Букет Чувашии — вода",
       "source_label": "Логотип воды «Букет Чувашии»",
       "label_evidence": "LOGO_ALT",
       "description": "Логотип воды «Букет Чувашии». В закреплённом исходнике — отраслевой рекламный аудиоролик. Отраслевой фильтр: FMCG.",
@@ -1712,9 +1712,9 @@
         "SRCMEDIA-231"
       ],
       "topic_id": "radio_dramatic",
-      "group_label": "Глобус Групп",
+      "group_label": "Глобус Групп — радиопримеры",
       "source_label": "Глобус Групп — реклама жилого комплекса",
-      "label_evidence": "LOGO_ALT",
+      "label_evidence": "DIRECT_ADJACENT_TEXT",
       "description": "Глобус Групп — реклама жилого комплекса. В закреплённом исходнике — игровой аудиоролик. Отраслевой фильтр: Realty.",
       "source_route_ids": [
         "radio_advertising_production",
@@ -1724,8 +1724,15 @@
       "sector": "Realty",
       "sector_source": "LITERAL_TEMPLATE_FILTER_218_236",
       "declared_language": null,
-      "declared_duration_attribute": null,
-      "metadata_evidence": null,
+      "declared_duration_attribute": 40,
+      "metadata_evidence": {
+        "template": "ext/primery.php",
+        "lines": [
+          93,
+          94
+        ],
+        "status": "EXACT_PLAYER_ATTRIBUTES_NOT_AUDIO_MEASUREMENT"
+      },
       "case_context_ids": [
         "CASE-001"
       ],
@@ -1749,7 +1756,7 @@
         "SRCMEDIA-038"
       ],
       "topic_id": "radio_industry",
-      "group_label": "Логотип «Глобус Групп»",
+      "group_label": "Глобус Групп — радиопримеры",
       "source_label": "Логотип «Глобус Групп»",
       "label_evidence": "LOGO_ALT",
       "description": "Логотип «Глобус Групп». В закреплённом исходнике — отраслевой рекламный аудиоролик. Отраслевой фильтр: Realty.",
@@ -1779,7 +1786,7 @@
         "SRCMEDIA-039"
       ],
       "topic_id": "radio_industry",
-      "group_label": "Логотип «Глобус Групп»",
+      "group_label": "Глобус Групп — радиопримеры",
       "source_label": "Логотип «Глобус Групп»",
       "label_evidence": "LOGO_ALT",
       "description": "Логотип «Глобус Групп». В закреплённом исходнике — отраслевой рекламный аудиоролик. Отраслевой фильтр: Realty.",
@@ -3453,7 +3460,7 @@
         "SRCMEDIA-095"
       ],
       "topic_id": "radio_dramatic",
-      "group_label": "Глобус Групп. Реклама жилого комплекса",
+      "group_label": "Глобус Групп — радиопримеры",
       "source_label": "Глобус Групп. Реклама жилого комплекса",
       "label_evidence": "EXTRACTED_LABEL_REVIEW_REQUIRED",
       "description": "Глобус Групп. Реклама жилого комплекса. В закреплённом исходнике — игровой аудиоролик.",
@@ -6287,7 +6294,7 @@
       "topic_id": "conference_edit",
       "group_label": "Startup Show — монтаж обзорного видео для конференции",
       "source_label": "Startup Show — монтаж обзорного видео для конференции",
-      "label_evidence": "EXTRACTED_LABEL_REVIEW_REQUIRED",
+      "label_evidence": "DIRECT_ADJACENT_TEXT",
       "description": "Startup Show — монтаж обзорного видео для конференции. В закреплённом исходнике — монтаж конференционного видео.",
       "source_route_ids": [
         "video_production"
@@ -6328,7 +6335,7 @@
       "topic_id": "explainer",
       "group_label": "Беззависимости.рф — эксплейнер для сайта",
       "source_label": "Беззависимости.рф — эксплейнер для сайта",
-      "label_evidence": "EXTRACTED_LABEL_REVIEW_REQUIRED",
+      "label_evidence": "DIRECT_ADJACENT_TEXT",
       "description": "Беззависимости.рф — эксплейнер для сайта. В закреплённом исходнике — видеоэксплейнер.",
       "source_route_ids": [
         "video_production"
@@ -6366,7 +6373,7 @@
       "topic_id": "video_shooting",
       "group_label": "По следам Евы — видеосъёмка",
       "source_label": "По следам Евы — видеосъёмка",
-      "label_evidence": "EXTRACTED_LABEL_REVIEW_REQUIRED",
+      "label_evidence": "DIRECT_ADJACENT_TEXT",
       "description": "По следам Евы — видеосъёмка. В закреплённом исходнике — видеосъёмка.",
       "source_route_ids": [
         "video_production"
@@ -6403,7 +6410,7 @@
       "topic_id": "animated_logo",
       "group_label": "Анимированный логотип",
       "source_label": "Анимированный логотип",
-      "label_evidence": "EXTRACTED_LABEL_REVIEW_REQUIRED",
+      "label_evidence": "DIRECT_ADJACENT_TEXT",
       "description": "Анимированный логотип. В закреплённом исходнике — анимация логотипа.",
       "source_route_ids": [
         "video_production"
@@ -6488,7 +6495,7 @@
       "topic_id": "subtitles",
       "group_label": "RUS SUB Coronavirus — видео с субтитрами",
       "source_label": "RUS SUB Coronavirus — видео с субтитрами",
-      "label_evidence": "EXTRACTED_LABEL_REVIEW_REQUIRED",
+      "label_evidence": "DIRECT_ADJACENT_TEXT",
       "description": "RUS SUB Coronavirus — видео с субтитрами. В закреплённом исходнике — субтитры к видео.",
       "source_route_ids": [
         "video_production"
@@ -7346,7 +7353,7 @@
       "source_route_ids": [
         "jingle_production"
       ],
-      "professional_context_route_id": "jingle_production",
+      "professional_context_route_id": "video_voiceover_production",
       "sector": null,
       "sector_source": null,
       "declared_language": null,
@@ -7358,7 +7365,9 @@
       "translation_context_ids": [],
       "case_link_semantics": "LABEL_OR_CONTEXT_MATCH_NOT_MEDIA_IDENTITY_OR_NEW_ORDER",
       "review_flags": [],
-      "review_notes": [],
+      "review_notes": [
+        "Профильный маршрут выбран по существующему task ID; шаблон-источник относится к разделу звука для медиа. Это не новый публичный URL."
+      ],
       "media_verified": false,
       "rights_verified": false,
       "client_confirmed": false,
@@ -7378,7 +7387,7 @@
       "source_route_ids": [
         "jingle_production"
       ],
-      "professional_context_route_id": "jingle_production",
+      "professional_context_route_id": "video_voiceover_production",
       "sector": null,
       "sector_source": null,
       "declared_language": null,
@@ -7390,7 +7399,9 @@
       "translation_context_ids": [],
       "case_link_semantics": "LABEL_OR_CONTEXT_MATCH_NOT_MEDIA_IDENTITY_OR_NEW_ORDER",
       "review_flags": [],
-      "review_notes": [],
+      "review_notes": [
+        "Профильный маршрут выбран по существующему task ID; шаблон-источник относится к разделу звука для медиа. Это не новый публичный URL."
+      ],
       "media_verified": false,
       "rights_verified": false,
       "client_confirmed": false,
@@ -7535,7 +7546,7 @@
         "SRCMEDIA-226"
       ],
       "topic_id": "example_series",
-      "group_label": "Букет чувашии — подборка",
+      "group_label": "Букет Чувашии — одноимённые подписи",
       "source_label": "Букет чувашии 1",
       "label_evidence": "EXACT_PLAYER_ATTRIBUTE",
       "description": "Букет чувашии 1. В закреплённом исходнике — подборка рекламных образцов.",
@@ -7574,7 +7585,7 @@
         "SRCMEDIA-227"
       ],
       "topic_id": "example_series",
-      "group_label": "Букет чувашии — подборка",
+      "group_label": "Букет Чувашии — одноимённые подписи",
       "source_label": "Букет чувашии 2",
       "label_evidence": "EXACT_PLAYER_ATTRIBUTE",
       "description": "Букет чувашии 2. В закреплённом исходнике — подборка рекламных образцов.",
@@ -7613,7 +7624,7 @@
         "SRCMEDIA-228"
       ],
       "topic_id": "example_series",
-      "group_label": "Букет чувашии — подборка",
+      "group_label": "Букет Чувашии — одноимённые подписи",
       "source_label": "Букет чувашии 3",
       "label_evidence": "EXACT_PLAYER_ATTRIBUTE",
       "description": "Букет чувашии 3. В закреплённом исходнике — подборка рекламных образцов.",
@@ -7652,7 +7663,7 @@
         "SRCMEDIA-229"
       ],
       "topic_id": "example_series",
-      "group_label": "Букет чувашии — подборка",
+      "group_label": "Букет Чувашии — одноимённые подписи",
       "source_label": "Букет чувашии 4",
       "label_evidence": "EXACT_PLAYER_ATTRIBUTE",
       "description": "Букет чувашии 4. В закреплённом исходнике — подборка рекламных образцов.",
@@ -7691,7 +7702,7 @@
         "SRCMEDIA-230"
       ],
       "topic_id": "example_series",
-      "group_label": "Букет чувашии — подборка",
+      "group_label": "Букет Чувашии — одноимённые подписи",
       "source_label": "Букет чувашии 5",
       "label_evidence": "EXACT_PLAYER_ATTRIBUTE",
       "description": "Букет чувашии 5. В закреплённом исходнике — подборка рекламных образцов.",
@@ -7773,7 +7784,7 @@
       "topic_id": "voiceover",
       "group_label": "Avansa — озвучка презентации интернет-сервиса финансовых инструментов",
       "source_label": "Avansa — озвучка презентации интернет-сервиса финансовых инструментов",
-      "label_evidence": "EXTRACTED_LABEL_REVIEW_REQUIRED",
+      "label_evidence": "DIRECT_ADJACENT_TEXT",
       "description": "Avansa — озвучка презентации интернет-сервиса финансовых инструментов. В закреплённом исходнике — озвучка готового видео.",
       "source_route_ids": [
         "video_voiceover_production"
@@ -7812,7 +7823,7 @@
       "topic_id": "infographic_voice",
       "group_label": "IGLA — французская озвучка инфографики противоугонной системы",
       "source_label": "IGLA — французская озвучка инфографики противоугонной системы",
-      "label_evidence": "EXTRACTED_LABEL_REVIEW_REQUIRED",
+      "label_evidence": "DIRECT_ADJACENT_TEXT",
       "description": "IGLA — французская озвучка инфографики противоугонной системы. В закреплённом исходнике — иноязычная озвучка инфографики. Языковая подпись: Французский.",
       "source_route_ids": [
         "video_voiceover_production"
@@ -7853,7 +7864,7 @@
       "topic_id": "training_video_voice",
       "group_label": "SpeedFit — озвучка учебного видео об устройстве и установке фитингов",
       "source_label": "SpeedFit — озвучка учебного видео об устройстве и установке фитингов",
-      "label_evidence": "EXTRACTED_LABEL_REVIEW_REQUIRED",
+      "label_evidence": "DIRECT_ADJACENT_TEXT",
       "description": "SpeedFit — озвучка учебного видео об устройстве и установке фитингов. В закреплённом исходнике — озвучка учебного видео.",
       "source_route_ids": [
         "video_voiceover_production"
@@ -8108,6 +8119,297 @@
       "rights_verified": false,
       "client_confirmed": false,
       "ready_to_publish": false
+    }
+  ],
+  "series": [
+    {
+      "id": "SERIES-001",
+      "label": "Логотип «Булгар Пиво»",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-012",
+        "MEDIA-SRCMEDIA-013"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 2
+    },
+    {
+      "id": "SERIES-002",
+      "label": "Логотип оконного завода «Саксэс»",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-014",
+        "MEDIA-SRCMEDIA-015",
+        "MEDIA-SRCMEDIA-016"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 3
+    },
+    {
+      "id": "SERIES-003",
+      "label": "Логотип Уральского банка реконструкции и развития",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-017",
+        "MEDIA-SRCMEDIA-018",
+        "MEDIA-SRCMEDIA-019"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 3
+    },
+    {
+      "id": "SERIES-004",
+      "label": "Букет Чувашии — одноимённые подписи",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-020",
+        "MEDIA-SRCMEDIA-021",
+        "MEDIA-SRCMEDIA-022",
+        "MEDIA-SRCMEDIA-226",
+        "MEDIA-SRCMEDIA-227",
+        "MEDIA-SRCMEDIA-228",
+        "MEDIA-SRCMEDIA-229",
+        "MEDIA-SRCMEDIA-230"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 8
+    },
+    {
+      "id": "SERIES-005",
+      "label": "Букет Чувашии — вода",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-023",
+        "MEDIA-SRCMEDIA-024",
+        "MEDIA-SRCMEDIA-025"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 3
+    },
+    {
+      "id": "SERIES-006",
+      "label": "Логотип городского квартала «Норские Резиденции»",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-026",
+        "MEDIA-SRCMEDIA-027",
+        "MEDIA-SRCMEDIA-028"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 3
+    },
+    {
+      "id": "SERIES-007",
+      "label": "Логотип сети металлобаз «Металлоинвест»",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-030",
+        "MEDIA-SRCMEDIA-031",
+        "MEDIA-SRCMEDIA-032",
+        "MEDIA-SRCMEDIA-033",
+        "MEDIA-SRCMEDIA-034",
+        "MEDIA-SRCMEDIA-035"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 6
+    },
+    {
+      "id": "SERIES-008",
+      "label": "Глобус Групп — радиопримеры",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-037",
+        "MEDIA-SRCMEDIA-038",
+        "MEDIA-SRCMEDIA-039",
+        "MEDIA-SRCMEDIA-095"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 4
+    },
+    {
+      "id": "SERIES-009",
+      "label": "Логотип АО «Региональная лизинговая компания Ростовской области»",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-040",
+        "MEDIA-SRCMEDIA-041"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 2
+    },
+    {
+      "id": "SERIES-010",
+      "label": "Логотип такси «068»",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-042",
+        "MEDIA-SRCMEDIA-043"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 2
+    },
+    {
+      "id": "SERIES-011",
+      "label": "Логотип Grow Food",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-049",
+        "MEDIA-SRCMEDIA-050"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 2
+    },
+    {
+      "id": "SERIES-012",
+      "label": "Логотип сети «АптекаПлюс»",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-057",
+        "MEDIA-SRCMEDIA-058",
+        "MEDIA-SRCMEDIA-059",
+        "MEDIA-SRCMEDIA-060"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 4
+    },
+    {
+      "id": "SERIES-013",
+      "label": "Логотип «Комфорт»",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-061",
+        "MEDIA-SRCMEDIA-062",
+        "MEDIA-SRCMEDIA-063"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 3
+    },
+    {
+      "id": "SERIES-014",
+      "label": "Логотип «Скрин»",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-064",
+        "MEDIA-SRCMEDIA-065"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 2
+    },
+    {
+      "id": "SERIES-015",
+      "label": "Логотип Green Hills",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-066",
+        "MEDIA-SRCMEDIA-067",
+        "MEDIA-SRCMEDIA-068",
+        "MEDIA-SRCMEDIA-069"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 4
+    },
+    {
+      "id": "SERIES-016",
+      "label": "Логотип ОВК Терм — центр сантехники и отопления",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-072",
+        "MEDIA-SRCMEDIA-073"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 2
+    },
+    {
+      "id": "SERIES-017",
+      "label": "Ренессанс Кредит — IVR",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-132",
+        "MEDIA-SRCMEDIA-133",
+        "MEDIA-SRCMEDIA-134",
+        "MEDIA-SRCMEDIA-135",
+        "MEDIA-SRCMEDIA-136",
+        "MEDIA-SRCMEDIA-137"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 6
+    },
+    {
+      "id": "SERIES-018",
+      "label": "Внуково — IVR",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-138",
+        "MEDIA-SRCMEDIA-139",
+        "MEDIA-SRCMEDIA-140",
+        "MEDIA-SRCMEDIA-141",
+        "MEDIA-SRCMEDIA-142",
+        "MEDIA-SRCMEDIA-143"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 6
+    },
+    {
+      "id": "SERIES-019",
+      "label": "ABBYY — IVR",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-144",
+        "MEDIA-SRCMEDIA-145",
+        "MEDIA-SRCMEDIA-146",
+        "MEDIA-SRCMEDIA-147",
+        "MEDIA-SRCMEDIA-148",
+        "MEDIA-SRCMEDIA-149"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 6
+    },
+    {
+      "id": "SERIES-020",
+      "label": "Рекламный видеоролик Мир Пиццы",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-151",
+        "MEDIA-SRCMEDIA-153"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 2
+    },
+    {
+      "id": "SERIES-021",
+      "label": "Рекламный видеоролик Мир пиццы",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-166",
+        "MEDIA-SRCMEDIA-169"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 2
+    },
+    {
+      "id": "SERIES-022",
+      "label": "Лабиринт отражений",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-195",
+        "MEDIA-SRCMEDIA-196"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 2
+    },
+    {
+      "id": "SERIES-023",
+      "label": "Бизнес-саммари — фрагменты",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-197",
+        "MEDIA-SRCMEDIA-198",
+        "MEDIA-SRCMEDIA-199"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 3
+    },
+    {
+      "id": "SERIES-024",
+      "label": "Женщина с большой буквы Ж",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-200",
+        "MEDIA-SRCMEDIA-201",
+        "MEDIA-SRCMEDIA-202",
+        "MEDIA-SRCMEDIA-203",
+        "MEDIA-SRCMEDIA-204"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 5
+    },
+    {
+      "id": "SERIES-025",
+      "label": "CAAS — динглы",
+      "member_ids": [
+        "MEDIA-SRCMEDIA-213",
+        "MEDIA-SRCMEDIA-215",
+        "MEDIA-SRCMEDIA-216",
+        "MEDIA-SRCMEDIA-217"
+      ],
+      "relationship": "SHARED_SOURCE_LABEL_NOT_ONE_VERIFIED_CONTRACT",
+      "object_count": 4
     }
   ]
 }

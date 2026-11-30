@@ -99,6 +99,8 @@ jobs:
         run: |
           python tools/portfolio_task_router.py --check
           python -m unittest tools.tests.test_portfolio_task_router -v
+          python tools/portfolio_semantic_catalog.py --check
+          python -m unittest tools.tests.test_portfolio_semantic_catalog -v
 
       - name: Source-bounded psychoacoustic evidence in 136-question buyer router
         run: |
