@@ -218,9 +218,12 @@
       "coverage_type": "editorial_draft",
       "primary_repo_assets": [
         "research/industry-authority/AUTH-003_READY_FAQ_DRAFTS.md",
-        "research/industry-authority/AUTH-001_INDUSTRY_EVIDENCE_ATLAS.md"
+        "research/industry-authority/AUTH-001_INDUSTRY_EVIDENCE_ATLAS.md",
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json"
       ],
-      "open_gap": "Нужны самостоятельные методические карточки по типам задач",
+      "open_gap": "Самостоятельные редакционно-инженерные ответы EDU/MUSEUM уже созданы. Аудиогиды документированы тремя демо на официальной странице; владелец подтверждает неоднократные проекты, в том числе не на русском. Нет списка локалей по конкретным кейсам, экспертной приёмки методик, замеров на местах, утверждения прав на новые перепубликации.",
       "publication_status": "KNOWLEDGE_ONLY",
       "factual_validation": "CLAIM_BY_CLAIM_REQUIRED"
     },
