@@ -599,8 +599,118 @@ function documentSelfTest(){
   return tests;
 }
 
+function sourceCapturePlan(url,expectedBlob=null){
+  // This pilot is intentionally bounded to explicitly approved public source
+  // identities; search-result URLs cannot become arbitrary host requests.
+  if(typeof url!=="string")throw Error("SOURCE_NOT_APPROVED");
+  const m=/^https:\/\/raw\.githubusercontent\.com\/OHF-Voice\/piper1-gpl\/([a-f0-9]{40})\/docs\/VOICES\.md$/.exec(url);
+  if(m){
+    if(typeof expectedBlob!=="string"||!/^[a-f0-9]{40}$/.test(expectedBlob))throw Error("EXPECTED_GIT_BLOB_REQUIRED");
+    return {kind:"GIT_TEXT",url,source_url:"https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md",version:m[1],scope:"docs/VOICES.md",expectedBlob};
+  }
+  if((url==="https://www.court.gov.cn/zixun/xiangqing/511101.html"||url==="https://www.court.gov.cn/zixun/xiangqing/514921.html")&&expectedBlob===null)return {kind:"HTML_BODY",url,source_url:url,version:null,scope:"full-http-body",expectedBlob:null};
+  throw Error("SOURCE_NOT_APPROVED");
+}
+
+function sourceReceipt(plan,receipt,bytes){
+  const crypto=require("node:crypto");
+  const validPlan=sourceCapturePlan(plan.url,plan.expectedBlob);
+  if(JSON.stringify(plan)!==JSON.stringify(validPlan))throw Error("SOURCE_PLAN_CHANGED");
+  if(!receipt||!utcStamp(receipt.observed_at_utc))throw Error("INVALID_SOURCE_RECEIPT_TIME");
+  const r={schema:plan.kind==="GIT_TEXT"?"kg-editorial-document-observation/1":"kg-editorial-source-http-receipt/1",editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,source_url:plan.source_url,resource_url:plan.source_url,capture_url:plan.url,source_version:plan.version,observed_at_utc:receipt.observed_at_utc,capture_method:plan.kind==="GIT_TEXT"?"curl-verified-git-blob-utf8/1":"curl-raw-http-body/1",scope_id:plan.scope,representation:plan.kind==="GIT_TEXT"?"SOURCE_FILE_TEXT_UTF8":"RAW_HTTP_BODY_NOT_DOCUMENT_TEXT",capture_status:"UNVERIFIED",content:null,status:"REVIEW_REQUIRED",http_status:null,curl_exit:null,bytes:null,raw_sha256:null,git_blob_sha1:null,expected_git_blob_sha1:plan.expectedBlob,editorial_significance:"UNASSESSED",source_published_at:null};
+  function held(status,capture="UNVERIFIED"){return {...r,status,capture_status:capture};}
+  if(receipt.process_timeout===true)return held("PROCESS_TIMEOUT","TIMEOUT");
+  if(receipt.process_failed===true)return held("PROCESS_FAILED","ACCESS_FAILED");
+  if(!Number.isInteger(receipt.curl_exit)||receipt.curl_exit<0||receipt.curl_exit>255)return held("INVALID_TRANSPORT_RECEIPT");
+  r.curl_exit=receipt.curl_exit;
+  if(Number.isInteger(receipt.http_status)&&receipt.http_status>=100&&receipt.http_status<=599)r.http_status=receipt.http_status;
+  if(r.curl_exit===28)return held("CURL_TIMEOUT","TIMEOUT");
+  if(r.curl_exit===63)return held("BODY_LIMIT","PARTIAL");
+  if(r.curl_exit!==0)return held("CURL_FAILED","ACCESS_FAILED");
+  if(r.http_status===null)return held("INVALID_HTTP_STATUS");
+  if(r.http_status===404)return held("HTTP_NOT_FOUND","NOT_FOUND");
+  if(r.http_status!==200)return held("HTTP_NON_200","ACCESS_FAILED");
+  if(receipt.effective_url!==plan.url)return held("CAPTURE_TARGET_MISMATCH");
+  if(!Buffer.isBuffer(bytes)||bytes.length<1||bytes.length>1048576||receipt.download_bytes!==bytes.length)return held("INCOMPLETE_OR_OVERSIZED_BODY","PARTIAL");
+  r.bytes=bytes.length;
+  r.raw_sha256=crypto.createHash("sha256").update(bytes).digest("hex");
+  const mime=typeof receipt.content_type==="string"?receipt.content_type.split(";")[0].trim().toLowerCase():"";
+  if(plan.kind==="HTML_BODY"){
+    if(mime!=="text/html"&&mime!=="application/xhtml+xml")return held("UNEXPECTED_CONTENT_TYPE");
+    // A successful HTTP transfer is not proof of document visibility,
+    // completeness, semantics, or a revision. No extracted text is fabricated.
+    return held("HTTP_BODY_CAPTURED_REVIEW");
+  }
+  if(!["text/plain","text/markdown","application/octet-stream"].includes(mime))return held("UNEXPECTED_CONTENT_TYPE");
+  r.git_blob_sha1=crypto.createHash("sha1").update("blob "+bytes.length+"\0","ascii").update(bytes).digest("hex");
+  if(r.git_blob_sha1!==plan.expectedBlob)return held("GIT_BLOB_MISMATCH");
+  let s;
+  try{s=new (require("node:util").TextDecoder)("utf-8",{fatal:true,ignoreBOM:true}).decode(bytes);}catch{return held("INVALID_UTF8");}
+  if(!s.trim()||s.includes("\u0000")||s.includes("\uFFFD")||!Buffer.from(s,"utf8").equals(bytes))return held("INVALID_SOURCE_TEXT");
+  return {...r,status:"GIT_BLOB_TEXT_CAPTURED",capture_status:"CAPTURED",content:s};
+}
+
+function runSourceCapture(plan){
+  const fs=require("node:fs"),path=require("node:path"),os=require("node:os"),cp=require("node:child_process");
+  const curl=process.platform==="win32"?path.join(process.env.SystemRoot||"C:\\Windows","System32","curl.exe"):"curl";
+  const temp=fs.mkdtempSync(path.join(os.tmpdir(),"kg-source-capture-"));
+  const file=path.join(temp,"body");
+  try{
+    // Reuse the installed curl transport, no shell, redirect, credential
+    // arguments, automatic source traversal, implicit proxy retry or new service.
+    const p=cp.spawnSync(curl,["-q","--silent","--show-error","--max-time","20","--connect-timeout","8","--max-filesize","1048576","--proto","=https","--header","Accept-Encoding: identity","--user-agent","KG-Source-Observation/1.0","--output",file,"--write-out","%{http_code}\n%{content_type}\n%{url_effective}\n%{size_download}","--",plan.url],{shell:false,windowsHide:true,encoding:"utf8",timeout:25000,maxBuffer:65536});
+    const stamp=new Date().toISOString();
+    if(p.error||p.status===null)return sourceReceipt(plan,{observed_at_utc:stamp,process_timeout:p.error?.code==="ETIMEDOUT",process_failed:true},null);
+    const lines=(p.stdout||"").split(/\r?\n/);
+    const meta={observed_at_utc:stamp,curl_exit:p.status,http_status:/^[1-5][0-9]{2}$/.test(lines[0])?Number(lines[0]):null,content_type:lines[1]??null,effective_url:lines[2]??null,download_bytes:/^\d+$/.test(lines[3])?Number(lines[3]):null};
+    let body=null;
+    if(p.status===0&&meta.http_status===200&&fs.existsSync(file)){
+      const stat=fs.statSync(file);
+      if(stat.isFile()&&stat.size<=1048576)body=fs.readFileSync(file);
+    }
+    return sourceReceipt(plan,meta,body);
+  }finally{fs.rmSync(temp,{recursive:true,force:true});}
+}
+
+function sourceCaptureSelfTest(){
+  const crypto=require("node:crypto"),tests=[];
+  const test=(name,fn)=>{if(!fn())throw Error("FAIL source capture "+name);tests.push(name)};
+  const throws=fn=>{try{fn();return false}catch{return true}};
+  const blob=b=>crypto.createHash("sha1").update("blob "+b.length+"\0","ascii").update(b).digest("hex");
+  const bytes=Buffer.from("Arabic العربية\n","utf8");
+  const url="https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/"+"a".repeat(40)+"/docs/VOICES.md";
+  const plan=sourceCapturePlan(url,blob(bytes));
+  const ok={observed_at_utc:"2026-11-30T21:00:00.000Z",curl_exit:0,http_status:200,content_type:"text/plain; charset=utf-8",effective_url:url,download_bytes:bytes.length};
+  const get=(patch={},b=bytes,p=plan)=>sourceReceipt(p,{...ok,...patch},b);
+  test("approved immutable text and actual blob bytes",()=>{const r=get();return r.capture_status==="CAPTURED"&&r.git_blob_sha1===blob(bytes)&&r.content===bytes.toString("utf8")&&r.raw_sha256===crypto.createHash("sha256").update(bytes).digest("hex")});
+  test("search result cannot select arbitrary host",()=>throws(()=>sourceCapturePlan("https://example.org/a",blob(bytes))));
+  test("arbitrary GitHub repo rejected",()=>throws(()=>sourceCapturePlan(url.replace("OHF-Voice","other"),blob(bytes))));
+  test("credentials rejected",()=>throws(()=>sourceCapturePlan(url.replace("https://","https://u@"),blob(bytes))));
+  test("mutable ref rejected",()=>throws(()=>sourceCapturePlan(url.replace("a".repeat(40),"main"),blob(bytes))));
+  test("query and fragment rejected",()=>throws(()=>sourceCapturePlan(url+"?a=1",blob(bytes)))&&throws(()=>sourceCapturePlan(url+"#b",blob(bytes))));
+  test("expected blob required",()=>throws(()=>sourceCapturePlan(url)));
+  test("modified plan rejected",()=>throws(()=>get({},bytes,{...plan,source_url:"https://example.org/a"})));
+  test("DNS error is not empty document",()=>get({curl_exit:6,http_status:null},null).status==="CURL_FAILED");
+  test("curl timeout",()=>get({curl_exit:28},null).capture_status==="TIMEOUT");
+  test("process timeout",()=>get({process_timeout:true,process_failed:true},null).status==="PROCESS_TIMEOUT");
+  test("curl size limit",()=>get({curl_exit:63},null).capture_status==="PARTIAL");
+  test("404 is not deletion evidence",()=>get({http_status:404},null).capture_status==="NOT_FOUND");
+  test("302 held without redirect",()=>get({http_status:302},null).status==="HTTP_NON_200");
+  test("206 partial response held",()=>get({http_status:206},null).capture_status!=="CAPTURED");
+  test("unexpected effective URL held",()=>get({effective_url:url+"?x"}).status==="CAPTURE_TARGET_MISMATCH");
+  test("download byte mismatch held",()=>get({download_bytes:bytes.length+1}).status==="INCOMPLETE_OR_OVERSIZED_BODY");
+  test("HTML challenge cannot be Git text",()=>get({content_type:"text/html"}).status==="UNEXPECTED_CONTENT_TYPE");
+  test("wrong blob quarantined without content",()=>{const b=Buffer.from("different");const r=get({download_bytes:b.length},b);return r.status==="GIT_BLOB_MISMATCH"&&r.content===null});
+  test("strict UTF8 despite matching blob",()=>{const b=Buffer.from([0xff,0xfe]);return get({download_bytes:b.length},b,sourceCapturePlan(url,blob(b))).status==="INVALID_UTF8"});
+  test("preserve actual BOM and CRLF bytes",()=>{const b=Buffer.from("\uFEFFx\r\n","utf8");const r=get({download_bytes:b.length},b,sourceCapturePlan(url,blob(b)));return r.capture_status==="CAPTURED"&&Buffer.from(r.content,"utf8").equals(b)});
+  test("HTML body stays review-only",()=>{const p=sourceCapturePlan("https://www.court.gov.cn/zixun/xiangqing/511101.html");const r=get({effective_url:p.url,content_type:"text/html"},bytes,p);return r.status==="HTTP_BODY_CAPTURED_REVIEW"&&r.capture_status==="UNVERIFIED"&&r.content===null&&r.raw_sha256!==null&&r.schema!=="kg-editorial-document-observation/1"});
+  test("no route or inferred publication",()=>{const r=get();return !r.publication_authorized&&!r.commercial_routing_authorized&&r.source_published_at===null&&r.editorial_significance==="UNASSESSED"});
+  test("valid source observations feed existing comparator",()=>{const r=get();return compareDocuments(r,r,s=>crypto.createHash("sha256").update(s,"utf8").digest("hex")).status==="SAME_SOURCE_TEXT_IN_PAIR"});
+  return tests;
+}
+
 function main(args){
-  if(args.length===1&&args[0]==="--self-test"){const t=[...selfTest(),...documentSelfTest(),...transportSelfTest()];console.log(JSON.stringify({passed:t.length,tests:t},null,2));return 0;}
+  if(args.length===1&&args[0]==="--self-test"){const t=[...selfTest(),...documentSelfTest(),...transportSelfTest(),...sourceCaptureSelfTest()];console.log(JSON.stringify({passed:t.length,tests:t},null,2));return 0;}
   if(args.length===1&&args[0]==="--plan"){console.log(JSON.stringify(makePlan(new Date().toISOString().slice(0,10)),null,2));return 0;}
   if(args.length===1&&args[0]==="--run"){
     const report=runWindows(makePlan(new Date().toISOString().slice(0,10)));
@@ -619,9 +729,14 @@ function main(args){
     const hash=s=>crypto.createHash("sha256").update(s,"utf8").digest("hex");
     console.log(JSON.stringify(compareDocuments(read(args[1]),read(args[2]),hash),null,2));return 0;
   }
-  throw Error("Usage: node tools/editorial_research_scan.cjs --self-test | --plan | --run | --compare before.json after.json | --compare-documents before.json after.json");
+  if((args.length===2||args.length===3)&&args[0]==="--capture-source"){
+    const plan=sourceCapturePlan(args[1],args[2]??null),report=runSourceCapture(plan);
+    console.log(JSON.stringify(report,null,2));
+    return ["GIT_BLOB_TEXT_CAPTURED","HTTP_BODY_CAPTURED_REVIEW"].includes(report.status)?0:1;
+  }
+  throw Error("Usage: node tools/editorial_research_scan.cjs --self-test | --plan | --run | --compare before.json after.json | --compare-documents before.json after.json | --capture-source approved-url [expected-git-blob]");
 }
-module.exports={makePlan,collectResearch,compareResearch,compareDocuments,parseSearchTransport,selfTest,documentSelfTest,transportSelfTest};
+module.exports={makePlan,collectResearch,compareResearch,compareDocuments,parseSearchTransport,selfTest,documentSelfTest,transportSelfTest,sourceCapturePlan,sourceReceipt,runSourceCapture,sourceCaptureSelfTest};
 if(require.main===module){
   try{process.exitCode=main(process.argv.slice(2));}
   catch(e){console.error(e.message);process.exitCode=2;}
