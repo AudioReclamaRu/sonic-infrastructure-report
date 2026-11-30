@@ -241,13 +241,14 @@
     }
   },
   "open_seo": {
-    "project_domain": "audio-reclama.ru",
+    "project_domain": "www.audio-reclama.ru",
     "project_name": "Аудио-Реклама•ru — AI Discovery",
     "configured_ai_visibility_tracker": false,
     "ai_mentions_measured": 0,
     "ai_citation_measurements": 0,
     "default_market": "United States / English (not representative of RU market)",
-    "paid_tracking_authorized": false
+    "paid_tracking_authorized": false,
+    "provider_project_domain_uses_apex_key": true
   },
   "methodology": [
     "GSC query and page totals are not equivalent: Google may suppress some query rows for privacy and fragments #1 etc can be counted as separate page dimension rows",
@@ -266,7 +267,7 @@
     "knowledge/AGENT_136_COMPETENCE_CROSSWALK.v1.json"
   ],
   "current_source_candidate": {
-    "repo": "audioreclama/audio-reclama-ru-site",
+    "repo": "STUDIO_SITE_GITLAB_REPOSITORY",
     "merge_request": 174,
     "branch": "seo/attention-chronomer-evidence-20261130",
     "status": "DRAFT_SOURCE_PATCH_NOT_PRODUCTION",
