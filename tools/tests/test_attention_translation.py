@@ -18,6 +18,13 @@ class TestAttentionTranslation(unittest.TestCase):
             source = ROOT / rel
             self.files[str(rel)] = json.loads(source.read_text(encoding="utf-8"))
         self.persist()
+        for rel in [
+            "knowledge/TEXT_TRANSLATION_BEFORE_DURING_AFTER_VOICE.v1.json",
+            "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        ]:
+            f = self.root / rel
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes((ROOT / rel).read_bytes())
         q = self.files[str(FILE_QUEUE)]
         a = self.files[str(FILE_PROV)]
         assets = [a["study_reference"], a["expert"]["local_entity"]]
