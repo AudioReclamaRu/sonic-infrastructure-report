@@ -229,6 +229,7 @@ jobs:
         run: |
           python tools/professional_contribution.py --check
           python -m unittest tools.tests.test_professional_contribution -v
+          python -m unittest tools.tests.test_archive_professional_graph -v
 
       - name: Read-only editorial live source identities
         run: |

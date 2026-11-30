@@ -1,0 +1,467 @@
+{
+  "schema": "studio-archive-professional-graph/1",
+  "date": "2026-12-01",
+  "brand": "Аудио-Реклама•ru",
+  "source_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+  "previous_registry": "research/industry-authority/data/professional_contribution_evidence.v1.json",
+  "coverage": {
+    "archive_articles": 153,
+    "reviewed_in_this_batch": 22,
+    "full_archive_audit": false
+  },
+  "persons": [
+    {
+      "id": "AP-001",
+      "name": "Наталия Беленькая",
+      "prior_name_label": null,
+      "identity_scope": "PUBLIC_PROFESSIONAL_NAME_LABEL_ONLY",
+      "current_employment": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "AP-002",
+      "name": "Александр Хонин",
+      "prior_name_label": "PCP-002",
+      "identity_scope": "PUBLIC_PROFESSIONAL_NAME_LABEL_ONLY",
+      "current_employment": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "AP-003",
+      "name": "Рустам Хусаинов",
+      "prior_name_label": null,
+      "identity_scope": "PUBLIC_PROFESSIONAL_NAME_LABEL_ONLY",
+      "current_employment": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "AP-004",
+      "name": "Денис Мусорин",
+      "prior_name_label": null,
+      "identity_scope": "PUBLIC_PROFESSIONAL_NAME_LABEL_ONLY",
+      "current_employment": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "AP-005",
+      "name": "Анастасия Арефьева",
+      "prior_name_label": null,
+      "identity_scope": "PUBLIC_PROFESSIONAL_NAME_LABEL_ONLY",
+      "current_employment": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "AP-006",
+      "name": "Владимир Ерёмин",
+      "prior_name_label": null,
+      "identity_scope": "PUBLIC_PROFESSIONAL_NAME_LABEL_ONLY",
+      "current_employment": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "AP-007",
+      "name": "Сергей Чонишвили",
+      "prior_name_label": "PCP-014",
+      "identity_scope": "PUBLIC_PROFESSIONAL_NAME_LABEL_ONLY",
+      "current_employment": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "AP-008",
+      "name": "Денис Колесников",
+      "prior_name_label": null,
+      "identity_scope": "PUBLIC_PROFESSIONAL_NAME_LABEL_ONLY",
+      "current_employment": "NOT_ESTABLISHED"
+    }
+  ],
+  "sources": [
+    {
+      "post_id": "XBno37k-FQCqKwM-",
+      "blob_sha": "654659810ed81f3c798b603f9fee6d3e153dd015",
+      "url": "https://dzen.ru/a/XBno37k-FQCqKwM-",
+      "publication_date": "2025-10-22T19:44:46.368Z",
+      "review_status": "EXPLICIT_PROJECT_CREDITS",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XMKysxXfYACzwfEb",
+      "blob_sha": "872628cc658a1ad6d018764734083c1f3f045094",
+      "url": "https://dzen.ru/a/XMKysxXfYACzwfEb",
+      "publication_date": "2025-10-22T20:05:10.539Z",
+      "review_status": "ANECDOTE_NO_IDENTIFIED_AUTHOR",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XEWH24loLgCsr2O2",
+      "blob_sha": "d4298f6b52f56627c2525548143635700ea2e0c4",
+      "url": "https://dzen.ru/a/XEWH24loLgCsr2O2",
+      "publication_date": "2025-10-22T19:45:37.508Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XG5vrk-AdQCutExk",
+      "blob_sha": "309220325315b0d4cf33f89b08b76a217715ff2d",
+      "url": "https://dzen.ru/a/XG5vrk-AdQCutExk",
+      "publication_date": "2019-02-27T05:48:58.466Z",
+      "review_status": "EXPLICIT_PROJECT_CREDITS",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XKYpEWygdwCzKin7",
+      "blob_sha": "d36b5b292b43a86ba8d6c581474375ea1007421c",
+      "url": "https://dzen.ru/a/XKYpEWygdwCzKin7",
+      "publication_date": "2019-04-04T16:03:49.563Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XZHdCtTwegCtuqkG",
+      "blob_sha": "89e79d205cfa788a1666a57a32dc30c680e5a0b2",
+      "url": "https://dzen.ru/a/XZHdCtTwegCtuqkG",
+      "publication_date": "2019-09-30T10:53:15.432Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "Xld0xhYaCwmO2mUu",
+      "blob_sha": "79f57b7bc17e2790068a4001feacd8d0f9c19bdd",
+      "url": "https://dzen.ru/a/Xld0xhYaCwmO2mUu",
+      "publication_date": "2020-02-27T07:54:04.224Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "Xlyylwf6LApmNJLM",
+      "blob_sha": "d2d2415fd1e43ce0e1a9410b261dc9626c85ad96",
+      "url": "https://dzen.ru/a/Xlyylwf6LApmNJLM",
+      "publication_date": "2020-03-02T07:18:53.141Z",
+      "review_status": "EXPLICIT_PROJECT_CREDITS",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XaAryT0AiACxGdyQ",
+      "blob_sha": "198dbf3ae7f852a5ee0b78cb643ff6f873a8ce2b",
+      "url": "https://dzen.ru/a/XaAryT0AiACxGdyQ",
+      "publication_date": "2019-10-11T07:21:19.320Z",
+      "review_status": "EXPLICIT_PROJECT_CREDITS",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XkATf4bJ4AVqD21s",
+      "blob_sha": "08d6aacb6090e38fdc14950746f869be93c3ee35",
+      "url": "https://dzen.ru/a/XkATf4bJ4AVqD21s",
+      "publication_date": "2020-02-09T14:16:26.392Z",
+      "review_status": "EXPLICIT_PROJECT_CREDITS",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XKi-mip_iQCzjAnw",
+      "blob_sha": "f05f8ba61788e87ed486cbde365c721ab91eb25c",
+      "url": "https://dzen.ru/a/XKi-mip_iQCzjAnw",
+      "publication_date": "2019-04-06T15:01:49.780Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XkmXwLtKbTaLjYMR",
+      "blob_sha": "6b5143ddf20e838fd476740869819a65b42e0fca",
+      "url": "https://dzen.ru/a/XkmXwLtKbTaLjYMR",
+      "publication_date": "2020-02-18T14:24:37.095Z",
+      "review_status": "UNLABELLED_PERSON_LINKS",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XLmIEfGFLACzZHST",
+      "blob_sha": "f75652dd02a6a4a7ab6b547db3ce3698e14b0090",
+      "url": "https://dzen.ru/a/XLmIEfGFLACzZHST",
+      "publication_date": "2019-04-19T12:47:54.584Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XU0KxuxXWwCthyYc",
+      "blob_sha": "880f147859f3bd2cec2e76e3973b56b1d231588a",
+      "url": "https://dzen.ru/a/XU0KxuxXWwCthyYc",
+      "publication_date": "2019-08-09T05:59:30.194Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "XWflKPVX0ACuFL78",
+      "blob_sha": "81d7ae4509a4180520b7a8f6217a48ccd273158f",
+      "url": "https://dzen.ru/a/XWflKPVX0ACuFL78",
+      "publication_date": "2019-08-29T15:40:59.601Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "apPJlcnPKxt-VPh7",
+      "blob_sha": "7b0b3f3193a896ac337c4308b93f993dbbabf2a9",
+      "url": "https://dzen.ru/a/apPJlcnPKxt-VPh7",
+      "publication_date": "2026-09-02T11:23:23.431Z",
+      "review_status": "THIRD_PARTY_QUOTE_NOT_BYLINE",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "WoK3kFeQakVsJYVg",
+      "blob_sha": "8c7bb21299aecda6eb7e09716cf916667e0381f5",
+      "url": "https://dzen.ru/a/WoK3kFeQakVsJYVg",
+      "publication_date": "2025-10-22T18:33:50.334Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "WoK2m4MJBYw7EupE",
+      "blob_sha": "d24f5989d184703eb0c6f265e4af861008516b63",
+      "url": "https://dzen.ru/a/WoK2m4MJBYw7EupE",
+      "publication_date": "2025-10-22T18:25:45.235Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "WoK7NHmdnYmSCV9I",
+      "blob_sha": "ab1dd3acee2b18352ed3bafe63f7a410ff32f0ce",
+      "url": "https://dzen.ru/a/WoK7NHmdnYmSCV9I",
+      "publication_date": "2025-10-22T18:44:41.286Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "WoKqnKgV8XRckSIA",
+      "blob_sha": "a0e54c87e7e07b13a09c371e6e814466f438e892",
+      "url": "https://dzen.ru/a/WoKqnKgV8XRckSIA",
+      "publication_date": "2025-10-22T18:28:12.870Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "WoLTQ0vxYeZjHgl1",
+      "blob_sha": "22229695e783a301f6c3da6bf59c74ef6901f642",
+      "url": "https://dzen.ru/a/WoLTQ0vxYeZjHgl1",
+      "publication_date": "2025-10-22T19:06:25.076Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    },
+    {
+      "post_id": "aq44gmJSZDo2fGUv",
+      "blob_sha": "4b878080bf5bee0c5e0a3a97b0d53e10563ac710",
+      "url": "https://dzen.ru/a/aq44gmJSZDo2fGUv",
+      "publication_date": "2026-09-19T07:53:50.978Z",
+      "review_status": "NO_NEW_CREDIT_IN_REVIEW",
+      "scope": "SELECTED_BODY_LINES_AND_END",
+      "live_verified": false
+    }
+  ],
+  "credits": [
+    {
+      "post_id": "XG5vrk-AdQCutExk",
+      "person_id": "AP-001",
+      "role": "VOICE",
+      "line_start": 42,
+      "line_end": 42,
+      "work": "DOCUMENTARY",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XG5vrk-AdQCutExk",
+      "person_id": "AP-002",
+      "role": "VOICE",
+      "line_start": 42,
+      "line_end": 43,
+      "work": "DOCUMENTARY",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "Xlyylwf6LApmNJLM",
+      "person_id": "AP-003",
+      "role": "VOICE",
+      "line_start": 41,
+      "line_end": 42,
+      "work": "DOCUMENTARY",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "Xlyylwf6LApmNJLM",
+      "person_id": "AP-001",
+      "role": "VOICE",
+      "line_start": 41,
+      "line_end": 42,
+      "work": "DOCUMENTARY",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XaAryT0AiACxGdyQ",
+      "person_id": "AP-001",
+      "role": "VOICE",
+      "line_start": 39,
+      "line_end": 41,
+      "work": "DOCUMENTARY",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XaAryT0AiACxGdyQ",
+      "person_id": "AP-003",
+      "role": "VOICE",
+      "line_start": 39,
+      "line_end": 43,
+      "work": "DOCUMENTARY",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XkATf4bJ4AVqD21s",
+      "person_id": "AP-003",
+      "role": "VOICE",
+      "line_start": 39,
+      "line_end": 39,
+      "work": "DOCUMENTARY",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XkmXwLtKbTaLjYMR",
+      "person_id": "AP-001",
+      "role": "UNSPECIFIED_CREDIT",
+      "line_start": 38,
+      "line_end": 39,
+      "work": "DOCUMENTARY",
+      "confidence": "CANDIDATE",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XkmXwLtKbTaLjYMR",
+      "person_id": "AP-002",
+      "role": "UNSPECIFIED_CREDIT",
+      "line_start": 38,
+      "line_end": 40,
+      "work": "DOCUMENTARY",
+      "confidence": "CANDIDATE",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XBno37k-FQCqKwM-",
+      "person_id": "AP-004",
+      "role": "VOICE",
+      "line_start": 101,
+      "line_end": 101,
+      "work": "GLOBUS_GROUP_WOW_2018",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XBno37k-FQCqKwM-",
+      "person_id": "AP-005",
+      "role": "VOICE",
+      "line_start": 101,
+      "line_end": 101,
+      "work": "GLOBUS_GROUP_WOW_2018",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XBno37k-FQCqKwM-",
+      "person_id": "AP-006",
+      "role": "VOICE",
+      "line_start": 101,
+      "line_end": 101,
+      "work": "GLOBUS_GROUP_WOW_2018",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XBno37k-FQCqKwM-",
+      "person_id": "AP-007",
+      "role": "VOICE",
+      "line_start": 92,
+      "line_end": 92,
+      "work": "NORSKIE_REZIDENTSII",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    },
+    {
+      "post_id": "XBno37k-FQCqKwM-",
+      "person_id": "AP-008",
+      "role": "VOICE",
+      "line_start": 92,
+      "line_end": 92,
+      "work": "NORSKIE_REZIDENTSII",
+      "confidence": "EXPLICIT",
+      "origin": "STUDIO_ARCHIVE",
+      "rights_verified": false,
+      "current_availability_verified": false
+    }
+  ],
+  "other_edges": [
+    {
+      "post_id": "XBno37k-FQCqKwM-",
+      "name": "Ampersand.fm",
+      "role": "SCRIPT_PARTNER_ORGANIZATION",
+      "work": "GLOBUS_GROUP_WOW_2018",
+      "line": 101,
+      "confidence": "EXPLICIT",
+      "award_ref": "EXT-003",
+      "scope": "Award organizer supports award only, not named credits."
+    },
+    {
+      "post_id": "apPJlcnPKxt-VPh7",
+      "name": "Anna Silver",
+      "role": "ATTRIBUTED_QUOTATION_ONLY",
+      "line": 44,
+      "confidence": "EXPLICIT",
+      "scope": "Not article authorship or studio personnel."
+    }
+  ],
+  "policy": {
+    "independent_personal_credit_confirmation": false,
+    "media_reviewed": false,
+    "rights_verified": false,
+    "site_modified": false,
+    "production": "HOLD"
+  }
+}
