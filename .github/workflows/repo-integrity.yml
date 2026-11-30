@@ -213,7 +213,7 @@ jobs:
       - name: Audio advertising stratified outcomes and evidence safeguards
         run: python -m unittest tools.tests.test_audio_ad_stratified_outcomes -v
 
-      - name: Music motif structure regressions at the exact source commit
+      - name: Music motif and E4 plan regressions at the exact source commit
         env:
           SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
@@ -221,7 +221,7 @@ jobs:
           git worktree add --detach "$source_dir" "$SOURCE_SHA"
           trap 'git worktree remove "$source_dir"' EXIT
           test "$(git -C "$source_dir" rev-parse HEAD)" = "$SOURCE_SHA"
-          (cd "$source_dir" && PYTHONDONTWRITEBYTECODE=1 python -m unittest tools.tests.test_music_motif_compare -v)
+          (cd "$source_dir" && PYTHONDONTWRITEBYTECODE=1 python -m unittest tools.tests.test_music_motif_compare tools.tests.test_e4_motif_plan -v)
 
       - name: Buyer audiobook / radio / script knowledge
         run: |
