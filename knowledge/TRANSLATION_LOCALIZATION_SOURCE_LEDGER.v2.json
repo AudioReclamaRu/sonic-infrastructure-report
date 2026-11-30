@@ -1,0 +1,499 @@
+{
+  "schema": "studio/translation-localization-source-ledger/2",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "scope": "GITHUB_KNOWLEDGE_ONLY",
+  "status": "DOCUMENTARY_FIRST_PARTY_AND_METHODS_NOT_COMPLETE_CONTRACT_VERIFICATION",
+  "pinned_archive": {
+    "repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+    "sha": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+    "expected_articles": 153,
+    "expected_video_metadata_only": 172,
+    "expected_short_metadata_only": 30
+  },
+  "source_ids_policy": "Immutable IDs TL-S001...; preserve exact URLs; archival articles pointed at SHA; never substitute archive snapshot for a live verified commercial quote.",
+  "sources": [
+    {
+      "id": "TL-S001",
+      "grade": "FIRST_PARTY_SERVICE",
+      "url": "https://www.audio-reclama.ru/perevodchiki/",
+      "scope": "Письменный перевод, ПО/мобильные приложения, сайты, мультимедиа, распознавание на слух; Braun CoolTec: английский исходник и 6 целевых языков.",
+      "limit": "Ни все языки одинаково доступны, ни IT-развёртывание ПО, ни сроки/тарифы не подтверждены как текущие.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S002",
+      "grade": "FIRST_PARTY_CLIENT_CASE",
+      "url": "https://www.audio-reclama.ru/project/abbyy.html",
+      "scope": "ABBYY: четыре языка (ru,en,fr,de), 214 mp3 файлов 256 kbps, перевод текста, кастинг четырёх названных исполнителей.",
+      "limit": "В списке работ явно перевод на английский; не приписывать собственный перевод всех четырёх языков без документов.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S003",
+      "grade": "FIRST_PARTY_CLIENT_CASE",
+      "url": "https://www.audio-reclama.ru/project/vnukovo.html",
+      "scope": "Внуково: 11 перечисленных языков, >7000 треков, кастинг, запись, обработка и файлы для аэропортовой системы.",
+      "limit": "Не выдавать запись за разработку системы оповещения; перевод каждого объявления по языкам отдельно не документирован на странице.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S004",
+      "grade": "FIRST_PARTY_CLIENT_CASE",
+      "url": "https://www.audio-reclama.ru/project/rzhd.html",
+      "scope": "РЖД: объявления для Стриж и Сапсан по-русски и по-английски; кастинг, запись, обработка и готовые файлы.",
+      "limit": "Пара языков известна; факт именно студийного письменного перевода исходника не задокументирован.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S005",
+      "grade": "FIRST_PARTY_CLIENT_CASE",
+      "url": "https://www.audio-reclama.ru/project/mercedes-benz.html",
+      "scope": "Mercedes-Benz Russia: английский пэкшот, кастинг и запись организована на BBC London, обработка и права в кейсе.",
+      "limit": "Язык оригинального сценария и выполненный перевод не указаны; BBC London не собственная студия.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S006",
+      "grade": "FIRST_PARTY_SERVICE_DEMOS",
+      "url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "scope": "IGLA — французская озвучка инфографики; JOKASAFE — русская озвучка для финской компании; формы работы закадр, lipsync, кастинг.",
+      "limit": "Не считать озвучивание доказательством написанного перевода, lip-sync конкретного проекта или создания исходного видео.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S007",
+      "grade": "FIRST_PARTY_SERVICE_DEMOS",
+      "url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "scope": "Примеры аудиогидов и e-learning на сайте; производство голосовых версий.",
+      "limit": "Ни язык каждого аудиогида, ни перевод обучающего контента не описаны в примерах.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S008",
+      "grade": "FIRST_PARTY_SERVICE",
+      "url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "scope": "Многоязычные IVR, голосовые приветствия и автоинформаторы, в том числе банковский контекст.",
+      "limit": "Монтаж/управление телефонной инфраструктурой отдельно не доказаны.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S009",
+      "grade": "FIRST_PARTY_SERVICE",
+      "url": "https://www.audio-reclama.ru/diktoryi/",
+      "scope": "Дикторы-носители различных языков, кастинг, актёры дубляжа, студийные и Zoom-сессии.",
+      "limit": "Динамическое число дикторов/доступность сегодня не подтверждены; прайс на старых видео не актуален автоматически.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S010",
+      "grade": "FIRST_PARTY_SERVICE",
+      "url": "https://www.audio-reclama.ru/faq.html",
+      "scope": "Произношение названий, чисел, аббревиатур, заказанный текст, формат файла, права и правки; содержит также старые ответы Audio+.",
+      "limit": "Условия договора, цены и сроки требуют отдельной живой сверки; Audio+ не равен студии.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S011",
+      "grade": "FIRST_PARTY_HOME",
+      "url": "https://www.audio-reclama.ru",
+      "scope": "Главная связывает ABBYY, Braun, Внуково, видеопродакшн, IVR и перевод с голосовым производством.",
+      "limit": "Карточка на главной не доказывает каждый этап или текущие контракты.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S012",
+      "grade": "FIRST_PARTY_BLOG",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "scope": "Публичный индекс старых текстов о специальном, мультимедийном, аудиовизуальном переводе и локализации сайтов.",
+      "limit": "Редакционные статьи подтверждают тему/позицию, не выполнение всех возможных услуг.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S013",
+      "grade": "FIRST_PARTY_BLOG",
+      "url": "https://www.audio-reclama.ru/blog/osobennosti-perevoda-teksta-dlya-ozvuchki.html",
+      "scope": "Четыре этапа перевода для голоса: перевод, проверка носителем, вычитка диктором, слуховая проверка.",
+      "limit": "Набросок методики не доказывает выполнение полного цикла в каждом заказе.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S014",
+      "grade": "FIRST_PARTY_BLOG",
+      "url": "https://www.audio-reclama.ru/blog/ne-russkim-edinym-ili-gde-zakazatj-reklamu-na-lyubom-yazyke-mira.html",
+      "scope": "Исторический рассказ об организации международной сети дикторов, поиске амхарского исполнителя и адаптации/озвучке ролика.",
+      "limit": "Клиент, дата, исходный язык и текст проекта не названы; заявленный исторический штат/сроки нельзя повторять как сегодняшние.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S015",
+      "grade": "FIRST_PARTY_BLOG",
+      "url": "https://www.audio-reclama.ru/blog/zachem-nuzhno-zvatj-inostrannogo-diktora-dlya-ozvuchki-rolika.html",
+      "scope": "Роль носителя, хронометраж, проверка естественности для иностранного голоса.",
+      "limit": "Нет утверждённых универсальных секунд/сроков; это редакционный совет.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S016",
+      "grade": "FIRST_PARTY_BLOG",
+      "url": "https://www.audio-reclama.ru/blog/nyuansy-ozvuchivaniya-zakadrovogo-teksta.html",
+      "scope": "Время, сохранение исходного звука, голос/картинка, варианты lip-sync, формат записи.",
+      "limit": "Численные суждения о скорости языков — не закон и должны тестироваться.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S017",
+      "grade": "FIRST_PARTY_BLOG",
+      "url": "https://www.audio-reclama.ru/blog/tehnicheskij-perevod-chto-eto-takoe.html",
+      "scope": "Перевод специальной терминологии и смыслов, примеры медицинской/юридической идиоматики.",
+      "limit": "Редакционные примеры не заменяют предметную проверку актуальных инструкций.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S018",
+      "grade": "FIRST_PARTY_REVIEW",
+      "url": "https://www.audio-reclama.ru/feedbacks.html",
+      "scope": "На официальном сайте размещён раздел отзывов и доказательств отдельных работ.",
+      "limit": "Письма/логотипы сами не прочтены и права на копирование не проверены.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S019",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aL2AII5851n4tuoU",
+      "scope": "Калинин: «Кухня аудиовизуального перевода» — теория мультимодальности, spoken-readability, сокращения, тайминг и lip-sync; автор подписан.",
+      "limit": "Примеры из кино и наблюдение с 2005 года — авторские/методические, не автоматически коммерческие кейсы студии.",
+      "observed_on": "2026-11-30",
+      "post_id": "aL2AII5851n4tuoU",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S020",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aMajflt5JBk27TN2",
+      "scope": "Калинин: «Волшебная кнопка “Сделать красиво”» — анализ плохого AVT, компрессия, синтаксис, тесты вслух; указан автор.",
+      "limit": "Promethean ActivEngage/Vера Королёва — учебный разбор студентки, не заказ Promethean студии.",
+      "observed_on": "2026-11-30",
+      "post_id": "aMajflt5JBk27TN2",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aMajflt5JBk27TN2.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S021",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aJi_cLOUSC_OwHVH",
+      "scope": "«Перевод и дикторство — две гармоники одного мастерства»: 6+ общих аспектов переводчика и исполнителя, прагматика и адресат.",
+      "limit": "Авторство Калинина поддерживает контекст связанной серии, но оригинал не содержит явной персональной подписи; не повышать до CONFIRMED_BYLINE.",
+      "observed_on": "2026-11-30",
+      "post_id": "aJi_cLOUSC_OwHVH",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aJi_cLOUSC_OwHVH.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S022",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/W2APupb5uQCo8mD6",
+      "scope": "Архивный кейс «Русское богатство»: RU→EN приветствие; Ольга Жуланова (RU), Silvia McClure (EN); перевод, кастинг, музыка, 2 приветствия.",
+      "limit": "Только собственная публикация; исполнители исторические, право перепубликации и актуальность не проверены.",
+      "observed_on": "2026-11-30",
+      "post_id": "W2APupb5uQCo8mD6",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/W2APupb5uQCo8mD6.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S023",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/WoLTQ0vxYeZjHgl1",
+      "scope": "История международного голосового производства, поиска на амхарском и русскоязычной финальной обработки.",
+      "limit": "Исторические утверждения, нет точного клиента/письменных исходников.",
+      "observed_on": "2026-11-30",
+      "post_id": "WoLTQ0vxYeZjHgl1",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S024",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/W8mjbAqmMQCutQQm",
+      "scope": "Когда подбирать иностранного диктора: языковая естественность, культурный акцент, требования к диктору.",
+      "limit": "Редакционная рекомендация; не каждый носитель — профессиональный исполнитель.",
+      "observed_on": "2026-11-30",
+      "post_id": "W8mjbAqmMQCutQQm",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/W8mjbAqmMQCutQQm.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S025",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/WoK3kFeQakVsJYVg",
+      "scope": "Особенности перевода текста для озвучки: этапы перед голосовой записью.",
+      "limit": "Архивная редакция статьи, содержание могло обновиться на сайте.",
+      "observed_on": "2026-11-30",
+      "post_id": "WoK3kFeQakVsJYVg",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/WoK3kFeQakVsJYVg.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S026",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/WoK7NHmdnYmSCV9I",
+      "scope": "Что такое локализация мультимедийной продукции: изменение смысла, культурная адаптация, текст и звук.",
+      "limit": "Не коммерческий case study.",
+      "observed_on": "2026-11-30",
+      "post_id": "WoK7NHmdnYmSCV9I",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/WoK7NHmdnYmSCV9I.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S027",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/WoK2m4MJBYw7EupE",
+      "scope": "Распространённые ошибки переводчиков — обучающая таксономия.",
+      "limit": "Список ошибок не измеряет частоты в отрасли.",
+      "observed_on": "2026-11-30",
+      "post_id": "WoK2m4MJBYw7EupE",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/WoK2m4MJBYw7EupE.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S028",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/WoKqnKgV8XRckSIA",
+      "scope": "«Бюро переводов или переводчик?» — выбор процесса перевода и отраслевой организации.",
+      "limit": "Нет независимых сравнительных показателей услуг.",
+      "observed_on": "2026-11-30",
+      "post_id": "WoKqnKgV8XRckSIA",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/WoKqnKgV8XRckSIA.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S029",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/WoLPE51cswAs1c5P",
+      "scope": "«Нюансы озвучивания закадрового текста» — timing, lip-sync, оригинальная дорожка.",
+      "limit": "Историческая терминология и универсальные правила требуют проверки.",
+      "observed_on": "2026-11-30",
+      "post_id": "WoLPE51cswAs1c5P",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/WoLPE51cswAs1c5P.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S030",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/WoLKY3mIXmOZ0ImU",
+      "scope": "Обзор услуг, включая комплексный перевод/аудио/видео, архивное самоописание.",
+      "limit": "Архивные годы основания, количество сотрудников/языков и правила цены не использовать без актуализации.",
+      "observed_on": "2026-11-30",
+      "post_id": "WoLKY3mIXmOZ0ImU",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/WoLKY3mIXmOZ0ImU.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S031",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/atnZzIrQR3Gk0W2f",
+      "scope": "Архивная коммерческая Q&A карточка о дубляже на английский, казахский, узбекский.",
+      "limit": "Цены и гарантии нельзя использовать как текущую оферту; не кейс завершённого заказа.",
+      "observed_on": "2026-11-30",
+      "post_id": "atnZzIrQR3Gk0W2f",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/atnZzIrQR3Gk0W2f.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S032",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aKrCC7tcORy6ZLCR",
+      "scope": "«Битва за смысл» — лингвистическая функция передачи смысла и аналитический подход.",
+      "limit": "Редакционная и философская позиция, не опытный коммерческий результат.",
+      "observed_on": "2026-11-30",
+      "post_id": "aKrCC7tcORy6ZLCR",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aKrCC7tcORy6ZLCR.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S033",
+      "grade": "PINNED_FIRST_PARTY_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aKGCkVEHwhbdMDhG",
+      "scope": "«Божий дар или ИИ-шница» — критика механического перевода без контекста.",
+      "limit": "Художественно-философская позиция, не доказательство невозможности качественного MT в целом.",
+      "observed_on": "2026-11-30",
+      "post_id": "aKGCkVEHwhbdMDhG",
+      "source_repo": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+      "immutable_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aKGCkVEHwhbdMDhG.md",
+      "text_scope": "ARCHIVED_ARTICLE_BODY"
+    },
+    {
+      "id": "TL-S034",
+      "grade": "INSTITUTIONAL_EXTERNAL",
+      "url": "https://legacy.lunn.ru/news/studenty-i-magistranty-vysshey-shkoly-perevoda-nglu-posetili-studiyu-zvukozapisi",
+      "scope": "НГЛУ, 20.02.2023: визит студентов, курс «Перевод под закадровое озвучивание», участие Кирилла Калинина, Анны Демидовой и Александра Хонина.",
+      "limit": "Подтверждён учебный визит и мастер-класс, не государственная сертификация студии.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S035",
+      "grade": "INSTITUTIONAL_EXTERNAL",
+      "url": "https://lunn.ru/ru/tutors/108034",
+      "scope": "Профиль Кирилла Калинина на вузовском сайте, компетенции преподавателя и его научная квалификация.",
+      "limit": "Актуальность кадрового профиля отдельно проверять; не авторство всех текстов студии.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S036",
+      "grade": "PRIMARY_STANDARD_ABSTRACT",
+      "url": "https://www.iso.org/standard/79089.html",
+      "scope": "ISO 11669:2024: задания, анализ потребности, спецификация и менеджмент перевода.",
+      "limit": "Это general guidance, не стандарт измерения ошибок перевода и не сертификат студии.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S037",
+      "grade": "PRIMARY_STANDARD_ABSTRACT",
+      "url": "https://www.iso.org/standard/59149.html",
+      "scope": "ISO 17100:2015: core processes/resources for translation services.",
+      "limit": "Не подтверждает сертификацию конкретной компании; raw MT post-editing вне исходной области 2015.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S038",
+      "grade": "PRIMARY_STANDARD_ABSTRACT",
+      "url": "https://www.iso.org/standard/80701.html",
+      "scope": "ISO 5060:2024: оценка переводов через типы ошибок, вес и sampling.",
+      "limit": "Не равно выполненной оценке клиентского материала; не включает процедуры corrective action.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S039",
+      "grade": "PRIMARY_STANDARD_ABSTRACT",
+      "url": "https://www.iso.org/standard/62970.html",
+      "scope": "ISO 18587:2017: полный человеческий post-editing машинного перевода.",
+      "limit": "Стандарт на пересмотре в 2026, не гарантия соответствия студии.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S040",
+      "grade": "PRIMARY_STANDARD_ABSTRACT",
+      "url": "https://www.rfc-editor.org/rfc/rfc5646.html",
+      "scope": "BCP47/RFC5646 — идентификаторы естественных языков и локалей.",
+      "limit": "Языковой тег не измеряет квалификацию переводчика или носителя.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S041",
+      "grade": "PRIMARY_STANDARD_ABSTRACT",
+      "url": "https://www.unicode.org/reports/tr35/",
+      "scope": "Unicode CLDR — данные и правила локалей, дат, чисел, языковых идентификаторов.",
+      "limit": "Не заменяет региональную юридическую и культурную экспертизу.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S042",
+      "grade": "PRIMARY_STANDARD_ABSTRACT",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html",
+      "scope": "WCAG 2.2 SC 1.2.2: captions for prerecord synchronized audio, including meaningful non-speech cues.",
+      "limit": "Наличие субтитров не гарантирует общую доступность и отдельную услугу студии.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S043",
+      "grade": "PRIMARY_GUIDANCE",
+      "url": "https://www.w3.org/International/questions/qa-html-language-declarations.en",
+      "scope": "W3C: lang у html и в многоязычных вкраплениях HTML.",
+      "limit": "Перевод текста не подтверждает, что студия осуществляла деплой/QA сайта.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S044",
+      "grade": "INTERNAL_PROCESS_DRAFT",
+      "url": null,
+      "scope": "Постановка translation → spoken text → audio QA T0–T10.",
+      "limit": "Новые предлагаемые методики, не все подтверждены реальными заданиями.",
+      "observed_on": "2026-11-30",
+      "repo_path": "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md"
+    },
+    {
+      "id": "TL-S045",
+      "grade": "INTERNAL_PROCESS_DRAFT",
+      "url": null,
+      "scope": "AVT-модальности, переформулировки и constraints.",
+      "limit": "Не авторский стандарт Калинина без его просмотра.",
+      "observed_on": "2026-11-30",
+      "repo_path": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+    },
+    {
+      "id": "TL-S046",
+      "grade": "INTERNAL_PROCESS_DRAFT",
+      "url": null,
+      "scope": "Контроль произношения, имён, чисел, аббревиатур.",
+      "limit": "Нельзя утверждать, что всё выполнено в каждом заказе.",
+      "observed_on": "2026-11-30",
+      "repo_path": "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+    },
+    {
+      "id": "TL-S047",
+      "grade": "INTERNAL_SOURCE_INDEX",
+      "url": null,
+      "scope": "Пинованные 355 исходных публикаций Дзена с Sha и объёмом текста.",
+      "limit": "202 видео/shorts содержат только доступные описания без транскриптов.",
+      "observed_on": "2026-11-30",
+      "repo_path": "knowledge/DZEN_20261126_V2_SOURCE_BRIDGE.v1.json"
+    },
+    {
+      "id": "TL-S048",
+      "grade": "INTERNAL_CASE_ATLAS",
+      "url": null,
+      "scope": "80 компетенций и 37 архивных случаев на дату предыдущей редакции.",
+      "limit": "Новый кейс RU–EN из Дзена не включён в исходные 37.",
+      "observed_on": "2026-11-30",
+      "repo_path": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
+    },
+    {
+      "id": "TL-S049",
+      "grade": "OWNER_DIRECT_TESTIMONY",
+      "url": null,
+      "scope": "Владелец прямо подтвердил неоднократно выполненные многоязычные аудиогиды.",
+      "limit": "Языки/заказчики конкретных аудиогидов не названы.",
+      "observed_on": "2026-11-30"
+    },
+    {
+      "id": "TL-S050",
+      "grade": "INTERNAL_PROVENANCE",
+      "url": null,
+      "scope": "Проверка авторства двух публикаций Калинина, третья без явной подписи.",
+      "limit": "Связь с академической квалификацией не подтверждает каждое студийное утверждение.",
+      "observed_on": "2026-11-30",
+      "repo_path": "research/attention/TRANSLATION_AUTHOR_SOURCE_PROVENANCE.v1.json"
+    }
+  ]
+}
