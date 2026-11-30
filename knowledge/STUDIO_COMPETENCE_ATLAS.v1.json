@@ -46,7 +46,14 @@
       "limitation": "Сценарий и запись — разные оплачиваемые этапы.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001"
+      ],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
     },
     {
       "id": "CAP-002",
@@ -61,7 +68,14 @@
       "limitation": "Не считать написание сценария автоматически включённым в монтаж чужого видео.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-005"
+      ],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
     },
     {
       "id": "CAP-003",
@@ -76,7 +90,12 @@
       "limitation": "Логика и фактические клавиши АТС согласуются с владельцем системы.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
     },
     {
       "id": "CAP-004",
@@ -91,7 +110,12 @@
       "limitation": "Публикация советов и работа по ТЗ не доказывают обязательный отдельный этап для всех клиентов.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
     },
     {
       "id": "CAP-005",
@@ -106,7 +130,12 @@
       "limitation": "Не существует универсального слов/мин для всех задач.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
     },
     {
       "id": "CAP-006",
@@ -121,7 +150,12 @@
       "limitation": "Контексты радио и зала различаются; продажный эффект не установлен.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
     },
     {
       "id": "CAP-007",
@@ -135,7 +169,11 @@
       "limitation": "Не принуждать клиента покупать голосовую запись ради текстового продукта.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-008",
@@ -149,7 +187,11 @@
       "limitation": "Компетентность в конкретной отрасли и языковой паре подтверждается по заказу.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-009",
@@ -163,7 +205,11 @@
       "limitation": "Письменная корректура не равна юридическому нотариальному переводу.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-010",
@@ -177,7 +223,11 @@
       "limitation": "Не утверждать автоматическую разработку/развёртывание сайта.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-011",
@@ -191,7 +241,11 @@
       "limitation": "Контроль работоспособности ПО зависит от доступа к сборке.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-012",
@@ -205,7 +259,11 @@
       "limitation": "Указанное на старой странице большое количество языков не подтверждает текущую доступность каждого.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-013",
@@ -219,7 +277,11 @@
       "limitation": "Локализация игры не означает разработку движка или поддержку всех игровых платформ.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-014",
@@ -233,7 +295,11 @@
       "limitation": "Не обещать стенографическую точность для неизвестного исходного файла.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-015",
@@ -248,7 +314,13 @@
       "limitation": "По Braun заявлены шесть рынков; локали конкретного проекта, не универсальная готовность всех.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-003"
+      ],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-016",
@@ -263,7 +335,11 @@
       "limitation": "Не доказаны готовые коннекторы со всеми LMS.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-017",
@@ -278,7 +354,13 @@
       "limitation": "Согласование произношения и переведённого текста требуется по версии.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002"
+      ],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-018",
@@ -293,7 +375,14 @@
       "limitation": "Дубляж и закадр имеют разный scope, не смешивать.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-003",
+        "CASE-027"
+      ],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
     },
     {
       "id": "CAP-019",
@@ -309,7 +398,13 @@
       "limitation": "Каталог не равен гарантийному резервированию конкретного исполнителя.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-028"
+      ],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
     },
     {
       "id": "CAP-020",
@@ -325,7 +420,14 @@
       "limitation": "Язык из каталога должен подтверждаться по исполнителю, акценту и доступности.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002",
+        "CASE-009"
+      ],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
     },
     {
       "id": "CAP-021",
@@ -342,7 +444,17 @@
       "limitation": "Финальный выбор и права на исполнение согласуются отдельно.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002",
+        "CASE-004",
+        "CASE-008",
+        "CASE-009",
+        "CASE-013"
+      ],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
     },
     {
       "id": "CAP-022",
@@ -358,7 +470,13 @@
       "limitation": "Нельзя обещать конкретного публичного актёра без подтверждённого участия.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-022"
+      ],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
     },
     {
       "id": "CAP-023",
@@ -372,7 +490,11 @@
       "limitation": "Сервис публично заявлен, доступность каждого диктора и живого подключения не проверялась.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
     },
     {
       "id": "CAP-024",
@@ -387,7 +509,11 @@
       "limitation": "Доступность вокалиста и права на исполнение индивидуальны.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
     },
     {
       "id": "CAP-025",
@@ -402,7 +528,15 @@
       "limitation": "Правила площадки и хронометраж подтверждаются отдельно.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
     },
     {
       "id": "CAP-026",
@@ -418,7 +552,17 @@
       "limitation": "Качество конкретного тракта зависит от исполнителя/локации.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001",
+        "CASE-002",
+        "CASE-004"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
     },
     {
       "id": "CAP-027",
@@ -435,7 +579,18 @@
       "limitation": "Процедура проекта не доказывает неизменный набор плагинов/измерений.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001",
+        "CASE-004",
+        "CASE-008",
+        "CASE-013"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
     },
     {
       "id": "CAP-028",
@@ -450,7 +605,15 @@
       "limitation": "Степень разработки оригинальных звуков проверять по ТЗ.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-023"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
     },
     {
       "id": "CAP-029",
@@ -466,7 +629,16 @@
       "limitation": "Лицензия на конкретное произведение и площадку не возникает автоматически.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002",
+        "CASE-005"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
     },
     {
       "id": "CAP-030",
@@ -481,7 +653,15 @@
       "limitation": "Не каждое видео включает оригинальную композицию.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-023"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
     },
     {
       "id": "CAP-031",
@@ -496,7 +676,21 @@
       "limitation": "Не подразумевает видеомонтаж без отдельного заказа.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-006",
+        "CASE-012",
+        "CASE-023",
+        "CASE-027",
+        "CASE-028",
+        "CASE-029",
+        "CASE-030"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
     },
     {
       "id": "CAP-032",
@@ -510,7 +704,13 @@
       "limitation": "Наличие пункта в перечне не доказывает конкретное число lip-sync кейсов.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
     },
     {
       "id": "CAP-033",
@@ -526,7 +726,16 @@
       "limitation": "Подготовка файлов не равна установке АТС/аппаратуры.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-004",
+        "CASE-008"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
     },
     {
       "id": "CAP-034",
@@ -541,7 +750,13 @@
       "limitation": "Не заявлять тестирование на каждом конечном устройстве.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
     },
     {
       "id": "CAP-035",
@@ -555,7 +770,16 @@
       "limitation": "Запись файла не равно владение/настройка АТС.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-010",
+        "CASE-014"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
     },
     {
       "id": "CAP-036",
@@ -569,7 +793,13 @@
       "limitation": "Реальная доступность оператора зависит от конфигурации клиента.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
     },
     {
       "id": "CAP-037",
@@ -584,7 +814,16 @@
       "limitation": "Количество узлов и логика реальной АТС требуют подтверждения.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002",
+        "CASE-007"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
     },
     {
       "id": "CAP-038",
@@ -599,7 +838,17 @@
       "limitation": "Не выдавать запись голоса за банковскую IT-интеграцию.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-007",
+        "CASE-010",
+        "CASE-014"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
     },
     {
       "id": "CAP-039",
@@ -613,7 +862,15 @@
       "limitation": "Кейс ABBYY с 214 файлами не гарантирует такие же сроки для нового клиента.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
     },
     {
       "id": "CAP-040",
@@ -627,7 +884,15 @@
       "limitation": "Не проектирование и не сертификация аэропортовой инфраструктуры.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-004"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
     },
     {
       "id": "CAP-041",
@@ -641,7 +906,15 @@
       "limitation": "Не производство или управление бортовой системой оповещения.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-008"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
     },
     {
       "id": "CAP-042",
@@ -656,7 +929,15 @@
       "limitation": "Объём записей и права на рукопись требуют отдельного согласования.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-013",
+        "CASE-035"
+      ],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
     },
     {
       "id": "CAP-043",
@@ -670,7 +951,14 @@
       "limitation": "Фрагмент произведения не доказывает права на целую коммерческую экранизацию.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-036"
+      ],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
     },
     {
       "id": "CAP-044",
@@ -685,7 +973,15 @@
       "limitation": "48 саммари — факт одного кейса, не текущая производственная скорость.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-013",
+        "CASE-037"
+      ],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
     },
     {
       "id": "CAP-045",
@@ -699,7 +995,16 @@
       "limitation": "Демо не подтверждает разработку навигационного приложения и замеры в зале.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
     },
     {
       "id": "CAP-046",
@@ -714,7 +1019,12 @@
       "limitation": "Владелец подтвердил неоднократные проекты, но локали по конкретным демо неизвестны.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
     },
     {
       "id": "CAP-047",
@@ -728,7 +1038,18 @@
       "limitation": "Примеры Axalta, Иркутскэнерго, Папа Джонс, Физика 7; LMS-интеграция не доказана.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-018",
+        "CASE-019",
+        "CASE-020",
+        "CASE-021",
+        "CASE-030"
+      ],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
     },
     {
       "id": "CAP-048",
@@ -742,7 +1063,12 @@
       "limitation": "Нет автоматического подтверждения прав на все персонажи/произведения.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
     },
     {
       "id": "CAP-049",
@@ -756,7 +1082,13 @@
       "limitation": "Лицензия и авторство конкретного музыкального мотива индивидуальны.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-025"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
     },
     {
       "id": "CAP-050",
@@ -770,7 +1102,13 @@
       "limitation": "Маркетинговая узнаваемость не измерена по каждому мотиву.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-025"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
     },
     {
       "id": "CAP-051",
@@ -784,7 +1122,11 @@
       "limitation": "Авторство, согласования и права на переделки индивидуальны.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
     },
     {
       "id": "CAP-052",
@@ -798,7 +1140,13 @@
       "limitation": "Пример EXEN — не доказательство зарегистрированного звукового товарного знака.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-024"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
     },
     {
       "id": "CAP-053",
@@ -812,7 +1160,13 @@
       "limitation": "В примере Князь описана фонограмма с музыкой, атмосферой и эффектами; не универсальная услуга кинопроката.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-023"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
     },
     {
       "id": "CAP-054",
@@ -826,7 +1180,13 @@
       "limitation": "Англоязычный Mercedes-Benz packshot — подтверждённый единичный кейс.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-009"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
     },
     {
       "id": "CAP-055",
@@ -840,7 +1200,13 @@
       "limitation": "Создание радиопрограмм указано как пример; установка сети вещания и медиапланирование не доказаны.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-026"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
     },
     {
       "id": "CAP-056",
@@ -855,7 +1221,13 @@
       "limitation": "Объём постпродакшна и размещение зависят от договора.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-005"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-057",
@@ -870,7 +1242,14 @@
       "limitation": "Не тождественно предоставлению прав на образ любого актёра.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-005",
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-058",
@@ -885,7 +1264,14 @@
       "limitation": "Исторические кейсы не подтверждают сегодняшнюю доступность оборудования.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-005",
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-059",
@@ -900,7 +1286,13 @@
       "limitation": "Не заявлять безусловно монтаж любых неизвестных форматов.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-060",
@@ -916,7 +1308,14 @@
       "limitation": "Формат проекта и объём 2D/3D уточнять, не обещать произвольное 3D.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011",
+        "CASE-024"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-061",
@@ -930,7 +1329,13 @@
       "limitation": "НГХМ: Art, Please и По следам Евы; отдельный проект, не доказательство аудиогида НГХМ.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-062",
@@ -944,7 +1349,13 @@
       "limitation": "Указан в проекте музея; музыкальные права на новое распространение не подтверждены.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-063",
@@ -958,7 +1369,13 @@
       "limitation": "Ночь музеев 2020 — исторический проект, не подтверждение собственной CDN-платформы.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-064",
@@ -972,7 +1389,11 @@
       "limitation": "Наличие услуги не доказывает соответствие WCAG для любого ролика.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-065",
@@ -986,7 +1407,11 @@
       "limitation": "Текущий видеопроцесс и договор на персонажей не проверены.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-066",
@@ -1000,7 +1425,13 @@
       "limitation": "IGLA представлена на французском языке; не заявлять всю графику созданной студией.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-027"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-067",
@@ -1014,7 +1445,13 @@
       "limitation": "Подготовка контента — не гарантия фактической загрузки, продвижения или охватов.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
     },
     {
       "id": "CAP-068",
@@ -1028,7 +1465,13 @@
       "limitation": "Кейс НГХМ подтверждает видеопроизводство, но не конкретную запись аудиогида для этого клиента.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-021"
+      ]
     },
     {
       "id": "CAP-069",
@@ -1042,7 +1485,13 @@
       "limitation": "Бельтион: Свод равновесия — пример голосовой работы, не разработка RPG.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-022"
+      ],
+      "knowledge_domain_ids": [
+        "KB-021"
+      ]
     },
     {
       "id": "CAP-070",
@@ -1056,7 +1505,11 @@
       "limitation": "Категория FMCG или фарма не равна доказанному ROI или наличию отраслевой лицензии.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-021"
+      ]
     },
     {
       "id": "CAP-071",
@@ -1071,7 +1524,13 @@
       "limitation": "Retail/Mall и корпоративное радио присутствуют, но монтаж PA и SPL не доказаны.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-026"
+      ],
+      "knowledge_domain_ids": [
+        "KB-021"
+      ]
     },
     {
       "id": "CAP-072",
@@ -1086,7 +1545,18 @@
       "limitation": "MaxClean, Easy Ride, DHL и другие демо; не полная подготовка бизнес-презентации по умолчанию.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-006",
+        "CASE-029",
+        "CASE-031",
+        "CASE-032",
+        "CASE-033",
+        "CASE-034"
+      ],
+      "knowledge_domain_ids": [
+        "KB-021"
+      ]
     },
     {
       "id": "CAP-073",
@@ -1100,7 +1570,14 @@
       "limitation": "В кейсе Mercedes-Benz названа запись в BBC London, не собственное отделение в Лондоне.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-009"
+      ],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
     },
     {
       "id": "CAP-074",
@@ -1116,7 +1593,14 @@
       "limitation": "Принимающая система и последующее воспроизведение — зона отдельной приёмки.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-004"
+      ],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
     },
     {
       "id": "CAP-075",
@@ -1132,7 +1616,16 @@
       "limitation": "Правила оплаты и количество дублей не объявлять текущими без проверки.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001",
+        "CASE-004",
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
     },
     {
       "id": "CAP-076",
@@ -1148,7 +1641,15 @@
       "limitation": "Факт передачи прав в нескольких кейсах не означает одинаковые универсальные условия.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001",
+        "CASE-004"
+      ],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
     },
     {
       "id": "CAP-077",
@@ -1163,7 +1664,12 @@
       "limitation": "Скриптовая инструкция в FAQ — не сертификат независимого языкового контроля.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
     },
     {
       "id": "CAP-078",
@@ -1177,7 +1683,14 @@
       "limitation": "Указано в кейсе Moscow Business School; текущий перечень графического дизайна требует подтверждения.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-013"
+      ],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
     },
     {
       "id": "CAP-079",
@@ -1192,7 +1705,12 @@
       "limitation": "Не превращать статьи и планы опытов в доказанные нейроэффекты или отдельный продаваемый консалтинг.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-001",
+        "KB-024"
+      ]
     },
     {
       "id": "CAP-080",
@@ -1207,7 +1725,174 @@
       "limitation": "Редакционная компетенция не равна авторству каждого текста или подтверждённой рыночной услуге.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-001",
+        "KB-024"
+      ]
     }
-  ]
+  ],
+  "public_service_route_coverage": {
+    "registry_total": 10,
+    "matched": 10,
+    "method": "Source URL matched exactly against canonical existing service-route registry. No live HTTP or order-form test."
+  },
+  "excluded_unsupported_claims": [
+    {
+      "id": "EX-001",
+      "claim": "Настройка телефонных АТС, колл-центра или звонковой маршрутизации под ключ",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Подтверждена подготовка/поставка голосовых файлов, не монтаж IT/ATS."
+    },
+    {
+      "id": "EX-002",
+      "claim": "Проектирование, монтаж или акустическая сертификация PA в аэропорту, поезде, магазине, музее",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Кейсы описывают аудиофайлы, не аппаратуру или безопасность."
+    },
+    {
+      "id": "EX-003",
+      "claim": "Разработка приложения, CMS или навигационной системы музейного аудиогида",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Аудиогиды представлены как записи, не как мобильная разработка."
+    },
+    {
+      "id": "EX-004",
+      "claim": "Проведённые экспериментальные подтверждения влияния частот/психоакустики на продажи или обучение",
+      "status": "NOT_EXECUTED",
+      "reason": "Редакционные статьи и планы экспериментов не содержат состоявшихся контролируемых измерений."
+    },
+    {
+      "id": "EX-005",
+      "claim": "Озвучены аудиогиды именно для Нижегородского художественного музея",
+      "status": "NOT_ESTABLISHED",
+      "reason": "НГХМ — отдельный кейс музейного видео, аудиогиды показаны отдельно."
+    },
+    {
+      "id": "EX-006",
+      "claim": "Известен список иностранных языков конкретных трёх демозаписей аудиогидов",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Многоязычность подтверждена владельцем в целом, не связана с отдельными демо."
+    },
+    {
+      "id": "EX-007",
+      "claim": "Студия является разработчиком компьютерных игр или владельцем прав на RPG",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Озвучивание персонажей RPG не равнозначно разработке."
+    },
+    {
+      "id": "EX-008",
+      "claim": "Лицензии на чужие фильмы, клиентские логотипы, аудиофайлы и книги разрешают новую публикацию в GitHub",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Демонстрация на сайте не равна универсальной открытой лицензии."
+    },
+    {
+      "id": "EX-009",
+      "claim": "Все 62 или 150+ языков одновременно доступны для любого формата без уточнения",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Это разные страницы и предложения, требования и доступность исполнителей различаются."
+    },
+    {
+      "id": "EX-010",
+      "claim": "Единый текущий тариф, 24-часовая гарантия или число дикторов",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Счётчики и материалы динамичны, старые страницы и сроки не проверялись как текущие SLA."
+    },
+    {
+      "id": "EX-011",
+      "claim": "Глобальная сеть собственных студий, включая BBC London",
+      "status": "NOT_ESTABLISHED",
+      "reason": "В одном проекте указан организованный на BBC London процесс, не собственность помещения."
+    },
+    {
+      "id": "EX-012",
+      "claim": "Автоматическая локализация интерфейса, LMS или игрового движка включая выкладку приложения",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Текстовый перевод/адаптация не подтверждает техническую интеграцию."
+    },
+    {
+      "id": "EX-013",
+      "claim": "Юридическая экспертиза лицензий и нотариально заверенный перевод как текущие услуги",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Страница упоминает правовое сопровождение отдельных проектов, но не полноценную юридическую услугу."
+    },
+    {
+      "id": "EX-014",
+      "claim": "Готовая ИИ-локализация/клонирование голоса и TTS-замена исполнителей как коммерческая услуга студии",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Редакционные и исследовательские материалы не доказывают такую производственную поставку."
+    },
+    {
+      "id": "EX-015",
+      "claim": "Независимая рекомендация любого названного клиента или текущие коммерческие отношения",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Первое лицо описывает историческую работу; обратная связь клиента, NDA и права отдельно."
+    }
+  ],
+  "unresolved_source_conflicts": [
+    {
+      "id": "CON-001",
+      "scope": "voice_inventory",
+      "source_ids": [
+        "SRC-001",
+        "SRC-011",
+        "SRC-012"
+      ],
+      "observation": "Главная одновременно показывает 622 и 620; переводческая страница в более старом снимке — 760 дикторов; каталог и сервисный текст говорят о 62 языках.",
+      "safe_action": "Не использовать точное число актуальных дикторов без единого динамического источника и замера с датой."
+    },
+    {
+      "id": "CON-002",
+      "scope": "translation_language_scope",
+      "source_ids": [
+        "SRC-011",
+        "SRC-012"
+      ],
+      "observation": "Страница мобильной локализации упоминает 150+ языков; каталог голосов — 62 языка; текстовая и речевая услуга не совпадают по набору.",
+      "safe_action": "Отдельно проверять текстовую языковую пару, диалект, живой голос и графический интерфейс."
+    },
+    {
+      "id": "CON-003",
+      "scope": "wow_award_work",
+      "source_ids": [
+        "SRC-018",
+        "SRC-027"
+      ],
+      "observation": "Проект Globus Group описывает кампанию Halloween и упоминает WOW Awards 2018; исследовательский реестр называет премированной работой «Квартиры от Глобус Групп».",
+      "safe_action": "Проверить оригинал записи организатора и не приклеивать победу к конкретному ролику без точного названия."
+    },
+    {
+      "id": "CON-004",
+      "scope": "live_site_inventory",
+      "source_ids": [
+        "SRC-009",
+        "SRC-032"
+      ],
+      "observation": "Текст нескольких проектных страниц и полный sitemap недоступен через текущий канал; видеоуслуга подтверждена индексом и отдельными кейсами.",
+      "safe_action": "Не объявлять перечень исчерпывающим по всем проектам и динамическим демо; расширять только по подтверждённым новым источникам."
+    },
+    {
+      "id": "CON-005",
+      "scope": "rights_and_current_pricing",
+      "source_ids": [
+        "SRC-002",
+        "SRC-013",
+        "SRC-014"
+      ],
+      "observation": "Исторические страницы упоминают передачу прав и особенности оплаты. Нынешние договорные условия и цены не сверялись.",
+      "safe_action": "Сохранять права/цену как переменные отдельного проекта, не унифицировать с Audio+."
+    }
+  ],
+  "governance": {
+    "source_coverage_scope": "Main studio navigation and all ten existing professional-service routes, visible homepage cases, case pages returned, and notable in-page audio/video demo sections. Not a complete live web crawl.",
+    "live_buyer_forms_tested": false,
+    "archive_audio_playback_tested": false,
+    "source_proof_independently_verified": false,
+    "current_contract_terms_checked": false,
+    "scientific_experiments_executed": false,
+    "human_expert_review_completed": false,
+    "official_website_write_authorized": false,
+    "github_pages_deploy_authorized": false
+  }
 }
