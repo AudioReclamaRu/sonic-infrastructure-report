@@ -85,3 +85,8 @@ jobs:
         run: |
           python tools/knowledge_base_contract.py validate
           python -m unittest tools.tests.test_knowledge_base_contract -v
+
+      - name: Editorial archive 40-article audit
+        run: |
+          python tools/check_dzen_40_archive_map.py validate
+          python -m unittest tools.tests.test_dzen_40_archive_map -v
