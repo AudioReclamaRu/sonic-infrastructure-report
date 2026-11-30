@@ -200,6 +200,9 @@ jobs:
           python tools/check_editorial_live_sources.py validate
           python -m unittest tools.tests.test_editorial_live_sources -v
 
+      - name: Audio advertising stratified outcomes and evidence safeguards
+        run: python -m unittest tools.tests.test_audio_ad_stratified_outcomes -v
+
       - name: Buyer audiobook / radio / script knowledge
         run: |
           python tools/check_buyer_knowledge.py validate

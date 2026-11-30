@@ -175,7 +175,7 @@
       "url": "https://www.audio-reclama.ru/project/globus-group.html",
       "locator": "Глобус Групп: радиоролик и сообщение о WOW Awards 2018",
       "observation": "SNAPSHOT",
-      "limitation": "Описание Halloween и награды на странице; точное имя награждённой работы расходится с исследовательской записью, требует сверки",
+      "limitation": "Первичная карточка описывает Halloween; официальный конкурсный архив называет заявку «Квартиры от Глобус Групп» и награду «Золото». Сверка внешних источников отдельно в knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md, §10; тождество медиа и права не проверены.",
       "observed_on": "2026-11-30"
     },
     {
