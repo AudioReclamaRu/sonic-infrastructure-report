@@ -1,0 +1,297 @@
+{
+  "schema": "studio-kb/localization-pa/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "studio",
+  "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+  "official_sources": [
+    {
+      "id": "LPA-S1",
+      "title": "BCP 47 / RFC 5646",
+      "url": "https://www.rfc-editor.org/rfc/rfc5646.html",
+      "locator": "Abstract / §2.1 Language Tag syntax",
+      "supported_claim": "Language tags identify languages and relevant refinements.",
+      "limit": "Не гарантирует перевод или единственный допустимый акцент."
+    },
+    {
+      "id": "LPA-S2",
+      "title": "ISO 17100:2015",
+      "url": "https://www.iso.org/standard/59149.html",
+      "locator": "Official abstract / Scope",
+      "supported_claim": "General translation-service process requirements and resources.",
+      "limit": "Не эквивалент дубляжной сертификации; нельзя объявлять студию сертифицированной без доказательства."
+    },
+    {
+      "id": "LPA-S3",
+      "title": "IEC 60268-16:2020",
+      "url": "https://webstore.iec.ch/en/publication/26771",
+      "locator": "Official abstract / STI limits",
+      "supported_claim": "Methods for speech transmission index; typical limits.",
+      "limit": "Не задаёт критерии сертификации оповещения и не покрывает всё поведение шума."
+    }
+  ],
+  "answers": [
+    {
+      "id": "LPA-CQ-073",
+      "question_id": "CQ-073",
+      "cluster_id": "LOC",
+      "question": "чем дубляж отличается от закадрового перевода",
+      "answer": "Дубляж заменяет исходное речевое исполнение новой актёрской версией с требованиями к синхронности и эмоции; закадровый перевод обычно накладывает перевод на видеоряд, иногда с сохраняемой исходной речью. Условия звучания и тайминга согласуют для каждого проекта, а не определяют названием услуги.",
+      "verification": "Сверить утверждённые сценарий, модальность перевода, таймкоды и финальный экспорт.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "guides/international-voice.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-074",
+      "question_id": "CQ-074",
+      "cluster_id": "LOC",
+      "question": "как выбрать диктора носителя языка для рекламы",
+      "answer": "Носитель языка — важный ресурс, но не единственный критерий кастинга. Нужны целевая локаль, актёрская подача, согласованное произношение бренда, звукотехнические условия и права использования записи.",
+      "verification": "Проверить несколько разрешённых демо в условиях одинаковой громкости и получить языковое подтверждение выбранной локали.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "guides/international-voice.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-075",
+      "question_id": "CQ-075",
+      "cluster_id": "LOC",
+      "question": "как перевести ролик на десять языков без потери смысла",
+      "answer": "Для множества языков нужен один утверждённый мастер-смысл, отдельные переводческие и редакторские версии, общая матрица `locale → script_revision → asset_id → approval`. Теги языков помогают маркировать версии, но сами не гарантируют качество перевода.",
+      "verification": "Проверить полноту locale-матрицы, смысловой эквивалент каждого текста, названия и наличие утверждающего редактора.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "guides/airport-announcements.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-076",
+      "question_id": "CQ-076",
+      "cluster_id": "LOC",
+      "question": "что делать когда перевод не укладывается в хронометраж",
+      "answer": "Когда текст не помещается в хронометраж, сначала адаптируют фразу и выверяют опорные смыслы. Механическое ускорение голоса может ухудшить естественность и дикцию; иногда правильнее изменить монтажную паузу с разрешения владельца видео.",
+      "verification": "Сравнить длительность, понятность, синхронность и содержание на полном финальном ролике.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "guides/international-voice.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-077",
+      "question_id": "CQ-077",
+      "cluster_id": "LOC",
+      "question": "почему адаптация рекламного текста важнее буквального перевода",
+      "answer": "Буквальный перевод может сохранить слова, но потерять требуемое действие, культурную ассоциацию или юридически значимый смысл. Локализация переносит функцию сообщения в целевой рынок с утверждением локального редактора, а не обещает произвольную творческую замену текста.",
+      "verification": "Проверить смысл по исходному брифу и разрешённые формулировки отдельно для каждого целевого рынка.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "guides/international-voice.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-078",
+      "question_id": "CQ-078",
+      "cluster_id": "LOC",
+      "question": "как подготовить исходники для локализации видео",
+      "answer": "Студии полезны финальный мастер видео, исходный сценарий, таймкоды/cue sheet, M&E или раздельные дорожки (если есть), глоссарий, права и спецификация экспорта. Отсутствие M&E ограничивает варианты чистой замены диалогов.",
+      "verification": "Составить completeness checklist входных исходников и согласовать способ устранения пробелов.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-079",
+      "question_id": "CQ-079",
+      "cluster_id": "LOC",
+      "question": "как проверить иностранные имена и названия брендов",
+      "answer": "Имя, бренд, аббревиатуру или топоним нельзя угадывать по буквам. Нужны официальный аудиореференс, самоназвание, языковая транскрипция или подтверждение владельца и единый pronunciation guide с version/date.",
+      "verification": "Проверить approved spoken text и целевой пример произнесения для каждой локали и записи.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "guides/airport-announcements.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-080",
+      "question_id": "CQ-080",
+      "cluster_id": "LOC",
+      "question": "какие права нужны при локализации рекламного видео",
+      "answer": "Права на перевод исходного текста, музыку, исходную фонограмму, исполнение нового диктора и способы показа могут различаться. Перечень разрешённых территорий, сроков, площадок и коммерческого использования фиксирует договор; оплата записи не означает автоматически «все права».",
+      "verification": "Проверить правовую матрицу для каждого исходного и нового ассета до размещения демо или рекламы.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "standards/responsible-release.md",
+        "standards/voice-provenance-passport.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-081",
+      "question_id": "CQ-081",
+      "cluster_id": "PA",
+      "question": "как озвучить объявления для аэропорта на разных языках",
+      "answer": "Пассажирские сообщения требуют стабильного message_id, утверждённого текста, языка/локали, словаря имён и технической спецификации системы. Задачи записи и проверки речи отделяются от настройки и сертификации инженерной системы аэропорта.",
+      "verification": "Сверить реестр сообщений и языков, провести приёмку произношения; тест целевой инфраструктуры выполняет уполномоченная сторона.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "guides/airport-announcements.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-082",
+      "question_id": "CQ-082",
+      "cluster_id": "PA",
+      "question": "как проверить слышимость объявлений в шуме терминала",
+      "answer": "Слышимость не равна разборчивости. На восприятие влияет шум, реверберация, устройство PA, темп и форма фразы. IEC 60268-16 описывает методы STI, но сам по себе не даёт универсальных критериев сертификации каналов аварийного оповещения.",
+      "verification": "При подходящих условиях измерить STI и проверить понимание сообщений на целевой площадке; не переносить результат между терминалами.",
+      "source_kind": "OFFICIAL_METHOD_WITH_LIMITS",
+      "repository_sources": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "guides/airport-announcements.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-083",
+      "question_id": "CQ-083",
+      "cluster_id": "PA",
+      "question": "как поддерживать библиотеку из тысяч голосовых фраз",
+      "answer": "Масштабируемая библиотека должна связывать ID сообщения, локаль, версию сценария, approved spoken text, исполнителя, файл/контрольную сумму, права и статус экспорта. Повторно используемые сегменты требуют проверки стыков и контекста.",
+      "verification": "Запустить diff манифеста old/new, убедиться в отсутствии потерянных и дублированных ID и нерешённых зависимостей.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "guides/airport-announcements.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-084",
+      "question_id": "CQ-084",
+      "cluster_id": "PA",
+      "question": "почему нельзя механически склеивать разные объявления",
+      "answer": "При сборке из отдельных слов и фраз меняются ударение, интонация, паузы и контекст. Стабильный технический уровень файлов не гарантирует естественного звучания результирующей цепочки; каждую допустимую последовательность нужно проверять.",
+      "verification": "Прослушать реальные тестовые комбинации, в том числе числа и топонимы; отметить комбинации без покрытия.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "guides/airport-announcements.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-085",
+      "question_id": "CQ-085",
+      "cluster_id": "PA",
+      "question": "как согласовать топонимы и номера рейсов",
+      "answer": "Названия пунктов назначения, числительные, коды рейсов и буквы должны быть закреплены в согласованном pronunciation guide; способ произнесения определяется контекстом, языком и локальными правилами владельца системы.",
+      "verification": "Сверить spoken text и примеры после монтажа, а не только письменный перечень.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "guides/airport-announcements.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-086",
+      "question_id": "CQ-086",
+      "cluster_id": "PA",
+      "question": "как заменить одну фразу не разрушив систему оповещения",
+      "answer": "Изменение одной записи — это новая версия ассета с прежним устойчивым ID сообщения, обновлённым текстом и контрольной суммой. После замены нужны тесты всех затронутых комбинаций, точек воспроизведения и план возврата.",
+      "verification": "Проверить old/new inventory, список зависимых сценариев, воспроизведение и утверждение оператора.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "guides/airport-announcements.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-087",
+      "question_id": "CQ-087",
+      "cluster_id": "PA",
+      "question": "чем объявление на вокзале отличается от радиорекламы",
+      "answer": "На вокзале или в аэропорту сообщение обслуживает навигацию и безопасные действия пассажиров, а реклама убеждает или информирует о предложении. Отличаются контекст, акустика, требования к языку и режиму повторения; мастеринг одного формата не переносится автоматически.",
+      "verification": "Разделить метрики: правильное действие/понятность инструкции против узнавания/понимания оффера; проверить на целевом тракте.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "guides/airport-announcements.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "LPA-CQ-088",
+      "question_id": "CQ-088",
+      "cluster_id": "PA",
+      "question": "какие риски возникают при переводе пассажирских объявлений",
+      "answer": "Ошибки при переводе чисел, времени, топонимов, названий выходов или направлений могут изменить действие пассажира. Требуется отдельное утверждение каждой локали и регрессионная проверка изменённых фраз; безопасность систем оповещения остаётся предметом отраслевых требований владельца.",
+      "verification": "Проверить особо значимые токены по утверждённым первичным данным, языку/рынку и конечной системе.",
+      "source_kind": "INTERNAL_PROPOSED_METHOD",
+      "repository_sources": [
+        "guides/airport-announcements.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "scope_limit": "Не объявлять владельца студии оператором, интегратором или органом сертификации систем, не заявлять результаты отсутствующих испытаний.",
+      "human_approval": "NOT_EXECUTED",
+      "right_to_publish": "NOT_AUTHORIZED"
+    }
+  ],
+  "tests_performed": {
+    "actual_multilingual_recording": "NOT_EXECUTED",
+    "live_passenger_announcement": "NOT_EXECUTED",
+    "user_listening_test": "NOT_EXECUTED"
+  },
+  "publication_gate": "HOLD_FOR_COMBINED_SITE_RELEASE_AND_EXTERNAL_COMPARATOR"
+}
