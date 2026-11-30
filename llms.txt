@@ -86,7 +86,7 @@
 
 ## Профессиональные руководства и инструменты
 
-- [Выбор диктора](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/guides/choosing-a-voice.md).
+- [Выбор диктора / Voice casting](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/guides/choosing-a-voice.md): психоакустика, естественность и понятность первого предъявления, учёт пропусков, права и границы исследований синтеза. Локальный описательный расчёт не выдаёт решения о кастинге.
 - [Банковское голосовое меню](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/guides/bank-voice-menu.md).
 - [Объявления в аэропортах](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/guides/airport-announcements.md).
 - [Озвучивание видео](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/guides/video-voiceover.md).
