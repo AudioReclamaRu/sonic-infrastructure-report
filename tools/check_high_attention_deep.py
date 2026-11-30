@@ -44,6 +44,8 @@ def check(pack: dict, guide: str, gsc: dict, root: Path = ROOT) -> list[str]:
         errors.append("site release status illegally promoted")
     if pack.get("source_context") != GSC:
         errors.append("GSC source path inconsistent")
+    if pack.get("editorial_lineage_manifest") != "knowledge/HIGH_ATTENTION_EDITORIAL_LINEAGE.v1.json" or not safe_local(root, pack.get("editorial_lineage_manifest")):
+        errors.append("first-party editorial lineage manifest absent")
     if not isinstance(pack.get("known_open_gaps"), list) or not pack["known_open_gaps"]:
         errors.append("unknown limitations not recorded")
     groups = pack.get("groups")
@@ -61,6 +63,10 @@ def check(pack: dict, guide: str, gsc: dict, root: Path = ROOT) -> list[str]:
             errors.append(f"{gid}: missing existing knowledge object")
         if g.get("count") != 7:
             errors.append(f"{gid}: seven decision cards required")
+        expected_editorial = {"FILM": 2, "TIME": 1, "ANIM": 2, "SONIC": 1}
+        posts = g.get("pinned_editorial_post_ids")
+        if not isinstance(posts, list) or len(posts) != expected_editorial.get(gid) or len(posts) != len(set(posts)):
+            errors.append(f"{gid}: editorial crosslink list invalid")
     sources = pack.get("sources")
     if not isinstance(sources, list):
         return errors + ["sources missing"]
