@@ -83,7 +83,7 @@ function graphRegressions(digest){
   return checks;
 }
 const digest=s=>sha256(Buffer.from(s,"utf8"));
-test("39 graph checks, including invalid dependency and release states",()=>{const x=graphRegressions(digest);assert.equal(x.length,40);});
+test("40 graph checks, including invalid dependency and release states",()=>{const x=graphRegressions(digest);assert.equal(x.length,40);});
 function withBundle(mode,fn){
  const root=mkdtempSync(join(tmpdir(),"tl-evidence-"));
  try{
@@ -109,3 +109,5 @@ const atlas=JSON.parse(readFileSync(join(ROOT,"knowledge/TRANSLATION_LOCALIZATIO
 test("18 historical records are not 18 completed artifact chains",()=>{const r=caseGapAudit(atlas);assert.deepEqual([r.case_records,r.first_party_translation_role_leads,r.partial_scope_leads,r.other_context_records,r.verified_client_chains],[18,4,1,13,0]);assert.equal(r.gap_005,"OPEN");});
 test("case evidence status changed requires review, not silent promotion",()=>{const a=JSON.parse(JSON.stringify(atlas));a.entries[0].rights_for_republication="CLEARED";assert.throws(()=>caseGapAudit(a),/CASE_STATUS_CHANGED_REVIEW_REQUIRED/);});
 test("case audit rejects duplicated IDs",()=>{const a=JSON.parse(JSON.stringify(atlas));a.entries[1].id=a.entries[0].id;assert.throws(()=>caseGapAudit(a),/CASE_ID/);});
+
+test("translation role lead cannot survive a changed evidence classification",()=>{const a=JSON.parse(JSON.stringify(atlas));a.entries.find(c=>c.id==="TL-C002").translation_proof="TRANSLATION_ROLE_UNKNOWN";assert.throws(()=>caseGapAudit(a),/CASE_TRANSLATION_ROLE_CHANGED_REVIEW_REQUIRED/);});

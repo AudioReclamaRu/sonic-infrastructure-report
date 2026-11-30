@@ -23,8 +23,7 @@ export function validateManifest(m, allowPrivate=false){
   requireThat(locale(m.source_locale)&&list(m.target_locales,locale,1,16)&&!m.target_locales.includes(m.source_locale),"LOCALE_SCOPE");
   requireThat(validId(m.source_revision)&&list(m.line_ids,validId,1,128),"SOURCE_SCOPE");
   requireThat(m.operator_declared_local_access===true&&m.rights_status==="NOT_ASSESSED_BY_TOOL"&&m.publication==="NOT_AUTHORIZED"&&m.reviewer_signoff==="NOT_VERIFIED_BY_TOOL","NO_APPROVAL_OR_PUBLICATION");
-  const voice=m.mode==="VOICE", kinds=["TARGET","TEXT_REVIEW",...(voice?["SPOKEN","TAKE","MASTER","VOICE_REVIEW","TECH_REVIEW"]:[])];
-  const globalKinds=["GLOSSARY",...(voice?["PRONUNCIATION"]:[])];
+  const voice=m.mode==="VOICE";
   const key=(kind,line,loc)=>JSON.stringify([kind,line,loc]);
   const expected=new Map();
   function add(kind,line,loc,parents){
@@ -83,10 +82,33 @@ export function validateManifest(m, allowPrivate=false){
 export function caseGapAudit(atlas){
   requireThat(atlas?.schema==="studio/translation-localization-case-atlas/2"&&Array.isArray(atlas.entries)&&atlas.entries.length===18,"CASE_ATLAS_BASELINE");
   const ids=new Set(), leads=new Set(["TL-C001","TL-C002","TL-C005","TL-C006"]);
+  const leadEvidence={
+  "TL-C001": [
+    "CLIENT_CASE_FIRST_PARTY",
+    "STUDIO_SITE_DOCUMENTS_TRANSLATION_AND_ADAPTATION"
+  ],
+  "TL-C002": [
+    "CLIENT_CASE_FIRST_PARTY",
+    "STUDIO_EXPLICITLY_DESCRIBES_EN_TRANSLATION_OTHER_TARGET_TEXT_ORIGIN_UNKNOWN"
+  ],
+  "TL-C003": [
+    "CLIENT_CASE_FIRST_PARTY",
+    "FIRST_PARTY_HOME_LABEL_TRANSLATION_CASE_DETAILS_RECORDING_AND_DELIVERY"
+  ],
+  "TL-C005": [
+    "CLIENT_CASE_FIRST_PARTY_EDITORIAL",
+    "STUDIO_EDITORIAL_DOCUMENTS_RU_TO_EN_TRANSLATION"
+  ],
+  "TL-C006": [
+    "HISTORICAL_STUDIO_TESTIMONY_ANONYMOUS_CLIENT",
+    "STUDIO_EDITORIAL_DESCRIBES_TRANSLATION_ADAPTATION_AND_RECORDING"
+  ]
+};
   const rows=atlas.entries.map(c=>{
     requireThat(typeof c.id==="string"&&/^TL-C(?:00[1-9]|01[0-8])$/.test(c.id)&&!ids.has(c.id),"CASE_ID");
     ids.add(c.id);
     requireThat(typeof c.classification==="string"&&typeof c.translation_proof==="string"&&typeof c.limits==="string"&&Array.isArray(c.source_ids)&&c.source_ids.length>0&&c.source_ids.every(s=>/^TL-S\d{3}$/.test(s)),"CASE_PROVENANCE");
+    if(Object.hasOwn(leadEvidence,c.id))requireThat(c.classification===leadEvidence[c.id][0]&&c.translation_proof===leadEvidence[c.id][1],"CASE_TRANSLATION_ROLE_CHANGED_REVIEW_REQUIRED");
     requireThat(c.project_body_or_audio_assets_verified==="NOT_EXECUTED"&&c.contract_or_client_corrob==="NOT_EXECUTED"&&c.rights_for_republication==="NOT_CHECKED"&&c.actual_stages_independently_verified==="NOT_EXECUTED"&&c.site_release==="NOT_AUTHORIZED","CASE_STATUS_CHANGED_REVIEW_REQUIRED");
     return {case_id:c.id,classification:c.classification,translation_proof:c.translation_proof,source_ids:c.source_ids,limits:c.limits,priority:leads.has(c.id)?"FIRST_PARTY_TRANSLATION_ROLE_LEAD":c.id==="TL-C003"?"PARTIAL_SCOPE_LEAD":"CONTEXT_OR_UNESTABLISHED_TRANSLATION_ROLE",actual_artifact_chain:"NOT_VERIFIED_IN_SOURCE_ATLAS",client_corroboration:"NOT_EXECUTED",rights:"NOT_CHECKED",publication:"NOT_AUTHORIZED"};
   });
