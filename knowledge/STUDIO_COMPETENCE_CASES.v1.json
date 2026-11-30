@@ -1770,5 +1770,1125 @@
       }
     ],
     "promotion_policy": "Не увеличивать число CASE до отдельной семантической дедупликации, проверки уровня доказательности и нормализации реестра. Демо без прослушивания не считать подтвержденной поставкой."
+  },
+  "radio_portfolio_sector_recovery_20261201": {
+    "proof": {
+      "id": "INT-20261201-STUDIO-RADIO-PORTFOLIO-SECTORS",
+      "baseline": "bafc5e8f23086d0b94efab780d7ab3c312536ed1",
+      "scope": "one fixed source template; source-level grouping and comment exclusion",
+      "raw_mp3_href_occurrences": 108,
+      "excluded_commented_occurrences": 42,
+      "active_href_occurrences": 66,
+      "duplicate_active_href_occurrences": 1,
+      "unique_active_media_refs": 65,
+      "group_count": 34,
+      "category_count": 10,
+      "previous_portfolio_observations_preserved": 26,
+      "prior_media_path_overlaps": 0,
+      "previous_graph_edges_preserved": 112,
+      "source_label_grouping": "Exact category + alt; same brand variants not merged without evidence",
+      "global_semantic_dedup": "NOT_ESTABLISHED",
+      "source_date": "UNKNOWN",
+      "live_media_playback": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED",
+      "test_scope": "Observed full fixed template; no claim of independent CI"
+    },
+    "source_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+    "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+    "counts": [
+      {
+        "source_category_id": "2",
+        "source_category": "FMCG",
+        "group_count": 5,
+        "media_count": 10
+      },
+      {
+        "source_category_id": "3",
+        "source_category": "HoReCa",
+        "group_count": 7,
+        "media_count": 8
+      },
+      {
+        "source_category_id": "4",
+        "source_category": "Retail",
+        "group_count": 3,
+        "media_count": 6
+      },
+      {
+        "source_category_id": "5",
+        "source_category": "Финансы",
+        "group_count": 2,
+        "media_count": 5
+      },
+      {
+        "source_category_id": "6",
+        "source_category": "Industry",
+        "group_count": 3,
+        "media_count": 11
+      },
+      {
+        "source_category_id": "7",
+        "source_category": "Realty",
+        "group_count": 6,
+        "media_count": 13
+      },
+      {
+        "source_category_id": "8",
+        "source_category": "Mall",
+        "group_count": 1,
+        "media_count": 1
+      },
+      {
+        "source_category_id": "9",
+        "source_category": "Фарма",
+        "group_count": 1,
+        "media_count": 4
+      },
+      {
+        "source_category_id": "10",
+        "source_category": "Service",
+        "group_count": 1,
+        "media_count": 1
+      },
+      {
+        "source_category_id": "11",
+        "source_category": "Другое",
+        "group_count": 5,
+        "media_count": 6
+      }
+    ],
+    "groups": [
+      {
+        "id": "PORTFOLIO-RADIO-62c9d9e7",
+        "source_label": "Логотип «Булгар Пиво»",
+        "source_category_id": "2",
+        "source_category": "FMCG",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/bulgar-pivo_11.mp3",
+            "source_line": 243
+          },
+          {
+            "path": "/playerOk/mp3/audio/bulgar-pivo_22.mp3",
+            "source_line": 258
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-dfd74676",
+        "source_label": "Логотип оконного завода «Саксэс»",
+        "source_category_id": "6",
+        "source_category": "Industry",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/sakses_3.mp3",
+            "source_line": 273
+          },
+          {
+            "path": "/playerOk/mp3/audio/sakses_1.mp3",
+            "source_line": 288
+          },
+          {
+            "path": "/playerOk/mp3/audio/sakses_2.mp3",
+            "source_line": 303
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-b236305d",
+        "source_label": "Логотип Уральского банка реконструкции и развития",
+        "source_category_id": "5",
+        "source_category": "Финансы",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/UBRiR_1.mp3",
+            "source_line": 318
+          },
+          {
+            "path": "/playerOk/mp3/audio/UBRiR_2.mp3",
+            "source_line": 333
+          },
+          {
+            "path": "/playerOk/mp3/audio/UBRiR_3.mp3",
+            "source_line": 348
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-1dce11e3",
+        "source_label": "Логотип «Букет Чувашии»",
+        "source_category_id": "2",
+        "source_category": "FMCG",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/buket-chuvashii_pilston.mp3",
+            "source_line": 363
+          },
+          {
+            "path": "/playerOk/mp3/audio/buket-chuvashii_ker-sari.mp3",
+            "source_line": 378
+          },
+          {
+            "path": "/playerOk/mp3/audio/buket_chuvashii_pivo.mp3",
+            "source_line": 393
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности.",
+        "related_existing_refs": [
+          {
+            "id": "PORTFOLIO-SCRIPT-buket-chuvashii",
+            "relationship": "SHARED_BRAND_NAME; radio and script records remain distinct; no assumed campaign identity"
+          }
+        ]
+      },
+      {
+        "id": "PORTFOLIO-RADIO-96f2f342",
+        "source_label": "Логотип воды «Букет Чувашии»",
+        "source_category_id": "2",
+        "source_category": "FMCG",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/buket-chuvashii_voda_6.mp3",
+            "source_line": 408
+          },
+          {
+            "path": "/playerOk/mp3/audio/buket-chuvashii_voda_3.mp3",
+            "source_line": 423
+          },
+          {
+            "path": "/playerOk/mp3/audio/buket-chuvashii_voda_5.mp3",
+            "source_line": 438
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности.",
+        "related_existing_refs": [
+          {
+            "id": "PORTFOLIO-SCRIPT-buket-chuvashii",
+            "relationship": "SHARED_BRAND_NAME; radio and script records remain distinct; no assumed campaign identity"
+          }
+        ]
+      },
+      {
+        "id": "PORTFOLIO-RADIO-cf1c4d08",
+        "source_label": "Логотип городского квартала «Норские Резиденции»",
+        "source_category_id": "7",
+        "source_category": "Realty",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/Norskie-Rezidencii-1.mp3",
+            "source_line": 453
+          },
+          {
+            "path": "/playerOk/mp3/audio/Norskie-Rezidencii-2.mp3",
+            "source_line": 468
+          },
+          {
+            "path": "/playerOk/mp3/audio/Norskie-Rezidencii-3.mp3",
+            "source_line": 483
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-acfbc2c1",
+        "source_label": "Логотип жилого микрорайона «Одинбург»",
+        "source_category_id": "7",
+        "source_category": "Realty",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/odinburg.mp3",
+            "source_line": 498
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-ddd7e2f1",
+        "source_label": "Логотип сети металлобаз «Металлоинвест»",
+        "source_category_id": "6",
+        "source_category": "Industry",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/metallinvest_promzona.mp3",
+            "source_line": 513
+          },
+          {
+            "path": "/playerOk/mp3/audio/metallinvest_pozharvkogo.mp3",
+            "source_line": 528
+          },
+          {
+            "path": "/playerOk/mp3/audio/metallinvest_rus_1.mp3",
+            "source_line": 543
+          },
+          {
+            "path": "/playerOk/mp3/audio/metallinvest_kaz_1.mp3",
+            "source_line": 558
+          },
+          {
+            "path": "/playerOk/mp3/audio/metallinvest_rus_2.mp3",
+            "source_line": 573
+          },
+          {
+            "path": "/playerOk/mp3/audio/metallinvest_kaz_2.mp3",
+            "source_line": 588
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-12bbf582",
+        "source_label": "Логотип Business Car",
+        "source_category_id": "11",
+        "source_category": "Другое",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/bussines-car.mp3",
+            "source_line": 603
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-855bc968",
+        "source_label": "Логотип «Глобус Групп»",
+        "source_category_id": "7",
+        "source_category": "Realty",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/igr/Globus-Group-Fredy.mp3",
+            "source_line": 618
+          },
+          {
+            "path": "/playerOk/mp3/audio/globus-group_01.mp3",
+            "source_line": 633
+          },
+          {
+            "path": "/playerOk/mp3/audio/globus-group_02.mp3",
+            "source_line": 648
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности.",
+        "related_existing_refs": [
+          {
+            "id": "CASE-001",
+            "relationship": "SAME_PORTFOLIO_LABEL_ONLY; individual campaign and audio identity not established"
+          }
+        ]
+      },
+      {
+        "id": "PORTFOLIO-RADIO-8173bd9f",
+        "source_label": "Логотип АО «Региональная лизинговая компания Ростовской области»",
+        "source_category_id": "5",
+        "source_category": "Финансы",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/regionalnaya-lizinovaya-kompaniya-vaha.mp3",
+            "source_line": 663
+          },
+          {
+            "path": "/playerOk/mp3/audio/regionalnaya-lizinovaya-kompaniya-chonishvili.mp3",
+            "source_line": 678
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-fedbc7ad",
+        "source_label": "Логотип такси «068»",
+        "source_category_id": "11",
+        "source_category": "Другое",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/taksi-068_1.mp3",
+            "source_line": 693
+          },
+          {
+            "path": "/playerOk/mp3/audio/taksi-068_4.mp3",
+            "source_line": 708
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-64273dcb",
+        "source_label": "Логотип «Твоя привилегия»",
+        "source_category_id": "7",
+        "source_category": "Realty",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/tvoya-privilegiya.mp3",
+            "source_line": 723
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-1f5eb241",
+        "source_label": "Логотип японского ресторана «Нияма»",
+        "source_category_id": "3",
+        "source_category": "HoReCa",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/nyama.mp3",
+            "source_line": 738
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-1ffd6841",
+        "source_label": "Логотип сети кофеен Coffee Like",
+        "source_category_id": "3",
+        "source_category": "HoReCa",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/Coffee_Like.mp3",
+            "source_line": 753
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-9546e266",
+        "source_label": "Логотип «Челнинский квас»",
+        "source_category_id": "2",
+        "source_category": "FMCG",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/bulgar-pivo_33.mp3",
+            "source_line": 768
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-4fe1311e",
+        "source_label": "Логотип Coffee Way",
+        "source_category_id": "3",
+        "source_category": "HoReCa",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/Coffee_Way.mp3",
+            "source_line": 783
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-0455b232",
+        "source_label": "Логотип Grow Food",
+        "source_category_id": "3",
+        "source_category": "HoReCa",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/grow-food_1.mp3",
+            "source_line": 798
+          },
+          {
+            "path": "/playerOk/mp3/audio/grow-food_2.mp3",
+            "source_line": 813
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-bfebcfd7",
+        "source_label": "Логотип LIVING",
+        "source_category_id": "11",
+        "source_category": "Другое",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/living.mp3",
+            "source_line": 828
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-aafd0faa",
+        "source_label": "Логотип Travelata — онлайн-гипермаркет туров",
+        "source_category_id": "11",
+        "source_category": "Другое",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/travelata.mp3",
+            "source_line": 843
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-fd745505",
+        "source_label": "Логотип «Тавла»",
+        "source_category_id": "2",
+        "source_category": "FMCG",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/tavla.mp3",
+            "source_line": 858
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-c40a26c7",
+        "source_label": "Логотип UKU City",
+        "source_category_id": "3",
+        "source_category": "HoReCa",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/ukusiti.mp3",
+            "source_line": 873
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-5c1b10df",
+        "source_label": "Логотип Eda Go",
+        "source_category_id": "3",
+        "source_category": "HoReCa",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/eda-go.mp3",
+            "source_line": 888
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-206aa3c1",
+        "source_label": "Логотип «Chicago»",
+        "source_category_id": "10",
+        "source_category": "Service",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/chicago.mp3",
+            "source_line": 903
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-27e42ec8",
+        "source_label": "Логотип сети «АптекаПлюс»",
+        "source_category_id": "9",
+        "source_category": "Фарма",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/apteka-plus_ru_2.mp3",
+            "source_line": 918
+          },
+          {
+            "path": "/playerOk/mp3/audio/apteka-plus_ru_3.mp3",
+            "source_line": 933
+          },
+          {
+            "path": "/playerOk/mp3/audio/apteka-plus_kz_2.mp3",
+            "source_line": 948
+          },
+          {
+            "path": "/playerOk/mp3/audio/apteka-plus_kz_3.mp3",
+            "source_line": 963
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-0030e0ae",
+        "source_label": "Логотип «Комфорт»",
+        "source_category_id": "4",
+        "source_category": "Retail",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/komfort_1.mp3",
+            "source_line": 978
+          },
+          {
+            "path": "/playerOk/mp3/audio/komfort_2.mp3",
+            "source_line": 993
+          },
+          {
+            "path": "/playerOk/mp3/audio/komfort_3.mp3",
+            "source_line": 1008
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-0177421e",
+        "source_label": "Логотип «Скрин»",
+        "source_category_id": "6",
+        "source_category": "Industry",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/scrin_1.mp3",
+            "source_line": 1023
+          },
+          {
+            "path": "/playerOk/mp3/audio/scrin_2.mp3",
+            "source_line": 1038
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-9abcfd54",
+        "source_label": "Логотип Green Hills",
+        "source_category_id": "7",
+        "source_category": "Realty",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/green-hils_1.mp3",
+            "source_line": 1053
+          },
+          {
+            "path": "/playerOk/mp3/audio/green-hils_2.mp3",
+            "source_line": 1068
+          },
+          {
+            "path": "/playerOk/mp3/audio/green-hils_3.mp3",
+            "source_line": 1083
+          },
+          {
+            "path": "/playerOk/mp3/audio/green-hils_4.mp3",
+            "source_line": 1098
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-03f72025",
+        "source_label": "Логотип ТРЦ «Афимолл Сити»",
+        "source_category_id": "8",
+        "source_category": "Mall",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/afimol.mp3",
+            "source_line": 1113
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-be4df536",
+        "source_label": "Логотип сети магазинов «Бристоль»",
+        "source_category_id": "4",
+        "source_category": "Retail",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/bristol-kozel.mp3",
+            "source_line": 1128
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-c4127ac9",
+        "source_label": "Логотип ОВК Терм — центр сантехники и отопления",
+        "source_category_id": "4",
+        "source_category": "Retail",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/centr-santehniki.mp3",
+            "source_line": 1143
+          },
+          {
+            "path": "/playerOk/mp3/audio/centr-santehniki-2.mp3",
+            "source_line": 1158
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-13699a9d",
+        "source_label": "Логотип Gusto Mangusto",
+        "source_category_id": "3",
+        "source_category": "HoReCa",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/gusto-mangusto.mp3",
+            "source_line": 1173
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-d4cd5369",
+        "source_label": "Логотип «058»",
+        "source_category_id": "11",
+        "source_category": "Другое",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/058.mp3",
+            "source_line": 1188
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      },
+      {
+        "id": "PORTFOLIO-RADIO-b0e4f63f",
+        "source_label": "Логотип «Тура Нова»",
+        "source_category_id": "7",
+        "source_category": "Realty",
+        "candidate_capability_ids": [
+          "CAP-025",
+          "CAP-070"
+        ],
+        "source_id": "SRC-002",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/radioroliki-zakaz.php",
+        "source_published_at": null,
+        "source_observation": "ACTIVE_RELEASE_TEMPLATE_ONLY",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "media_refs": [
+          {
+            "path": "/playerOk/mp3/audio/turanova.mp3",
+            "source_line": 1203
+          }
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Группа карточек по точной подписи и категории в исходнике, не подтверждение числа юридических клиентов, договоров, кампаний, конкретной производственной роли, размещения или эффективности."
+      }
+    ],
+    "duplicate_outside_main_portfolio": [
+      "/playerOk/mp3/igr/Globus-Group-Fredy.mp3"
+    ],
+    "normalization_policy": "Retain exact source category and label; cross-reference prior cases/observations without promoting source card groups to new CASE IDs. Language hints in filenames are NOT verified languages.",
+    "applicability": "Use verified source group links for industry-specific knowledge, editorial research and future on-site QA. Do not generate industry doorway pages or claim ad results."
   }
 }

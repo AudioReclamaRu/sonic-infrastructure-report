@@ -2179,5 +2179,96 @@
       }
     ],
     "source_ledger_unchanged": true
+  },
+  "radio_portfolio_sector_recovery_20261201": {
+    "proof": {
+      "id": "INT-20261201-STUDIO-RADIO-PORTFOLIO-SECTORS",
+      "baseline": "bafc5e8f23086d0b94efab780d7ab3c312536ed1",
+      "scope": "one fixed source template; source-level grouping and comment exclusion",
+      "raw_mp3_href_occurrences": 108,
+      "excluded_commented_occurrences": 42,
+      "active_href_occurrences": 66,
+      "duplicate_active_href_occurrences": 1,
+      "unique_active_media_refs": 65,
+      "group_count": 34,
+      "category_count": 10,
+      "previous_portfolio_observations_preserved": 26,
+      "prior_media_path_overlaps": 0,
+      "previous_graph_edges_preserved": 112,
+      "source_label_grouping": "Exact category + alt; same brand variants not merged without evidence",
+      "global_semantic_dedup": "NOT_ESTABLISHED",
+      "source_date": "UNKNOWN",
+      "live_media_playback": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED",
+      "test_scope": "Observed full fixed template; no claim of independent CI"
+    },
+    "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json#radio_portfolio_sector_recovery_20261201",
+    "candidate_capability_ids": [
+      "CAP-025",
+      "CAP-070"
+    ],
+    "source_ledger_unchanged": true,
+    "counts": [
+      {
+        "source_category_id": "2",
+        "source_category": "FMCG",
+        "group_count": 5,
+        "media_count": 10
+      },
+      {
+        "source_category_id": "3",
+        "source_category": "HoReCa",
+        "group_count": 7,
+        "media_count": 8
+      },
+      {
+        "source_category_id": "4",
+        "source_category": "Retail",
+        "group_count": 3,
+        "media_count": 6
+      },
+      {
+        "source_category_id": "5",
+        "source_category": "Финансы",
+        "group_count": 2,
+        "media_count": 5
+      },
+      {
+        "source_category_id": "6",
+        "source_category": "Industry",
+        "group_count": 3,
+        "media_count": 11
+      },
+      {
+        "source_category_id": "7",
+        "source_category": "Realty",
+        "group_count": 6,
+        "media_count": 13
+      },
+      {
+        "source_category_id": "8",
+        "source_category": "Mall",
+        "group_count": 1,
+        "media_count": 1
+      },
+      {
+        "source_category_id": "9",
+        "source_category": "Фарма",
+        "group_count": 1,
+        "media_count": 4
+      },
+      {
+        "source_category_id": "10",
+        "source_category": "Service",
+        "group_count": 1,
+        "media_count": 1
+      },
+      {
+        "source_category_id": "11",
+        "source_category": "Другое",
+        "group_count": 5,
+        "media_count": 6
+      }
+    ]
   }
 }
