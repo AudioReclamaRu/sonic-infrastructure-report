@@ -80,3 +80,8 @@ jobs:
         run: |
           python tools/check_expert_coverage.py
           python -m unittest tools.tests.test_expert_coverage -v
+
+      - name: Studio canonical knowledge-base contract
+        run: |
+          python tools/knowledge_base_contract.py validate
+          python -m unittest tools.tests.test_knowledge_base_contract -v

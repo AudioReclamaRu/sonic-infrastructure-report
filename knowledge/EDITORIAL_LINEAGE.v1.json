@@ -1,0 +1,210 @@
+{
+  "schema": "studio-canonical-kb/editorial-lineage/1",
+  "date": "2026-11-30",
+  "source_audit": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+  "corpus_scope": "selected 13 links from previously audited 40 articles; not a new archive scrape",
+  "culture_of_voice_is_distinct": "Editorial identity and authorial canon are not equivalent to this Dzen sample or to primary science",
+  "fulltext_corpus_imported": false,
+  "items": [
+    {
+      "id": "DZK-001",
+      "audit_sequence": 1,
+      "title_in_prior_audit": "74% слушателей подкастов включают местное радио",
+      "publication_url": "https://dzen.ru/a/avagDFFR62Fd5a90",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "direct_evidence",
+      "linked_repo_assets": [
+        "evidence/E-2026-030.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "Не переносить выводы исследования рынка США на другую страну без поправок."
+    },
+    {
+      "id": "DZK-002",
+      "audit_sequence": 2,
+      "title_in_prior_audit": "Британское радио поставило рекорд",
+      "publication_url": "https://dzen.ru/a/avLBlVFR62Fd5Rvb",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "direct_evidence",
+      "linked_repo_assets": [
+        "evidence/E-2026-029.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "RAJAR относится к конкретному периоду и Великобритании."
+    },
+    {
+      "id": "DZK-003",
+      "audit_sequence": 3,
+      "title_in_prior_audit": "Радио в электромобиле",
+      "publication_url": "https://dzen.ru/a/avAa7FFR62Fd5MBa",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "direct_evidence",
+      "linked_repo_assets": [
+        "evidence/E-2026-028.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "EV-подвыборка исследования ограничена."
+    },
+    {
+      "id": "DZK-004",
+      "audit_sequence": 4,
+      "title_in_prior_audit": "Иск ведущего NPR к Google из-за AI-голоса",
+      "publication_url": "https://dzen.ru/a/au1B51FR62Fd5GNH",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "direct_evidence",
+      "linked_repo_assets": [
+        "evidence/E-2026-027.md",
+        "standards/voice-provenance-passport.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "Судебное процессуальное решение не является доказанным нарушением."
+    },
+    {
+      "id": "DZK-010",
+      "audit_sequence": 10,
+      "title_in_prior_audit": "C2PA и идентификация AI-озвучки",
+      "publication_url": "https://dzen.ru/a/augfY1FR62Fd47AY",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "direct_evidence",
+      "linked_repo_assets": [
+        "evidence/E-2026-021.md",
+        "standards/verification-chain.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "Технический стандарт C2PA не равен нашему производственному паспорту."
+    },
+    {
+      "id": "DZK-015",
+      "audit_sequence": 15,
+      "title_in_prior_audit": "Стоимость дубляжа ролика на разные языки",
+      "publication_url": "https://dzen.ru/a/atnZzIrQR3Gk0W2f",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "method_relation",
+      "linked_repo_assets": [
+        "guides/international-voice.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "Историческую цену не переносить в текущую оферту."
+    },
+    {
+      "id": "DZK-016",
+      "audit_sequence": 16,
+      "title_in_prior_audit": "IVR-приветствие, стоимость и сроки",
+      "publication_url": "https://dzen.ru/a/atnZyIrQR3Gk0W2d",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "method_relation",
+      "linked_repo_assets": [
+        "knowledge/pricing/prices.json",
+        "problem-solutions/IVR_DESIGN_STANDARD.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "Сроки и индивидуальная цена проверяются заново."
+    },
+    {
+      "id": "DZK-017",
+      "audit_sequence": 17,
+      "title_in_prior_audit": "Сколько стоит озвучка рекламного ролика",
+      "publication_url": "https://dzen.ru/a/atnZxorQR3Gk0W2b",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "coverage_gap",
+      "linked_repo_assets": [
+        "guides/choosing-a-voice.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "В реестре нет полной действующей тарифной модели для каждого ролика."
+    },
+    {
+      "id": "DZK-031",
+      "audit_sequence": 31,
+      "title_in_prior_audit": "Почему крупные компании выбирают звуковую инфраструктуру",
+      "publication_url": "https://dzen.ru/a/aeVAVdnrCGJ4MFTE",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "method_relation",
+      "linked_repo_assets": [
+        "corpus/kto-vypuskaet-golos.md",
+        "standards/responsible-release.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "Редакционная позиция не равна выполненной каждой студией цепочке производства."
+    },
+    {
+      "id": "DZK-034",
+      "audit_sequence": 34,
+      "title_in_prior_audit": "Тембр голоса и реклама",
+      "publication_url": "https://dzen.ru/a/aOZFOGFxXWhWoyTX",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "research_relation",
+      "linked_repo_assets": [
+        "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "Протокол составлен, но собственный сравнительный опыт не проводился."
+    },
+    {
+      "id": "DZK-035",
+      "audit_sequence": 35,
+      "title_in_prior_audit": "Волшебная кнопка Сделать красиво — AV-перевод",
+      "publication_url": "https://dzen.ru/a/aMajflt5JBk27TN2",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "method_relation",
+      "linked_repo_assets": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "Нужна экспертная проверка разработанной рамки."
+    },
+    {
+      "id": "DZK-036",
+      "audit_sequence": 36,
+      "title_in_prior_audit": "Кухня аудиовизуального перевода",
+      "publication_url": "https://dzen.ru/a/aL2AII5851n4tuoU",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "method_relation",
+      "linked_repo_assets": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "Не объявлять рамку одобренной независимым редактором."
+    },
+    {
+      "id": "DZK-040",
+      "audit_sequence": 40,
+      "title_in_prior_audit": "Перевод и дикторство — две гармоники одного мастерства",
+      "publication_url": "https://dzen.ru/a/aJi_cLOUSC_OwHVH",
+      "platform": "dzen_corporate_editorial_archive",
+      "relation": "method_relation",
+      "linked_repo_assets": [
+        "guides/international-voice.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "provenance": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+      "fulltext_import_status": "MAPPED_ONLY",
+      "rights_status": "NOT_RECHECKED_FOR_REUSE",
+      "limit": "Нужны конкретные одобренные примеры производства."
+    }
+  ]
+}

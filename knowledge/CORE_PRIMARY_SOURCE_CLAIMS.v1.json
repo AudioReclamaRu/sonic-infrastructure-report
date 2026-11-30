@@ -1,0 +1,157 @@
+{
+  "schema": "studio-canonical-kb/primary-source-claims/1",
+  "date": "2026-11-30",
+  "scope": "studio",
+  "status": "RESEARCH_KNOWLEDGE_ONLY",
+  "full_text_of_standards_copied": false,
+  "source_access": "official abstracts/pages checked, not all complete standards purchased or studied",
+  "claims": [
+    {
+      "id": "KBC-001",
+      "question": "Почему два одинаковых уровня звукового давления могут восприниматься как разная громкость?",
+      "answer": "Слух неодинаково чувствителен к частотам. ISO 226:2023 описывает кривые равной громкости для чистых длительных тонов при установленных условиях; этот стандарт нельзя напрямую применять к любой музыкально-речевой смеси и всем людям.",
+      "source": "https://www.iso.org/standard/83117.html",
+      "source_name": "ISO 226:2023, Acoustics — Normal equal-loudness-level contours",
+      "locator": "Abstract, conditions a–f",
+      "source_date": "2023-03",
+      "applies_to": [
+        "KB-001",
+        "KB-003"
+      ],
+      "limit": "Описание — для чистых тонов, фронтального свободного поля, бинаурального прослушивания, 18–25-летних с нормальным слухом; не универсальная кривая для каждого рекламного ролика.",
+      "verification": "Compare exact frequencies, sound-pressure conditions and stated population.",
+      "status": "PRIMARY_SUMMARY_CHECKED"
+    },
+    {
+      "id": "KBC-002",
+      "question": "Что именно измеряет рекомендация ITU-R BS.1770?",
+      "answer": "ITU-R BS.1770-5 описывает алгоритмы измерения воспринимаемой громкости программы и true-peak уровня. Эти цифровые показатели полезны для контроля файла, но сами по себе не определяют фактический dB SPL возле уха слушателя.",
+      "source": "https://www.itu.int/rec/R-REC-BS.1770/en",
+      "source_name": "ITU-R BS.1770-5",
+      "locator": "Official recommendation title/version in force (11/2023)",
+      "source_date": "2023-11",
+      "applies_to": [
+        "KB-003",
+        "KB-020"
+      ],
+      "limit": "Алгоритм измерения программы не является инструкцией по аппаратной калибровке dB SPL и не доказывает эффективность рекламы.",
+      "verification": "Test meter against a BS.1770-compatible reference and inspect target delivery spec.",
+      "status": "PRIMARY_SUMMARY_CHECKED"
+    },
+    {
+      "id": "KBC-003",
+      "question": "Подходит ли −23 LUFS всем рекламным площадкам?",
+      "answer": "Нет. В EBU R 128 версии 5.0 (2023) −23 LUFS указан как вещательная рекомендация для нормирования программы. Конкретный заказ для онлайн-площадки, телефона или иной инфраструктуры должен использовать спецификацию фактического получателя.",
+      "source": "https://tech.ebu.ch/publications/r128",
+      "source_name": "EBU R 128 v5.0",
+      "locator": "Loudness normalisation and permitted maximum level, Version 5.0",
+      "source_date": "2023-11-21",
+      "applies_to": [
+        "KB-003",
+        "KB-008",
+        "KB-020"
+      ],
+      "limit": "Не представлять −23 LUFS универсальным требованием стриминга, соцсетей и всех роликов.",
+      "verification": "Request exact receiver platform specification and compare permitted LUFS/true-peak.",
+      "status": "PRIMARY_SUMMARY_CHECKED"
+    },
+    {
+      "id": "KBC-004",
+      "question": "Можно ли измерить разборчивость речи только уровнем громкости?",
+      "answer": "Нет. IEC 60268-16:2020 устанавливает модель, тестовые сигналы и методы прогнозирования/измерения индекса передачи речи (STI). Он нужен для оценки разборчивости при определённых условиях, но имеет явные ограничения и не содержит критериев сертификации каналов аварийного речевого оповещения.",
+      "source": "https://webstore.iec.ch/en/publication/26771",
+      "source_name": "IEC 60268-16:2020, corrected version 2025-07",
+      "locator": "Abstract / description",
+      "source_date": "2020",
+      "applies_to": [
+        "KB-004",
+        "KB-011"
+      ],
+      "limit": "STI не подменяет проверку понимания смыслового оффера, учёт меняющегося шума или сертификацию конкретной системы.",
+      "verification": "Check STI measurement applicability and limits for the target system.",
+      "status": "PRIMARY_SUMMARY_CHECKED"
+    },
+    {
+      "id": "KBC-005",
+      "question": "Можно ли считать любой качественный стерео WAV готовым файлом для IVR?",
+      "answer": "Нет. Системы телефонии используют установленные речевые кодеки и технические профили; например, ITU-T G.711 описывает PCM-кодирование речевых частот. Требования к sample rate, каналам и формату конечного файла определяет конкретная АТС или VoIP-платформа.",
+      "source": "https://www.itu.int/rec/T-REC-G.711/en",
+      "source_name": "ITU-T G.711",
+      "locator": "Recommendation status and title",
+      "source_date": "1988-11",
+      "applies_to": [
+        "KB-009",
+        "KB-010"
+      ],
+      "limit": "Наличие стандарта G.711 не означает, что каждая АТС принимает именно этот формат или произвольный WAV. Не смешивать битность PCM и битрейт MP3.",
+      "verification": "Obtain target PBX prompt spec and perform decoded playback/integration acceptance.",
+      "status": "PRIMARY_SUMMARY_CHECKED"
+    },
+    {
+      "id": "KBC-006",
+      "question": "Какие ограничения существуют для автозапуска звука на веб-странице?",
+      "answer": "WCAG 2.2, критерий 1.4.2 (уровень A), требует при автоматическом воспроизведении звука дольше трёх секунд возможность остановить/приостановить его или отдельно управлять громкостью. Запуск только по действию пользователя — рекомендуемая техника, уменьшающая риск помех другим средствам доступа.",
+      "source": "https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html",
+      "source_name": "W3C WCAG 2.2, Understanding SC 1.4.2",
+      "locator": "Success Criterion, Sufficient Techniques G171",
+      "source_date": "WCAG 2.2",
+      "applies_to": [
+        "KB-017",
+        "KB-020"
+      ],
+      "limit": "Не обобщать как полный аудит WCAG. Отсутствие автозапуска — удобная политика, но не полный список требований.",
+      "verification": "Inspect actual audio controls, keyboard control and screen-reader interference across user paths.",
+      "status": "PRIMARY_SUMMARY_CHECKED"
+    },
+    {
+      "id": "KBC-007",
+      "question": "Достаточно ли дословных субтитров для доступности предварительно записанного видео?",
+      "answer": "Не всегда. WCAG 2.2, критерий 1.2.2, предусматривает субтитры к заранее записанному синхронизированному медиаконтенту; они также передают значимые звуки и смену говорящих, необходимые для понимания. Простая стенограмма слов не автоматически покрывает все звуковые события.",
+      "source": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html",
+      "source_name": "W3C WCAG 2.2, Understanding SC 1.2.2",
+      "locator": "Success Criterion and Intent",
+      "source_date": "WCAG 2.2",
+      "applies_to": [
+        "KB-013",
+        "KB-017"
+      ],
+      "limit": "Есть предусмотренное исключение для явно обозначенной медиаальтернативы уже представленного текста; доступность всей страницы требует дополнительных проверок.",
+      "verification": "Review final video, captions and significant non-speech cues.",
+      "status": "PRIMARY_SUMMARY_CHECKED"
+    },
+    {
+      "id": "KBC-008",
+      "question": "Чем отличается риск для слуха от показателя громкости мастер-файла?",
+      "answer": "ВОЗ связывает риск повреждения слуха с реальным уровнем звукового воздействия, длительностью и частотой повторений. Метрика цифрового файла без контроля воспроизводящей системы не доказывает безопасность прослушивания.",
+      "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+      "source_name": "WHO — Safe listening",
+      "locator": "What is safe listening? / How can I protect my hearing?",
+      "source_date": "accessed 2026-11-30",
+      "applies_to": [
+        "KB-001",
+        "KB-003",
+        "KB-017"
+      ],
+      "limit": "Популяционные правила безопасного прослушивания не дают разрешения проектировать раздражающие/болевые звуковые воздействия.",
+      "verification": "Assess exposure with appropriate calibrated acoustic measurement and duration, not LUFS alone.",
+      "status": "PRIMARY_SUMMARY_CHECKED"
+    },
+    {
+      "id": "KBC-009",
+      "question": "Можно ли научно сравнить две очень похожие аудиоверсии?",
+      "answer": "Рекомендация ITU-R BS.1116-3 описывает методы субъективной оценки малых искажений аудиосистем. Для изучения эмоций или рекламной конверсии этого недостаточно: дизайн эксперимента должен учитывать отдельную целевую метрику и характеристики слушателей.",
+      "source": "https://www.itu.int/rec/R-REC-BS.1116/",
+      "source_name": "ITU-R BS.1116-3",
+      "locator": "Recommendation title and status",
+      "source_date": "2015-02",
+      "applies_to": [
+        "KB-001",
+        "KB-003",
+        "KB-016"
+      ],
+      "limit": "Стандарт про малые искажения аудиосистем, а не универсальная методика доказательства продаж/доверия.",
+      "verification": "Pre-register dependent variable and blind listening protocol, record null effects.",
+      "status": "PRIMARY_SUMMARY_CHECKED"
+    }
+  ]
+}
