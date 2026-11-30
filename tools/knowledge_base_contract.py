@@ -154,7 +154,7 @@ def validate(root: Path = ROOT) -> list[str]:
         markdown = (root / ANSWERS_FILE).read_text(encoding="utf-8")
         if not markdown.startswith("---\n"):
             issues.append(f"{ANSWERS_FILE}: missing YAML header")
-        md_ids = re.findall(r"^## (KBC-[0-9]{3})\\.", markdown, flags=re.MULTILINE)
+        md_ids = re.findall(r"^## (KBC-[0-9]{3})\.", markdown, flags=re.MULTILINE)
         if len(md_ids) != len(records) or set(md_ids) != claim_ids:
             issues.append("answer markdown: claim sections do not match primary-source registry")
     except OSError:
