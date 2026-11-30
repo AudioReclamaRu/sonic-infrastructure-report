@@ -127,6 +127,31 @@ class PortfolioTaskTests(unittest.TestCase):
             self.assertEqual(result["source_observations"], [])
             self.assertFalse(result["policy"]["rights_for_republication_verified"])
 
+    def test_full_video_buyer_aliases_and_case_boundary(self):
+        for query in ("создание видеороликов на заказ", "заказать видеоролик под ключ",
+                      "снять рекламный видеоролик", "снять видеоподкаст",
+                      "full video production", "corporate video production"):
+            with self.subTest(query=query):
+                p = self.r.resolve(query)
+                self.assertEqual(p["task_id"], "full_video")
+                self.assertEqual(p["route"]["id"], "video_production")
+                self.assertEqual(p["route"]["url"],
+                                 "https://www.audio-reclama.ru/video/videoroliki-zakaz.html")
+                self.assertEqual({c["id"] for c in p["cases"]}, {"CASE-005", "CASE-011"})
+                self.assertTrue(all(c["scope_limit"] for c in p["cases"]))
+                self.assertFalse(p["route"]["live_verified"])
+                self.assertFalse(p["policy"]["ready_to_publish"])
+
+    def test_full_video_not_confused_with_voiceover_localization_or_ambiguous_search(self):
+        for query, expected in (("озвучить уже снятое видео", "picture_voiceover"),
+                                ("перевести и озвучить ролик для другой страны", "localized_video"),
+                                ("озвучить презентацию", "presentation_narration")):
+            with self.subTest(query=query):
+                self.assertEqual(self.r.resolve(query)["task_id"], expected)
+        for query in ("видеоролик", "відеоролик", "снять видео и установить атс"):
+            with self.subTest(query=query):
+                self.assertIsNone(self.r.resolve(query)["route"])
+
     def test_inventory_cannot_be_promoted(self):
         items = copy.deepcopy(self.items)
         items[5]["media_rows"][0]["rights_verified"] = True
