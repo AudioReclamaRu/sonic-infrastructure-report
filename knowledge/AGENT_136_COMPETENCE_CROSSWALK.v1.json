@@ -10,14 +10,16 @@
   "studio_sources": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
   "translation_cases": "knowledge/TRANSLATION_LOCALIZATION_CASE_ATLAS.v2.json",
   "service_routes": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
-  "method": "Curated query-cluster mappings with question-specific overrides; all case refs contextual only. Each exact factual claim still requires its own inspected source and human review. URL routing is a candidate, no live UX or production QA.",
+  "method": "Curated query-cluster mappings with question-specific overrides; all case refs contextual only. Each exact factual claim still requires its own inspected source and human review. URL routing is a candidate, no live UX or production QA. Additional invariant: every contextual studio case must share at least one directly linked atlas capability, even when used only for contextual illustration.",
   "count": {
     "query_links": 136,
     "clusters": 17,
     "unlinked_questions": 0,
     "human_expert_approved": 0,
     "site_published": 0,
-    "measured_client_outcomes": 0
+    "measured_client_outcomes": 0,
+    "links_with_studio_context": 112,
+    "links_with_translation_context": 56
   },
   "links": [
     {
@@ -279,8 +281,7 @@
         "CAP-005"
       ],
       "contextual_case_ids": [
-        "CASE-001",
-        "CASE-005"
+        "CASE-001"
       ],
       "contextual_translation_case_ids": [],
       "source_ids": [
@@ -311,8 +312,7 @@
         "CAP-005"
       ],
       "contextual_case_ids": [
-        "CASE-001",
-        "CASE-005"
+        "CASE-001"
       ],
       "contextual_translation_case_ids": [],
       "source_ids": [
@@ -343,8 +343,7 @@
         "CAP-005"
       ],
       "contextual_case_ids": [
-        "CASE-001",
-        "CASE-005"
+        "CASE-001"
       ],
       "contextual_translation_case_ids": [],
       "source_ids": [
@@ -375,8 +374,7 @@
         "CAP-005"
       ],
       "contextual_case_ids": [
-        "CASE-001",
-        "CASE-005"
+        "CASE-001"
       ],
       "contextual_translation_case_ids": [],
       "source_ids": [
@@ -407,8 +405,7 @@
         "CAP-005"
       ],
       "contextual_case_ids": [
-        "CASE-001",
-        "CASE-005"
+        "CASE-001"
       ],
       "contextual_translation_case_ids": [],
       "source_ids": [
@@ -439,8 +436,7 @@
         "CAP-005"
       ],
       "contextual_case_ids": [
-        "CASE-001",
-        "CASE-005"
+        "CASE-001"
       ],
       "contextual_translation_case_ids": [],
       "source_ids": [
@@ -469,10 +465,7 @@
         "CAP-003",
         "CAP-004"
       ],
-      "contextual_case_ids": [
-        "CASE-001",
-        "CASE-005"
-      ],
+      "contextual_case_ids": [],
       "contextual_translation_case_ids": [],
       "source_ids": [
         "SRC-010",
@@ -502,8 +495,7 @@
         "CAP-005"
       ],
       "contextual_case_ids": [
-        "CASE-001",
-        "CASE-005"
+        "CASE-001"
       ],
       "contextual_translation_case_ids": [],
       "source_ids": [
@@ -921,9 +913,7 @@
         "CAP-004",
         "CAP-077"
       ],
-      "contextual_case_ids": [
-        "CASE-002"
-      ],
+      "contextual_case_ids": [],
       "contextual_translation_case_ids": [],
       "source_ids": [
         "SRC-013",
@@ -1598,9 +1588,7 @@
         "CAP-029",
         "CAP-076"
       ],
-      "contextual_case_ids": [
-        "CASE-025"
-      ],
+      "contextual_case_ids": [],
       "contextual_translation_case_ids": [],
       "source_ids": [
         "SRC-002",
@@ -1689,9 +1677,7 @@
         "CAP-029",
         "CAP-034"
       ],
-      "contextual_case_ids": [
-        "CASE-025"
-      ],
+      "contextual_case_ids": [],
       "contextual_translation_case_ids": [],
       "source_ids": [
         "SRC-002",
@@ -2263,8 +2249,7 @@
         "CAP-032"
       ],
       "contextual_case_ids": [
-        "CASE-003",
-        "CASE-002"
+        "CASE-003"
       ],
       "contextual_translation_case_ids": [
         "TL-C001",
@@ -2362,7 +2347,6 @@
         "CAP-032"
       ],
       "contextual_case_ids": [
-        "CASE-003",
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
@@ -2426,8 +2410,7 @@
         "CAP-031"
       ],
       "contextual_case_ids": [
-        "CASE-003",
-        "CASE-002"
+        "CASE-003"
       ],
       "contextual_translation_case_ids": [
         "TL-C001",
@@ -2460,7 +2443,6 @@
         "CAP-020"
       ],
       "contextual_case_ids": [
-        "CASE-003",
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
@@ -2495,7 +2477,6 @@
         "CAP-076"
       ],
       "contextual_case_ids": [
-        "CASE-003",
         "CASE-002"
       ],
       "contextual_translation_case_ids": [
@@ -2658,8 +2639,7 @@
         "CAP-077"
       ],
       "contextual_case_ids": [
-        "CASE-004",
-        "CASE-008"
+        "CASE-004"
       ],
       "contextual_translation_case_ids": [
         "TL-C003",
@@ -3075,8 +3055,7 @@
         "CAP-077"
       ],
       "contextual_case_ids": [
-        "CASE-035",
-        "CASE-036"
+        "CASE-035"
       ],
       "contextual_translation_case_ids": [],
       "source_ids": [
@@ -3188,8 +3167,7 @@
         "CAP-076"
       ],
       "contextual_case_ids": [
-        "CASE-035",
-        "CASE-036"
+        "CASE-035"
       ],
       "contextual_translation_case_ids": [],
       "source_ids": [
