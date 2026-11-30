@@ -140,13 +140,16 @@
       ],
       "answer_assets": [
         "guides/choosing-a-voice.md",
-        "standards/voice-provenance-passport.md"
+        "standards/voice-provenance-passport.md",
+        "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md"
       ],
       "business_scope": "Casting and rights must reflect actual performer consent and current availability",
       "exclusions": [
         "Do not imply celebrity endorsement or license to imitate voices.",
         "Historic demos do not confirm current performer availability."
-      ]
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
     },
     {
       "id": "BUY-06",
@@ -164,12 +167,15 @@
       ],
       "answer_assets": [
         "guides/video-voiceover.md",
-        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md"
+        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+        "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md"
       ],
       "business_scope": "Text translation and adaptation can be first paid stage before voice production",
       "exclusions": [
         "Do not infer entire video production package from voiceover query."
-      ]
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
     },
     {
       "id": "AUD-01",
@@ -187,13 +193,15 @@
       ],
       "answer_assets": [
         "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
-        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md"
+        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+        "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json"
       ],
       "business_scope": "Neutral education and legitimate film/localization production methods",
       "exclusions": [
         "Do not promise licensed access to a film or copying TV/film audio.",
         "Do not frame opinionated ranking as objective industry status."
-      ]
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
     },
     {
       "id": "AUD-02",
@@ -211,13 +219,15 @@
       ],
       "answer_assets": [
         "guides/chronomer-timing.md",
-        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md"
+        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+        "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json"
       ],
       "business_scope": "A timing tool supports brief/voice/localization workflows; no guaranteed duration from character count",
       "exclusions": [
         "Many branded/tool navigational clicks will not become studio buyers.",
         "Do not change tool functionality in knowledge-only PR."
-      ]
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
     },
     {
       "id": "AUD-03",
@@ -235,12 +245,14 @@
       ],
       "answer_assets": [
         "guides/video-voiceover.md",
-        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md"
+        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+        "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json"
       ],
       "business_scope": "Help DIY users; only refer complex language, rights, casting or mix requests to studio",
       "exclusions": [
         "No aggressive conversion bait or removing existing helpful steps."
-      ]
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
     },
     {
       "id": "AUD-04",
@@ -257,13 +269,15 @@
       ],
       "answer_assets": [
         "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
-        "guides/choosing-a-voice.md"
+        "guides/choosing-a-voice.md",
+        "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json"
       ],
       "business_scope": "Show process/requirements, not specific licensed character performance",
       "exclusions": [
         "Do not imply ability to copy protected character voices.",
         "Do not overstate entertainment contract history."
-      ]
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
     },
     {
       "id": "AUD-05",
@@ -280,12 +294,14 @@
       ],
       "answer_assets": [
         "guides/choosing-a-voice.md",
-        "standards/voice-provenance-passport.md"
+        "standards/voice-provenance-passport.md",
+        "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json"
       ],
       "business_scope": "Information, casting and actual rights check; celebrity impersonations prohibited without consent",
       "exclusions": [
         "Fan search is not automatically commercial demand."
-      ]
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
     },
     {
       "id": "AUD-06",
