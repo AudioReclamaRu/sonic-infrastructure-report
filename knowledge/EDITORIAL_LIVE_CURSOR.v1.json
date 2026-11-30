@@ -1,0 +1,35 @@
+{
+  "schema": "studio-knowledge/editorial-live-cursor/1",
+  "recorded_at_utc": "2026-11-30T19:29:35Z",
+  "purpose": "Separate operational cursor for public editorial reads. Does not replace or rewrite the historical cycle baseline.",
+  "editorial_units": {
+    "CULTURE_OF_VOICE": {
+      "channel": "https://t.me/audioreclama_ru",
+      "baseline_last_seen_message_id": 119,
+      "last_verified_message_id": 120,
+      "last_verified_permalink": "https://t.me/audioreclama_ru/120",
+      "original_published_at_utc": "2026-11-30T04:51:46Z",
+      "retrieved_at_utc": "2026-11-30T19:29:35Z",
+      "full_text_checked": true,
+      "content_sha256_utf8": "f27182aed6bf3e61607e455c632e8cc27846093857ed14be2c6a42364c819a59",
+      "source_links": [
+        "https://adpass.ru/kto-ozvuchit-reklamu-knigi-avtor-ili-diktor/"
+      ],
+      "knowledge_reference": "evidence/E-2026-082.md",
+      "mirror_delivery": "UNVERIFIED",
+      "coverage": "Observed public preview window only; not a complete archive."
+    },
+    "PRIMARY_SOURCE_N52": {
+      "channel": "https://t.me/Nizhny_N52",
+      "last_verified_message_id": null,
+      "last_verified_permalink": null,
+      "original_published_at_utc": null,
+      "retrieved_at_utc": "2026-11-30T19:29:35Z",
+      "full_text_checked": false,
+      "status": "CHANNEL_CONFIRMED_POSTS_UNREAD",
+      "reason": "Both the owner-confirmed channel URL and /s/ preview resolve to the channel landing page; no post text or message IDs are exposed.",
+      "editorial_outcomes": null
+    }
+  },
+  "editorial_boundary": "Read-only observation and knowledge cursor only. No editorial decision, WIN publication authorization, Telegram/Dzen posting, or production write is implied."
+}
