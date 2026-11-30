@@ -62,13 +62,16 @@
       ],
       "answer_assets": [
         "guides/audiobook-production.md",
-        "knowledge/CORE_PRIMARY_SOURCE_ANSWERS.md"
+        "knowledge/CORE_PRIMARY_SOURCE_ANSWERS.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md"
       ],
       "business_scope": "Studio quotation requires manuscript size, difficulty, voices, rights and delivery spec",
       "exclusions": [
         "Never invent a fixed price from historical pages.",
         "Not all book-download queries are production clients."
-      ]
+      ],
+      "answer_pack_status": "KNOWLEDGE_DRAFT_8_ANSWERS_PER_COMMERCIAL_CLUSTER_PLUS_8_SCRIPT_ANSWERS_NOT_SITE_PUBLISHED"
     },
     {
       "id": "BUY-03",
@@ -86,13 +89,16 @@
       ],
       "answer_assets": [
         "guides/audio-advertising-production.md",
-        "research/industry-authority/AUTH-004_PRODUCTION_PLAYBOOKS.md"
+        "research/industry-authority/AUTH-004_PRODUCTION_PLAYBOOKS.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md"
       ],
       "business_scope": "Script, voice, music, sound design and master deliverables determined in quote",
       "exclusions": [
         "Media buying is not automatically included.",
         "No unproven conversion claims or universal production SLA."
-      ]
+      ],
+      "answer_pack_status": "KNOWLEDGE_DRAFT_8_ANSWERS_PER_COMMERCIAL_CLUSTER_PLUS_8_SCRIPT_ANSWERS_NOT_SITE_PUBLISHED"
     },
     {
       "id": "BUY-04",
