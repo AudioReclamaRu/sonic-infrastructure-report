@@ -65,3 +65,7 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/README.md, knowledge/TRANSLATION_
 **Не делает:** не измеряет AI citation, спрос за пределами GSC, заказы, сравнительную рыночную эффективность, не проверяет реально весь контент каждой статьи.
 
 **Данные:** [12 измеренных URL](GSC_ATTENTION_SNAPSHOT_2026-11-30.json), [12 очередей с 59 вопросами](ATTENTION_PRIORITY_QUEUE_2026-11-30.json), [9 студийных статей + 3 темы Дзена и профиль Калинина](TRANSLATION_AUTHOR_SOURCE_PROVENANCE.v1.json), [сквозная экспертная модель](../../knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md).
+
+## SEO + AI Discoverability + Speedrun
+
+[Медиаконтур без регрессий](SEO_AI_SPEEDRUN_MEDIA_GATE_2026-11-30.md) и [машинная матрица](SEO_AI_SPEEDRUN_MEDIA_GATE.v1.json): новые наблюдения публичных страниц, доказательная граница веб-чтения, десять блокирующих гейтов SEO, AI и оригинального аудио. Измерения скорости, функциональная приёмка и выпуск ещё не выполнены.

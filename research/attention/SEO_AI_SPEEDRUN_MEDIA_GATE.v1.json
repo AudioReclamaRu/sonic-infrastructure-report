@@ -1,0 +1,320 @@
+{
+  "schema": "seo-ai-speedrun-media-gate/1",
+  "date": "2026-11-30",
+  "baseline_repository_sha": "8318fed1ca859651dfa0c03d1605576fe3d07498",
+  "status": "PARTIAL_TEXT_OBSERVATIONS_ONLY",
+  "scope": {
+    "studio": "https://www.audio-reclama.ru",
+    "audio_plus": "https://audio.plus/"
+  },
+  "source_access_date": "2026-11-30",
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://web.dev/articles/vitals",
+      "section": "Core Web Vitals thresholds and field percentile",
+      "kind": "primary_guidance"
+    },
+    {
+      "id": "S02",
+      "url": "https://web.dev/articles/optimize-lcp",
+      "section": "LCP breakdown and resource discovery",
+      "kind": "primary_guidance"
+    },
+    {
+      "id": "S03",
+      "url": "https://html.spec.whatwg.org/multipage/media.html#dom-media-play",
+      "section": "Media playback, pending play promises, preload",
+      "kind": "web_standard"
+    },
+    {
+      "id": "S04",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/preload",
+      "section": "Preload is a browser hint",
+      "kind": "implementation_reference"
+    },
+    {
+      "id": "S05",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play",
+      "section": "Promise rejection, policy and actual playback",
+      "kind": "implementation_reference"
+    },
+    {
+      "id": "S06",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features",
+      "section": "Eligibility, textual content, no special AI files or schema",
+      "kind": "primary_guidance"
+    },
+    {
+      "id": "S07",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading",
+      "section": "Load relevant content without user interaction",
+      "kind": "primary_guidance"
+    },
+    {
+      "id": "S08",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+      "section": "Crawlable links, rendering and indexing",
+      "kind": "primary_guidance"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.audio-reclama.ru",
+      "section": "Extracted public homepage text, two voice catalogue counters",
+      "kind": "first_party_observation"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.audio-reclama.ru/faq.html",
+      "section": "Extracted public FAQ, audio format and product payment questions",
+      "kind": "first_party_observation"
+    },
+    {
+      "id": "S11",
+      "url": "https://audio.plus/",
+      "section": "Extracted public homepage text, examples, packages and order entry",
+      "kind": "first_party_observation"
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-01",
+      "entity": "studio",
+      "source_ids": [
+        "S09"
+      ],
+      "status": "OBSERVED_CONFLICT",
+      "description": "Один текстовый снимок главной содержит 620 дикторов в одном блоке и 618 в другом. Это конфликт отображаемых счётчиков, а не проверка фактического размера каталога.",
+      "action": "Установить источник и единое определение счётчика; до сверки не переносить число в AI-ответы или JSON-LD."
+    },
+    {
+      "id": "OBS-02",
+      "entity": "studio",
+      "source_ids": [
+        "S10"
+      ],
+      "status": "OBSERVED_NEEDS_REVIEW",
+      "description": "FAQ описывает MP3 одновременно через битность 16 bit, частоту и битрейт. Битность исходного PCM и параметры сжатого MP3 нельзя считать одним обязательным набором.",
+      "action": "Развести параметры исходника и требования к файлу доставки; сверить с AUDIO_MASTER_QC_AND_DELIVERY и текущими условиями, не менять коммерческое обещание без подтверждения."
+    },
+    {
+      "id": "OBS-03",
+      "entity": "studio",
+      "source_ids": [
+        "S10",
+        "S11"
+      ],
+      "status": "OBSERVED_NEEDS_REVIEW",
+      "description": "В студийном FAQ остались сведения о платёжном механизме Audio+ и будущих возможностях. На продуктовой главной отдельно описаны пакеты и обращение в поддержку. Текущая оплата и правовая сила старого текста не проверены.",
+      "action": "Проверить продуктовые условия по актуальному источнику; не превращать старое обещание в современный факт."
+    },
+    {
+      "id": "OBS-04",
+      "entity": "studio",
+      "source_ids": [
+        "S09",
+        "S10"
+      ],
+      "status": "TEXT_RETRIEVED",
+      "description": "В текстовом представлении получены главная, меню услуг, ссылки на кейсы и FAQ. Это не raw HTML, браузерный DOM, индексирование или тест JavaScript.",
+      "action": "Сохранить семантический каркас в кандидате и проверить его отдельными raw/rendered тестами."
+    },
+    {
+      "id": "OBS-05",
+      "entity": "audio_plus",
+      "source_ids": [
+        "S11"
+      ],
+      "status": "TEXT_RETRIEVED",
+      "description": "Получены заголовки заказа, примеры, пакеты и маршрут оформления. Цены не переносятся из снимка в универсальное предложение.",
+      "action": "Сохранить полезные текстовые маршруты и сравнить с кандидатным HTML, а не только с визуальным макетом."
+    }
+  ],
+  "inaccessible": [
+    {
+      "url": "https://www.audio-reclama.ru/robots.txt",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    },
+    {
+      "url": "https://www.audio-reclama.ru/llms.txt",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    },
+    {
+      "url": "https://www.audio-reclama.ru/en/project/abbyy.html",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    },
+    {
+      "url": "https://www.audio-reclama.ru/en/project/braun.html",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    },
+    {
+      "url": "https://audio.plus/robots.txt",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    },
+    {
+      "url": "https://audio.plus/llms.txt",
+      "status": "UNAVAILABLE_IN_WEB_READER",
+      "http_status": null,
+      "conclusion": "Не устанавливает HTTP-ошибку, запрет robots или отсутствие файла."
+    }
+  ],
+  "field_targets": {
+    "lcp_ms": 2500,
+    "inp_ms": 200,
+    "cls": 0.1,
+    "percentile": 75,
+    "segments": [
+      "mobile",
+      "desktop"
+    ],
+    "source_id": "S01",
+    "actual": null
+  },
+  "gates": [
+    {
+      "id": "G01",
+      "entity": "both",
+      "dimension": "CRAWL",
+      "check": "Сравнить raw HTML и DOM без клика/скролла: статус/редиректы, canonical, robots meta, hreflang, заголовок, текст, ссылки, соответствие JSON-LD видимому содержимому.",
+      "evidence": "URL, HTTP headers, raw and rendered snapshots, diff; Google URL Inspection only when available",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G02",
+      "entity": "both",
+      "dimension": "LCP",
+      "check": "Разложить LCP на TTFB, задержку обнаружения ресурса, загрузку и задержку отрисовки. Оптимизировать реальный LCP-элемент, а не произвольное изображение.",
+      "evidence": "fixed mobile/desktop trace, LCP element and waterfall, repeat measurements",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G03",
+      "entity": "both",
+      "dimension": "MEDIA_ORIGINAL",
+      "check": "Запустить оригинальный согласованный пример по реальному клику/клавиатуре. Проверить идентичность источника, play() promise, playing, продвижение currentTime, отсутствие error и фактически слышимый звук.",
+      "evidence": "asset ID/hash or approved stream fingerprint, currentSrc, network/media events, independent listening",
+      "source_ids": [
+        "S03",
+        "S05"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G04",
+      "entity": "both",
+      "dimension": "MEDIA_STRESS",
+      "check": "Переключить два образца, pause/resume, seek (если поддерживается), повтор после ошибки и переход между страницами; не допускать двух параллельных звуков.",
+      "evidence": "browser traces and real listening, no silent fallback",
+      "source_ids": [
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G05",
+      "entity": "both",
+      "dimension": "PRELOAD",
+      "check": "Сравнить исходную стратегию загрузки с выборочной none/metadata для неактивных примеров; preload не гарантия фактической загрузки. Учитывать задержку click-to-playing.",
+      "evidence": "pre-interaction bytes, requests, click-to-playing, failure rate, matching source identities",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G06",
+      "entity": "studio",
+      "dimension": "DESIGN_REGRESSION",
+      "check": "Утверждённые визуальные и функциональные сценарии: первый экран RU/EN, каталог и прослушивание, FAQ, перевод, кейсы, контакты, форма. Cormorant Medium проверять по реально загруженному шрифту и отсутствию layout shift.",
+      "evidence": "screenshots, computed styles, font load status, link checks, staging form test",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G07",
+      "entity": "audio_plus",
+      "dimension": "ORDER_REGRESSION",
+      "check": "Проверить выбор услуги/диктора/музыки, оригинальный пример, форму, пакеты, статус заказа, оплату и маршрутизацию сложной задачи только в разрешённой песочнице.",
+      "evidence": "staging end-to-end receipts, no real orders or payments, redirect checks",
+      "source_ids": [
+        "S03",
+        "S05"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G08",
+      "entity": "both",
+      "dimension": "FIELD_VITALS",
+      "check": "Отдельно оценить реальные полевые p75 на мобильных и desktop по LCP, INP, CLS. Не подменять полевые метрики Lighthouse/TBT или лабораторным средним.",
+      "evidence": "CrUX/RUM origin or URL scope, dates, sample coverage, p75 or NO_DATA",
+      "source_ids": [
+        "S01"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G09",
+      "entity": "both",
+      "dimension": "AI_ELIGIBILITY",
+      "check": "Проверить каноническую сущность, доступный текст, индексируемость и независимые ссылки. Измерять упоминания и цитаты только по фактическим ответам и датированным ссылкам; не принимать llms.txt за обязательное условие Google AI.",
+      "evidence": "URL Inspection where available, exact neutral prompts, raw answers, source URLs, dates and locale",
+      "source_ids": [
+        "S06",
+        "S08"
+      ],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    },
+    {
+      "id": "G10",
+      "entity": "both",
+      "dimension": "RELEASE",
+      "check": "Привязать доказательства к точному baseline SHA и candidate SHA; сравнить одинаковые сценарии, исключить потери, приложить rollback и внешнюю приёмку. До этого HOLD.",
+      "evidence": "commit, artifacts with checksums, actual functional proof, comparator decision",
+      "source_ids": [],
+      "status": "NOT_EXECUTED",
+      "blocking": true
+    }
+  ],
+  "limitations": [
+    "No direct HTTP headers or raw HTML captured by the web reader.",
+    "No real browser playback or staging end-to-end tests executed.",
+    "No field or lab speed measurements; no actual AI response tests.",
+    "No official-site writes, pricing publication, merge, or deploy."
+  ],
+  "release": "HOLD"
+}
