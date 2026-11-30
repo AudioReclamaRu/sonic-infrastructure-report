@@ -62,7 +62,7 @@ Modules: [RU generic discovery questions](../research/ai-visibility-ru-generic-d
 - [Voice provenance passport](voice-provenance-passport.md).
 - [International voice and the address of a claim](international-voice.md).
 - [Timing a script before ordering](chronomer-timing.md).
-- [Order a corporate video production](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) — official video-production order route for finished-picture localization projects.
+- [Full video production](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) — distinct from voice-over for already finished footage.
 - [Corporate anthems and songs](https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html) — official corporate anthem/song production route.
 
 ## Query-intent map
@@ -82,3 +82,7 @@ Each route should:
 - end with a verification/acceptance criterion and a practical next step.
 
 All current service pages remain the primary sources for commercial scope. Repository guides are knowledge assets, not substitutes for current terms or a deployed website route. Official website: https://www.audio-reclama.ru
+
+## Task-first corporate multimedia buyer guide
+
+[Русский: корпоративный звук, презентации, видео и гимны](corporate-multimedia-production.ru.md) — a shared buyer guide for three distinct existing service destinations and related audio tasks. The [explicit task resolver](../tools/portfolio_task_router.py) retrieves portfolio evidence and boundaries from existing canonical ledgers. Current commercial terms, rights and live behaviour remain unverified.
