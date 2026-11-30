@@ -1,0 +1,78 @@
+{
+  "schema": "studio/reputation-evidence/1",
+  "date": "2026-11-30",
+  "entity": "Аудио-Реклама•ru",
+  "canonical_site": "https://www.audio-reclama.ru",
+  "publication_status": "RESEARCH_VERIFIED_SCOPE_ONLY",
+  "disclaimer": "Sources support bounded historical/profile claims, not all current service terms, endorsements, paid outcomes, or automatically reusable images/logos.",
+  "records": [
+    {
+      "id": "REP-001",
+      "claim": "В 2018 году работа «Квартиры от Глобус Групп», созданная для «Глобус Групп» с участием студии «Аудио-Реклама•ru», получила золото WOW Awards в категории «Радиореклама».",
+      "grade": "ORGANIZER_ARCHIVE_AND_FIRST_PARTY_CASE",
+      "date": "2018",
+      "source_urls": [
+        "https://wowfest.ru/wowawards/",
+        "https://www.audio-reclama.ru/blog/luchshaya-radioreklama-2018-goda-po-versii-wow-awards.html"
+      ],
+      "permitted_usage": "Формулировать точно: «Золото WOW Awards 2018 за “Квартиры от Глобус Групп” (радиореклама)»; не выдавать за независимую оценку всех услуг.",
+      "forbidden_extrapolation": "Не обещать рекламный ROI, №1 на всём рынке или качество любой будущей работы."
+    },
+    {
+      "id": "REP-002",
+      "claim": "На официальном сайте студии имеется страница отзывов с упоминанием победы на WOW Awards 2018 и рекомендательными письмами.",
+      "grade": "FIRST_PARTY_SITE_OBSERVED",
+      "date": "2026-11-30",
+      "source_urls": [
+        "https://www.audio-reclama.ru/feedbacks.html"
+      ],
+      "permitted_usage": "Ссылаться на публичную страницу подтверждений; цитировать конкретное письмо только после проверки оригинала и прав.",
+      "forbidden_extrapolation": "Не считать картинки-письма прочитанными или независимо подтверждёнными без проверки."
+    },
+    {
+      "id": "REP-003",
+      "claim": "На официальном сайте студии опубликованы примеры работ в нескольких направлениях: голосовые меню, рекламные и информационные аудиоматериалы, видео.",
+      "grade": "FIRST_PARTY_PORTFOLIO_OBSERVED",
+      "date": "2026-11-30",
+      "source_urls": [
+        "https://www.audio-reclama.ru"
+      ],
+      "permitted_usage": "Связывать профильные экспертные материалы с реально размещёнными на сайте примерами и компетенциями, проверяя каждую страницу отдельно перед публикацией.",
+      "forbidden_extrapolation": "Нельзя объявлять клиента текущим партнёром, утверждать неуказанные показатели эффективности и использовать чужие изображения без проверки прав."
+    },
+    {
+      "id": "REP-004",
+      "claim": "Профессиональный каталог Cinematch отмечает профиль студии как подтверждённый и перечисляет монтаж, озвучание, дубляж, сведение и саунд-дизайн.",
+      "grade": "THIRD_PARTY_PROFILE",
+      "date": "2026-11-30",
+      "source_urls": [
+        "https://www.cinematch.pro/companies/audio-reklama-ru"
+      ],
+      "permitted_usage": "Подтверждённый профиль на данной площадке; перечислить категории только как категории профиля.",
+      "forbidden_extrapolation": "Не представлять галочку платформы государственной аккредитацией или сертификатом качества."
+    },
+    {
+      "id": "REP-005",
+      "claim": "На портале AllAdvertising опубликована карточка с позицией 6 в категории аудиопродакшна рейтинга РРАР-2026.",
+      "grade": "THIRD_PARTY_PAID_ENTRY_RANKING_NOT_INDEPENDENT_QUALITY_PROOF",
+      "date": "2026-11-19",
+      "source_urls": [
+        "https://alladvertising.ru/info/audio_reclama_ru.html",
+        "https://alladvertising.ru/rating/"
+      ],
+      "permitted_usage": "Фиксировать присутствие и указанную позицию в РРАР-2026 только с атрибуцией площадке и пояснением, что рассмотрение заявок на участие платное. Не использовать как независимое доказательство абсолютного лидерства.",
+      "forbidden_extrapolation": "Нельзя делать вывод, что шестое место — объективно шестое качество аудиопроизводства в стране; участие в рейтинге связано с платной заявкой."
+    },
+    {
+      "id": "REP-006",
+      "claim": "В архивной статье студии описан творческий процесс победившего радиоролика и указана работа сценарных, актёрских и звукорежиссёрских специалистов.",
+      "grade": "FIRST_PARTY_CASE_DESCRIPTION",
+      "date": "2018",
+      "source_urls": [
+        "https://www.audio-reclama.ru/blog/luchshaya-radioreklama-2018-goda-po-versii-wow-awards.html"
+      ],
+      "permitted_usage": "Рассказывать о задокументированном конкретном процессе и распределении ролей, не выдавая за собственную победу в сценарной номинации.",
+      "forbidden_extrapolation": "Не приписывать конкретному специалисту работу или права, не названные в материале."
+    }
+  ]
+}
