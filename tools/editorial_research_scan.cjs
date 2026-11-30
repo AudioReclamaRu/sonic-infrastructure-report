@@ -397,7 +397,7 @@ function compareDocuments(before,after,hashText){
   const kinds=["SOURCE_FILE_TEXT_UTF8","EXTRACTED_FULL_TEXT"];
   function check(x){
     if(!x||x.schema!=="kg-editorial-document-observation/1"||x.editorial_research_only!==true||x.publication_authorized!==false||x.commercial_routing_authorized!==false)throw Error("Expected research-only document observation");
-    if(!validURL(x.source_url)||!validURL(x.resolved_url)||!validTime(x.observed_at_utc)||!label(x.capture_method)||!label(x.scope_id)||!kinds.includes(x.representation))throw Error("Invalid source identity, representation, or observation time");
+    if(!validURL(x.source_url)||!validURL(x.resource_url)||!validURL(x.capture_url)||!validTime(x.observed_at_utc)||!label(x.capture_method)||!label(x.scope_id)||!kinds.includes(x.representation))throw Error("Invalid source identity, representation, or observation time");
     if(x.source_version!==null&&!label(x.source_version))throw Error("Invalid source version");
     if(!["CAPTURED","ACCESS_FAILED","TIMEOUT","NOT_FOUND","PARTIAL","UNVERIFIED"].includes(x.capture_status))throw Error("Invalid capture status");
     if(x.capture_status==="CAPTURED"){
@@ -410,19 +410,22 @@ function compareDocuments(before,after,hashText){
   function metadata(x){
     const digest=x.capture_status==="CAPTURED"&&typeof hashText==="function"?hashText(x.content):null;
     if(digest!==null&&!sha(digest))throw Error("Invalid computed text digest");
-    return {source_url:x.source_url,resolved_url:x.resolved_url,source_version:x.source_version,observed_at_utc:x.observed_at_utc,representation:x.representation,capture_method:x.capture_method,scope_id:x.scope_id,capture_status:x.capture_status,text_utf8_sha256:digest};
+    return {source_url:x.source_url,resource_url:x.resource_url,capture_url:x.capture_url,source_version:x.source_version,observed_at_utc:x.observed_at_utc,representation:x.representation,capture_method:x.capture_method,scope_id:x.scope_id,capture_status:x.capture_status,text_utf8_sha256:digest};
   }
   const out={schema:"kg-editorial-document-comparison/1",editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,coverage:"NOT_PROVEN",event_geo:"UNDETERMINED",source_language:"UNDETERMINED",source_published_at:null,source_change_at:null,editorial_significance:"UNASSESSED",document_revision:"UNKNOWN",status:"REVIEW_REQUIRED",before:metadata(before),after:metadata(after)};
   if(before.source_url!==after.source_url){out.status="DIFFERENT_SOURCE_IDENTITIES";return out;}
-  if(before.resolved_url!==after.resolved_url||before.capture_method!==after.capture_method||before.representation!==after.representation||before.scope_id!==after.scope_id){out.status="INCOMPARABLE_REPRESENTATIONS";return out;}
+  if(before.resource_url!==after.resource_url||before.capture_method!==after.capture_method||before.representation!==after.representation||before.scope_id!==after.scope_id){out.status="INCOMPARABLE_REPRESENTATIONS";return out;}
   if(before.observed_at_utc>after.observed_at_utc){out.status="REVERSED_OBSERVATIONS";return out;}
   if(before.capture_status!=="CAPTURED"||after.capture_status!=="CAPTURED"){out.status="CAPTURE_UNAVAILABLE_NOT_REMOVAL";return out;}
   const same=before.content===after.content;
   const bothVersioned=before.source_version!==null&&after.source_version!==null;
+  if(before.capture_url!==after.capture_url&&(!bothVersioned||before.source_version===after.source_version)){out.status="CAPTURE_TARGET_CHANGED_REVIEW";return out;}
   if(bothVersioned&&before.source_version===after.source_version&&!same){out.status="SAME_VERSION_DIFFERENT_TEXT_REVIEW";return out;}
   if(before.observed_at_utc===after.observed_at_utc&&!bothVersioned){out.status="OBSERVATION_ORDER_UNVERIFIED";return out;}
   // Exact text comparison, not hash equality alone. A full-source-text claim
   // is still supplied provenance, not proof of authenticity or raw wire bytes.
+  // resource_url identifies the stable logical resource; capture_url records the
+  // actual retrieved reference (which may be an immutable revision URL).
   out.status=before.representation==="SOURCE_FILE_TEXT_UTF8"?(same?"SAME_SOURCE_TEXT_IN_PAIR":"SOURCE_TEXT_DIFFERENT_REVIEW"):(same?"SAME_EXTRACTED_TEXT_IN_PAIR":"EXTRACTED_TEXT_DIFFERENT_REVIEW");
   out.document_revision=before.representation==="SOURCE_FILE_TEXT_UTF8"&&!same&&bothVersioned&&before.source_version!==after.source_version?"DISTINCT_SUPPLIED_SOURCE_TEXT_VERSIONS":"UNKNOWN";
   return out;
@@ -430,8 +433,8 @@ function compareDocuments(before,after,hashText){
 
 function documentSelfTest(){
   const tests=[],test=(name,fn)=>{if(!fn())throw Error("FAIL document "+name);tests.push(name)};
-  const x={schema:"kg-editorial-document-observation/1",editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,source_url:"https://example.org/voice",resolved_url:"https://example.org/voice",source_version:"revision-a",observed_at_utc:"2026-11-30T20:00:00.000Z",capture_method:"git-source-text/1",scope_id:"docs/voices.md",representation:"SOURCE_FILE_TEXT_UTF8",capture_status:"CAPTURED",content:"Language list\nArabic"};
-  const y={...x,source_version:"revision-b",observed_at_utc:"2026-11-30T21:00:00.000Z"};
+  const x={schema:"kg-editorial-document-observation/1",editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,source_url:"https://example.org/voice",resource_url:"https://example.org/voice",capture_url:"https://example.org/voice/revision-a",source_version:"revision-a",observed_at_utc:"2026-11-30T20:00:00.000Z",capture_method:"git-source-text/1",scope_id:"docs/voices.md",representation:"SOURCE_FILE_TEXT_UTF8",capture_status:"CAPTURED",content:"Language list\nArabic"};
+  const y={...x,capture_url:"https://example.org/voice/revision-b",source_version:"revision-b",observed_at_utc:"2026-11-30T21:00:00.000Z"};
   const c=(a=x,b=y,h)=>compareDocuments(a,b,h);
   const throws=f=>{try{f();return false}catch{return true}};
   test("same exact source text",()=>c().status==="SAME_SOURCE_TEXT_IN_PAIR");
@@ -439,10 +442,12 @@ function documentSelfTest(){
   test("same source changed text",()=>c(x,{...y,content:"Language list\n<span>Arabic</span>"}).status==="SOURCE_TEXT_DIFFERENT_REVIEW");
   test("distinct supplied version pair only",()=>c(x,{...y,content:"Changed"}).document_revision==="DISTINCT_SUPPLIED_SOURCE_TEXT_VERSIONS");
   test("no asserted change date or editorial value",()=>{const r=c(x,{...y,content:"Changed"});return r.source_change_at===null&&r.source_published_at===null&&r.editorial_significance==="UNASSESSED"});
-  test("same version conflict",()=>c(x,{...y,source_version:x.source_version,content:"Changed"}).status==="SAME_VERSION_DIFFERENT_TEXT_REVIEW");
-  test("no source version not certified revision",()=>c({...x,source_version:null},{...y,source_version:null,content:"Changed"}).document_revision==="UNKNOWN");
+  test("same version conflict",()=>c(x,{...y,source_version:x.source_version,capture_url:x.capture_url,content:"Changed"}).status==="SAME_VERSION_DIFFERENT_TEXT_REVIEW");
+  test("no source version not certified revision",()=>{const r=c({...x,source_version:null},{...y,capture_url:x.capture_url,source_version:null,content:"Changed"});return r.status==="SOURCE_TEXT_DIFFERENT_REVIEW"&&r.document_revision==="UNKNOWN"});
+  test("unversioned capture redirect is not a revision",()=>c({...x,source_version:null},{...y,source_version:null,content:"Changed"}).status==="CAPTURE_TARGET_CHANGED_REVIEW");
+  test("different immutable capture links retained",()=>{const r=c(x,{...y,content:"Changed"});return r.status==="SOURCE_TEXT_DIFFERENT_REVIEW"&&r.before.capture_url!==r.after.capture_url});
   test("exact URL identity",()=>c(x,{...y,source_url:"https://example.org/Voice"}).status==="DIFFERENT_SOURCE_IDENTITIES");
-  test("redirect target change not comparable",()=>c(x,{...y,resolved_url:"https://example.org/new"}).status==="INCOMPARABLE_REPRESENTATIONS");
+  test("redirect target change not comparable",()=>c(x,{...y,resource_url:"https://example.org/new"}).status==="INCOMPARABLE_REPRESENTATIONS");
   test("extractor version change not comparable",()=>c(x,{...y,capture_method:"git-source-text/2"}).status==="INCOMPARABLE_REPRESENTATIONS");
   test("scope mismatch not comparable",()=>c(x,{...y,scope_id:"summary"}).status==="INCOMPARABLE_REPRESENTATIONS");
   test("full source vs extracted not comparable",()=>c(x,{...y,representation:"EXTRACTED_FULL_TEXT"}).status==="INCOMPARABLE_REPRESENTATIONS");
