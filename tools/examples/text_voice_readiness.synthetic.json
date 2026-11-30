@@ -1,0 +1,151 @@
+{
+  "schema": "text-to-voice-readiness/1",
+  "data_origin": "SYNTHETIC",
+  "project_id": "DEMO-ACCESS-01",
+  "source_revision": "SRC-1",
+  "source_locale": "ru-RU",
+  "targets": [
+    {
+      "locale": "ru-RU",
+      "spoken_revision": "SPK-1-ru-RU",
+      "checks": [
+        {
+          "stage": "T0",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-ru-RU",
+          "status": "REVIEWED_OK",
+          "reviewer_role": "DEMO_BRIEF_REVIEWER",
+          "evidence_refs": [
+            "DEMO-BRIEF-01"
+          ],
+          "next_action": null
+        },
+        {
+          "stage": "T1",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-ru-RU",
+          "status": "BLOCKED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Resolve ambiguous source date and business rule with content owner."
+        },
+        {
+          "stage": "T2",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-ru-RU",
+          "status": "BLOCKED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Approve spoken digit sequence and date; preserve leading zero."
+        },
+        {
+          "stage": "T3",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-ru-RU",
+          "status": "NOT_REVIEWED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Independent language reviewer checks meaning and wording."
+        },
+        {
+          "stage": "T4",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-ru-RU",
+          "status": "BLOCKED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Confirm locale-specific date representation and user context."
+        },
+        {
+          "stage": "T5",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-ru-RU",
+          "status": "BLOCKED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Obtain approved spoken revision and representative read against the 15 s window."
+        },
+        {
+          "stage": "T6",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-ru-RU",
+          "status": "NOT_REVIEWED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Read aloud, inspect intelligibility and document corrections."
+        }
+      ]
+    },
+    {
+      "locale": "en-GB",
+      "spoken_revision": "SPK-1-en-GB",
+      "checks": [
+        {
+          "stage": "T0",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-en-GB",
+          "status": "REVIEWED_OK",
+          "reviewer_role": "DEMO_BRIEF_REVIEWER",
+          "evidence_refs": [
+            "DEMO-BRIEF-01"
+          ],
+          "next_action": null
+        },
+        {
+          "stage": "T1",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-en-GB",
+          "status": "BLOCKED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Resolve ambiguous source date and business rule with content owner."
+        },
+        {
+          "stage": "T2",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-en-GB",
+          "status": "BLOCKED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Approve spoken digit sequence and date; preserve leading zero."
+        },
+        {
+          "stage": "T3",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-en-GB",
+          "status": "NOT_REVIEWED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Independent language reviewer checks meaning and wording."
+        },
+        {
+          "stage": "T4",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-en-GB",
+          "status": "BLOCKED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Confirm locale-specific date representation and user context."
+        },
+        {
+          "stage": "T5",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-en-GB",
+          "status": "BLOCKED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Obtain approved spoken revision and representative read against the 15 s window."
+        },
+        {
+          "stage": "T6",
+          "source_revision": "SRC-1",
+          "spoken_revision": "SPK-1-en-GB",
+          "status": "NOT_REVIEWED",
+          "reviewer_role": null,
+          "evidence_refs": [],
+          "next_action": "Read aloud, inspect intelligibility and document corrections."
+        }
+      ]
+    }
+  ]
+}

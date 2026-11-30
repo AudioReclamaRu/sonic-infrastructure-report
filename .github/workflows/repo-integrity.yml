@@ -148,6 +148,7 @@ jobs:
         run: |
           python tools/check_translation_localization_kb.py validate
           python -m unittest tools.tests.test_translation_localization_kb -v
+          python -m unittest tools.tests.test_text_voice_readiness -v
 
       - name: Translation intent evidence packets and conditional review plans
         run: |
