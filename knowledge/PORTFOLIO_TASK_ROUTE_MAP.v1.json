@@ -282,8 +282,17 @@
       "evidence_mode": "NO_NAMED_CASE",
       "deliverable": "Корпоративная песня или гимн; оригинал либо отдельно разрешённая адаптация.",
       "brief": "История, повод, адресат, текст, стиль, исполнение, версии, способы использования и права.",
-      "limit": "Конкретные заказчики отдельных примеров не извлечены. Не присваивать EXEN или CAAS этому классу работ.",
-      "scope_review": "REQUIRED"
+      "limit": "Девять именных карточек гимнов и песен обнаружены в закреплённом исходнике; это отдельный источник портфолио, не подтверждённые договорные кейсы. См. knowledge/STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json. Не присваивать EXEN или CAAS этому классу работ.",
+      "scope_review": "REQUIRED",
+      "source_inventory_ref": {
+        "path": "knowledge/STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json",
+        "source_contexts": [
+          "ANTHEM_CARD",
+          "SONG_CARD"
+        ],
+        "evidence_scope": "NAMED_TEMPLATE_CARDS_NOT_CANONICAL_CASES_NOT_LIVE_VERIFIED",
+        "canonical_case_count": 0
+      }
     },
     {
       "id": "museum_audioguide",
