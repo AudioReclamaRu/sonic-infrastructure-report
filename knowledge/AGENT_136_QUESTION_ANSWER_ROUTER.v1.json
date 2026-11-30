@@ -36,6 +36,12 @@
       "reader_key": "query_id",
       "limitation_key": "limits",
       "publication_key": "publication"
+    },
+    {
+      "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "reader_key": "query_id",
+      "limitation_key": "limits",
+      "publication_key": "publication"
     }
   ],
   "extra_independent_knowledge_packs": [
@@ -46,8 +52,8 @@
   "statistics": {
     "query_count": 136,
     "cluster_count": 17,
-    "specific_draft_count": 88,
-    "anchor_only_count": 48,
+    "specific_draft_count": 112,
+    "anchor_only_count": 24,
     "ready_for_site_count": 0,
     "real_query_volume_observations": 0
   },
@@ -97,15 +103,15 @@
       "cluster_id": "SONIC",
       "name": "Звуковой логотип и аудиобрендинг",
       "questions": 8,
-      "specific": 0,
-      "anchor_only": 8
+      "specific": 8,
+      "anchor_only": 0
     },
     {
       "cluster_id": "MUS",
       "name": "Музыка и аранжировка для рекламы",
       "questions": 8,
-      "specific": 0,
-      "anchor_only": 8
+      "specific": 8,
+      "anchor_only": 0
     },
     {
       "cluster_id": "GRT",
@@ -174,8 +180,8 @@
       "cluster_id": "RIGHTS",
       "name": "Права на голос, фонограмму и AI",
       "questions": 8,
-      "specific": 0,
-      "anchor_only": 8
+      "specific": 8,
+      "anchor_only": 0
     }
   ],
   "routes": [
@@ -1053,17 +1059,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-SONIC",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-SONIC",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте логотип на нескольких устройствах, в нескольких контекстах и после задержки, с контролем ложноположительного узнавания. Запоминаемость нельзя выводить из приятности одного прослушивания.",
-      "validation": "Доля распознавания с учётом ложных срабатываний.",
-      "limits": "Без независимой выборки слушателей это методика, а не доказанный рейтинг звуковых подписей.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-041",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Звуковой логотип помогает сформировать повторяемый аудиоидентификатор бренда для заставки, интерфейса и рекламы. Его задача — ассоциация с источником и удобное распознавание в конкретном контексте, а не мгновенная гарантированная покупка.",
+      "validation": "Согласовать функцию звука для 3–4 носителей, проверить узнавание в добровольном сравнении.",
+      "limits": "Без контролируемого исследования не называть идентификатор доказанно эффективным.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-SONIC",
+        "P-USPTO"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-042",
@@ -1074,17 +1081,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-SONIC",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-SONIC",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте логотип на нескольких устройствах, в нескольких контекстах и после задержки, с контролем ложноположительного узнавания. Запоминаемость нельзя выводить из приятности одного прослушивания.",
-      "validation": "Доля распознавания с учётом ложных срабатываний.",
-      "limits": "Без независимой выборки слушателей это методика, а не доказанный рейтинг звуковых подписей.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-042",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Начните с функции и длительности сигнала, затем создайте несколько различных вариантов и убедитесь, что они воспроизводимы, не клиппуют и работают на целевых устройствах. Короткость не доказывает уникальность; сравнивайте как узнаваемость, так и ложные срабатывания.",
+      "validation": "Провести контролируемый слепой тест с альтернативами, зафиксировать условия и права исходников.",
+      "limits": "Не утверждать универсальную узнаваемость математического мотива без человеческих данных.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-SONIC",
+        "S-PSY"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-043",
@@ -1095,17 +1103,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-SONIC",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-SONIC",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте логотип на нескольких устройствах, в нескольких контекстах и после задержки, с контролем ложноположительного узнавания. Запоминаемость нельзя выводить из приятности одного прослушивания.",
-      "validation": "Доля распознавания с учётом ложных срабатываний.",
-      "limits": "Без независимой выборки слушателей это методика, а не доказанный рейтинг звуковых подписей.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-043",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Саунд-лого обычно служит компактным повторяемым аудиознаком бренда, а джингл — музыкально-речевой рекламной формой, часто более развёрнутой. Термины являются функциональным описанием заказа и не заменяют договорные определения и регистрацию знака.",
+      "validation": "Указать назначение, длину, необходимое количество версий и допустимые носители.",
+      "limits": "Названия «джингл» и «саунд-лого» сами по себе не определяют объём авторских прав.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-SONIC",
+        "P-USPTO"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-044",
@@ -1116,17 +1125,17 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-SONIC",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-SONIC",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте логотип на нескольких устройствах, в нескольких контекстах и после задержки, с контролем ложноположительного узнавания. Запоминаемость нельзя выводить из приятности одного прослушивания.",
-      "validation": "Доля распознавания с учётом ложных срабатываний.",
-      "limits": "Без независимой выборки слушателей это методика, а не доказанный рейтинг звуковых подписей.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-044",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Запоминаемость нельзя оценивать только впечатлением автора. Перед экспериментом назначьте первичную метрику: правильное свободное воспроизведение бренда после заданного интервала, отдельно от узнавания среди вариантов. В случайном порядке включите похожие контрольные сигналы при сопоставимой громкости.",
+      "validation": "Предрегистрация метрики, случайная выдача, контрольная группа и запись всех результатов, включая нулевые.",
+      "limits": "Субъективное «понравилось» не является доказательством роста продаж.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-PSY"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-045",
@@ -1137,17 +1146,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-SONIC",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-SONIC",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте логотип на нескольких устройствах, в нескольких контекстах и после задержки, с контролем ложноположительного узнавания. Запоминаемость нельзя выводить из приятности одного прослушивания.",
-      "validation": "Доля распознавания с учётом ложных срабатываний.",
-      "limits": "Без независимой выборки слушателей это методика, а не доказанный рейтинг звуковых подписей.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-045",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Для фирменного звука важно установить происхождение композиции, фонограммы, исполнения, отдельных сэмплов и разрешённые площадки/страны. Звуковой знак может рассматриваться для регистрации в подходящей юрисдикции, но это отдельная процедура. USPTO публикует конкретные примеры звуковых марок в США.",
+      "validation": "Создать цепочку прав: автор/исполнитель/запись/владельцы/территории/сроки; отдельная юридическая проверка регистрации.",
+      "limits": "Не обещать автоматическую регистрацию и защиту во всех странах.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-VOICE-RIGHTS",
+        "P-USPTO",
+        "P-WIPO-MUSIC"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-046",
@@ -1158,17 +1169,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-SONIC",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-SONIC",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте логотип на нескольких устройствах, в нескольких контекстах и после задержки, с контролем ложноположительного узнавания. Запоминаемость нельзя выводить из приятности одного прослушивания.",
-      "validation": "Доля распознавания с учётом ложных срабатываний.",
-      "limits": "Без независимой выборки слушателей это методика, а не доказанный рейтинг звуковых подписей.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-046",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Один звуковой мотив может связывать приложение, аудиоролик и телефонное меню, но каждому каналу нужны собственная длина, уровень, технический формат и правила повтора. Убедитесь, что сигнал не маскирует инструкцию и есть доступная альтернатива для пользователя без звука.",
+      "validation": "Составить матрицу событий и провести тест реального воспроизведения на устройстве каждой категории.",
+      "limits": "Не переносить одну мастер-дорожку на все платформы без проверки.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-SONIC",
+        "S-PSY"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-047",
@@ -1179,17 +1191,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-SONIC",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-SONIC",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте логотип на нескольких устройствах, в нескольких контекстах и после задержки, с контролем ложноположительного узнавания. Запоминаемость нельзя выводить из приятности одного прослушивания.",
-      "validation": "Доля распознавания с учётом ложных срабатываний.",
-      "limits": "Без независимой выборки слушателей это методика, а не доказанный рейтинг звуковых подписей.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-047",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Звуковая подпись должна быть уместной по частоте повторов, длительности и громкости. Функциональный сигнал не должен мешать пониманию речи, навигации и доступности; раздражение и комфорт требуют добровольной проверки, а не догадки по спектру.",
+      "validation": "Тестировать повторяемые последовательности на типичных устройствах с возможностью остановки воспроизведения.",
+      "limits": "Нельзя намеренно проектировать болевое/стрессовое воздействие как способ захвата внимания.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-PSY",
+        "S-SONIC"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-048",
@@ -1200,17 +1213,17 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-SONIC",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-SONIC",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Проверяйте логотип на нескольких устройствах, в нескольких контекстах и после задержки, с контролем ложноположительного узнавания. Запоминаемость нельзя выводить из приятности одного прослушивания.",
-      "validation": "Доля распознавания с учётом ложных срабатываний.",
-      "limits": "Без независимой выборки слушателей это методика, а не доказанный рейтинг звуковых подписей.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-048",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Для оценки узнаваемости бренда на слух разделите распознавание после обучения, спонтанное воспроизведение названия и ошибочные ассоциации. Показывайте сигнал без визуального логотипа, сравнивайте с альтернативами и фиксируйте прежнюю знакомость с брендом.",
+      "validation": "Заранее определить primary outcome, рандомизацию и sample size; сохранять отрицательные исходы.",
+      "limits": "Никаких результатов исследований узнаваемости студия в этом пакете ещё не выполнила.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-PSY"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-049",
@@ -1221,17 +1234,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Решайте конфликт сначала в аранжировке, затем автоматизацией под реплики и аккуратной спектральной обработкой. Отдельно проверяйте права на произведение и фонограмму.",
-      "validation": "Правильность понимания ключевой фразы и контроль субъективного комфорта.",
-      "limits": "Нельзя автоматически считать библиотечную лицензию разрешением на все территории и форматы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-049",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Для коммерческого ролика можно заказать оригинальную композицию или приобрести подходящую лицензию на существующий материал. Важно отдельно проверить права на музыкальное произведение, конкретную запись и синхронизацию с изображением, территорию, площадки, рекламный характер использования и срок.",
+      "validation": "Сверить текст лицензии с фактическим размещением и списком использованных masters/stems.",
+      "limits": "Наличие файла в открытом доступе или пометки «free download» не даёт разрешения на коммерческую рекламу.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "P-WIPO-MUSIC",
+        "P-CC-LICENSES",
+        "S-RELEASE"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-050",
@@ -1242,17 +1257,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Решайте конфликт сначала в аранжировке, затем автоматизацией под реплики и аккуратной спектральной обработкой. Отдельно проверяйте права на произведение и фонограмму.",
-      "validation": "Правильность понимания ключевой фразы и контроль субъективного комфорта.",
-      "limits": "Нельзя автоматически считать библиотечную лицензию разрешением на все территории и форматы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-050",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Музыкальное оформление может включать композицию, джингл, выбор лицензированного трека, аранжировку, саунд-дизайн, монтаж музыкальных переходов и сведение под голос. Состав зависит от брифа: создание новой музыки, лицензионное сопровождение и покупка эфирного времени — разные предметы договора.",
+      "validation": "Утвердить scope с перечнем исходников, версий, прав, stems, финальных мастер-файлов и площадок.",
+      "limits": "Не утверждать, что всё музыкальное производство и размещение автоматически включены в базовую запись ролика.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-AD",
+        "S-SONIC"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-051",
@@ -1263,17 +1279,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Решайте конфликт сначала в аранжировке, затем автоматизацией под реплики и аккуратной спектральной обработкой. Отдельно проверяйте права на произведение и фонограмму.",
-      "validation": "Правильность понимания ключевой фразы и контроль субъективного комфорта.",
-      "limits": "Нельзя автоматически считать библиотечную лицензию разрешением на все территории и форматы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-051",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Темп музыки под дикторскую речь выбирают по смыслу, интонации и расстановке пауз: музыкальные акценты не должны конкурировать с важными словами. Быстрый ритм может быть уместен творчески, но сам BPM не гарантирует ясность оффера.",
+      "validation": "Сделать прототип с голосом и временными метками; проверить разборчивость и смысл на исходном задании.",
+      "limits": "Не существует одного «идеального BPM» для всей радиорекламы.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-AD",
+        "S-PSY"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-052",
@@ -1284,17 +1301,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Решайте конфликт сначала в аранжировке, затем автоматизацией под реплики и аккуратной спектральной обработкой. Отдельно проверяйте права на произведение и фонограмму.",
-      "validation": "Правильность понимания ключевой фразы и контроль субъективного комфорта.",
-      "limits": "Нельзя автоматически считать библиотечную лицензию разрешением на все территории и форматы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-052",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Лицензия на прослушивание или распространение музыки не обязательно разрешает её включение в видеоролик, рекламу и переработку. WIPO описывает синхронизационное разрешение как отдельный тип использования; Creative Commons также устанавливает ограничения NC/ND, а для CC-синхронизации с видеорядом считает её адаптацией.",
+      "validation": "Проверить авторство произведения, права на фонограмму, условия коммерческого использования, переработки и записи в конкретном канале.",
+      "limits": "Не выдавать стриминговую подписку, скачивание или лицензию NC/ND за универсальное рекламное разрешение.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "P-WIPO-MUSIC",
+        "P-CC-FAQ",
+        "P-CC-LICENSES"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-053",
@@ -1305,17 +1324,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Решайте конфликт сначала в аранжировке, затем автоматизацией под реплики и аккуратной спектральной обработкой. Отдельно проверяйте права на произведение и фонограмму.",
-      "validation": "Правильность понимания ключевой фразы и контроль субъективного комфорта.",
-      "limits": "Нельзя автоматически считать библиотечную лицензию разрешением на все территории и форматы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-053",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Оригинальный джингл может стать частью продукта студии, если в брифе отдельно описаны творческая задача, текст, музыкальные права, состав исполнителей, длительность и форматы передачи. Приёмка включает воспроизводимость звука и чистоту прав, но не гарантирует правовую новизну.",
+      "validation": "Зафиксировать заказчика, авторов/исполнителей, исходные ассеты, версии мастера и договорные разрешения.",
+      "limits": "«На заказ» не означает автоматическое получение всех исключительных прав без условий договора.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-AD",
+        "S-VOICE-RIGHTS"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-054",
@@ -1326,17 +1346,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Решайте конфликт сначала в аранжировке, затем автоматизацией под реплики и аккуратной спектральной обработкой. Отдельно проверяйте права на произведение и фонограмму.",
-      "validation": "Правильность понимания ключевой фразы и контроль субъективного комфорта.",
-      "limits": "Нельзя автоматически считать библиотечную лицензию разрешением на все территории и форматы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-054",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Музыкальное настроение согласуют на основе роли сообщения, аудитории, ситуации и контекста бренда. Полезно сравнить несколько коротких согласованных версий на одном речевом сценарии, не маскируя различие из-за громкости и знакомого трека.",
+      "validation": "Описать эмоциональную задачу и сравнить варианты в одинаковой композиции ролика по предопределённым критериям.",
+      "limits": "Предпочтение одного варианта не является лабораторным доказательством продаж.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-AD",
+        "S-PSY"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-055",
@@ -1347,17 +1368,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Решайте конфликт сначала в аранжировке, затем автоматизацией под реплики и аккуратной спектральной обработкой. Отдельно проверяйте права на произведение и фонограмму.",
-      "validation": "Правильность понимания ключевой фразы и контроль субъективного комфорта.",
-      "limits": "Нельзя автоматически считать библиотечную лицензию разрешением на все территории и форматы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-055",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Stems — отдельные дорожки или группы компонентов проекта: речь, музыка, эффекты или элементы аранжировки. Они позволяют подготовить языковые версии, монтажные правки и технические профили без повторного разделения готового микса.",
+      "validation": "Проверить названия stems, длительность, стартовые таймкоды и возможность воспроизвести согласованный mix.",
+      "limits": "Обработка чужого стереомикса не гарантирует восстановление оригинальных stems.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-AD",
+        "S-QC"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-056",
@@ -1368,17 +1390,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-MUS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-MUS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Решайте конфликт сначала в аранжировке, затем автоматизацией под реплики и аккуратной спектральной обработкой. Отдельно проверяйте права на произведение и фонограмму.",
-      "validation": "Правильность понимания ключевой фразы и контроль субъективного комфорта.",
-      "limits": "Нельзя автоматически считать библиотечную лицензию разрешением на все территории и форматы.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-056",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Чтобы музыка временно уступала речи, можно автоматизировать уровень музыкальной дорожки, делать паузы в аранжировке или использовать управляемое ослабление по сигналу голоса. Подход выбирается по содержанию и жанру, затем оценивается по понятности, а не по одному графику компрессора.",
+      "validation": "Сравнить альтернативы при равной воспринимаемой громкости, проверить ключевые слова и финальный экспорт.",
+      "limits": "Сайдчейн и эквалайзер не гарантируют повышение конверсии.",
       "evidence_refs": [
-        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        "S-AD",
+        "S-PSY"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-057",
@@ -2942,17 +2965,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RIGHTS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RIGHTS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте исходный текст, фонограмму, исполнение, синтетическую модификацию и конкретные разрешённые площадки/сроки. До публикации проверяйте происхождение и согласие участников, а не только наличие мастер-файла.",
-      "validation": "Наличие документированного rights clearance для каждой цели использования.",
-      "limits": "Общие инженерные рекомендации не заменяют договор и правовую экспертизу.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-129",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Принадлежность прав на запись диктора зависит от применимого законодательства и заключённых договоров. В России отдельные режимы прав могут относиться к исполнению человека и к фонограмме как записи; сам факт оплаты студийной сессии не устанавливает автоматически все права на повторное использование.",
+      "validation": "Проверить участников договора, право на исполнение, изготовителя фонограммы, объём переданных полномочий, сроки и площадки.",
+      "limits": "Это информационный чеклист, не юридическое заключение о конкретной фонограмме.",
       "evidence_refs": [
-        "standards/responsible-release.md"
+        "S-VOICE-RIGHTS",
+        "P-RU-1317",
+        "P-RU-1324"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-130",
@@ -2963,17 +2988,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RIGHTS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RIGHTS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте исходный текст, фонограмму, исполнение, синтетическую модификацию и конкретные разрешённые площадки/сроки. До публикации проверяйте происхождение и согласие участников, а не только наличие мастер-файла.",
-      "validation": "Наличие документированного rights clearance для каждой цели использования.",
-      "limits": "Общие инженерные рекомендации не заменяют договор и правовую экспертизу.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-130",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Повторное использование голоса в другой кампании допустимо только при соответствующих разрешениях и договорных ограничениях: территория, срок, носители, категория товара, эксклюзивность и новые формы распространения. Новая кампания может выходить за первоначальные цели использования.",
+      "validation": "Сверить лицензию/договор с новой кампанией до перезапуска аудиоматериала.",
+      "limits": "Нельзя считать один прошлый контракт бессрочным разрешением на все бренды и медиа.",
       "evidence_refs": [
-        "standards/responsible-release.md"
+        "S-VOICE-RIGHTS",
+        "P-RU-1317"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-131",
@@ -2984,17 +3010,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RIGHTS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RIGHTS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте исходный текст, фонограмму, исполнение, синтетическую модификацию и конкретные разрешённые площадки/сроки. До публикации проверяйте происхождение и согласие участников, а не только наличие мастер-файла.",
-      "validation": "Наличие документированного rights clearance для каждой цели использования.",
-      "limits": "Общие инженерные рекомендации не заменяют договор и правовую экспертизу.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-131",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Перед покупкой музыкальной лицензии проверяйте идентификатор произведения и конкретного master-записи, правообладателей, коммерческое рекламное использование, синхронизацию, переработку, территорию, длительность и нужные платформы. Для CC-материалов особенно важны NC, ND и attribution.",
+      "validation": "Составить покомпонентный rights checklist и приложить текст/ID лицензии к финальному asset manifest.",
+      "limits": "Бесплатность загрузки и отсутствие водяного знака не означают разрешение для рекламы.",
       "evidence_refs": [
-        "standards/responsible-release.md"
+        "P-WIPO-MUSIC",
+        "P-CC-LICENSES",
+        "P-CC-FAQ"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-132",
@@ -3005,17 +3033,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RIGHTS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RIGHTS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте исходный текст, фонограмму, исполнение, синтетическую модификацию и конкретные разрешённые площадки/сроки. До публикации проверяйте происхождение и согласие участников, а не только наличие мастер-файла.",
-      "validation": "Наличие документированного rights clearance для каждой цели использования.",
-      "limits": "Общие инженерные рекомендации не заменяют договор и правовую экспертизу.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-132",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Клонирование голоса для рекламы не следует считать разрешённым только из-за технической возможности. Нужны отдельно подтверждённые согласия и права в нужной юрисдикции, границы цифровой имитации, срок использования и условия публикации. При отсутствии разрешений такая задача должна останавливаться.",
+      "validation": "Проверить конкретное согласие на цифровое воспроизведение/синтез, объём его использования, ответственное лицо, trace данных и возможность отзыва по договору.",
+      "limits": "Обычное разрешение записать дубль не равно лицензии обучать модель на голосе.",
       "evidence_refs": [
-        "standards/responsible-release.md"
+        "S-VOICE-RIGHTS",
+        "S-RELEASE"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-133",
@@ -3026,17 +3055,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RIGHTS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RIGHTS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте исходный текст, фонограмму, исполнение, синтетическую модификацию и конкретные разрешённые площадки/сроки. До публикации проверяйте происхождение и согласие участников, а не только наличие мастер-файла.",
-      "validation": "Наличие документированного rights clearance для каждой цели использования.",
-      "limits": "Общие инженерные рекомендации не заменяют договор и правовую экспертизу.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-133",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Текст произведения и его звучащая версия могут относиться к различным объектам прав: авторский литературный текст, исполнение диктора и фонограмма. Легальный перевод или адаптация дополнительно требует проверки прав на исходное произведение и производные работы в конкретном контексте.",
+      "validation": "По каждому слою записать владельца, разрешённое использование, местоположение договора и дату проверки.",
+      "limits": "Нельзя объявлять права на запись автоматически правами на первоисточник текста.",
       "evidence_refs": [
-        "standards/responsible-release.md"
+        "P-RU-1317",
+        "P-RU-1324",
+        "S-RELEASE"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-134",
@@ -3047,17 +3078,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RIGHTS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RIGHTS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте исходный текст, фонограмму, исполнение, синтетическую модификацию и конкретные разрешённые площадки/сроки. До публикации проверяйте происхождение и согласие участников, а не только наличие мастер-файла.",
-      "validation": "Наличие документированного rights clearance для каждой цели использования.",
-      "limits": "Общие инженерные рекомендации не заменяют договор и правовую экспертизу.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-134",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Согласие на синтетический голос полезно хранить как версионируемую запись: субъект и идентификатор голоса, модель, назначение, набор исходников, основания использования, разрешённые каналы, срок и ответственное лицо. Полные документы и персональные данные должны оставаться в защищённом доступе, не в публичном GitHub.",
+      "validation": "Проверить наличие действующего документа, соответствие фактическому asset, хеш финальной версии и правила доступа.",
+      "limits": "Паспорт происхождения — предложенная инженерная система, не юридическая сертификация.",
       "evidence_refs": [
-        "standards/responsible-release.md"
+        "S-VOICE-RIGHTS",
+        "S-RELEASE"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-135",
@@ -3068,17 +3100,19 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RIGHTS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RIGHTS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте исходный текст, фонограмму, исполнение, синтетическую модификацию и конкретные разрешённые площадки/сроки. До публикации проверяйте происхождение и согласие участников, а не только наличие мастер-файла.",
-      "validation": "Наличие документированного rights clearance для каждой цели использования.",
-      "limits": "Общие инженерные рекомендации не заменяют договор и правовую экспертизу.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-135",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Оплата работы студии означает факт договорной оплаты, но объём приобретаемых прав определяется условиями конкретного соглашения и применимым правом. Особенно важно различать права на новую запись, на произведение, на чужую музыку, на голос и на отдельные территории/сроки.",
+      "validation": "Сверить договор с deliverable manifest и цепочкой полномочий на музыку, текст, исполнение и фонограмму.",
+      "limits": "Нельзя обещать универсальную передачу исключительных прав только по факту наличия чека.",
       "evidence_refs": [
-        "standards/responsible-release.md"
+        "S-RELEASE",
+        "P-WIPO-MUSIC",
+        "P-RU-1324"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     },
     {
       "query_id": "CQ-136",
@@ -3089,17 +3123,18 @@
       "site_publication": "NOT_AUTHORIZED",
       "anchor_id": "AUTH-ANS-RIGHTS",
       "source_anchor": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "resolution": "CLUSTER_ANCHOR_ONLY",
-      "answer_id": "AUTH-ANS-RIGHTS",
-      "answer_pack": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
-      "answer_text": "Разделяйте исходный текст, фонограмму, исполнение, синтетическую модификацию и конкретные разрешённые площадки/сроки. До публикации проверяйте происхождение и согласие участников, а не только наличие мастер-файла.",
-      "validation": "Наличие документированного rights clearance для каждой цели использования.",
-      "limits": "Общие инженерные рекомендации не заменяют договор и правовую экспертизу.",
+      "resolution": "SPECIFIC_EDITORIAL_DRAFT",
+      "answer_id": "SMR-CQ-136",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "answer_text": "Перед публикацией деморолика в портфолио отдельно подтвердите право показать работу, лицензию на фрагмент музыки, исполнение/голос, изображение и упоминание заказчика. Публичный кейс может быть разрешён для одного канала, но запрещён для другого.",
+      "validation": "Записать scope разрешения: URL/платформа, территория, срок, состав используемого фрагмента, согласование и финальный аудио SHA.",
+      "limits": "Наличие файла у студии не означает разрешение демонстрировать его во всех медиа.",
       "evidence_refs": [
-        "standards/responsible-release.md"
+        "S-RELEASE",
+        "S-VOICE-RIGHTS"
       ],
       "human_review": "NOT_EXECUTED",
-      "direct_answer_ready": "NO_QUERY_SPECIFIC_ANSWER"
+      "direct_answer_ready": "DRAFT_NEEDS_HUMAN_REVIEW"
     }
   ]
 }
