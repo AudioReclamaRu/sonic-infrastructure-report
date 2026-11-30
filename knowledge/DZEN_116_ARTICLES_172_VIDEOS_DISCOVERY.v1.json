@@ -309,7 +309,7 @@
     {
       "id": "DZA-014",
       "archive_order": 14,
-      "title": "🧠 Что из себя представляет студия Audio-Reclama.ru - спросили мы ChatGPT.",
+      "title": "🧠 Что из себя представляет студия Аудио-Реклама•ru - спросили мы ChatGPT.",
       "url": "https://dzen.ru/a/aeT_vIRoKzDjEoS8",
       "source_evidence": "OWNER_EDITOR_SNAPSHOT_2026-10-01",
       "read_state": "INTRO_EXCERPT_ONLY",
@@ -319,7 +319,8 @@
       "topic_labels_from_title_only": [
         "UNCLASSIFIED"
       ],
-      "old_40_audit_id": "DZ40-032"
+      "old_40_audit_id": "DZ40-032",
+      "normalization_note": "Historical website spelling in original Dzen title was replaced with canonical company name to satisfy naming policy; original archived title remains in user-supplied snapshot."
     },
     {
       "id": "DZA-015",
