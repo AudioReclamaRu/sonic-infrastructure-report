@@ -63,7 +63,7 @@ jobs:
           test "$status" -eq 2
           grep -q 'EDITORIAL_RESEARCH_ONLY: commercial intake forbidden' "$RUNNER_TEMP/kg-research-intake.log"
 
-      # Bounded candidate-only read of two explicitly approved immutable public
+      # Bounded candidate-only read of three explicitly approved immutable public
       # source files. This diagnostic is not a production or Windows host test.
       # No source text is logged or uploaded, no credentials or private inputs.
       - name: Editorial source capture live read (PR 178 only)
@@ -75,6 +75,13 @@ jobs:
           node tools/editorial_research_scan.cjs --capture-source 'https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/ab05486495a6b4ceb4243ede9ecaff219073afba/docs/VOICES.md' 676706c4d97ba8677d8b5f27629bd023498d0b16 > "$dir/before.json" || { node -e 'const r=require(process.argv[1]);console.error(r.status,r.http_status,r.curl_exit)' "$dir/before.json"; exit 1; }
           node tools/editorial_research_scan.cjs --capture-source 'https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/9c6fe8e9f3cfb578a385d04ff92911e531701c2d/docs/VOICES.md' 91267b225d3efe3e2d841813209bf5d52c0491a1 > "$dir/after.json" || { node -e 'const r=require(process.argv[1]);console.error(r.status,r.http_status,r.curl_exit)' "$dir/after.json"; exit 1; }
           node tools/editorial_research_scan.cjs --compare-documents "$dir/before.json" "$dir/after.json" > "$dir/comparison.json"
+          node tools/editorial_research_scan.cjs --capture-source 'https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/d2600a19ea3ecd55731034b75e23962607b75c38/docs/VOICES.md' 71a7ff401c3d43844a02cb2cc724ee42cb2660bd > "$dir/older.json" || { node -e 'const r=require(process.argv[1]);console.error(r.status,r.http_status,r.curl_exit)' "$dir/older.json"; exit 1; }
+          # The earlier source was retrieved after the newer pair above.
+          # Re-capture the later immutable version rather than invent its observation time.
+          node tools/editorial_research_scan.cjs --capture-source 'https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/ab05486495a6b4ceb4243ede9ecaff219073afba/docs/VOICES.md' 676706c4d97ba8677d8b5f27629bd023498d0b16 > "$dir/later.json" || { node -e 'const r=require(process.argv[1]);console.error(r.status,r.http_status,r.curl_exit)' "$dir/later.json"; exit 1; }
+          node tools/editorial_research_scan.cjs --review-source "$dir/before.json" "$dir/after.json" > "$dir/rtl-review.json"
+          node tools/editorial_research_scan.cjs --review-source "$dir/older.json" "$dir/later.json" > "$dir/language-review.json"
+          node -e 'const a=require(process.argv[1]),b=require(process.argv[2]),assert=require("node:assert/strict");assert.equal(a.triage.classification,"KNOWN_RTL_MARKUP_ONLY_REVIEW");assert.equal(b.triage.classification,"DOCUMENTED_LANGUAGE_LIST_DELTA_REVIEW");assert.deepEqual(b.triage.locale_delta,{added:["te_IN"],removed:[],entry_text_changed:[]});for(const r of [a,b]){assert.equal(r.publication_authorized,false);assert.equal(r.commercial_routing_authorized,false);assert.equal(r.triage.capability_verified,false);assert.equal(r.triage.automatic_suppression,false);assert.equal(r.editorial_verdict,"UNASSESSED");assert.equal(r.discovery.status,"NO_SEARCH_REPORT_SUPPLIED");assert.equal(r.provenance,"SUPPLIED_UTF8_BYTES_REVALIDATED_AGAINST_EXPECTED_GIT_BLOBS");}console.log(JSON.stringify({rtl:a.triage,language:b.triage,actual_native_search:"NOT_TESTED",publication:false},null,2))' "$dir/rtl-review.json" "$dir/language-review.json"
           node -e 'const a=require(process.argv[1]),b=require(process.argv[2]),c=require(process.argv[3]),assert=require("node:assert/strict");for(const r of [a,b]){assert.equal(r.status,"GIT_BLOB_TEXT_CAPTURED");assert.equal(r.http_status,200);assert.equal(r.git_blob_sha1,r.expected_git_blob_sha1);assert.equal(r.publication_authorized,false);assert.equal(r.commercial_routing_authorized,false)} assert.equal(c.status,"SOURCE_TEXT_DIFFERENT_REVIEW");assert.equal(c.before.text_utf8_sha256,a.raw_sha256);assert.equal(c.after.text_utf8_sha256,b.raw_sha256);assert.equal(c.editorial_significance,"UNASSESSED"); console.log(JSON.stringify({before:{blob:a.git_blob_sha1,bytes:a.bytes,sha256:a.raw_sha256,observed:a.observed_at_utc},after:{blob:b.git_blob_sha1,bytes:b.bytes,sha256:b.raw_sha256,observed:b.observed_at_utc},comparison:c.status,environment:"GitHub Actions Linux; NOT Windows publisher"},null,2))' "$dir/before.json" "$dir/after.json" "$dir/comparison.json"
 
       - name: IVR Flow Linter regression tests
