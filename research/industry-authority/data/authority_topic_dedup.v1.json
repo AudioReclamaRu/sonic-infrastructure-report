@@ -1,0 +1,999 @@
+{
+  "schema": "studio-kb/authority-topic-dedup/1",
+  "as_of": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "issue": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/issues/121",
+  "source_plan": "research/industry-authority/data/authority_content_plan.v1.json",
+  "source_question_router": "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
+  "source_faq": "research/industry-authority/AUTH-003_READY_FAQ_DRAFTS.md",
+  "scope": "knowledge_only",
+  "summary": {
+    "topics": 35,
+    "linked_faq_drafts": 25,
+    "unique_cq_ids": 64,
+    "dispositions": {
+      "MERGE_INTO_EXISTING": 5,
+      "UPDATE_EXISTING": 19,
+      "RESEARCH_ONLY": 11
+    },
+    "website_changes": 0,
+    "expert_reviews_passed": 0
+  },
+  "rule": "Each topic maps to EXISTING knowledge. Editorial source_service_route is not proof of an authorized or currently deliverable service; do not make duplicate SEO pages. No site publication before external comparator.",
+  "items": [
+    {
+      "id": "AUTH-C01",
+      "title": "Локализация, перевод и дубляж: разные задачи",
+      "sector": "Локализация",
+      "priority": "P0",
+      "disposition": "MERGE_INTO_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "linked_query_ids": [
+        "CQ-073",
+        "CQ-077"
+      ],
+      "linked_faq_numbers": [
+        1
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/perevodchiki/",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Таблица: перевод текста / адаптация для речи / закадровая версия / дубляж с критериями выбора",
+      "verification_method": "Рецензент воспроизводит выбор технологии по заданному медиабрифу",
+      "falsifier": "Если для двух разных условий выбора выдана одна и та же спецификация, правило недостаточно",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C02",
+      "title": "Глоссарий и pronunciation guide для многоязычного аудио",
+      "sector": "Локализация",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "linked_query_ids": [
+        "CQ-079",
+        "CQ-108"
+      ],
+      "linked_faq_numbers": [
+        3
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/perevodchiki/",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Версионируемый словарь: термин, локаль, ударение, IPA/речевой референс, ответственный",
+      "verification_method": "Выборочная сверка пяти одинаковых терминов в разных репликах",
+      "falsifier": "Несогласованные произношения при неизменной редакции отклоняют метод",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C03",
+      "title": "Шесть классов ошибок дубляжа",
+      "sector": "Локализация",
+      "priority": "P0",
+      "disposition": "MERGE_INTO_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json",
+        "knowledge/TRANSLATION_LOCALIZATION_QUALITY_GATES.v2.json"
+      ],
+      "linked_query_ids": [
+        "CQ-076",
+        "CQ-078"
+      ],
+      "linked_faq_numbers": [
+        2
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/perevodchiki/",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Шесть классов ошибок, каждому назначить детектор: смысл, контекст, тайминг, произношение, права, формат",
+      "verification_method": "Прогнать синтетический cue sheet и отдельно провести редакторскую сверку перевода",
+      "falsifier": "Cue-linter не должен притворяться детектором ошибок смысла",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C04",
+      "title": "Как готовить source package для локализации видео",
+      "sector": "Локализация",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_QUALITY_GATES.v2.json",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "linked_query_ids": [
+        "CQ-078",
+        "CQ-080"
+      ],
+      "linked_faq_numbers": [
+        4
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/perevodchiki/",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Source-package manifest с правами на M&E, сценарий, видео, таймкоды и версии",
+      "verification_method": "Пробный пакет допускает восстановить все обязательные исходники и версии",
+      "falsifier": "Отсутствующий M&E не скрывается автоматическим допущением",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C05",
+      "title": "Кастинг на иностранном языке",
+      "sector": "Локализация",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+        "guides/international-voice.md"
+      ],
+      "linked_query_ids": [
+        "CQ-074",
+        "CQ-075"
+      ],
+      "linked_faq_numbers": [],
+      "source_service_route": "https://www.audio-reclama.ru/perevodchiki/",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Протокол выбора исполнителя по языку/локали, речи и актёрской задаче без недоказанной оценки носительства",
+      "verification_method": "Слепое сравнение разрешённых демо и сверка кастинг-брифа",
+      "falsifier": "Клиентское решение по одной демозаписи не доказывает текущую доступность актёра",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C06",
+      "title": "Как тестировать языковую версию рекламы",
+      "sector": "Локализация",
+      "priority": "P0",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "linked_query_ids": [
+        "CQ-075",
+        "CQ-077"
+      ],
+      "linked_faq_numbers": [],
+      "source_service_route": "https://www.audio-reclama.ru/perevodchiki/",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Проект сравнительного теста понимания адаптированной и буквальной версии, без готовых результатов",
+      "verification_method": "Установить сценарий, контроль уровня, локального рецензента, критерии до испытания",
+      "falsifier": "Без людей и данных нельзя утверждать прирост конверсии",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C07",
+      "title": "IVR как продукт, а не файл с голосом",
+      "sector": "IVR и контакт-центр",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/IVR_ANSWERS.v1.json",
+        "tools/ivr_flow_linter/ivr_flow_lint.py",
+        "problem-solutions/IVR_DESIGN_STANDARD.md"
+      ],
+      "linked_query_ids": [
+        "CQ-065",
+        "CQ-066",
+        "CQ-068",
+        "CQ-070"
+      ],
+      "linked_faq_numbers": [
+        5
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Диагностика путей: тайм-аут, неверный ввод, повтор и предусмотренный выход к человеку",
+      "verification_method": "Линтер + ручной сценарный обход, отдельно пометить невозможность теста реальной АТС",
+      "falsifier": "Успешный граф не доказывает работающие телефонию и API",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C08",
+      "title": "G.711 и PCM: звуковой файл для АТС",
+      "sector": "IVR и контакт-центр",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/IVR_ANSWERS.v1.json",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "linked_query_ids": [
+        "CQ-063",
+        "CQ-070"
+      ],
+      "linked_faq_numbers": [
+        6
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Матрица codec/sample-rate/каналов под конкретные требования принимающей АТС",
+      "verification_method": "Сравнить фактическую спецификацию платформы и свойства экспортированного файла",
+      "falsifier": "Нет спецификации платформы — нельзя заявлять универсальный формат",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C09",
+      "title": "Многоязычное IVR без хаоса файлов",
+      "sector": "IVR и контакт-центр",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/IVR_ANSWERS.v1.json",
+        "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md"
+      ],
+      "linked_query_ids": [
+        "CQ-061",
+        "CQ-071"
+      ],
+      "linked_faq_numbers": [
+        8
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Manifest prompt_id×locale×revision×asset_sha с fallback и проверкой неполных языков",
+      "verification_method": "Найти непереведённые идентификаторы в фикстуре после выборочного изменения",
+      "falsifier": "Fallback не должен скрывать отсутствие согласованного перевода",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C10",
+      "title": "Банковское IVR: терминология и доверие",
+      "sector": "IVR и контакт-центр",
+      "priority": "P0",
+      "disposition": "MERGE_INTO_EXISTING",
+      "existing_repo_paths": [
+        "guides/bank-voice-menu.md",
+        "knowledge/IVR_ANSWERS.v1.json"
+      ],
+      "linked_query_ids": [
+        "CQ-065",
+        "CQ-068"
+      ],
+      "linked_faq_numbers": [],
+      "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Единый банк терминов операций и правила безопасного завершения маршрута",
+      "verification_method": "Редактор и заказчик проверяют выбор действий по тестовым намерениям",
+      "falsifier": "Стилистическое сходство меню не подтверждает банковскую безопасность",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C11",
+      "title": "Музыка ожидания и разборчивость речи",
+      "sector": "IVR и контакт-центр",
+      "priority": "P0",
+      "disposition": "MERGE_INTO_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "linked_query_ids": [
+        "CQ-033",
+        "CQ-064"
+      ],
+      "linked_faq_numbers": [
+        7
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Речевой тест в узкой телефонной полосе: паузы, уровень фоновой музыки и читаемость инструкции",
+      "verification_method": "Сопоставить мастер, кодированный сигнал и понимание слова на доступной линии",
+      "falsifier": "Мастеринг в студии не заменяет проверку сжатого тракта",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C12",
+      "title": "Критерии приёмки голосового меню",
+      "sector": "IVR и контакт-центр",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/IVR_ANSWERS.v1.json",
+        "tools/ivr_flow_linter/ivr_flow_lint.py",
+        "problem-solutions/IVR_DESIGN_STANDARD.md"
+      ],
+      "linked_query_ids": [
+        "CQ-067",
+        "CQ-069",
+        "CQ-072"
+      ],
+      "linked_faq_numbers": [
+        5
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Регресс сценария из успешных/ошибочных/таймаутных переходов и rollback manifest",
+      "verification_method": "Синтетический граф обязан отвергнуть отсутствующий переход или циклический тупик",
+      "falsifier": "Фикстура с зелёным тестом не подтверждает исполнение в реальной АТС",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C13",
+      "title": "Тысячи фраз и языковые версии пассажирских объявлений",
+      "sector": "Транспорт и инфраструктура",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+        "guides/airport-announcements.md"
+      ],
+      "linked_query_ids": [
+        "CQ-081",
+        "CQ-083"
+      ],
+      "linked_faq_numbers": [
+        10
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Матрица объявления×локаль×переиспользуемый фрагмент×ревизия",
+      "verification_method": "Проверить 1 удалённую и 1 добавленную фразу в синтетической библиотеке",
+      "falsifier": "Число реальных объявлений не выводится из синтетической матрицы",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C14",
+      "title": "Акустика транспортного объявления",
+      "sector": "Транспорт и инфраструктура",
+      "priority": "P0",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+        "guides/airport-announcements.md"
+      ],
+      "linked_query_ids": [
+        "CQ-082",
+        "CQ-087"
+      ],
+      "linked_faq_numbers": [
+        9,
+        11
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "route_authorization": "NEEDS_ONSITE_ENGINEER",
+      "unique_improvement": "Протокол оценки разборчивости на площадке с шумом, реверберацией и точками наблюдения",
+      "verification_method": "Согласовать специалиста площадки и метод измерения; до измерения статус NOT_EXECUTED",
+      "falsifier": "Цифра LUFS не является измерением SPL или STI в терминале",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C15",
+      "title": "Произношение названий и станций",
+      "sector": "Транспорт и инфраструктура",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "linked_query_ids": [
+        "CQ-085",
+        "CQ-088"
+      ],
+      "linked_faq_numbers": [
+        12
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Словарь географических имён, чисел, локалей и утверждённых форм",
+      "verification_method": "Двусторонняя сверка письменно/на слух по контрольным фразам",
+      "falsifier": "Фонетическая гипотеза не становится нормой без подтверждения локальным редактором",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C16",
+      "title": "Точечная замена фраз в объявлении",
+      "sector": "Транспорт и инфраструктура",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "linked_query_ids": [
+        "CQ-084",
+        "CQ-086"
+      ],
+      "linked_faq_numbers": [
+        10
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Протокол обратимого обновления фразы с зависимостями и контрольными суммами",
+      "verification_method": "Сравнить затронутые и неизменные ID до и после синтетического релиза",
+      "falsifier": "При удалении прежнего мастера rollback невозможен",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C17",
+      "title": "Что понял слушатель после одного ролика",
+      "sector": "Аудиореклама и бренд-звук",
+      "priority": "P0",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "linked_query_ids": [
+        "CQ-001",
+        "CQ-008"
+      ],
+      "linked_faq_numbers": [],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Протокол свободного пересказа смысла и бренда после одного прослушивания без заявлений о продажах",
+      "verification_method": "До теста определить точность пересказа и интервал; результаты NOT_EXECUTED",
+      "falsifier": "Положительный отзыв о звуке не означает понимание оффера",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C18",
+      "title": "Маскировка диктора под музыкой",
+      "sector": "Аудиореклама и бренд-звук",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "linked_query_ids": [
+        "CQ-033",
+        "CQ-034"
+      ],
+      "linked_faq_numbers": [
+        14
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Таблица конкурирующих спектральных областей, пауз, автоматизации под ключевые слова",
+      "verification_method": "Сопоставимый уровень сигнала и оценка распознавания критичных слов",
+      "falsifier": "Нельзя приписывать гарантированное понимание одной EQ-кривой",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C19",
+      "title": "Почему более громкая реклама не всегда работает",
+      "sector": "Аудиореклама и бренд-звук",
+      "priority": "P0",
+      "disposition": "MERGE_INTO_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "linked_query_ids": [
+        "CQ-007",
+        "CQ-038"
+      ],
+      "linked_faq_numbers": [
+        13
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Разделить integrated loudness, true peak, уровень на устройстве и эффект на слушателя",
+      "verification_method": "Сверить технический отчёт с требованиями площадки, отдельно тест восприятия",
+      "falsifier": "Равные LUFS не доказывают равную понятность и SPL",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C20",
+      "title": "Звуковой логотип и узнавание через недели",
+      "sector": "Аудиореклама и бренд-звук",
+      "priority": "P0",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "linked_query_ids": [
+        "CQ-044",
+        "CQ-048"
+      ],
+      "linked_faq_numbers": [
+        16
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Протокол отложенного узнавания звукового знака с ложными срабатываниями",
+      "verification_method": "Предварительно зафиксировать интервал и набор distractors, измерений ещё нет",
+      "falsifier": "Предпочтение одного варианта не означает узнавание бренда",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C21",
+      "title": "Психоакустика 100/120/140/2400 Гц без магии",
+      "sector": "Аудиореклама и бренд-звук",
+      "priority": "P0",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "research/psychoacoustics/PSY-001_120_140_2400_EVIDENCE_AND_TEST_PLAN.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "linked_query_ids": [
+        "CQ-036",
+        "CQ-040"
+      ],
+      "linked_faq_numbers": [
+        15
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "EXPERT_REVIEW_REQUIRED",
+      "unique_improvement": "Фальсифицируемые версии утверждений о 100/120/140/2400 Гц без обещаний управления доверием",
+      "verification_method": "Изолировать уровень, контекст и ожидания в безопасном добровольном тесте",
+      "falsifier": "Универсальная частота, гарантирующая поведение, не установлена",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C22",
+      "title": "Права на голос, музыку и мастер",
+      "sector": "Аудиореклама и бренд-звук",
+      "priority": "P0",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md"
+      ],
+      "linked_query_ids": [
+        "CQ-045",
+        "CQ-129",
+        "CQ-135"
+      ],
+      "linked_faq_numbers": [
+        17
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "RIGHTS_REVIEW_REQUIRED",
+      "unique_improvement": "Matrix chain-of-title: текст, исполнение, композиция, фонограмма, каналы, территории",
+      "verification_method": "Договорная проверка каждого слоя до решения об использовании",
+      "falsifier": "Оплата записи не подтверждает автоматически все права",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C23",
+      "title": "Субтитры, дубляж и аудиоописание",
+      "sector": "Видео и доступность",
+      "priority": "P1",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json"
+      ],
+      "linked_query_ids": [
+        "CQ-106",
+        "CQ-093"
+      ],
+      "linked_faq_numbers": [
+        18
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/perevodchiki/",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Таблица задач: дубляж, субтитры с важными звуками, аудиоописание",
+      "verification_method": "Проверить на одном тестовом фрагменте различие доступности каналов",
+      "falsifier": "Субтитры не эквивалентны аудиоописанию и не обеспечивают доступность всего видео",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C24",
+      "title": "Что нужно для аудиоописания видео",
+      "sector": "Видео и доступность",
+      "priority": "P1",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json"
+      ],
+      "linked_query_ids": [
+        "CQ-089",
+        "CQ-093"
+      ],
+      "linked_faq_numbers": [
+        19
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/perevodchiki/",
+      "route_authorization": "DO_NOT_ROUTE",
+      "unique_improvement": "Инвентарь значимых визуальных элементов для аудиоописания и оценка временных окон",
+      "verification_method": "Сверка с профильным специалистом доступности; студийная услуга не подтверждена",
+      "falsifier": "Нельзя выдавать обычный voice-over за аудиоописание для незрячих",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C25",
+      "title": "Как синхронизировать речь и продуктовый ролик",
+      "sector": "Видео и доступность",
+      "priority": "P1",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "linked_query_ids": [
+        "CQ-089",
+        "CQ-092"
+      ],
+      "linked_faq_numbers": [
+        21
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/perevodchiki/",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Связка cue id, смыслового события, export-версии и финального TC",
+      "verification_method": "Синтетический cue-lint плюс проверка рендера человеком",
+      "falsifier": "Зелёный cue sheet не исключает сдвиг аудио после экспорта",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C26",
+      "title": "Звуковые сигналы для приложений",
+      "sector": "Видео и доступность",
+      "priority": "P1",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "linked_query_ids": [
+        "CQ-046",
+        "CQ-047"
+      ],
+      "linked_faq_numbers": [
+        20
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/perevodchiki/",
+      "route_authorization": "DO_NOT_ROUTE",
+      "unique_improvement": "Спецификация осмысленных звуков интерфейса с пользовательским выключением и альтернативой",
+      "verification_method": "UX-тест доступности и контекста, не объявлять дизайн-проект студии",
+      "falsifier": "Наличие фирменного звука не доказывает разработки доступных приложений",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C27",
+      "title": "Аудиокнига без смены тембра между главами",
+      "sector": "Книги, культура и образование",
+      "priority": "P1",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "linked_query_ids": [
+        "CQ-099",
+        "CQ-101"
+      ],
+      "linked_faq_numbers": [
+        22
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "QC между сессиями: референсы тембра, журнал дублей, уровни, монтажные стыки",
+      "verification_method": "Контрольный прослушанный переход между случайными главами",
+      "falsifier": "Одинаковые LUFS не гарантируют одинакового тембра",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C28",
+      "title": "Аудиокурс как проверяемое понимание материала",
+      "sector": "Книги, культура и образование",
+      "priority": "P1",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "linked_query_ids": [
+        "CQ-105",
+        "CQ-107"
+      ],
+      "linked_faq_numbers": [
+        23
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Метрика выполнения учебного действия после смыслового блока и возможность повторить",
+      "verification_method": "До исследования зафиксировать правильный ответ, ошибки и устройства",
+      "falsifier": "Улучшение обучения нельзя объявлять без данных целевой аудитории",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C29",
+      "title": "Музейный аудиогид без перегрузки",
+      "sector": "Книги, культура и образование",
+      "priority": "P1",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+        "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json"
+      ],
+      "linked_query_ids": [
+        "CQ-113",
+        "CQ-117",
+        "CQ-119"
+      ],
+      "linked_faq_numbers": [
+        24
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Маршрутная валидация: правильные названия, верные указатели, шум музея, локали",
+      "verification_method": "Проверить маршрут с редактором; упоминание аудиогидов опирается на отдельные музейные примеры",
+      "falsifier": "Музейный видеокейс не служит доказательством аудиогида именно для того музея",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C30",
+      "title": "Как сохранить права на озвученные произведения",
+      "sector": "Книги, культура и образование",
+      "priority": "P1",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json"
+      ],
+      "linked_query_ids": [
+        "CQ-102",
+        "CQ-133",
+        "CQ-136"
+      ],
+      "linked_faq_numbers": [
+        25
+      ],
+      "source_service_route": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "route_authorization": "RIGHTS_REVIEW_REQUIRED",
+      "unique_improvement": "Правовой чеклист отдельно на произведение, исполнение, мастер и публикацию демо",
+      "verification_method": "Подтвердить разрешённые формы использования для каждой исходной записи",
+      "falsifier": "Открытый доступ к книге не равен разрешению её голосовой записи",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C31",
+      "title": "Фарма: медицинские термины в аудио",
+      "sector": "Отраслевые производные",
+      "priority": "P1",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "knowledge/CASTING_VIDEO_ANSWERS.v1.json"
+      ],
+      "linked_query_ids": [
+        "CQ-029",
+        "CQ-108"
+      ],
+      "linked_faq_numbers": [],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "DO_NOT_ROUTE",
+      "unique_improvement": "Контроль медицинских терминов и отдельная юридическая проверка рекламных claims",
+      "verification_method": "Согласовать тексты и компетентного редактора; медицинская корректность не тестирована",
+      "falsifier": "Не выдавать прочитанный термин за медицинское одобрение сообщения",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C32",
+      "title": "Ритейл: объявления и утомление слуха",
+      "sector": "Отраслевые производные",
+      "priority": "P1",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+        "knowledge/VOICE_MASKING_ANSWERS.v1.json"
+      ],
+      "linked_query_ids": [
+        "CQ-121",
+        "CQ-122",
+        "CQ-126"
+      ],
+      "linked_faq_numbers": [],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "NEEDS_ONSITE_ENGINEER",
+      "unique_improvement": "Синтетический протокол: интервалы повтора, точки зала, фоновый шум и измерение разборчивости",
+      "verification_method": "Полевой акустический тест отдельного специалиста ещё не проводился",
+      "falsifier": "Студийный WAV не подтверждает акустический комфорт торгового зала",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C33",
+      "title": "Недвижимость: точность рекламного сценария",
+      "sector": "Отраслевые производные",
+      "priority": "P1",
+      "disposition": "UPDATE_EXISTING",
+      "existing_repo_paths": [
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "problem-solutions/TEMPLATE.md"
+      ],
+      "linked_query_ids": [
+        "CQ-011",
+        "CQ-016"
+      ],
+      "linked_faq_numbers": [],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "EDITORIAL_CANDIDATE",
+      "unique_improvement": "Чеклист фактов оффера: разрешённые числа, сроки, условия, ограничения и утверждённые редакции",
+      "verification_method": "Перед записью фактчекинг у клиента, потом выборочное повторное чтение с записью",
+      "falsifier": "Точный сценарий не доказывает достоверность исходного обещания клиента",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C34",
+      "title": "HoReCa: многоязычное приветствие",
+      "sector": "Отраслевые производные",
+      "priority": "P1",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "knowledge/IVR_ANSWERS.v1.json",
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json"
+      ],
+      "linked_query_ids": [
+        "CQ-059",
+        "CQ-061"
+      ],
+      "linked_faq_numbers": [],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "DO_NOT_ROUTE",
+      "unique_improvement": "Локализованные часы работы и приветствия, не вводить автоматическую бронь в перечень услуг",
+      "verification_method": "Пример со сменой языка и согласованной версией текста; реальная интеграция неизвестна",
+      "falsifier": "Записанная реплика не доказывает работоспособность системы бронирования",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    },
+    {
+      "id": "AUTH-C35",
+      "title": "Геймдев: звук как версионируемый ассет",
+      "sector": "Отраслевые производные",
+      "priority": "P1",
+      "disposition": "RESEARCH_ONLY",
+      "existing_repo_paths": [
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "linked_query_ids": [
+        "CQ-089",
+        "CQ-092"
+      ],
+      "linked_faq_numbers": [],
+      "source_service_route": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "route_authorization": "DO_NOT_ROUTE",
+      "unique_improvement": "Манифест игровых реплик с line id, character id, locale, revision и cue",
+      "verification_method": "Синтетический тест непротиворечивости персонажа; отраслевой клиентский кейс не подтверждён",
+      "falsifier": "Корпоративное видео не доказывает полный геймдев аудиопайплайн",
+      "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
+      "human_review": "NOT_EXECUTED",
+      "live_page_audit": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "search_volume": "NOT_MEASURED"
+    }
+  ]
+}
