@@ -103,6 +103,30 @@ class PortfolioTaskTests(unittest.TestCase):
         self.assertTrue(all(not x["live_verified"] and not x["rights_verified"]
                             and not x["client_confirmed"] for x in result["source_observations"]))
 
+    def test_corporate_anthem_search_phrase_and_buyer_variants(self):
+        for query in ("корпоративный гимн", "заказать корпоративный гимн",
+                      "корпоративная песня", "песня для юбилея компании",
+                      "переделка песни для корпоратива", "corporate anthem",
+                      "corporate song production"):
+            with self.subTest(query=query):
+                result = self.r.resolve(query)
+                self.assertEqual(result["task_id"], "corporate_song")
+                self.assertEqual(result["route"]["id"], "corporate_song_anthem_production")
+                self.assertEqual(result["route"]["url"],
+                                 "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html")
+                self.assertEqual(result["cases"], [])
+                self.assertEqual(len(result["source_observations"]), 9)
+                self.assertFalse(result["policy"]["rights_for_republication_verified"])
+                self.assertFalse(result["policy"]["ready_to_publish"])
+
+    def test_anthem_adaptation_without_rights_and_mixed_tasks_are_not_routed(self):
+        for query in ("переделать чужую песню без разрешения",
+                      "корпоративный гимн и переделать чужую песню без разрешения"):
+            result = self.r.resolve(query)
+            self.assertIsNone(result["route"])
+            self.assertEqual(result["source_observations"], [])
+            self.assertFalse(result["policy"]["rights_for_republication_verified"])
+
     def test_inventory_cannot_be_promoted(self):
         items = copy.deepcopy(self.items)
         items[5]["media_rows"][0]["rights_verified"] = True
