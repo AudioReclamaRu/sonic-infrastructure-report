@@ -1,0 +1,605 @@
+{
+  "schema": "studio-faq-sonic-branding-evidence/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source_candidate": {
+    "project_id": 29409891,
+    "mr": 167,
+    "ref": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "path": "ext/faq.php",
+    "provider_sha256": "adacbcb8c5dcdbcdd7f88505298a274957d7e9bd696f2a6cd93e81f37ba09cfa",
+    "provider_blob_id": "5d6e6464aeecf7c12ff908380cc740a41ffc2dfa",
+    "provider_bytes": 162412,
+    "decoded_bytes": 162412,
+    "method": "Single metadata plus base64 response; byte length verified, hash supplied by provider."
+  },
+  "previous_bridges": [
+    "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+    "research/attention/STUDIO_FAQ_PSYCHOACOUSTICS_EVIDENCE_2026-11-30.v1.json"
+  ],
+  "access_scope": "Official web pages and indexed author abstracts; not full articles, legal review or independent site tests.",
+  "sources": [
+    {
+      "id": "SB-S01",
+      "url": "https://www.repository.cam.ac.uk/items/903c50f3-6d66-4721-af94-7c037073b139",
+      "locator": "2026; Silas et al.; DOI 10.1037/aca0000870",
+      "access": "Indexed author abstract; direct fetch 429",
+      "finding": "90 sonic logos, 1860 participants: structural melodic complexity predicted recognition and sung recall differently. Apparent negative relation disappeared in joint models.",
+      "limit": "Not correct brand attribution, purchase or universal optimum.",
+      "existing": [
+        {
+          "path": "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+          "id": "PSY-P12"
+        }
+      ]
+    },
+    {
+      "id": "SB-S02",
+      "url": "https://cms.mus.cam.ac.uk/explore/sonic-logo-mem-explorer/",
+      "locator": "2026; Cambridge research project",
+      "access": "Institutional indexed page",
+      "finding": "Explorer of recognition and recall predictions, same study as SB-S01.",
+      "limit": "Not independent replication or validation of a new logo.",
+      "existing": []
+    },
+    {
+      "id": "SB-S03",
+      "url": "https://openurl.ebsco.com/contentitem/pdh%3A1991-26116-001",
+      "locator": "1991; Yalch; DOI 10.1037/0021-9010.76.2.268",
+      "access": "Indexed author abstract",
+      "finding": "Two experiments examine conditions in which musical slogans help memory and when they do not.",
+      "limit": "No universal gain or conversion. Full paper not examined.",
+      "existing": []
+    },
+    {
+      "id": "SB-S04",
+      "url": "https://www.tandfonline.com/doi/full/10.2501/S0021849906060491",
+      "locator": "2006; Allan",
+      "access": "Publisher indexed abstract",
+      "finding": "Experiment compares original lyrics, adapted lyrics, instrumental and no-music advertising on attention and memory.",
+      "limit": "Only design used; no uninspected effect sizes or sales claims.",
+      "existing": []
+    },
+    {
+      "id": "SB-S05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38827111/",
+      "locator": "2024-05-31; Ahmed et al.",
+      "access": "Indexed author abstract",
+      "finding": "Emphasis and pauses in spoken health information affect difficulty, comprehension and retention differently.",
+      "limit": "Not advertising research. No universal pause duration.",
+      "existing": []
+    },
+    {
+      "id": "SB-S06",
+      "url": "https://www.wipo.int/en/web/music",
+      "locator": "WIPO; music rights and uses",
+      "access": "Official page opened",
+      "finding": "Separate musical work, recorded performance and master rights; different uses may require different permissions.",
+      "limit": "Educational guidance, not a license or jurisdiction-specific legal advice.",
+      "existing": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "P-WIPO-MUSIC"
+        }
+      ]
+    },
+    {
+      "id": "SB-S07",
+      "url": "https://creativecommons.org/share-your-work/use-remix/cc-licenses/",
+      "locator": "CC license types",
+      "access": "Official indexed page",
+      "finding": "Commercial use, adaptation, attribution and share-alike conditions vary by license.",
+      "limit": "Read actual legal code/version and verify rights. This URL updates the existing guide route.",
+      "existing": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "P-CC-LICENSES"
+        }
+      ]
+    },
+    {
+      "id": "SB-S08",
+      "url": "https://creativecommons.org/faq/index.html",
+      "locator": "CC FAQ; combining and adapting",
+      "access": "Official indexed page",
+      "finding": "Under CC licenses timed synchronization of music with moving images is an adaptation.",
+      "limit": "CC rule, not a universal definition under every legal system.",
+      "existing": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "P-CC-FAQ"
+        }
+      ]
+    },
+    {
+      "id": "SB-S09",
+      "url": "https://www.uspto.gov/trademarks/soundmarks/trademark-sound-mark-examples",
+      "locator": "USPTO sound mark examples",
+      "access": "Official indexed page",
+      "finding": "Sound marks include notes, voices and nonmusical sounds; some listings are pending.",
+      "limit": "US examples only; not clearance or registration guarantee.",
+      "existing": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "P-USPTO"
+        }
+      ]
+    },
+    {
+      "id": "SB-S10",
+      "url": "https://iccwbo.org/business-solutions/the-icc-advertising-and-marketing-communications-code/",
+      "locator": "ICC Code, 2024 revision",
+      "access": "Official indexed HTML",
+      "finding": "International self-regulatory framework for responsible marketing.",
+      "limit": "Not national legislation or legal approval.",
+      "existing": []
+    },
+    {
+      "id": "SB-S11",
+      "url": "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation",
+      "locator": "FTC policy; 1984-11-23",
+      "access": "Official indexed policy text",
+      "finding": "Objective express/implied advertising claims require an adequate basis before dissemination in US FTC context.",
+      "limit": "Not Russian law; editorial reference only.",
+      "existing": []
+    },
+    {
+      "id": "SB-S12",
+      "url": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "locator": "First-party page; timing and language controls",
+      "access": "Web reader cached text, reported about five months old",
+      "finding": "Old copy says calculation never errs. Exact candidate ext/chronomer.php has corrected preliminary-estimate lead and explanation.",
+      "limit": "No current live or calculator function proof.",
+      "existing": []
+    }
+  ],
+  "rows": [
+    {
+      "anchor": "answer-sonic-logo-vs-jingle",
+      "source_ids": [
+        "SB-S01",
+        "SB-S03",
+        "SB-S09"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-043"
+        },
+        {
+          "path": "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.md"
+        }
+      ],
+      "addition": "Различать назначение, а не только длительность: звуковой логотип обозначает источник, джингл может кодировать имя, слоган или самостоятельное рекламное сообщение. У одного звука возможны обе функции; юридический звуковой знак — отдельный статус.",
+      "check": "Убрать словесную подсказку и отдельно проверить узнавание мотива, название бренда и воспроизведение слогана.",
+      "limit": "Нет универсальной границы длительности или автоматической регистрации.",
+      "title": "Чем звуковой логотип отличается от джингла?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-sonic-logo-vs-jingle",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-sound-bible",
+      "source_ids": [
+        "SB-S01",
+        "SB-S02",
+        "SB-S06"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-046"
+        },
+        {
+          "path": "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.md"
+        }
+      ],
+      "addition": "Версионировать музыкальную грамматику: неизменяемые признаки, допустимые варианты ритма, тембра и мелодии, мастер, производные, события интерфейса и права. Математические функции и фракталы полезны для воспроизводимого семейства звуков, но не доказывают психологический эффект.",
+      "check": "Матрица variant_id × событие × носитель × аудио SHA × права × ожидаемый ответ. Проверить варианты и различимость на целевых устройствах.",
+      "limit": "Предлагаемый брендбук; генератор и эксперимент ещё не реализованы в этом цикле.",
+      "title": "Что включить в звуковую айдентику бренда?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-sound-bible",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-audio-branding-test",
+      "source_ids": [
+        "SB-S01",
+        "SB-S02",
+        "SB-S03"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-044"
+        },
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-048"
+        },
+        {
+          "path": "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+          "id": "PSY-P12"
+        },
+        {
+          "path": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+        }
+      ],
+      "addition": "Узнавание ранее слышанной мелодии, свободное название бренда, пропевание мотива и симпатия — разные измерения. В исследовании 2026 года сложность мелодии соотносилась с узнаваемостью и воспроизводимостью по-разному; не заменять правильную атрибуцию уверенностью, что звук знаком.",
+      "check": "Заранее выбрать первичную метрику; отдельно фиксировать правильное и ложное узнавание, верное название бренда и воспроизведение мелодии. См. E4 ниже.",
+      "limit": "Не считать знакомость доказанным эффектом брендинга или продаж.",
+      "title": "Как измерить узнаваемость звукового бренда, а не просто оценить «нравится»?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-audio-branding-test",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-silence-in-spot",
+      "source_ids": [
+        "SB-S05",
+        "SB-S04"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-014"
+        },
+        {
+          "path": "guides/audio-advertising-production.md"
+        }
+      ],
+      "addition": "Пауза может обозначить смысловую границу или контраст, но её эффект зависит от задачи. В исследовании подачи медицинской информации паузы и акценты влияли на понимание, субъективную трудность и память неодинаково. Для рекламы это основание испытать варианты, а не переносить результат напрямую.",
+      "check": "Сравнить одинаковый смысл и хронометраж с разной организацией паузы; заранее выбрать точность пересказа, отдельно фиксировать восприятие паузы как сбоя.",
+      "limit": "Не утверждать оптимальную длительность паузы или рост эффективности.",
+      "title": "Может ли пауза быть частью фирменного звукового стиля?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-silence-in-spot",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-radio-first-seconds",
+      "source_ids": [
+        "SB-S04",
+        "SB-S03"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-014"
+        },
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-001"
+        }
+      ],
+      "addition": "Сначала формулировать, что должен понять слушатель, затем выбирать вступление, контраст и голос. В исследованиях музыки в рекламе внимание и память оценивались раздельно. Не считать громкость доказательством внимания.",
+      "check": "Одинаковый оффер и голос, две версии начала; случайный порядок, свободный пересказ после одного добровольного прослушивания, контроль громкости и комфорта.",
+      "limit": "Нет гарантии продаж, универсального количества секунд или стимула.",
+      "title": "Как удержать внимание слушателя в первые секунды аудиорекламы?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-radio-first-seconds",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-fifteen-seconds",
+      "source_ids": [
+        "SB-S12",
+        "SB-S05"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-010"
+        },
+        {
+          "path": "guides/chronomer-timing.md"
+        },
+        {
+          "path": "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        }
+      ],
+      "addition": "Хрономер даёт предварительную оценку. Развернуть числа, сокращения, адреса и имена в фактически произносимую форму; учесть язык, паузы, обязательные сведения и место звуковой подписи. Проверять итоговую длительность реальным прочтением и экспортом.",
+      "check": "Сравнить оценку сервиса с записью; signed error = measured_seconds − estimate_seconds. Не сокращать обязательные сведения без согласования.",
+      "limit": "Точная арифметика модели не доказывает точность прогноза. Функциональность калькулятора не проверена.",
+      "title": "Сколько слов помещается в 15-секундный радиоролик?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-fifteen-seconds",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-audio-cta",
+      "source_ids": [
+        "SB-S03",
+        "SB-S10"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-005"
+        },
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-009"
+        }
+      ],
+      "addition": "Призыв к действию должен сохранять понятный маршрут без визуальной подсказки: кому адресован, что сделать и куда обратиться. Запоминаемость слогана не гарантирует правильность адреса или действия.",
+      "check": "После одного прослушивания попросить назвать действие и адрес/название, оценить точность по заранее утверждённому ключу; не отправлять реальные заказы.",
+      "limit": "Редакционная проверка, не доказательство конверсии.",
+      "title": "Как формулировать призыв к действию в звуковой рекламе?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-audio-cta",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-ad-evidence",
+      "source_ids": [
+        "SB-S10",
+        "SB-S11"
+      ],
+      "refs": [
+        {
+          "path": "standards/responsible-release.md"
+        },
+        {
+          "path": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+          "id": "BRS-CQ-011"
+        }
+      ],
+      "addition": "До распространения проверяемого рекламного утверждения фиксировать его точный текст, критерий и объект сравнения, период, источник и ответственного. FTC иллюстрирует принцип предварительного подтверждения для США; ICC — отдельный международный саморегуляторный ориентир.",
+      "check": "Проверить совпадение смысла и охвата с доказательством. Спорные формулировки передавать профильному специалисту.",
+      "limit": "Не применять политику США как закон РФ; правовая приёмка по рынку отдельно.",
+      "title": "Как отличать убедительный рекламный текст от необоснованных превосходных степеней?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-ad-evidence",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-royalty-free",
+      "source_ids": [
+        "SB-S06",
+        "SB-S07",
+        "SB-S08"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-052"
+        },
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-131"
+        }
+      ],
+      "addition": "Термин royalty-free не раскрывает всех разрешённых использований. В лицензиях CC ограничения NC касаются коммерческого использования, ND — распространения адаптаций, а синхронизация музыки с движущимся изображением считается адаптацией для целей CC.",
+      "check": "Фиксировать источник, правообладателя, версию лицензии, срок, территории, рекламу, модификации, синхронизацию, credit и дополнительные права.",
+      "limit": "Не юридическое заключение. Метка CC не доказывает полномочия загрузившего материал.",
+      "title": "Означает ли royalty-free, что музыку можно использовать где угодно?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-royalty-free",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-custom-music",
+      "source_ids": [
+        "SB-S06",
+        "SB-S07"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-045"
+        },
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-053"
+        },
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-055"
+        },
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-135"
+        }
+      ],
+      "addition": "В заказной музыке отдельно согласовать произведение, исполнение, мастер, сторонние сэмплы, отдельные дорожки и разрешённые использования. Передача файла и право использования — разные результаты.",
+      "check": "Матрица asset × right holder × permission × territory × term × use; сопоставить договор, версии файлов и условия сторонних материалов.",
+      "limit": "Не обещать переход всех прав или поставку stems в каждом заказе.",
+      "title": "Что необходимо согласовать при заказе музыки специально для бренда?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-custom-music",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-corporate-hymn",
+      "source_ids": [
+        "SB-S03",
+        "SB-S06"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-054"
+        },
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-045"
+        }
+      ],
+      "addition": "Разделять внутреннюю песню как добровольный культурный объект и рекламную форму. Критерии — понятность истории, уместность события, добровольная готовность повторного прослушивания и согласованные права. Исследование джинглов о памяти не доказывает вовлечённость сотрудников.",
+      "check": "Добровольная проба с представителями аудитории: смысл текста, уместность, удобство исполнения; отдельная проверка прав на мероприятия и видео.",
+      "limit": "Производственная гипотеза, не доказанная методика роста вовлечённости.",
+      "title": "Когда корпоративная песня работает на компанию, а когда звучит неуместно?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-corporate-hymn",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-music-originality",
+      "source_ids": [
+        "SB-S06",
+        "SB-S09",
+        "SB-S01"
+      ],
+      "refs": [
+        {
+          "path": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+          "id": "SMR-CQ-045"
+        },
+        {
+          "path": "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.md"
+        },
+        {
+          "path": "standards/voice-provenance-passport.md"
+        }
+      ],
+      "addition": "Различать происхождение композиции, субъективное сходство, юридическую проверку прав и способность различать звуки. Документировать версию генератора или исходный проект, использованные материалы и историю изменений. Вычислимость и новая запись не доказывают правовую оригинальность.",
+      "check": "Сохранить происхождение и хеши, выполнить поиск сходств и слепое различение, затем отдельную юридическую оценку перед регистрацией/масштабным использованием.",
+      "limit": "Поиск сходств не гарантирует отсутствие претензий; реестр США не мировой реестр.",
+      "title": "Как оценивать оригинальность аудиобрендинга и музыкального мотива?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-music-originality",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    }
+  ],
+  "experiment": {
+    "id": "PSY-E4-ATTRIBUTION-SPEC",
+    "extends": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+    "status": "PROPOSED_NOT_EXECUTED",
+    "primary_choice": "Pre-register one of correct unprompted brand attribution for the brand-identity goal or the existing E4 recognition measure for the memory goal.",
+    "metrics": {
+      "hit_rate": "Recognized target trials / target trials",
+      "false_alarm_rate": "Recognized lure trials / lure trials",
+      "correct_attribution_rate": "Correct brand named unprompted / target trials, including don't know",
+      "false_test_brand_attribution_rate": "Lure trials incorrectly attributed to an experimental brand / lure trials",
+      "melodic_recall": "Independent blind scoring rubric fixed before data; do not infer from recognition or attribution.",
+      "preference": "Separate secondary rating."
+    },
+    "protocol": "Rights-cleared sounds, matched levels, counterbalanced order, fixed exposure/delay and target/lure sets. Capture prior familiarity. Separate recognition and brand naming prompts/order to avoid cueing; count independent participants, not trials, for inference. Use E4 for power and intervals.",
+    "falsifier": "Higher familiarity/recognition without higher correct attribution, or increased confusion or discomfort, does not justify a claim of improved brand identity.",
+    "synthetic_only": {
+      "warning": "Fabricated fixture for arithmetic only, zero human trials.",
+      "trials": [
+        {
+          "id": "T01",
+          "target": true,
+          "recognized": true,
+          "brand_correct": true,
+          "attributed_test_brand": true
+        },
+        {
+          "id": "T02",
+          "target": true,
+          "recognized": true,
+          "brand_correct": true,
+          "attributed_test_brand": true
+        },
+        {
+          "id": "T03",
+          "target": true,
+          "recognized": true,
+          "brand_correct": false,
+          "attributed_test_brand": false
+        },
+        {
+          "id": "T04",
+          "target": true,
+          "recognized": false,
+          "brand_correct": false,
+          "attributed_test_brand": false
+        },
+        {
+          "id": "T05",
+          "target": false,
+          "recognized": true,
+          "brand_correct": false,
+          "attributed_test_brand": true
+        },
+        {
+          "id": "T06",
+          "target": false,
+          "recognized": false,
+          "brand_correct": false,
+          "attributed_test_brand": false
+        },
+        {
+          "id": "T07",
+          "target": false,
+          "recognized": false,
+          "brand_correct": false,
+          "attributed_test_brand": false
+        },
+        {
+          "id": "T08",
+          "target": false,
+          "recognized": false,
+          "brand_correct": false,
+          "attributed_test_brand": false
+        }
+      ],
+      "expected": {
+        "targets": 4,
+        "lures": 4,
+        "hit_rate": 0.75,
+        "false_alarm_rate": 0.25,
+        "correct_attribution_rate": 0.5,
+        "false_test_brand_attribution_rate": 0.25
+      },
+      "actual": {
+        "targets": 4,
+        "lures": 4,
+        "hit_rate": 0.75,
+        "false_alarm_rate": 0.25,
+        "correct_attribution_rate": 0.5,
+        "false_test_brand_attribution_rate": 0.25
+      },
+      "fixtures": [
+        {
+          "id": "F1",
+          "pass": true
+        },
+        {
+          "id": "F2",
+          "pass": true
+        },
+        {
+          "id": "F3",
+          "pass": true
+        },
+        {
+          "id": "F4",
+          "pass": true
+        },
+        {
+          "id": "F5",
+          "pass": true
+        }
+      ],
+      "replay_logic": "function score(t){if(new Set(t.map(x=>x.id)).size!==t.length)throw Error(\"duplicate trial\");for(const x of t)if([\"target\",\"recognized\",\"brand_correct\",\"attributed_test_brand\"].some(k=>typeof x[k]!==\"boolean\")||(!x.target&&x.brand_correct)||(x.brand_correct&&!x.attributed_test_brand))throw Error(\"invalid trial\");const a=t.filter(x=>x.target),b=t.filter(x=>!x.target);if(!a.length||!b.length)throw Error(\"missing target/lure group\");return {targets:a.length,lures:b.length,hit_rate:a.filter(x=>x.recognized).length/a.length,false_alarm_rate:b.filter(x=>x.recognized).length/b.length,correct_attribution_rate:a.filter(x=>x.brand_correct).length/a.length,false_test_brand_attribution_rate:b.filter(x=>x.attributed_test_brand).length/b.length};}"
+    }
+  },
+  "chronomer": {
+    "source_candidate": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "source_file": "ext/chronomer.php",
+    "status": "SOURCE_CORRECTED_LIVE_NOT_VERIFIED",
+    "cached_route": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+    "candidate_lead": "Онлайн-инструмент для предварительной оценки времени звучания текста с учётом темпа и выбранного языка",
+    "candidate_detail": "Ориентир 2 слова в секунду с оговоркой языка, темпа, пауз, интонации и чтения чисел/названий; контрольное произнесение",
+    "note": "Не дублировать уже исправленные формулировки в MR !167. Функциональный тест и live остаются открытыми."
+  },
+  "qa": {
+    "new_anchors": 12,
+    "cumulative_unique_anchors": 32,
+    "no_overlap": true,
+    "linked_repository_files_exist": true,
+    "referenced_record_ids_checked": true,
+    "source_ids_resolved": true,
+    "synthetic_metric_fixtures_passed": 5,
+    "human_trials": 0,
+    "semantic_review": "PENDING",
+    "live_verified": false
+  },
+  "release": "HOLD"
+}
