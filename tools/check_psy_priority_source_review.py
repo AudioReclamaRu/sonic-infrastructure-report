@@ -108,7 +108,7 @@ def validate(root: Path = ROOT, sources=None) -> list[str]:
         negative_rules = {
             "PSY-P11": ("decreased", "improved"),
             "PSY-P13": ("null attractiveness", "non-significant"),
-            "PSY-P19": ("not establish", "not justify"),
+            "PSY-P19": ("not establish", "nor justify"),
             "PSY-P23": ("no statistically significant",),
             "PSY-P24": ("size condition was null", "could not exclude"),
         }
