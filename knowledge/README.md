@@ -90,3 +90,9 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/SOURCE_AND_EDITORIAL_PROVENANCE.m
 Используй [инструкцию по добавлению и проверке](INGESTION_AND_RELEASE_PLAYBOOK.md). Новое знание проходит: проверка дубля → source-to-claim → собственный ответ → валидатор и тесты → PR/CI → безрисковый merge. Уточнения и опровержения не скрываются.
 
 **Критический запрет:** никакой автоматической синхронизации с официальным сайтом, CRM, CMS, sitemap, robots, аудиоплеером и никакого несогласованного деплоя.
+
+## От задачи клиента к доказанному контексту портфолио
+
+[16 типов результата и восемь стоп-сценариев](PORTFOLIO_TASK_ROUTE_MAP.v1.json) · [руководство](../guides/corporate-multimedia-production.ru.md) · [read-only маршрутизатор](../tools/portfolio_task_router.py). Выбери явный task ID или точную нормализованную бытовую формулировку. Неизвестный или смешанный запрос даёт HOLD. Кейсы и пределы извлекаются из существующих реестров; отдельные записи для гимнов и иноязычных аудиогидов не имеют связанного именного кейса. Это не внешняя публикация и не доказательство актуальных цен/прав/результатов.
+
+`python tools/portfolio_task_router.py --task presentation_narration` · `python tools/portfolio_task_router.py --check`.

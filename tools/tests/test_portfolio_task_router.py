@@ -1,0 +1,97 @@
+"""Offline route and anti-overclaim regressions."""
+import copy
+import unittest
+from tools.portfolio_task_router import ROOT, FILES, Resolver, read, load
+
+class PortfolioTaskTests(unittest.TestCase):
+    def setUp(self):
+        self.items = [read(ROOT, p) for p in FILES]
+        self.r = Resolver(*self.items)
+
+    def test_all_task_examples(self):
+        for t in self.r.tasks.values():
+            for value in [t["id"], *t["aliases"]]:
+                result = self.r.resolve(value)
+                self.assertEqual(result["task_id"], t["id"])
+                self.assertEqual(result["route"]["id"], t["route_id"])
+                self.assertEqual([x["id"] for x in result["cases"]], t["case_ids"])
+                self.assertFalse(result["policy"]["ready_to_publish"])
+                self.assertFalse(result["route"]["live_verified"])
+                self.assertTrue(all(x["scope_limit"] for x in result["cases"]))
+
+    def test_all_hold_examples(self):
+        for t in self.r.holds.values():
+            for value in [t["id"], *t["aliases"]]:
+                result = self.r.resolve(value)
+                self.assertEqual(result["status"], "HOLD_SCOPE_OR_TERMS")
+                self.assertIsNone(result["route"])
+                self.assertEqual(result["cases"], [])
+
+    def test_unknown_or_mixed(self):
+        for value in ["", "неизвестное задание", "озвучить презентацию и установить атс"]:
+            self.assertEqual(self.r.resolve(value)["status"], "HOLD_UNMAPPED_OR_MIXED")
+            self.assertIsNone(self.r.resolve(value)["route"])
+
+    def test_normalization(self):
+        self.assertEqual(self.r.resolve("  ОЗВУЧИТЬ   ПРЕЗЕНТАЦИЮ? ")["task_id"], "presentation_narration")
+
+    def test_distinct_routes(self):
+        a = [self.r.resolve(t) for t in ("presentation_narration", "full_video", "corporate_song")]
+        self.assertEqual(len({x["route"]["url"] for x in a}), 3)
+        self.assertEqual(a[-1]["cases"], [])
+
+    def test_multilingual_audioguide(self):
+        a = self.r.resolve("multilingual_audioguide")
+        self.assertEqual(a["cases"], [])
+        self.assertTrue(any(x["kind"] == "OWNER_ATTESTED" for x in a["sources"]))
+
+    def test_bad_case_rejected(self):
+        items = copy.deepcopy(self.items)
+        t = next(x for x in items[0]["tasks"] if x["id"] == "corporate_song")
+        t["case_ids"] = ["CASE-024"]
+        t["evidence_mode"] = "FIRST_PARTY_CONTEXT"
+        with self.assertRaisesRegex(ValueError, "unrelated case"):
+            Resolver(*items)
+
+    def test_duplicate_alias_rejected(self):
+        items = copy.deepcopy(self.items)
+        items[0]["holds"][0]["aliases"].append(items[0]["tasks"][0]["aliases"][0])
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            Resolver(*items)
+
+    def test_unknown_source_rejected(self):
+        items = copy.deepcopy(self.items)
+        next(x for x in items[2]["projects"] if x["id"] == "CASE-022")["source_ids"] = ["MISSING"]
+        with self.assertRaisesRegex(ValueError, "unknown source"):
+            Resolver(*items)
+
+    def test_product_or_external_route_rejected(self):
+        for url in ["https://audio.plus/", "https://example.com/order", "https://www.audio-reclama.ru/audioplus/"]:
+            items = copy.deepcopy(self.items)
+            next(x for x in items[4]["routes"] if x["id"] == "presentation_voiceover_production")["destination_url"] = url
+            with self.assertRaisesRegex(ValueError, "unsafe service"):
+                Resolver(*items)
+
+    def test_publication_not_promoted(self):
+        items = copy.deepcopy(self.items)
+        items[0]["policy"]["ready_to_publish"] = True
+        with self.assertRaisesRegex(ValueError, "unsafe contract"):
+            Resolver(*items)
+
+    def test_erased_scope_rejected(self):
+        items = copy.deepcopy(self.items)
+        next(x for x in items[2]["projects"] if x["id"] == "CASE-022")["scope_limit"] = ""
+        with self.assertRaisesRegex(ValueError, "re-review"):
+            Resolver(*items)
+
+    def test_hold_destination_rejected(self):
+        items = copy.deepcopy(self.items)
+        items[0]["holds"][0]["destination_url"] = "https://example.com/"
+        with self.assertRaisesRegex(ValueError, "unsafe hold"):
+            Resolver(*items)
+
+    def test_file_backed(self):
+        self.assertEqual(len(load().tasks), 16)
+
+if __name__ == "__main__":
+    unittest.main()
