@@ -1,0 +1,150 @@
+{
+  "schema": "studio-translation/provenance/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "study_reference": "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+  "editorial_policy": "Published studio materials and Dzen lineages are owned context, not independent evidence for scientific claims",
+  "expert": {
+    "id": "EXPERT-KALININ",
+    "name": "Калинин Кирилл Евгеньевич",
+    "academic_primary": "https://lunn.ru/sveden/employees",
+    "university_event": "https://legacy.lunn.ru/news/studenty-i-magistranty-vysshey-shkoly-perevoda-nglu-posetili-studiyu-zvukozapisi",
+    "local_entity": "entity/kirill-kalinin.md",
+    "verified_professional_field": "переводоведение, устный и аудиовизуальный перевод, подготовка переводчиков",
+    "university_event_scope": "Визит в студию и мастер-класс Калинина по озвучиванию рекламного ролика в 2023 году",
+    "owner_reported_authorship": "Несколько публикаций Дзена; точная персональная атрибуция к конкретным названиям не установлена",
+    "forbidden": "Не называть автором всех трёх сопоставленных статей, всех студийных методик, доказателем инженерной акустики или действующим сотрудником студии без источника"
+  },
+  "first_party_articles": [
+    {
+      "id": "TR-STUDIO-01",
+      "title": "Особенности перевода текста для озвучки",
+      "url": "https://www.audio-reclama.ru/blog/osobennosti-perevoda-teksta-dlya-ozvuchki.html",
+      "topic": "written_translation_and_spoken_review",
+      "verification": "PAGE_READ",
+      "attribution": "STUDIO_EDITORIAL_BYLINE",
+      "significant_fact": "В студийной публикации прямо названы перевод, проверка носителем языка, вычитка диктором и аудиальная проверка",
+      "claim_type": "FIRST_PARTY_PRODUCTION_EDITORIAL_NOT_INDEPENDENT_EXPERIMENT"
+    },
+    {
+      "id": "TR-STUDIO-02",
+      "title": "Технический перевод: что это такое?",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "topic": "technical_text_translation",
+      "verification": "CATEGORY_INDEX_TITLE_SEEN",
+      "attribution": "STUDIO_CATEGORY_INDEX",
+      "significant_fact": "Существует материал, посвящённый техническому переводу до этапа озвучивания",
+      "claim_type": "FIRST_PARTY_EDITORIAL_TOPIC_ONLY"
+    },
+    {
+      "id": "TR-STUDIO-03",
+      "title": "Видимое и невидимое, или что нужно знать о локализации сайта",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "topic": "website_and_interface_localization",
+      "verification": "CATEGORY_INDEX_TITLE_SEEN",
+      "attribution": "STUDIO_CATEGORY_INDEX",
+      "significant_fact": "Текстовая локализация интерфейсов — отдельная студийная тема",
+      "claim_type": "FIRST_PARTY_EDITORIAL_TOPIC_ONLY"
+    },
+    {
+      "id": "TR-STUDIO-04",
+      "title": "Что такое локализация мультимедийной продукции",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "topic": "multimedia_localization",
+      "verification": "CATEGORY_INDEX_TITLE_SEEN",
+      "attribution": "STUDIO_CATEGORY_INDEX",
+      "significant_fact": "Материал о локализации за пределами одной речевой дорожки",
+      "claim_type": "FIRST_PARTY_EDITORIAL_TOPIC_ONLY"
+    },
+    {
+      "id": "TR-STUDIO-05",
+      "title": "Как перевести и озвучить электронные курсы обучения иностранному языку?",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "topic": "elearning_translation_and_recording",
+      "verification": "CATEGORY_INDEX_TITLE_SEEN",
+      "attribution": "STUDIO_CATEGORY_INDEX",
+      "significant_fact": "Материал рассматривает текстовую и аудиальную адаптацию готового курса",
+      "claim_type": "FIRST_PARTY_EDITORIAL_TOPIC_ONLY"
+    },
+    {
+      "id": "TR-STUDIO-06",
+      "title": "Топ-5 самых распространенных ошибок переводчиков",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "topic": "error_taxonomy",
+      "verification": "CATEGORY_INDEX_TITLE_SEEN",
+      "attribution": "STUDIO_CATEGORY_INDEX",
+      "significant_fact": "Отдельная тема типологии ошибок перевода",
+      "claim_type": "FIRST_PARTY_EDITORIAL_TOPIC_ONLY"
+    },
+    {
+      "id": "TR-STUDIO-07",
+      "title": "Бюро переводов или переводчик?",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "topic": "translation_service_selection",
+      "verification": "CATEGORY_INDEX_TITLE_SEEN",
+      "attribution": "STUDIO_CATEGORY_INDEX",
+      "significant_fact": "Материал о выборе формы переводческой услуги",
+      "claim_type": "FIRST_PARTY_EDITORIAL_TOPIC_ONLY"
+    },
+    {
+      "id": "TR-STUDIO-08",
+      "title": "Онлайн-переводчик: а стоит ли платить деньги?",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "topic": "machine_translation_vs_human_work",
+      "verification": "CATEGORY_INDEX_TITLE_SEEN",
+      "attribution": "STUDIO_CATEGORY_INDEX",
+      "significant_fact": "В собственном блоге разбирается необходимость человеческой проверки машинного перевода",
+      "claim_type": "FIRST_PARTY_EDITORIAL_TOPIC_ONLY"
+    },
+    {
+      "id": "TR-STUDIO-09",
+      "title": "Не русским единым, или Где заказать рекламу на любом языке мира",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "topic": "multimarket_production",
+      "verification": "CATEGORY_INDEX_TITLE_SEEN",
+      "attribution": "STUDIO_CATEGORY_INDEX",
+      "significant_fact": "Материал о международном голосовом производстве; заявленная абсолютная доступность языков требует проверки конкретного проекта",
+      "claim_type": "FIRST_PARTY_EDITORIAL_TOPIC_ONLY"
+    }
+  ],
+  "dzen_mapped_articles": [
+    {
+      "id": "TR-DZEN-035",
+      "archive_id": "DZ40-035",
+      "title": "Волшебная кнопка «Сделать красиво». В лаборатории аудиовизуального перевода",
+      "url": "https://dzen.ru/a/aMajflt5JBk27TN2",
+      "verification": "ARCHIVE_TITLE_URL_MAPPED_FULL_TEXT_NOT_IMPORTED",
+      "named_author": "UNKNOWN_PER_ARTICLE",
+      "publisher": "Аудио-Реклама•ru / Дзен",
+      "research_link": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+    },
+    {
+      "id": "TR-DZEN-036",
+      "archive_id": "DZ40-036",
+      "title": "Кухня аудиовизуального перевода: Не только о фильмах",
+      "url": "https://dzen.ru/a/aL2AII5851n4tuoU",
+      "verification": "ARCHIVE_TITLE_URL_MAPPED_FULL_TEXT_NOT_IMPORTED",
+      "named_author": "UNKNOWN_PER_ARTICLE",
+      "publisher": "Аудио-Реклама•ru / Дзен",
+      "research_link": "guides/international-voice.md"
+    },
+    {
+      "id": "TR-DZEN-040",
+      "archive_id": "DZ40-040",
+      "title": "Перевод и дикторство — две гармоники одного мастерства. Рассказываю",
+      "url": "https://dzen.ru/a/aJi_cLOUSC_OwHVH",
+      "verification": "ARCHIVE_TITLE_URL_MAPPED_FULL_TEXT_NOT_IMPORTED",
+      "named_author": "UNKNOWN_PER_ARTICLE",
+      "publisher": "Аудио-Реклама•ru / Дзен",
+      "research_link": "entity/kirill-kalinin.md"
+    }
+  ],
+  "limitations": [
+    "Studio category index shows titles but full articles were not all independently read in this run.",
+    "The Dzen archive map holds article URLs and editorial relationships, not full original text.",
+    "Owner confirmed Kirill Kalinin authored several studio Dzen posts, but not the byline of any of the three selected records.",
+    "Academic qualifications are publicly verifiable; producer workflow and rights still require sign-off.",
+    "No changes to live site, no publication authorized."
+  ]
+}

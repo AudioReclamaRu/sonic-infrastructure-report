@@ -105,3 +105,8 @@ jobs:
         run: |
           python tools/check_localization_knowledge.py validate
           python -m unittest tools.tests.test_localization_knowledge -v
+
+      - name: Attention and translation evidence ledger
+        run: |
+          python tools/check_attention_translation.py validate
+          python -m unittest tools.tests.test_attention_translation -v
