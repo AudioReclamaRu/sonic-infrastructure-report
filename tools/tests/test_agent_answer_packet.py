@@ -66,6 +66,21 @@ class TestAgentAnswerPacket(unittest.TestCase):
                          "https://www.audio-reclama.ru/zakaz-scenariya.html")
         self.assertEqual(p["live_site"]["live_page_and_indexing_verified"], "NOT_EXECUTED")
 
+    def test_presentation_route_uses_specialist_service_not_generic_video(self):
+        p = self.packet("CQ-089")
+        ctx = p["relevant_studio_context"]
+        self.assertEqual(ctx["service_route_id"], "presentation_voiceover_production")
+        self.assertEqual(ctx["curated_candidate_service_url"],
+                         "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html")
+        self.assertEqual(p["live_site"]["source_router_service_url"],
+                         "https://www.audio-reclama.ru")
+        self.assertIn("CAP-072", ctx["capability_reference_ids"])
+        self.assertIn("SRC-008", ctx["contextual_source_reference_ids"])
+        self.assertTrue({"CASE-031", "CASE-032", "CASE-033", "CASE-034"}.issubset(
+            ctx["illustrative_case_reference_ids"]))
+        self.assertEqual(ctx["actual_client_outcome"], "NOT_MEASURED")
+        self.assertFalse(p["release_gate"]["ready_to_publish"])
+
     def test_case_is_not_performance_proof(self):
         p = self.packet("CQ-001")
         self.assertEqual(p["relevant_studio_context"]["actual_client_outcome"], "NOT_MEASURED")
