@@ -85,6 +85,11 @@ jobs:
         run: |
           python -m unittest tools.tests.test_psy_masking_ab_lab -v
 
+      - name: Priority psychoacoustic source reading and counterevidence regressions
+        run: |
+          python tools/check_psy_priority_source_review.py validate
+          python -m unittest tools.tests.test_psy_priority_source_review -v
+
       - name: Psychoacoustic source claims, negative findings and safety blockers
         run: |
           python tools/check_psy_source_claim_audit.py validate
