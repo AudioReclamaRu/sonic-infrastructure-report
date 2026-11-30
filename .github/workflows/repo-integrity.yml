@@ -162,3 +162,8 @@ jobs:
         run: |
           python tools/check_voice_masking.py validate
           python -m unittest tools.tests.test_voice_masking -v
+
+      - name: Sonic music and voice-rights knowledge
+        run: |
+          python tools/check_sonic_music_rights.py validate
+          python -m unittest tools.tests.test_sonic_music_rights -v
