@@ -38,10 +38,22 @@ def check(data: dict) -> list[str]:
         errors.append("Telegram checkpoint inconsistent with observed IDs")
     if kg.get("baseline_status") != "MAX_PUBLIC_PREVIEW_PERMALINK_OBSERVED_NOT_COMPLETE_ARCHIVE":
         errors.append("unverified completeness promotion")
-    if n52.get("verified_public_primary") is not None or n52.get("permalink_template") is not None:
-        errors.append("N52 identity cannot be guessed from lookalike channels")
-    if n52.get("primary_access") != "SOURCE_URL_UNRESOLVED_2026-11-30":
-        errors.append("N52 source verification was promoted without evidence")
+    if n52.get("verified_public_primary") != "https://t.me/Nizhny_N52":
+        errors.append("N52 owner-confirmed channel identity drift")
+    if n52.get("permalink_template") != "https://t.me/Nizhny_N52/{message_id}":
+        errors.append("N52 permalink pattern drift")
+    if n52.get("owner_confirmation") != "OWNER_PROVIDED_EXACT_URL_2026-11-30":
+        errors.append("N52 owner confirmation missing")
+    if n52.get("primary_access") != "OWNER_CONFIRMED_LINK_PUBLIC_CHANNEL_PAGE_FETCHED_2026-11-30":
+        errors.append("N52 channel access status is unsupported")
+    if n52.get("public_preview_url") != "https://t.me/s/Nizhny_N52":
+        errors.append("N52 public preview URL drift")
+    if n52.get("public_displayed_title") != "Рай":
+        errors.append("N52 observed public display name drift")
+    if n52.get("baseline_last_seen_message_id") is not None or n52.get("observed_public_permalink_ids") != []:
+        errors.append("N52 cannot invent a message cursor or post ID without retrieval")
+    if n52.get("baseline_status") != "CHANNEL_LANDING_PAGE_ONLY_NO_POSTS_VERIFIED":
+        errors.append("N52 post verification was promoted without evidence")
     if n52.get("account_subscription") != "NOT_PERFORMED":
         errors.append("N52 subscription claim unsupported")
     if not str(n52.get("editorial_gate", "")).startswith("Independent N52 process"):
@@ -70,7 +82,7 @@ def main() -> int:
     if errors:
         print("Editorial live source contract FAILED:", len(errors))
         return 1
-    print("Editorial live sources PASS: Culture of Voice verified; N52 URL unresolved and safe.")
+    print("Editorial live sources PASS: Culture of Voice public preview; N52 owner-confirmed URL with post contents NOT READ.")
     return 0
 
 
