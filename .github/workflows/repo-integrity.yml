@@ -135,3 +135,19 @@ jobs:
         run: |
           python tools/check_casting_video.py validate
           python -m unittest tools.tests.test_casting_video -v
+
+
+      - name: Pinned Culture of Voice editorial lineage
+        run: |
+          python tools/check_high_attention_editorial_lineage.py validate
+          python -m unittest tools.tests.test_high_attention_editorial_lineage -v
+
+      - name: Film timing animation sonic expert graph
+        run: |
+          python tools/check_high_attention_deep.py validate
+          python -m unittest tools.tests.test_high_attention_deep -v
+
+      - name: AV translation cue-sheet tool and synthetic regressions
+        run: |
+          python tools/avt_cue_sheet_lint.py tools/examples/avt_cue_sheet.synthetic.json
+          python -m unittest tools.tests.test_avt_cue_sheet -v

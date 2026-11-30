@@ -1,0 +1,106 @@
+{
+  "schema": "studio-kb/culture-of-voice-high-attention-lineage/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "source": {
+    "repository": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+    "commit_sha": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+    "archive_bridge": "knowledge/DZEN_20261126_V2_SOURCE_BRIDGE.v1.json",
+    "direct_files_fetched": "2026-11-30",
+    "live_dzen_fulltext_checked": "NOT_EXECUTED"
+  },
+  "scope": "PINNED_FIRST_PARTY_EDITORIAL_CORPUS",
+  "status": "REVIEW_DRAFT_ARCHIVE_READ_NOT_LIVE_DZEN_VERIFIED",
+  "citation_policy": "Archive text is first-party statement, not primary scientific evidence. Do not copy full originals into this knowledge repository.",
+  "articles": [
+    {
+      "id": "KGL-AVT-001",
+      "post_id": "aL2AII5851n4tuoU",
+      "title": "Кухня аудиовизуального перевода: Не только о фильмах",
+      "linked_clusters": [
+        "FILM",
+        "TIME"
+      ],
+      "linked_decision_cards": [
+        "HTK-001",
+        "HTK-003",
+        "HTK-010"
+      ],
+      "editorial_thesis": "Аудиовизуальный перевод требует читать текст одновременно как речь, время, изображение, музыку и актёрское действие.",
+      "use_in_knowledge": "Отсюда выводить необходимость таймкодной колонки и смысловой адаптации при локализации; сверять конкретные нормативные требования отдельно.",
+      "unsafe_historical_claims": [
+        "Процентное универсальное изменение длины русского и английского текста без отдельной выборки считать авторской эвристикой, а не технической нормой."
+      ],
+      "author_status": "ARCHIVE_FRONTMATTER_COMPANY_CHANNEL_NOT_PERSONAL_BYLINE_CONFIRMED",
+      "original_url": "https://dzen.ru/a/aL2AII5851n4tuoU",
+      "archive_path": "research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md",
+      "archive_blob_sha": "6b408fe015880fee85f36f5ff2cdc30841f46621",
+      "archive_report_state": "FULL",
+      "full_archived_body_available": true,
+      "live_version_compared": false,
+      "editorial_claim_status": "FIRST_PARTY_ARCHIVED_POSITION_NOT_INDEPENDENT_NORM",
+      "used_as_scientific_evidence": false,
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "KGL-ANIM-002",
+      "post_id": "am3Qi0UQRRD5eJYl",
+      "title": "Почему некоторые мультяшные герои живут дольше людей?",
+      "linked_clusters": [
+        "ANIM",
+        "FILM"
+      ],
+      "linked_decision_cards": [
+        "HTK-015",
+        "HTK-016",
+        "HTK-018"
+      ],
+      "editorial_thesis": "Голос персонажа определяется в ансамбле других персонажей и сцен, а не одним идеальным изолированным демо.",
+      "use_in_knowledge": "Связывать пасспорт роли, ансамблевый кастинг, референсы и проверку совместной сцены.",
+      "unsafe_historical_claims": [
+        "Публикация упоминает персонажей «Лудлвилль»; публичное редакционное описание не является автоматическим разрешением использовать чужие изображения, видеоматериал или аудиодорожки в новом продукте.",
+        "Долголетнюю узнаваемость персонажа нельзя утверждать заранее или выводить из одного кастинга."
+      ],
+      "author_status": "ARCHIVE_FRONTMATTER_COMPANY_CHANNEL_NOT_PERSONAL_BYLINE_CONFIRMED",
+      "original_url": "https://dzen.ru/a/am3Qi0UQRRD5eJYl",
+      "archive_path": "research/dzen-content-archive-20261126-v2/posts/am3Qi0UQRRD5eJYl.md",
+      "archive_blob_sha": "0d97746842d97363c2401715fda6e8a470b03d64",
+      "archive_report_state": "FULL",
+      "full_archived_body_available": true,
+      "live_version_compared": false,
+      "editorial_claim_status": "FIRST_PARTY_ARCHIVED_POSITION_NOT_INDEPENDENT_NORM",
+      "used_as_scientific_evidence": false,
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "KGL-SONIC-003",
+      "post_id": "WoLOsOhqnrVPGeA-",
+      "title": "Голос вашего бренда: как его создать и для чего это нужно?",
+      "linked_clusters": [
+        "SONIC",
+        "ANIM"
+      ],
+      "linked_decision_cards": [
+        "HTK-022",
+        "HTK-023"
+      ],
+      "editorial_thesis": "Голос бренда следует выбирать не по вкусу режиссёра в вакууме, а по задаче, ожиданиям аудитории и последовательности во времени.",
+      "use_in_knowledge": "Поддержать необходимость референса голоса, документированных прав и контрольного сравнения по одному тексту; трактовать как редакционную позицию, не доказанный A/B.",
+      "unsafe_historical_claims": [
+        "Цифра «35% спонтанных покупок от аудиорекламы в магазине» в статье не имеет в этом контуре установленного первоисточника; запрещено переносить в публичное техническое FAQ.",
+        "Историческая история о Левитане и 250000 марок требует первичной проверки, если цитировать её как исторический факт.",
+        "Гендерные предпочтения нельзя объявлять универсальным правилом успешного кастинга."
+      ],
+      "author_status": "ARCHIVE_FRONTMATTER_COMPANY_CHANNEL_NOT_PERSONAL_BYLINE_CONFIRMED",
+      "original_url": "https://dzen.ru/a/WoLOsOhqnrVPGeA-",
+      "archive_path": "research/dzen-content-archive-20261126-v2/posts/WoLOsOhqnrVPGeA-.md",
+      "archive_blob_sha": "7a20d636b5c66ade728906a220a0017bc4c237a0",
+      "archive_report_state": "FULL",
+      "full_archived_body_available": true,
+      "live_version_compared": false,
+      "editorial_claim_status": "FIRST_PARTY_ARCHIVED_POSITION_NOT_INDEPENDENT_NORM",
+      "used_as_scientific_evidence": false,
+      "site_publication": "NOT_AUTHORIZED"
+    }
+  ]
+}
