@@ -162,6 +162,35 @@ def validate(root: Path = ROOT) -> list[str]:
             errors.append(f"{item.get('id')}: false original-text import")
         if not safe_local(root, item.get("research_link")):
             errors.append(f"{item.get('id')}: broken editorial link")
+    faq_path = "knowledge/TEXT_TRANSLATION_BEFORE_DURING_AFTER_VOICE.v1.json"
+    faq = load(root, Path(faq_path), errors)
+    if faq.get("schema") != "studio-translation/qa-before-during-after-voice/1":
+        errors.append("translation FAQ schema invalid")
+    entries = faq.get("answers", [])
+    if not isinstance(entries, list) or len(entries) != 18:
+        errors.append("translation FAQ must retain 18 expert answers")
+        entries = []
+    qa_ids = [x.get("id") for x in entries if isinstance(x, dict)]
+    if len(set(qa_ids)) != len(qa_ids):
+        errors.append("duplicate translation FAQ ids")
+    for x in entries:
+        if not isinstance(x, dict):
+            errors.append("translation FAQ entry malformed")
+            continue
+        if x.get("site_publication") != "NOT_AUTHORIZED" or x.get("expert_author") != "NOT_ATTRIBUTED_TO_KALININ":
+            errors.append(f"{x.get('id')}: false publication or authorship")
+        if not x.get("answer") or not x.get("verification") or not x.get("limits"):
+            errors.append(f"{x.get('id')}: incomplete answer or method")
+        if x.get("stage") not in {"text", "prevoice", "duringvoice", "postvoice"}:
+            errors.append(f"{x.get('id')}: invalid translation stage")
+    md = root / "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
+    if not md.is_file():
+        errors.append("missing human translation FAQ")
+    else:
+        text = md.read_text(encoding="utf-8")
+        for id_ in qa_ids:
+            if isinstance(id_, str) and f"### {id_}." not in text:
+                errors.append(f"missing human-readable translation answer {id_}")
     return errors
 
 
