@@ -1,0 +1,306 @@
+{
+  "schema": "studio-kb/ivr-answers/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "studio",
+  "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+  "target_service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+  "primary_sources": [
+    {
+      "id": "P-G711",
+      "url": "https://www.itu.int/rec/T-REC-G.711/en",
+      "name": "ITU-T G.711",
+      "locator": "Recommendation status / title",
+      "claim": "G.711 is a recommendation for PCM of voice frequencies",
+      "limit": "Не подтверждает технический формат всех АТС."
+    },
+    {
+      "id": "P-RFC4733",
+      "url": "https://www.rfc-editor.org/rfc/rfc4733.html",
+      "name": "IETF RFC 4733",
+      "locator": "Abstract, §2.1, §3",
+      "claim": "RTP telephone-event describes one way to carry DTMF and named events",
+      "limit": "Поддержка событий согласуется между сторонами; это не гарантия настройки конкретной АТС."
+    }
+  ],
+  "answers": [
+    {
+      "id": "IVR-CQ-057",
+      "query_id": "CQ-057",
+      "cluster_id": "GRT",
+      "question": "чем телефонное приветствие отличается от IVR",
+      "answer": "Телефонное приветствие — короткое сообщение о компании, режиме работы или следующем действии; IVR — набор взаимосвязанных состояний с выбором и переходами. Запись нескольких голосовых файлов сама по себе не означает проектирование АТС.",
+      "verification": "Сверить утверждённые фразы с назначением каждого узла и распределением обязанностей студии/интегратора.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-058",
+      "query_id": "CQ-058",
+      "cluster_id": "GRT",
+      "question": "каким должно быть первое сообщение при звонке",
+      "answer": "В первом сообщении достаточно обозначить организацию и понятное действие; важные ограничения и доступный маршрут к человеку должны соответствовать реальной конфигурации. Не обещайте клавишу или режим, которые ещё не подключены.",
+      "verification": "Прослушать приветствие через целевую линию; проверить, что имя и первый выбор понятны с одного раза.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-059",
+      "query_id": "CQ-059",
+      "cluster_id": "GRT",
+      "question": "как озвучить часы работы компании",
+      "answer": "Часы работы в озвучке являются динамическим утверждением заказчика. Нужен утверждённый текст с датой действия, часовым поясом (где применимо), правилами праздников и ответственным за обновления.",
+      "verification": "Сверить голосовое расписание с актуальными данными оператора и сценарием в рабочее/нерабочее время.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-060",
+      "query_id": "CQ-060",
+      "cluster_id": "GRT",
+      "question": "какие фразы нужны автоответчику в выходные",
+      "answer": "Для выходных нужны варианты информирования о режиме работы, доступных действиях и дальнейших контактах, а не обязательное обещание обратного звонка. Контент утверждает владелец маршрута.",
+      "verification": "Пройти в тестовом маршруте переход через праздничный/нерабочий флаг; отклонить тупик без указанного выхода.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-061",
+      "query_id": "CQ-061",
+      "cluster_id": "GRT",
+      "question": "как сделать приветствие на двух языках",
+      "answer": "Выбор языка должен быть устойчивой характеристикой маршрута: каждый prompt_ID связан с языком/локалью, версиями и fallback. Двухязычный исходный файл не заменяет проверку остальных узлов на выбранном языке.",
+      "verification": "Пройти каждый язык от приветствия до терминала, включая ошибочный выбор и тайм-аут.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-062",
+      "query_id": "CQ-062",
+      "cluster_id": "GRT",
+      "question": "почему длинный автоответчик раздражает звонящих",
+      "answer": "Длинное приветствие увеличивает нагрузку на рабочую память и время до первого полезного действия. Но универсальной нормативной длительности для любого IVR не существует: формулировку нужно сокращать по измеряемому результату сценария.",
+      "verification": "Проверить понятность первых пунктов и время до цели в пользовательском тесте; отметить отсутствие данных NOT_EXECUTED.",
+      "local_evidence_paths": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "problem-solutions/IVR_DESIGN_STANDARD.md"
+      ],
+      "origin_kind": "HYPOTHESIS_NEEDS_HUMAN_TEST",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-063",
+      "query_id": "CQ-063",
+      "cluster_id": "GRT",
+      "question": "как записать голосовое сообщение для АТС",
+      "answer": "Перед записью необходимо получить утверждённый source/spoken text, названия узлов, словарь произношения, права и техническую спецификацию конкретной АТС. Итоговый WAV не следует считать совместимым только из-за качества записи.",
+      "verification": "Сверить codec/sample rate/channels/имена файлов с документом принимающей стороны и выполнить тест после импорта.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-064",
+      "query_id": "CQ-064",
+      "cluster_id": "GRT",
+      "question": "нужна ли музыка в начале звонка",
+      "answer": "Музыка на входе может создавать настроение, но при одновременной речи способна маскировать смысл. Добавлять её не обязательно; важнее непрерывная слышимость критических фраз, уместность повторов и наличие лицензии.",
+      "verification": "Сравнить понятность с фоновой музыкой и без неё при контролируемых условиях; результаты NOT_EXECUTED.",
+      "local_evidence_paths": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "problem-solutions/IVR_DESIGN_STANDARD.md"
+      ],
+      "origin_kind": "HYPOTHESIS_NEEDS_HUMAN_TEST",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-065",
+      "query_id": "CQ-065",
+      "cluster_id": "IVR",
+      "question": "как спроектировать меню IVR для банка",
+      "answer": "Банковское IVR проектируют от задач звонящего и согласованных банковских формулировок, а не от оргструктуры. Отдельно нужны маршруты ошибок, аудиторский контроль цифр и терминов, и утверждённые полномочия интегратора.",
+      "verification": "Сверить банк-approved маршрут/словарь, провести статическую проверку графа, затем обязательный тест реальной АТС уполномоченной командой.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-066",
+      "query_id": "CQ-066",
+      "cluster_id": "IVR",
+      "question": "что делать если клиент застревает в голосовом меню",
+      "answer": "Тупик часто связан с отсутствующим переходом, неочевидной формулировкой, повтором без выхода или неработающим маршрутом. Статический анализ выявит некоторые ошибки графа, но только тест линии покажет фактическую доступность.",
+      "verification": "Собрать сценарии «молчание», «неверная клавиша», «недоступная очередь», «повтор»; пройти в графе и на тестовом номере.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-067",
+      "query_id": "CQ-067",
+      "cluster_id": "IVR",
+      "question": "как тестировать маршрут звонящего без реальной АТС",
+      "answer": "Без АТС можно проверить декларативный граф на отсутствующие цели, достижимость узлов, fallback и отсутствие путей к терминалу. Это НЕ проверка звонка, реальных DTMF событий, очереди, кодека или произнесённой записи.",
+      "verification": "Запустить существующий `tools/ivr_flow_linter/ivr_flow_lint.py` на JSON-flow; отдельно записать NOT_EXECUTED для PBX.",
+      "local_evidence_paths": [
+        "tools/ivr_flow_linter/README.md",
+        "problem-solutions/IVR_DESIGN_STANDARD.md"
+      ],
+      "origin_kind": "DOCUMENTED_TOOL",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-068",
+      "query_id": "CQ-068",
+      "cluster_id": "IVR",
+      "question": "как организовать выход к оператору из IVR",
+      "answer": "Путь к оператору должен быть предусмотрен проектом и действительно настроен. Он не обязан всегда быть «0» — назначение клавиши и условия доступности подтверждает телефонный интегратор.",
+      "verification": "Убедиться, что путь оператора достижим в модели; проверить звонком, что клавиша/речевое действие действительно соединяет.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-069",
+      "query_id": "CQ-069",
+      "cluster_id": "IVR",
+      "question": "как проверить ошибки выбора и тайм-ауты",
+      "answer": "Для каждого menu-узла должны быть явно определены действия при отсутствующем вводе и ошибке; лимиты повторов — решение системы, а не универсальная константа. В сценарии фиксировать восстановление пути и безопасное завершение.",
+      "verification": "На фикстуре изменить имя целевого узла и удалить timeout: линтер обязан обнаружить дефект; затем проверить реальную маршрутизацию.",
+      "local_evidence_paths": [
+        "tools/ivr_flow_linter/README.md",
+        "problem-solutions/IVR_DESIGN_STANDARD.md"
+      ],
+      "origin_kind": "DOCUMENTED_TOOL",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-070",
+      "query_id": "CQ-070",
+      "cluster_id": "IVR",
+      "question": "почему IVR нельзя оценивать только по голосу",
+      "answer": "Хороший голос улучшает восприятие, но не исправляет неверную бизнес-логику, неработающую очередь, несогласованные цифры и технически неподходящий экспорт. Приёмка IVR имеет независимые слои содержания, графа, акустики и платформы.",
+      "verification": "Оформить отдельные PASS/FAIL/NOT_EXECUTED для каждого слоя, а не общий PASS по одному WAV.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-071",
+      "query_id": "CQ-071",
+      "cluster_id": "IVR",
+      "question": "как версионировать сотни фраз телефонного меню",
+      "answer": "Каждой реплике нужен устойчивый prompt_id с исходным текстом, spoken text, локалью, версией, подтверждающим лицом, hash готового файла и ссылкой на статус импорта. Смена одной реплики не должна менять не относящиеся к ней идентификаторы.",
+      "verification": "Сопоставить old/new asset manifest, обнаружить исчезнувшие prompt_id и проверить согласованный rollback.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    },
+    {
+      "id": "IVR-CQ-072",
+      "query_id": "CQ-072",
+      "cluster_id": "IVR",
+      "question": "как понять что обновление IVR ничего не сломало",
+      "answer": "Отсутствие сбоев после обновления нельзя доказать одной успешной записью. Требуются diff версий, проверка всех затронутых переходов, фактическое воспроизведение файлов через телефонный тракт и контролируемый откат.",
+      "verification": "Протокол: старый SHA/новый SHA → проверка статической модели → новая сборка → тестовый звонок → подтверждение владельца → roll-back plan.",
+      "local_evidence_paths": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "origin_kind": "PROPOSED_INTERNAL_METHOD",
+      "scientific_status": "NOT_A_CLAIM_OF_OWN_EXPERIMENT",
+      "site_publication": "NOT_AUTHORIZED",
+      "real_pbx_verification": "NOT_EXECUTED",
+      "hard_limit": "Не заявлять автоматическую интеграцию АТС, гарантированную реакцию клиентов или полный звонковый тест."
+    }
+  ],
+  "tests_performed": {
+    "static_repo_graph": "NOT_EXECUTED",
+    "real_telephone_circuit": "NOT_EXECUTED",
+    "listener_test": "NOT_EXECUTED"
+  },
+  "reusability": "May be reused for content review after primary source and company scope verification; no site auto-publication."
+}
