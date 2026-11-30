@@ -37,7 +37,7 @@ related: [ops/ai-discoverability/GSC_CQ_ROUTE_BASELINE_2026-11-26.v1.json, ops/a
 | Q09 | диктор на английском | 213 | 3 | 8.3 | [Наблюдаемый URL](https://www.audio-reclama.ru/diktoryi/filter/language-english/) |
 | Q10 | диктор по английскому языку | 275 | 40 | 1.7 | [Наблюдаемый URL](https://www.audio-reclama.ru/diktoryi/filter/language-english/) |
 | Q11 | женский голос на английском | 129 | 0 | 7.2 | [Наблюдаемый URL](https://www.audio-reclama.ru/diktoryi/filter/language-english/zhenskie-diktor-golosa.html) |
-| Q12 | аудиогид по нижнему новгороду | 1 | 0 | 11 | [Наблюдаемый URL](https://www.audio-reclama.ru/) |
+| Q12 | аудиогид по нижнему новгороду | 1 | 0 | 11 | [Наблюдаемый URL](https://www.audio-reclama.ru) |
 
 Запрос «переводчик с озвучкой» может означать поиск приложения, не заказ студии. Единственная возвращённая фраза с аудиогидом имеет туристический интент. Небольшие цифры для слова «локализация» и «аудиогид» **не доказывают отсутствие рыночного спроса**.
 
@@ -93,7 +93,7 @@ related: [ops/ai-discoverability/GSC_CQ_ROUTE_BASELINE_2026-11-26.v1.json, ops/a
 
 ### D07 · RESEARCH
 
-[Наблюдаемый вход](https://www.audio-reclama.ru/) · [профильный маршрут](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · наблюдения Q12.
+[Наблюдаемый вход](https://www.audio-reclama.ru) · [профильный маршрут](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · наблюдения Q12.
 
 Не оптимизировать главную под туристический запрос. Развивать профессиональную компетенцию аудиогидов по уже существующему маршруту услуги и подтверждённым примерам. Отдельно проверить B2B-формулировки; не считать отсутствие таких фраз в данном срезе отсутствием спроса.
 
