@@ -1,0 +1,1898 @@
+{
+  "schema": "studio/competence-atlas/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "scope": "knowledge_only",
+  "status": "REVIEW_DRAFT_FIRST_PARTY_EVIDENCE_ATLAS_NO_SITE_RELEASE",
+  "source_ledger": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
+  "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+  "canonical_service_route_ledger": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+  "disclaimer": "80 atomic competence entries across documented services, roles, skills and editorial expertise. The list is broad but not an independently exhaustive crawl of every company project. Status names identify *the kind of evidence*, not scientific, legal or current-contract approval.",
+  "status_legend": {
+    "SERVICE_AND_CASE": "Official service and a related public case/sample present; no external independent audit",
+    "SERVICE_LISTED": "Named or offered on official service page without tying this exact atomic item to a verified client project",
+    "PROCESS_PUBLISHED": "Workflow or practice described in first-party material; not promised for every order",
+    "CASE_DOCUMENTED": "Specific first-party project description shows execution; current offer needs confirmation",
+    "PORTFOLIO_EXAMPLE": "Specific example shown in first-party portfolio; full project or client relationship metadata not independently verified",
+    "OWNER_ATTESTED_AND_PUBLIC_DEMOS": "Public portfolio evidence plus direct owner testimony; project-to-language linkage not independently established",
+    "EDITORIAL_RESEARCH_ONLY": "Documented as subject of expertise/research; not treated as an offered commercial service"
+  },
+  "families": {
+    "WRITING": 6,
+    "TRANSLATION": 12,
+    "VOICE": 6,
+    "AUDIO_PRODUCTION": 10,
+    "TELEPHONY": 7,
+    "LONGFORM": 7,
+    "MUSIC": 7,
+    "VIDEO": 12,
+    "INDUSTRIES": 5,
+    "OPERATIONS": 6,
+    "KNOWLEDGE": 2
+  },
+  "competencies": [
+    {
+      "id": "CAP-001",
+      "family": "WRITING",
+      "name": "Сценарии рекламных аудиороликов",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018"
+      ],
+      "service_route_id": "scriptwriting",
+      "limitation": "Сценарий и запись — разные оплачиваемые этапы.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001"
+      ],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
+    },
+    {
+      "id": "CAP-002",
+      "family": "WRITING",
+      "name": "Сценарии рекламного и презентационного видео",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-010",
+        "SRC-019"
+      ],
+      "service_route_id": "scriptwriting",
+      "limitation": "Не считать написание сценария автоматически включённым в монтаж чужого видео.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-005"
+      ],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
+    },
+    {
+      "id": "CAP-003",
+      "family": "WRITING",
+      "name": "Тексты для телефонных приветствий и IVR",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-010",
+        "SRC-003"
+      ],
+      "service_route_id": "scriptwriting",
+      "limitation": "Логика и фактические клавиши АТС согласуются с владельцем системы.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
+    },
+    {
+      "id": "CAP-004",
+      "family": "WRITING",
+      "name": "Подготовка текста к дикторскому исполнению, чтение чисел и имён",
+      "status": "PROCESS_PUBLISHED",
+      "source_ids": [
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "scriptwriting",
+      "limitation": "Публикация советов и работа по ТЗ не доказывают обязательный отдельный этап для всех клиентов.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
+    },
+    {
+      "id": "CAP-005",
+      "family": "WRITING",
+      "name": "Редактура хронометража и смысловых пауз",
+      "status": "PROCESS_PUBLISHED",
+      "source_ids": [
+        "SRC-010",
+        "SRC-013"
+      ],
+      "service_route_id": "scriptwriting",
+      "limitation": "Не существует универсального слов/мин для всех задач.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
+    },
+    {
+      "id": "CAP-006",
+      "family": "WRITING",
+      "name": "Рекламные тексты под разные каналы, включая торговые центры",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-010",
+        "SRC-002"
+      ],
+      "service_route_id": "scriptwriting",
+      "limitation": "Контексты радио и зала различаются; продажный эффект не установлен.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-006",
+        "KB-007"
+      ]
+    },
+    {
+      "id": "CAP-007",
+      "family": "TRANSLATION",
+      "name": "Самостоятельный письменный перевод",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Не принуждать клиента покупать голосовую запись ради текстового продукта.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-008",
+      "family": "TRANSLATION",
+      "name": "Технический и узкоспециализированный перевод",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Компетентность в конкретной отрасли и языковой паре подтверждается по заказу.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-009",
+      "family": "TRANSLATION",
+      "name": "Корректура и proofreading локализованных текстов",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Письменная корректура не равна юридическому нотариальному переводу.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-010",
+      "family": "TRANSLATION",
+      "name": "Локализация сайтов и веб-интерфейсов",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Не утверждать автоматическую разработку/развёртывание сайта.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-011",
+      "family": "TRANSLATION",
+      "name": "Локализация программного обеспечения, интерфейса и справки",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Контроль работоспособности ПО зависит от доступа к сборке.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-012",
+      "family": "TRANSLATION",
+      "name": "Локализация мобильных приложений",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Указанное на старой странице большое количество языков не подтверждает текущую доступность каждого.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-013",
+      "family": "TRANSLATION",
+      "name": "Текстовая локализация компьютерных игр",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Локализация игры не означает разработку движка или поддержку всех игровых платформ.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-014",
+      "family": "TRANSLATION",
+      "name": "Расшифровка мультимедиа на слух для последующего перевода",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Не обещать стенографическую точность для неизвестного исходного файла.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-015",
+      "family": "TRANSLATION",
+      "name": "Адаптация рекламы под несколько рынков и языков",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-011",
+        "SRC-001"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "По Braun заявлены шесть рынков; локали конкретного проекта, не универсальная готовность всех.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-003"
+      ],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-016",
+      "family": "TRANSLATION",
+      "name": "Локализация электронных обучающих материалов",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011",
+        "SRC-005"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Не доказаны готовые коннекторы со всеми LMS.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-017",
+      "family": "TRANSLATION",
+      "name": "Перевод сценариев для записи на иностранных языках",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-011",
+        "SRC-016"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Согласование произношения и переведённого текста требуется по версии.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002"
+      ],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-018",
+      "family": "TRANSLATION",
+      "name": "Многоязычная озвучка видео с языковой адаптацией",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-004",
+        "SRC-011"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Дубляж и закадр имеют разный scope, не смешивать.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-003",
+        "CASE-027"
+      ],
+      "knowledge_domain_ids": [
+        "KB-012"
+      ]
+    },
+    {
+      "id": "CAP-019",
+      "family": "VOICE",
+      "name": "Русскоязычные профессиональные дикторы",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-012",
+        "SRC-002",
+        "SRC-003"
+      ],
+      "service_route_id": "voice_catalogue",
+      "limitation": "Каталог не равен гарантийному резервированию конкретного исполнителя.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-028"
+      ],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
+    },
+    {
+      "id": "CAP-020",
+      "family": "VOICE",
+      "name": "Иностранные голоса и дикторы-носители",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-012",
+        "SRC-011",
+        "SRC-016"
+      ],
+      "service_route_id": "voice_catalogue",
+      "limitation": "Язык из каталога должен подтверждаться по исполнителю, акценту и доступности.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002",
+        "CASE-009"
+      ],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
+    },
+    {
+      "id": "CAP-021",
+      "family": "VOICE",
+      "name": "Персональный кастинг дикторов",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016",
+        "SRC-019"
+      ],
+      "service_route_id": "voice_catalogue",
+      "limitation": "Финальный выбор и права на исполнение согласуются отдельно.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002",
+        "CASE-004",
+        "CASE-008",
+        "CASE-009",
+        "CASE-013"
+      ],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
+    },
+    {
+      "id": "CAP-022",
+      "family": "VOICE",
+      "name": "Кастинг актёров дубляжа и персонажных голосов",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-004",
+        "SRC-006",
+        "SRC-019"
+      ],
+      "service_route_id": "voice_catalogue",
+      "limitation": "Нельзя обещать конкретного публичного актёра без подтверждённого участия.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-022"
+      ],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
+    },
+    {
+      "id": "CAP-023",
+      "family": "VOICE",
+      "name": "Организация студийной и удалённой сессии по Zoom",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-012"
+      ],
+      "service_route_id": "voice_catalogue",
+      "limitation": "Сервис публично заявлен, доступность каждого диктора и живого подключения не проверялась.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
+    },
+    {
+      "id": "CAP-024",
+      "family": "VOICE",
+      "name": "Работа с вокалистами для музыкальных заставок",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-006",
+        "SRC-007"
+      ],
+      "service_route_id": "jingle_production",
+      "limitation": "Доступность вокалиста и права на исполнение индивидуальны.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-005"
+      ]
+    },
+    {
+      "id": "CAP-025",
+      "family": "AUDIO_PRODUCTION",
+      "name": "Аудиоролики для радио и цифровой рекламы",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-002",
+        "SRC-018"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "limitation": "Правила площадки и хронометраж подтверждаются отдельно.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
+    },
+    {
+      "id": "CAP-026",
+      "family": "AUDIO_PRODUCTION",
+      "name": "Запись голоса, режиссура сессий",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016"
+      ],
+      "service_route_id": "voice_catalogue",
+      "limitation": "Качество конкретного тракта зависит от исполнителя/локации.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001",
+        "CASE-002",
+        "CASE-004"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
+    },
+    {
+      "id": "CAP-027",
+      "family": "AUDIO_PRODUCTION",
+      "name": "Монтаж и частотная, динамическая, пространственная обработка",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "limitation": "Процедура проекта не доказывает неизменный набор плагинов/измерений.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001",
+        "CASE-004",
+        "CASE-008",
+        "CASE-013"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
+    },
+    {
+      "id": "CAP-028",
+      "family": "AUDIO_PRODUCTION",
+      "name": "Саунд-дизайн, шумы, атмосферы и спецэффекты",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "limitation": "Степень разработки оригинальных звуков проверять по ТЗ.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-023"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
+    },
+    {
+      "id": "CAP-029",
+      "family": "AUDIO_PRODUCTION",
+      "name": "Музыкальное оформление из лицензированных источников",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "limitation": "Лицензия на конкретное произведение и площадку не возникает автоматически.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002",
+        "CASE-005"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
+    },
+    {
+      "id": "CAP-030",
+      "family": "AUDIO_PRODUCTION",
+      "name": "Авторская музыка для аудиовизуального сопровождения",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "limitation": "Не каждое видео включает оригинальную композицию.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-023"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
+    },
+    {
+      "id": "CAP-031",
+      "family": "AUDIO_PRODUCTION",
+      "name": "Закадровая озвучка видео",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-004",
+        "SRC-001"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "limitation": "Не подразумевает видеомонтаж без отдельного заказа.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-006",
+        "CASE-012",
+        "CASE-023",
+        "CASE-027",
+        "CASE-028",
+        "CASE-029",
+        "CASE-030"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
+    },
+    {
+      "id": "CAP-032",
+      "family": "AUDIO_PRODUCTION",
+      "name": "Lipsync и синхронизированная актёрская озвучка",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-004"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "limitation": "Наличие пункта в перечне не доказывает конкретное число lip-sync кейсов.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
+    },
+    {
+      "id": "CAP-033",
+      "family": "AUDIO_PRODUCTION",
+      "name": "Подготовка файлов под формат принимающей системы",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "limitation": "Подготовка файлов не равна установке АТС/аппаратуры.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-004",
+        "CASE-008"
+      ],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
+    },
+    {
+      "id": "CAP-034",
+      "family": "AUDIO_PRODUCTION",
+      "name": "Доставка аудиомастера, контроль текста/формата",
+      "status": "PROCESS_PUBLISHED",
+      "source_ids": [
+        "SRC-013",
+        "SRC-015"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "limitation": "Не заявлять тестирование на каждом конечном устройстве.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-002",
+        "KB-003",
+        "KB-004"
+      ]
+    },
+    {
+      "id": "CAP-035",
+      "family": "TELEPHONY",
+      "name": "Телефонные приветствия и автоответчики",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "limitation": "Запись файла не равно владение/настройка АТС.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-010",
+        "CASE-014"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
+    },
+    {
+      "id": "CAP-036",
+      "family": "TELEPHONY",
+      "name": "Голосовые сообщения ожидания, режим работы и маршрутизационные подсказки",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "limitation": "Реальная доступность оператора зависит от конфигурации клиента.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
+    },
+    {
+      "id": "CAP-037",
+      "family": "TELEPHONY",
+      "name": "Многоэлементные меню IVR",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-003",
+        "SRC-016"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "limitation": "Количество узлов и логика реальной АТС требуют подтверждения.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002",
+        "CASE-007"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
+    },
+    {
+      "id": "CAP-038",
+      "family": "TELEPHONY",
+      "name": "Банковские голосовые меню и автоинформаторы",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-001",
+        "SRC-003"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "limitation": "Не выдавать запись голоса за банковскую IT-интеграцию.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-007",
+        "CASE-010",
+        "CASE-014"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
+    },
+    {
+      "id": "CAP-039",
+      "family": "TELEPHONY",
+      "name": "Четырёхъязычные телефонные меню",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-016"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "limitation": "Кейс ABBYY с 214 файлами не гарантирует такие же сроки для нового клиента.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-002"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
+    },
+    {
+      "id": "CAP-040",
+      "family": "TELEPHONY",
+      "name": "Информационные голосовые сообщения для аэропортов",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-015"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "limitation": "Не проектирование и не сертификация аэропортовой инфраструктуры.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-004"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
+    },
+    {
+      "id": "CAP-041",
+      "family": "TELEPHONY",
+      "name": "Бортовые информационные объявления поездов",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-017"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "limitation": "Не производство или управление бортовой системой оповещения.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-008"
+      ],
+      "knowledge_domain_ids": [
+        "KB-009",
+        "KB-010",
+        "KB-011"
+      ]
+    },
+    {
+      "id": "CAP-042",
+      "family": "LONGFORM",
+      "name": "Полные аудиокниги",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-005",
+        "SRC-020"
+      ],
+      "service_route_id": "audiobook_production",
+      "limitation": "Объём записей и права на рукопись требуют отдельного согласования.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-013",
+        "CASE-035"
+      ],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
+    },
+    {
+      "id": "CAP-043",
+      "family": "LONGFORM",
+      "name": "Аудиоспектакли и многоголосая художественная запись",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "service_route_id": "audiobook_production",
+      "limitation": "Фрагмент произведения не доказывает права на целую коммерческую экранизацию.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-036"
+      ],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
+    },
+    {
+      "id": "CAP-044",
+      "family": "LONGFORM",
+      "name": "Краткие бизнес-книги и саммари",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-005",
+        "SRC-020"
+      ],
+      "service_route_id": "audiobook_production",
+      "limitation": "48 саммари — факт одного кейса, не текущая производственная скорость.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-013",
+        "CASE-037"
+      ],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
+    },
+    {
+      "id": "CAP-045",
+      "family": "LONGFORM",
+      "name": "Производство аудиогидов и тематических экскурсий",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "service_route_id": "audiobook_production",
+      "limitation": "Демо не подтверждает разработку навигационного приложения и замеры в зале.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
+    },
+    {
+      "id": "CAP-046",
+      "family": "LONGFORM",
+      "name": "Иноязычное производство аудиогидов",
+      "status": "OWNER_ATTESTED_AND_PUBLIC_DEMOS",
+      "source_ids": [
+        "SRC-005",
+        "SRC-028"
+      ],
+      "service_route_id": "audiobook_production",
+      "limitation": "Владелец подтвердил неоднократные проекты, но локали по конкретным демо неизвестны.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
+    },
+    {
+      "id": "CAP-047",
+      "family": "LONGFORM",
+      "name": "Озвучка учебных курсов и тренингов",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "service_route_id": "audiobook_production",
+      "limitation": "Примеры Axalta, Иркутскэнерго, Папа Джонс, Физика 7; LMS-интеграция не доказана.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-018",
+        "CASE-019",
+        "CASE-020",
+        "CASE-021",
+        "CASE-030"
+      ],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
+    },
+    {
+      "id": "CAP-048",
+      "family": "LONGFORM",
+      "name": "Сценарии с чтением по ролям",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "service_route_id": "audiobook_production",
+      "limitation": "Нет автоматического подтверждения прав на все персонажи/произведения.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-014",
+        "KB-015"
+      ]
+    },
+    {
+      "id": "CAP-049",
+      "family": "MUSIC",
+      "name": "Радиоджинглы, музыкальные заставки и динглы",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "limitation": "Лицензия и авторство конкретного музыкального мотива индивидуальны.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-025"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
+    },
+    {
+      "id": "CAP-050",
+      "family": "MUSIC",
+      "name": "Вокальные пропевки и фирменные музыкальные фразы",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "limitation": "Маркетинговая узнаваемость не измерена по каждому мотиву.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-025"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
+    },
+    {
+      "id": "CAP-051",
+      "family": "MUSIC",
+      "name": "Корпоративные песни и гимны",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-007"
+      ],
+      "service_route_id": "corporate_song_anthem_production",
+      "limitation": "Авторство, согласования и права на переделки индивидуальны.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
+    },
+    {
+      "id": "CAP-052",
+      "family": "MUSIC",
+      "name": "Звуковой логотип и короткая фирменная заставка",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "limitation": "Пример EXEN — не доказательство зарегистрированного звукового товарного знака.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-024"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
+    },
+    {
+      "id": "CAP-053",
+      "family": "MUSIC",
+      "name": "Музыкальное сопровождение документального фильма",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "limitation": "В примере Князь описана фонограмма с музыкой, атмосферой и эффектами; не универсальная услуга кинопроката.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-023"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
+    },
+    {
+      "id": "CAP-054",
+      "family": "MUSIC",
+      "name": "Звуковая идентичность бренда через пэкшот",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-021"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "limitation": "Англоязычный Mercedes-Benz packshot — подтверждённый единичный кейс.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-009"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
+    },
+    {
+      "id": "CAP-055",
+      "family": "MUSIC",
+      "name": "Корпоративное радио и программа для офисной/торговой сети",
+      "status": "PORTFOLIO_EXAMPLE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "limitation": "Создание радиопрограмм указано как пример; установка сети вещания и медиапланирование не доказаны.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-026"
+      ],
+      "knowledge_domain_ids": [
+        "KB-016"
+      ]
+    },
+    {
+      "id": "CAP-056",
+      "family": "VIDEO",
+      "name": "Разработка рекламного видео от сценария до съёмки",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-009",
+        "SRC-019"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Объём постпродакшна и размещение зависят от договора.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-005"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-057",
+      "family": "VIDEO",
+      "name": "Актёрский кастинг для видеопроизводства",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-019",
+        "SRC-022"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Не тождественно предоставлению прав на образ любого актёра.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-005",
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-058",
+      "family": "VIDEO",
+      "name": "Организация видеосъёмки, света и площадки",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-019",
+        "SRC-022"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Исторические кейсы не подтверждают сегодняшнюю доступность оборудования.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-005",
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-059",
+      "family": "VIDEO",
+      "name": "Монтаж видеороликов и постпродакшн",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-009",
+        "SRC-022"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Не заявлять безусловно монтаж любых неизвестных форматов.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-060",
+      "family": "VIDEO",
+      "name": "Графика, анимация и анимированные заставки",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-009",
+        "SRC-022",
+        "SRC-006"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Формат проекта и объём 2D/3D уточнять, не обещать произвольное 3D.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011",
+        "CASE-024"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-061",
+      "family": "VIDEO",
+      "name": "Видеоподкасты для учреждений культуры",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "НГХМ: Art, Please и По следам Евы; отдельный проект, не доказательство аудиогида НГХМ.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-062",
+      "family": "VIDEO",
+      "name": "Музыкальный клип",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Указан в проекте музея; музыкальные права на новое распространение не подтверждены.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-063",
+      "family": "VIDEO",
+      "name": "Организация онлайн-концерта как видеопроизводства",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Ночь музеев 2020 — исторический проект, не подтверждение собственной CDN-платформы.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-064",
+      "family": "VIDEO",
+      "name": "Наложение субтитров",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-009"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Наличие услуги не доказывает соответствие WCAG для любого ролика.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-065",
+      "family": "VIDEO",
+      "name": "Анимационный эксплейнер и видеографика",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-009"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Текущий видеопроцесс и договор на персонажей не проверены.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-066",
+      "family": "VIDEO",
+      "name": "Озвучка анимированной инфографики",
+      "status": "PORTFOLIO_EXAMPLE",
+      "source_ids": [
+        "SRC-004"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "limitation": "IGLA представлена на французском языке; не заявлять всю графику созданной студией.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-027"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-067",
+      "family": "VIDEO",
+      "name": "Видео для соцсетей и YouTube: подготовка контента",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Подготовка контента — не гарантия фактической загрузки, продвижения или охватов.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-013"
+      ]
+    },
+    {
+      "id": "CAP-068",
+      "family": "INDUSTRIES",
+      "name": "Аудиовизуальный контент для музеев",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Кейс НГХМ подтверждает видеопроизводство, но не конкретную запись аудиогида для этого клиента.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-021"
+      ]
+    },
+    {
+      "id": "CAP-069",
+      "family": "INDUSTRIES",
+      "name": "Озвучивание персонажей компьютерной RPG",
+      "status": "PORTFOLIO_EXAMPLE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "limitation": "Бельтион: Свод равновесия — пример голосовой работы, не разработка RPG.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-022"
+      ],
+      "knowledge_domain_ids": [
+        "KB-021"
+      ]
+    },
+    {
+      "id": "CAP-070",
+      "family": "INDUSTRIES",
+      "name": "Корпоративные рекламные аудиоролики по отраслям",
+      "status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "limitation": "Категория FMCG или фарма не равна доказанному ROI или наличию отраслевой лицензии.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-021"
+      ]
+    },
+    {
+      "id": "CAP-071",
+      "family": "INDUSTRIES",
+      "name": "Торговые сообщения и звуковой контент для торговых центров",
+      "status": "PORTFOLIO_EXAMPLE",
+      "source_ids": [
+        "SRC-002",
+        "SRC-006"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "limitation": "Retail/Mall и корпоративное радио присутствуют, но монтаж PA и SPL не доказаны.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-026"
+      ],
+      "knowledge_domain_ids": [
+        "KB-021"
+      ]
+    },
+    {
+      "id": "CAP-072",
+      "family": "INDUSTRIES",
+      "name": "Профессиональные презентационные озвучки",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-008",
+        "SRC-001"
+      ],
+      "service_route_id": "presentation_voiceover_production",
+      "limitation": "MaxClean, Easy Ride, DHL и другие демо; не полная подготовка бизнес-презентации по умолчанию.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-006",
+        "CASE-029",
+        "CASE-031",
+        "CASE-032",
+        "CASE-033",
+        "CASE-034"
+      ],
+      "knowledge_domain_ids": [
+        "KB-021"
+      ]
+    },
+    {
+      "id": "CAP-073",
+      "family": "OPERATIONS",
+      "name": "Координация международной записи на сторонней студии",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-021"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "limitation": "В кейсе Mercedes-Benz названа запись в BBC London, не собственное отделение в Лондоне.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-009"
+      ],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
+    },
+    {
+      "id": "CAP-074",
+      "family": "OPERATIONS",
+      "name": "Подготовка речевых и музыкальных исходников к передаче заказчику",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "limitation": "Принимающая система и последующее воспроизведение — зона отдельной приёмки.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-004"
+      ],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
+    },
+    {
+      "id": "CAP-075",
+      "family": "OPERATIONS",
+      "name": "Продюсирование: бриф, подбор исполнителя, ТЗ, согласование",
+      "status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-013",
+        "SRC-015",
+        "SRC-019"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "limitation": "Правила оплаты и количество дублей не объявлять текущими без проверки.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001",
+        "CASE-004",
+        "CASE-011"
+      ],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
+    },
+    {
+      "id": "CAP-076",
+      "family": "OPERATIONS",
+      "name": "Передача и лицензирование прав на готовые записи",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "limitation": "Факт передачи прав в нескольких кейсах не означает одинаковые универсальные условия.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-001",
+        "CASE-004"
+      ],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
+    },
+    {
+      "id": "CAP-077",
+      "family": "OPERATIONS",
+      "name": "Проверка фонетики, терминологии, чтения чисел",
+      "status": "PROCESS_PUBLISHED",
+      "source_ids": [
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "limitation": "Скриптовая инструкция в FAQ — не сертификат независимого языкового контроля.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
+    },
+    {
+      "id": "CAP-078",
+      "family": "OPERATIONS",
+      "name": "Разработка визуального фирменного стиля к серии аудиокниг",
+      "status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-020"
+      ],
+      "service_route_id": "video_production",
+      "limitation": "Указано в кейсе Moscow Business School; текущий перечень графического дизайна требует подтверждения.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [
+        "CASE-013"
+      ],
+      "knowledge_domain_ids": [
+        "KB-020",
+        "KB-018"
+      ]
+    },
+    {
+      "id": "CAP-079",
+      "family": "KNOWLEDGE",
+      "name": "Психоакустика как предмет редакционной и инженерной экспертизы",
+      "status": "EDITORIAL_RESEARCH_ONLY",
+      "source_ids": [
+        "SRC-023",
+        "SRC-029"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "limitation": "Не превращать статьи и планы опытов в доказанные нейроэффекты или отдельный продаваемый консалтинг.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-001",
+        "KB-024"
+      ]
+    },
+    {
+      "id": "CAP-080",
+      "family": "KNOWLEDGE",
+      "name": "Экспертная редакция по переводу, голосу и техническим вопросам",
+      "status": "EDITORIAL_RESEARCH_ONLY",
+      "source_ids": [
+        "SRC-024",
+        "SRC-029"
+      ],
+      "service_route_id": "multilingual_localization",
+      "limitation": "Редакционная компетенция не равна авторству каждого текста или подтверждённой рыночной услуге.",
+      "independent_client_verification": "NOT_EXECUTED",
+      "commercial_terms_current": "NOT_VERIFIED",
+      "site_publication": "NOT_AUTHORIZED",
+      "related_case_ids": [],
+      "knowledge_domain_ids": [
+        "KB-001",
+        "KB-024"
+      ]
+    }
+  ],
+  "public_service_route_coverage": {
+    "registry_total": 10,
+    "matched": 10,
+    "method": "Source URL matched exactly against canonical existing service-route registry. No live HTTP or order-form test."
+  },
+  "excluded_unsupported_claims": [
+    {
+      "id": "EX-001",
+      "claim": "Настройка телефонных АТС, колл-центра или звонковой маршрутизации под ключ",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Подтверждена подготовка/поставка голосовых файлов, не монтаж IT/ATS."
+    },
+    {
+      "id": "EX-002",
+      "claim": "Проектирование, монтаж или акустическая сертификация PA в аэропорту, поезде, магазине, музее",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Кейсы описывают аудиофайлы, не аппаратуру или безопасность."
+    },
+    {
+      "id": "EX-003",
+      "claim": "Разработка приложения, CMS или навигационной системы музейного аудиогида",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Аудиогиды представлены как записи, не как мобильная разработка."
+    },
+    {
+      "id": "EX-004",
+      "claim": "Проведённые экспериментальные подтверждения влияния частот/психоакустики на продажи или обучение",
+      "status": "NOT_EXECUTED",
+      "reason": "Редакционные статьи и планы экспериментов не содержат состоявшихся контролируемых измерений."
+    },
+    {
+      "id": "EX-005",
+      "claim": "Озвучены аудиогиды именно для Нижегородского художественного музея",
+      "status": "NOT_ESTABLISHED",
+      "reason": "НГХМ — отдельный кейс музейного видео, аудиогиды показаны отдельно."
+    },
+    {
+      "id": "EX-006",
+      "claim": "Известен список иностранных языков конкретных трёх демозаписей аудиогидов",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Многоязычность подтверждена владельцем в целом, не связана с отдельными демо."
+    },
+    {
+      "id": "EX-007",
+      "claim": "Студия является разработчиком компьютерных игр или владельцем прав на RPG",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Озвучивание персонажей RPG не равнозначно разработке."
+    },
+    {
+      "id": "EX-008",
+      "claim": "Лицензии на чужие фильмы, клиентские логотипы, аудиофайлы и книги разрешают новую публикацию в GitHub",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Демонстрация на сайте не равна универсальной открытой лицензии."
+    },
+    {
+      "id": "EX-009",
+      "claim": "Все 62 или 150+ языков одновременно доступны для любого формата без уточнения",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Это разные страницы и предложения, требования и доступность исполнителей различаются."
+    },
+    {
+      "id": "EX-010",
+      "claim": "Единый текущий тариф, 24-часовая гарантия или число дикторов",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Счётчики и материалы динамичны, старые страницы и сроки не проверялись как текущие SLA."
+    },
+    {
+      "id": "EX-011",
+      "claim": "Глобальная сеть собственных студий, включая BBC London",
+      "status": "NOT_ESTABLISHED",
+      "reason": "В одном проекте указан организованный на BBC London процесс, не собственность помещения."
+    },
+    {
+      "id": "EX-012",
+      "claim": "Автоматическая локализация интерфейса, LMS или игрового движка включая выкладку приложения",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Текстовый перевод/адаптация не подтверждает техническую интеграцию."
+    },
+    {
+      "id": "EX-013",
+      "claim": "Юридическая экспертиза лицензий и нотариально заверенный перевод как текущие услуги",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Страница упоминает правовое сопровождение отдельных проектов, но не полноценную юридическую услугу."
+    },
+    {
+      "id": "EX-014",
+      "claim": "Готовая ИИ-локализация/клонирование голоса и TTS-замена исполнителей как коммерческая услуга студии",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Редакционные и исследовательские материалы не доказывают такую производственную поставку."
+    },
+    {
+      "id": "EX-015",
+      "claim": "Независимая рекомендация любого названного клиента или текущие коммерческие отношения",
+      "status": "NOT_ESTABLISHED",
+      "reason": "Первое лицо описывает историческую работу; обратная связь клиента, NDA и права отдельно."
+    }
+  ],
+  "unresolved_source_conflicts": [
+    {
+      "id": "CON-001",
+      "scope": "voice_inventory",
+      "source_ids": [
+        "SRC-001",
+        "SRC-011",
+        "SRC-012"
+      ],
+      "observation": "Главная одновременно показывает 622 и 620; переводческая страница в более старом снимке — 760 дикторов; каталог и сервисный текст говорят о 62 языках.",
+      "safe_action": "Не использовать точное число актуальных дикторов без единого динамического источника и замера с датой."
+    },
+    {
+      "id": "CON-002",
+      "scope": "translation_language_scope",
+      "source_ids": [
+        "SRC-011",
+        "SRC-012"
+      ],
+      "observation": "Страница мобильной локализации упоминает 150+ языков; каталог голосов — 62 языка; текстовая и речевая услуга не совпадают по набору.",
+      "safe_action": "Отдельно проверять текстовую языковую пару, диалект, живой голос и графический интерфейс."
+    },
+    {
+      "id": "CON-003",
+      "scope": "wow_award_work",
+      "source_ids": [
+        "SRC-018",
+        "SRC-027"
+      ],
+      "observation": "Проект Globus Group описывает кампанию Halloween и упоминает WOW Awards 2018; исследовательский реестр называет премированной работой «Квартиры от Глобус Групп».",
+      "safe_action": "Проверить оригинал записи организатора и не приклеивать победу к конкретному ролику без точного названия."
+    },
+    {
+      "id": "CON-004",
+      "scope": "live_site_inventory",
+      "source_ids": [
+        "SRC-009",
+        "SRC-032"
+      ],
+      "observation": "Текст нескольких проектных страниц и полный sitemap недоступен через текущий канал; видеоуслуга подтверждена индексом и отдельными кейсами.",
+      "safe_action": "Не объявлять перечень исчерпывающим по всем проектам и динамическим демо; расширять только по подтверждённым новым источникам."
+    },
+    {
+      "id": "CON-005",
+      "scope": "rights_and_current_pricing",
+      "source_ids": [
+        "SRC-002",
+        "SRC-013",
+        "SRC-014"
+      ],
+      "observation": "Исторические страницы упоминают передачу прав и особенности оплаты. Нынешние договорные условия и цены не сверялись.",
+      "safe_action": "Сохранять права/цену как переменные отдельного проекта, не унифицировать с Audio+."
+    }
+  ],
+  "governance": {
+    "source_coverage_scope": "Main studio navigation and all ten existing professional-service routes, visible homepage cases, case pages returned, and notable in-page audio/video demo sections. Not a complete live web crawl.",
+    "live_buyer_forms_tested": false,
+    "archive_audio_playback_tested": false,
+    "source_proof_independently_verified": false,
+    "current_contract_terms_checked": false,
+    "scientific_experiments_executed": false,
+    "human_expert_review_completed": false,
+    "official_website_write_authorized": false,
+    "github_pages_deploy_authorized": false
+  }
+}
