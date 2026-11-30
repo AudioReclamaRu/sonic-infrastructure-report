@@ -251,6 +251,12 @@ jobs:
       - name: Voice casting first exposure and missing-outcome regressions
         run: python -m unittest tools.tests.test_voice_casting_first_exposure -v
 
+      - name: Synthetic same-performer direction review and revision guards
+        run: |
+          python tools/voice_direction_review.py --example > /tmp/voice_direction_demo.json
+          python tools/voice_direction_review.py --input /tmp/voice_direction_demo.json
+          python -m unittest tools.tests.test_voice_direction_review -v
+
       - name: Casting and video buyer knowledge with GSC attention bridges
         run: |
           python tools/check_casting_video.py validate
