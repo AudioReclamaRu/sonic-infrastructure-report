@@ -14,9 +14,25 @@
       "observation": "В доступном тексте страницы перечислено 'Озвучка для обучающих курсов'; интеграция LMS, измерения качества обучения и доступность всех форматов не подтверждены."
     },
     "MUSEUM": {
-      "status": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+      "status": "MUSEUM_AUDIOGUIDES_PUBLIC_SAMPLES_MULTILINGUAL_OWNER_ATTESTED_NGHM_VIDEO",
       "url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
-      "observation": "Проверенная страница аудиокниг не заявляет музейную специализацию. Допустимо лишь рассматривать аудиозапись как смежную компетенцию; музейный продукт, права, маршруты и безопасность требуют подтверждения."
+      "observation": "На странице Аудиокниги имеется рубрика «Примеры работ по созданию аудиогидов»: Зоопарк, Музейный город, Вашингтон (диктор Алексей Елёв). Владелец подтвердил неоднократное производство аудиогидов, в том числе не на русском языке. Отдельная страница проекта НГХМ подтверждает производство музейного видеоконтента, но не участие в аудиогидах именно этого музея. Разработка навигационных приложений, выездные замеры и языки конкретных демо не установлены.",
+      "audioguide_portfolio_examples": [
+        "Аудиогид - Зоопарк",
+        "Аудиогид - Музейный город",
+        "Аудиогид - Вашингтон"
+      ],
+      "portfolio_speaker": "Алексей Елёв",
+      "multilingual_production": "OWNER_ATTESTED_PROJECT_LOCALES_NOT_SPECIFIED",
+      "museum_video_case_url": "https://www.audio-reclama.ru/project/nghm.html",
+      "museum_video_case_scope": "FIRST_PARTY_STUDIO_PORTFOLIO_DOCUMENTED_SEPARATE_FROM_AUDIOGUIDES",
+      "audioguide_prod_scope": "FIRST_PARTY_STUDIO_PORTFOLIO_DOCUMENTED",
+      "museum_guides_for_NGHM": "NOT_ESTABLISHED",
+      "onsite_acoustic_tests": "NOT_ESTABLISHED",
+      "navigation_app_delivery": "NOT_ESTABLISHED",
+      "permission_for_new_public_audio_reuse": "NOT_ESTABLISHED",
+      "evidence_manifest": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+      "evidence_summary": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
     },
     "RETAIL": {
       "status": "RETAIL_MALL_AUDIO_PRODUCTION_LISTED_PA_UNVERIFIED",
@@ -191,11 +207,11 @@
       "query_id": "CQ-113",
       "answer_id": "EMR-CQ-113",
       "cluster_id": "MUSEUM",
-      "desk_observation": "Исторические трактовки требуют музейного первоисточника; у студии нет подтверждённой роли музейного куратора.",
+      "desk_observation": "Публично представлены образцы аудиогидов, а музейный видеопродакшн подтверждён кейсом НГХМ. Это не доказывает, что студия выступала музейным куратором или утверждала исторические факты.",
       "reviewer_role_required": "MUSEUM_CURATOR",
       "acceptance_evidence_required": "Внешний куратор утверждает факты, терминологию и интерпретации; затем проба у экспоната.",
       "official_page_checked": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
-      "site_service_scope_status": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+      "site_service_scope_status": "MUSEUM_AUDIOGUIDES_PUBLIC_SAMPLES_MULTILINGUAL_OWNER_ATTESTED_NGHM_VIDEO",
       "internal_sources_kind": "PROPOSED_INTERNAL_METHODS_NOT_INDEPENDENT_EMPIRICAL_PROOF",
       "primary_source_scope": "NOT_CLAIMING_EXTERNAL_PRIMARY_VERIFICATION",
       "automated_desk_triage": "COMPLETED",
@@ -203,7 +219,10 @@
       "field_or_user_testing": "NOT_EXECUTED",
       "commercial_scope_approval": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
-      "release_gate": "HOLD_PENDING_EVIDENCE"
+      "release_gate": "HOLD_PENDING_EVIDENCE",
+      "industry_evidence_refs": [
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
+      ]
     },
     {
       "query_id": "CQ-114",
@@ -213,7 +232,7 @@
       "reviewer_role_required": "MUSEUM_UX_SPECIALIST",
       "acceptance_evidence_required": "Полевой тест времени остановки и понятности с добровольными посетителями музея.",
       "official_page_checked": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
-      "site_service_scope_status": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+      "site_service_scope_status": "MUSEUM_AUDIOGUIDES_PUBLIC_SAMPLES_MULTILINGUAL_OWNER_ATTESTED_NGHM_VIDEO",
       "internal_sources_kind": "PROPOSED_INTERNAL_METHODS_NOT_INDEPENDENT_EMPIRICAL_PROOF",
       "primary_source_scope": "NOT_CLAIMING_EXTERNAL_PRIMARY_VERIFICATION",
       "automated_desk_triage": "COMPLETED",
@@ -221,17 +240,20 @@
       "field_or_user_testing": "NOT_EXECUTED",
       "commercial_scope_approval": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
-      "release_gate": "HOLD_PENDING_EVIDENCE"
+      "release_gate": "HOLD_PENDING_EVIDENCE",
+      "industry_evidence_refs": [
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
+      ]
     },
     {
       "query_id": "CQ-115",
       "answer_id": "EMR-CQ-115",
       "cluster_id": "MUSEUM",
-      "desk_observation": "Локализация музейного текста допустима как производственная методика, но музейный контракт и языковые ревью не показаны.",
+      "desk_observation": "Владелец подтвердил реальные многоязычные аудиогиды; локали и версии конкретных проектов пока не перечислены. Для новых работ нужен отдельный языковой контроль.",
       "reviewer_role_required": "AV_TRANSLATION_SPECIALIST",
       "acceptance_evidence_required": "Матрица line_id/locale/revision + независимое чтение каждой записи целевого языка.",
       "official_page_checked": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
-      "site_service_scope_status": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+      "site_service_scope_status": "MUSEUM_AUDIOGUIDES_PUBLIC_SAMPLES_MULTILINGUAL_OWNER_ATTESTED_NGHM_VIDEO",
       "internal_sources_kind": "PROPOSED_INTERNAL_METHODS_NOT_INDEPENDENT_EMPIRICAL_PROOF",
       "primary_source_scope": "ISO17100_TRANSLATION_PROCESSES_NOT_CERTIFICATION",
       "automated_desk_triage": "COMPLETED",
@@ -239,7 +261,10 @@
       "field_or_user_testing": "NOT_EXECUTED",
       "commercial_scope_approval": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
-      "release_gate": "HOLD_PENDING_EVIDENCE"
+      "release_gate": "HOLD_PENDING_EVIDENCE",
+      "industry_evidence_refs": [
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
+      ]
     },
     {
       "query_id": "CQ-116",
@@ -249,7 +274,7 @@
       "reviewer_role_required": "HISTORIAN_AND_LINGUIST",
       "acceptance_evidence_required": "Куратор подтверждает источники и варианты произношения; журнал принятой редакции.",
       "official_page_checked": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
-      "site_service_scope_status": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+      "site_service_scope_status": "MUSEUM_AUDIOGUIDES_PUBLIC_SAMPLES_MULTILINGUAL_OWNER_ATTESTED_NGHM_VIDEO",
       "internal_sources_kind": "PROPOSED_INTERNAL_METHODS_NOT_INDEPENDENT_EMPIRICAL_PROOF",
       "primary_source_scope": "NOT_CLAIMING_EXTERNAL_PRIMARY_VERIFICATION",
       "automated_desk_triage": "COMPLETED",
@@ -257,7 +282,10 @@
       "field_or_user_testing": "NOT_EXECUTED",
       "commercial_scope_approval": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
-      "release_gate": "HOLD_PENDING_EVIDENCE"
+      "release_gate": "HOLD_PENDING_EVIDENCE",
+      "industry_evidence_refs": [
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
+      ]
     },
     {
       "query_id": "CQ-117",
@@ -267,7 +295,7 @@
       "reviewer_role_required": "ACOUSTICS_ENGINEER",
       "acceptance_evidence_required": "Тест на конечном устройстве в характерном музее; отдельно проверить безопасность громкости.",
       "official_page_checked": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
-      "site_service_scope_status": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+      "site_service_scope_status": "MUSEUM_AUDIOGUIDES_PUBLIC_SAMPLES_MULTILINGUAL_OWNER_ATTESTED_NGHM_VIDEO",
       "internal_sources_kind": "PROPOSED_INTERNAL_METHODS_NOT_INDEPENDENT_EMPIRICAL_PROOF",
       "primary_source_scope": "NOT_CLAIMING_EXTERNAL_PRIMARY_VERIFICATION",
       "automated_desk_triage": "COMPLETED",
@@ -275,17 +303,20 @@
       "field_or_user_testing": "NOT_EXECUTED",
       "commercial_scope_approval": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
-      "release_gate": "HOLD_PENDING_EVIDENCE"
+      "release_gate": "HOLD_PENDING_EVIDENCE",
+      "industry_evidence_refs": [
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
+      ]
     },
     {
       "query_id": "CQ-118",
       "answer_id": "EMR-CQ-118",
       "cluster_id": "MUSEUM",
-      "desk_observation": "Различие аудиогида и подкаста в прежней редакции сформулировано слишком абсолютно: форматы могут пересекаться.",
+      "desk_observation": "Официальный сайт отдельно показывает примеры аудиогидов и музейный видеопроект НГХМ. Эти направления могут пересекаться, но кейс НГХМ нельзя выдавать за аудиогид.",
       "reviewer_role_required": "MUSEUM_EDITOR",
       "acceptance_evidence_required": "Переформулировать описание без обязательного жанрового запрета и проверить на примерах.",
       "official_page_checked": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
-      "site_service_scope_status": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+      "site_service_scope_status": "MUSEUM_AUDIOGUIDES_PUBLIC_SAMPLES_MULTILINGUAL_OWNER_ATTESTED_NGHM_VIDEO",
       "internal_sources_kind": "PROPOSED_INTERNAL_METHODS_NOT_INDEPENDENT_EMPIRICAL_PROOF",
       "primary_source_scope": "NOT_CLAIMING_EXTERNAL_PRIMARY_VERIFICATION",
       "automated_desk_triage": "COMPLETED",
@@ -293,7 +324,10 @@
       "field_or_user_testing": "NOT_EXECUTED",
       "commercial_scope_approval": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
-      "release_gate": "HOLD_PENDING_EVIDENCE"
+      "release_gate": "HOLD_PENDING_EVIDENCE",
+      "industry_evidence_refs": [
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
+      ]
     },
     {
       "query_id": "CQ-119",
@@ -303,7 +337,7 @@
       "reviewer_role_required": "MUSEUM_OPERATIONS_OWNER",
       "acceptance_evidence_required": "Музей утверждает навигационные команды и фактическую доступность маршрута; выездная проверка.",
       "official_page_checked": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
-      "site_service_scope_status": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+      "site_service_scope_status": "MUSEUM_AUDIOGUIDES_PUBLIC_SAMPLES_MULTILINGUAL_OWNER_ATTESTED_NGHM_VIDEO",
       "internal_sources_kind": "PROPOSED_INTERNAL_METHODS_NOT_INDEPENDENT_EMPIRICAL_PROOF",
       "primary_source_scope": "NOT_CLAIMING_EXTERNAL_PRIMARY_VERIFICATION",
       "automated_desk_triage": "COMPLETED",
@@ -311,17 +345,20 @@
       "field_or_user_testing": "NOT_EXECUTED",
       "commercial_scope_approval": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
-      "release_gate": "HOLD_PENDING_EVIDENCE"
+      "release_gate": "HOLD_PENDING_EVIDENCE",
+      "industry_evidence_refs": [
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
+      ]
     },
     {
       "query_id": "CQ-120",
       "answer_id": "EMR-CQ-120",
       "cluster_id": "MUSEUM",
-      "desk_observation": "Перед публикацией нужны предметные разрешения на текст, исполнения, музыку и фонограммы.",
+      "desk_observation": "Существуют опубликованные собственные примеры аудиогидов; право на их копирование в другие каналы и права на чужие произведения остаются предметом отдельной проверки.",
       "reviewer_role_required": "RIGHTS_COUNSEL",
       "acceptance_evidence_required": "Проверить chain-of-title каждого материала, территорию, площадки и способы использования.",
       "official_page_checked": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
-      "site_service_scope_status": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+      "site_service_scope_status": "MUSEUM_AUDIOGUIDES_PUBLIC_SAMPLES_MULTILINGUAL_OWNER_ATTESTED_NGHM_VIDEO",
       "internal_sources_kind": "PROPOSED_INTERNAL_METHODS_NOT_INDEPENDENT_EMPIRICAL_PROOF",
       "primary_source_scope": "NOT_CLAIMING_EXTERNAL_PRIMARY_VERIFICATION",
       "automated_desk_triage": "COMPLETED",
@@ -329,7 +366,10 @@
       "field_or_user_testing": "NOT_EXECUTED",
       "commercial_scope_approval": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
-      "release_gate": "HOLD_PENDING_EVIDENCE"
+      "release_gate": "HOLD_PENDING_EVIDENCE",
+      "industry_evidence_refs": [
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
+      ]
     },
     {
       "query_id": "CQ-121",
@@ -483,5 +523,33 @@
     "field_tested": 0,
     "site_approved": 0
   },
-  "conclusion": "Draft answer coverage is complete; expert approval, field performance and market-specific capabilities are not proven. HOLD for public release."
+  "conclusion": "Audioguide production is PUBLICLY DOCUMENTED on the studio service page. Multilingual audio guides are OWNER_ATTESTED. Museum audiovisual production for NGHM is FIRST_PARTY_DOCUMENTED but it does not prove that specific museum commissioned an audioguide. Field acoustic measurements, rights for new publishing and specialist reviews still NOT_EXECUTED/NOT_ESTABLISHED; web release HOLD.",
+  "source_correction": {
+    "date": "2026-11-30",
+    "old_status": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+    "reason": "The earlier read overlooked the dedicated audioguide examples on the same official audiobook page, and the museum-video project was not consulted.",
+    "new_evidence": [
+      "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "https://www.audio-reclama.ru/project/nghm.html",
+      "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
+    ],
+    "owner_attestation_added": true
+  },
+  "external_case_evidence": [
+    {
+      "url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "type": "FIRST_PARTY_AUDIOGUIDE_EXAMPLES",
+      "scope": "Shows audio guide production examples, narrator, and public offer; no exact localizations listed."
+    },
+    {
+      "url": "https://www.audio-reclama.ru/project/nghm.html",
+      "type": "FIRST_PARTY_MUSEUM_VIDEO_PROJECT",
+      "scope": "Shows museum audiovisual production and stated 29 episodes, but not a specific audioguide commission."
+    },
+    {
+      "type": "OWNER_DIRECT_TESTIMONY",
+      "date": "2026-11-30",
+      "scope": "Multiple audioguides made in more than Russian; no language-project mapping given."
+    }
+  ]
 }
