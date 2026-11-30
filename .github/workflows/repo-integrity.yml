@@ -221,6 +221,9 @@ jobs:
           python tools/check_high_attention_deep.py validate
           python -m unittest tools.tests.test_high_attention_deep -v
 
+      - name: Speech timing budget and out-of-envelope regressions
+        run: python -m unittest tools.tests.test_speech_timing_budget -v
+
       - name: AV translation cue-sheet tool and synthetic regressions
         run: |
           python tools/avt_cue_sheet_lint.py tools/examples/avt_cue_sheet.synthetic.json
