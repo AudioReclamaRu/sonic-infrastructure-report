@@ -8,7 +8,7 @@ related: [AGENTS.md, FACT-METHOD.md, standards/BRAND_AND_SITE_NAMING.md]
 # PSY-006 — Предкоммитная приёмка исследовательского пакета и карта внедрения
 
 **Дата:** 2026-11-30. **Выпуск:** RESEARCH-ONLY / **HOLD FOR PRODUCTION**.  
-**Контур:** GitHub repo `AudioReclamaRu/audio-reclama-site-deployment`, Draft PR #23.  
+**Контур:** канонический репозиторий GitHub `AudioReclamaRu/sonic-infrastructure-report`, Draft PR #117.  
 **Проверка источника текущего сайта:** https://www.audio-reclama.ru/faq.html (получен индексированный текст; live HTML, CSS, JS и пользовательский путь в браузере не проверены).  
 **Не изменять реальный сайт и существующие услуги без независимой приёмки.**
 
