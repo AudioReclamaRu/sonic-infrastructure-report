@@ -47,6 +47,11 @@ jobs:
             test "$status" -eq 1
           fi
 
+      - name: Multilingual IVR audio package manifest and synthetic byte regressions
+        run: python -m unittest tools.tests.test_ivr_localization_package -v
+      - name: Multilingual IVR audio package synthetic fixture
+        run: python tools/ivr_localization_package.py tools/ivr_localization_package/examples/synthetic-package
+
       - name: character-voice passport safeguards
         run: python tools/check_character_voice_passport.py
 
