@@ -303,6 +303,11 @@ jobs:
           python tools/pcm_window_compare.py --demo
           python -m unittest tools.tests.test_pcm_window_compare -v
 
+      - name: Synthetic E4 delayed recognition and brand attribution
+        run: |
+          python -m tools.e4_delayed_recognition --demo
+          python -m unittest tools.tests.test_e4_delayed_recognition -v
+
       - name: Voice capture and psychoacoustic masking knowledge
         run: |
           python tools/check_voice_masking.py validate

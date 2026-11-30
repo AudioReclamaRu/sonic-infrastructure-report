@@ -19,7 +19,9 @@
         "research/psychoacoustics/PSY_LAB_003_E5_STATUS_COMPREHENSION.md",
         "tools/psy_e5_status_analysis.py",
         "research/psychoacoustics/PSY_LAB_004_E3_OFFER_BRAND_RECALL.md",
-        "tools/psy_e3_recall_scoring.py"
+        "tools/psy_e3_recall_scoring.py",
+        "research/psychoacoustics/PSY_LAB_005_E4_DELAYED_SONIC_RECOGNITION.md",
+        "tools/e4_delayed_recognition.py"
       ],
       "open_gap": "Проверить полные тексты научных источников и результаты собственных опытов",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -268,7 +270,9 @@
       "primary_repo_assets": [
         "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
         "research/industry-authority/AUTH-002_CONTENT_BACKLOG.md",
-        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md"
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+        "research/psychoacoustics/PSY_LAB_005_E4_DELAYED_SONIC_RECOGNITION.md",
+        "tools/e4_delayed_recognition.py"
       ],
       "open_gap": "Нужны испытания на узнаваемость и права на демонстрации",
       "publication_status": "KNOWLEDGE_ONLY",
