@@ -1,0 +1,617 @@
+{
+  "schema": "studio-kb/sonic-music-rights/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "studio",
+  "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+  "query_source": "research/authority/EXPERT_QUERY_COVERAGE_2026-11-30.json",
+  "source_note": "WIPO/CC/USPTO are official educational resources in their scope; consultant is third-party republication of Russian law, not the primary official text; legal use requires qualified jurisdictional review.",
+  "sources": [
+    {
+      "id": "S-SONIC",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "scope": "Sound identity methods, not measured recall results",
+      "path": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "REPO_PROPOSED_METHOD_NOT_CERTIFIED"
+    },
+    {
+      "id": "S-PSY",
+      "kind": "INTERNAL_EXPERIMENT_NOT_EXECUTED",
+      "scope": "Falsifiable controlled listening plan; no human results",
+      "path": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "REPO_PROPOSED_METHOD_NOT_CERTIFIED"
+    },
+    {
+      "id": "S-AD",
+      "kind": "INTERNAL_PRODUCTION_GUIDE",
+      "scope": "Audio advertising production and music scope drafts",
+      "path": "guides/audio-advertising-production.md",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "REPO_PROPOSED_METHOD_NOT_CERTIFIED"
+    },
+    {
+      "id": "S-QC",
+      "kind": "INTERNAL_PRODUCTION_GUIDE",
+      "scope": "Audio master and export quality control",
+      "path": "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "REPO_PROPOSED_METHOD_NOT_CERTIFIED"
+    },
+    {
+      "id": "S-RELEASE",
+      "kind": "INTERNAL_PRODUCTION_GUIDE",
+      "scope": "Responsible release is a proposed studio process, not a valid license",
+      "path": "standards/responsible-release.md",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "REPO_PROPOSED_METHOD_NOT_CERTIFIED"
+    },
+    {
+      "id": "S-VOICE-RIGHTS",
+      "kind": "INTERNAL_PRODUCTION_GUIDE",
+      "scope": "Voice provenance passport: no new statutory rights and no legal approval",
+      "path": "standards/voice-provenance-passport.md",
+      "url": null,
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "REPO_PROPOSED_METHOD_NOT_CERTIFIED"
+    },
+    {
+      "id": "P-WIPO-MUSIC",
+      "kind": "OFFICIAL_WIPO_GUIDANCE",
+      "scope": "WIPO original education on music copyright, sync licenses and recording rights",
+      "path": null,
+      "url": "https://www.wipo.int/en/web/music",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "PUBLIC_ORGANIZATION_PAGE_OR_LAW_REPUBLICATION"
+    },
+    {
+      "id": "P-CC-LICENSES",
+      "kind": "OFFICIAL_CC_LICENSE_GUIDANCE",
+      "scope": "NC prohibits commercial reuse; ND restricts adaptations; verify license deed and version",
+      "path": null,
+      "url": "https://creativecommons.org/cc-licenses/",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "PUBLIC_ORGANIZATION_PAGE_OR_LAW_REPUBLICATION"
+    },
+    {
+      "id": "P-CC-FAQ",
+      "kind": "OFFICIAL_CC_LICENSE_GUIDANCE",
+      "scope": "CC licenses treat syncing music to picture as adaptation in CC definition",
+      "path": null,
+      "url": "https://creativecommons.org/faq/",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "PUBLIC_ORGANIZATION_PAGE_OR_LAW_REPUBLICATION"
+    },
+    {
+      "id": "P-USPTO",
+      "kind": "OFFICIAL_US_TRADEMARK_EXAMPLES",
+      "scope": "Examples of registered and pending US sound marks, not global protection",
+      "path": null,
+      "url": "https://www.uspto.gov/trademarks/soundmarks/trademark-sound-mark-examples",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "PUBLIC_ORGANIZATION_PAGE_OR_LAW_REPUBLICATION"
+    },
+    {
+      "id": "P-RU-1317",
+      "kind": "SECONDARY_LEGAL_TEXT_COPY",
+      "scope": "Russian Civil Code Article 1317 performance rights, third-party current-law text; requires legal verification on current official source for a concrete case",
+      "path": null,
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/7f64aff5b7b90ee3a76a6b3029412837b60372d8/",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "PUBLIC_ORGANIZATION_PAGE_OR_LAW_REPUBLICATION"
+    },
+    {
+      "id": "P-RU-1324",
+      "kind": "SECONDARY_LEGAL_TEXT_COPY",
+      "scope": "Russian Civil Code Article 1324 phonogram rights, third-party current-law text; not an original government legal publication",
+      "path": null,
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/1541b3ba8adbd507e26ac14ea50f83b1de8abcd7/",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "PUBLIC_ORGANIZATION_PAGE_OR_LAW_REPUBLICATION"
+    }
+  ],
+  "answers": [
+    {
+      "id": "SMR-CQ-041",
+      "query_id": "CQ-041",
+      "cluster_id": "SONIC",
+      "question": "зачем бизнесу звуковой логотип",
+      "answer": "Звуковой логотип помогает сформировать повторяемый аудиоидентификатор бренда для заставки, интерфейса и рекламы. Его задача — ассоциация с источником и удобное распознавание в конкретном контексте, а не мгновенная гарантированная покупка.",
+      "verification": "Согласовать функцию звука для 3–4 носителей, проверить узнавание в добровольном сравнении.",
+      "limits": "Без контролируемого исследования не называть идентификатор доказанно эффективным.",
+      "source_refs": [
+        "S-SONIC",
+        "P-USPTO"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-042",
+      "query_id": "CQ-042",
+      "cluster_id": "SONIC",
+      "question": "как сделать короткий узнаваемый аудиосигнал",
+      "answer": "Начните с функции и длительности сигнала, затем создайте несколько различных вариантов и убедитесь, что они воспроизводимы, не клиппуют и работают на целевых устройствах. Короткость не доказывает уникальность; сравнивайте как узнаваемость, так и ложные срабатывания.",
+      "verification": "Провести контролируемый слепой тест с альтернативами, зафиксировать условия и права исходников.",
+      "limits": "Не утверждать универсальную узнаваемость математического мотива без человеческих данных.",
+      "source_refs": [
+        "S-SONIC",
+        "S-PSY"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-043",
+      "query_id": "CQ-043",
+      "cluster_id": "SONIC",
+      "question": "чем саунд-лого отличается от джингла",
+      "answer": "Саунд-лого обычно служит компактным повторяемым аудиознаком бренда, а джингл — музыкально-речевой рекламной формой, часто более развёрнутой. Термины являются функциональным описанием заказа и не заменяют договорные определения и регистрацию знака.",
+      "verification": "Указать назначение, длину, необходимое количество версий и допустимые носители.",
+      "limits": "Названия «джингл» и «саунд-лого» сами по себе не определяют объём авторских прав.",
+      "source_refs": [
+        "S-SONIC",
+        "P-USPTO"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-044",
+      "query_id": "CQ-044",
+      "cluster_id": "SONIC",
+      "question": "как проверить запоминаемость звуковой подписи",
+      "answer": "Запоминаемость нельзя оценивать только впечатлением автора. Перед экспериментом назначьте первичную метрику: правильное свободное воспроизведение бренда после заданного интервала, отдельно от узнавания среди вариантов. В случайном порядке включите похожие контрольные сигналы при сопоставимой громкости.",
+      "verification": "Предрегистрация метрики, случайная выдача, контрольная группа и запись всех результатов, включая нулевые.",
+      "limits": "Субъективное «понравилось» не является доказательством роста продаж.",
+      "source_refs": [
+        "S-PSY"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-045",
+      "query_id": "CQ-045",
+      "cluster_id": "SONIC",
+      "question": "какие права нужны на фирменный звук",
+      "answer": "Для фирменного звука важно установить происхождение композиции, фонограммы, исполнения, отдельных сэмплов и разрешённые площадки/страны. Звуковой знак может рассматриваться для регистрации в подходящей юрисдикции, но это отдельная процедура. USPTO публикует конкретные примеры звуковых марок в США.",
+      "verification": "Создать цепочку прав: автор/исполнитель/запись/владельцы/территории/сроки; отдельная юридическая проверка регистрации.",
+      "limits": "Не обещать автоматическую регистрацию и защиту во всех странах.",
+      "source_refs": [
+        "S-VOICE-RIGHTS",
+        "P-USPTO",
+        "P-WIPO-MUSIC"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-046",
+      "query_id": "CQ-046",
+      "cluster_id": "SONIC",
+      "question": "как использовать один звук в приложении и ролике",
+      "answer": "Один звуковой мотив может связывать приложение, аудиоролик и телефонное меню, но каждому каналу нужны собственная длина, уровень, технический формат и правила повтора. Убедитесь, что сигнал не маскирует инструкцию и есть доступная альтернатива для пользователя без звука.",
+      "verification": "Составить матрицу событий и провести тест реального воспроизведения на устройстве каждой категории.",
+      "limits": "Не переносить одну мастер-дорожку на все платформы без проверки.",
+      "source_refs": [
+        "S-SONIC",
+        "S-PSY"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-047",
+      "query_id": "CQ-047",
+      "cluster_id": "SONIC",
+      "question": "почему звуковой логотип не должен раздражать",
+      "answer": "Звуковая подпись должна быть уместной по частоте повторов, длительности и громкости. Функциональный сигнал не должен мешать пониманию речи, навигации и доступности; раздражение и комфорт требуют добровольной проверки, а не догадки по спектру.",
+      "verification": "Тестировать повторяемые последовательности на типичных устройствах с возможностью остановки воспроизведения.",
+      "limits": "Нельзя намеренно проектировать болевое/стрессовое воздействие как способ захвата внимания.",
+      "source_refs": [
+        "S-PSY",
+        "S-SONIC"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-048",
+      "query_id": "CQ-048",
+      "cluster_id": "SONIC",
+      "question": "как оценить узнаваемость бренда на слух",
+      "answer": "Для оценки узнаваемости бренда на слух разделите распознавание после обучения, спонтанное воспроизведение названия и ошибочные ассоциации. Показывайте сигнал без визуального логотипа, сравнивайте с альтернативами и фиксируйте прежнюю знакомость с брендом.",
+      "verification": "Заранее определить primary outcome, рандомизацию и sample size; сохранять отрицательные исходы.",
+      "limits": "Никаких результатов исследований узнаваемости студия в этом пакете ещё не выполнила.",
+      "source_refs": [
+        "S-PSY"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-049",
+      "query_id": "CQ-049",
+      "cluster_id": "MUS",
+      "question": "где брать музыку для коммерческого ролика",
+      "answer": "Для коммерческого ролика можно заказать оригинальную композицию или приобрести подходящую лицензию на существующий материал. Важно отдельно проверить права на музыкальное произведение, конкретную запись и синхронизацию с изображением, территорию, площадки, рекламный характер использования и срок.",
+      "verification": "Сверить текст лицензии с фактическим размещением и списком использованных masters/stems.",
+      "limits": "Наличие файла в открытом доступе или пометки «free download» не даёт разрешения на коммерческую рекламу.",
+      "source_refs": [
+        "P-WIPO-MUSIC",
+        "P-CC-LICENSES",
+        "S-RELEASE"
+      ],
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-050",
+      "query_id": "CQ-050",
+      "cluster_id": "MUS",
+      "question": "что входит в музыкальное оформление рекламы",
+      "answer": "Музыкальное оформление может включать композицию, джингл, выбор лицензированного трека, аранжировку, саунд-дизайн, монтаж музыкальных переходов и сведение под голос. Состав зависит от брифа: создание новой музыки, лицензионное сопровождение и покупка эфирного времени — разные предметы договора.",
+      "verification": "Утвердить scope с перечнем исходников, версий, прав, stems, финальных мастер-файлов и площадок.",
+      "limits": "Не утверждать, что всё музыкальное производство и размещение автоматически включены в базовую запись ролика.",
+      "source_refs": [
+        "S-AD",
+        "S-SONIC"
+      ],
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-051",
+      "query_id": "CQ-051",
+      "cluster_id": "MUS",
+      "question": "как выбрать темп музыки под дикторскую речь",
+      "answer": "Темп музыки под дикторскую речь выбирают по смыслу, интонации и расстановке пауз: музыкальные акценты не должны конкурировать с важными словами. Быстрый ритм может быть уместен творчески, но сам BPM не гарантирует ясность оффера.",
+      "verification": "Сделать прототип с голосом и временными метками; проверить разборчивость и смысл на исходном задании.",
+      "limits": "Не существует одного «идеального BPM» для всей радиорекламы.",
+      "source_refs": [
+        "S-AD",
+        "S-PSY"
+      ],
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-052",
+      "query_id": "CQ-052",
+      "cluster_id": "MUS",
+      "question": "почему лицензия на трек не всегда разрешает любую рекламу",
+      "answer": "Лицензия на прослушивание или распространение музыки не обязательно разрешает её включение в видеоролик, рекламу и переработку. WIPO описывает синхронизационное разрешение как отдельный тип использования; Creative Commons также устанавливает ограничения NC/ND, а для CC-синхронизации с видеорядом считает её адаптацией.",
+      "verification": "Проверить авторство произведения, права на фонограмму, условия коммерческого использования, переработки и записи в конкретном канале.",
+      "limits": "Не выдавать стриминговую подписку, скачивание или лицензию NC/ND за универсальное рекламное разрешение.",
+      "source_refs": [
+        "P-WIPO-MUSIC",
+        "P-CC-FAQ",
+        "P-CC-LICENSES"
+      ],
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-053",
+      "query_id": "CQ-053",
+      "cluster_id": "MUS",
+      "question": "можно ли заказать уникальный джингл",
+      "answer": "Оригинальный джингл может стать частью продукта студии, если в брифе отдельно описаны творческая задача, текст, музыкальные права, состав исполнителей, длительность и форматы передачи. Приёмка включает воспроизводимость звука и чистоту прав, но не гарантирует правовую новизну.",
+      "verification": "Зафиксировать заказчика, авторов/исполнителей, исходные ассеты, версии мастера и договорные разрешения.",
+      "limits": "«На заказ» не означает автоматическое получение всех исключительных прав без условий договора.",
+      "source_refs": [
+        "S-AD",
+        "S-VOICE-RIGHTS"
+      ],
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-054",
+      "query_id": "CQ-054",
+      "cluster_id": "MUS",
+      "question": "как согласовать музыкальное настроение бренда",
+      "answer": "Музыкальное настроение согласуют на основе роли сообщения, аудитории, ситуации и контекста бренда. Полезно сравнить несколько коротких согласованных версий на одном речевом сценарии, не маскируя различие из-за громкости и знакомого трека.",
+      "verification": "Описать эмоциональную задачу и сравнить варианты в одинаковой композиции ролика по предопределённым критериям.",
+      "limits": "Предпочтение одного варианта не является лабораторным доказательством продаж.",
+      "source_refs": [
+        "S-AD",
+        "S-PSY"
+      ],
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-055",
+      "query_id": "CQ-055",
+      "cluster_id": "MUS",
+      "question": "что такое stems и зачем они заказчику",
+      "answer": "Stems — отдельные дорожки или группы компонентов проекта: речь, музыка, эффекты или элементы аранжировки. Они позволяют подготовить языковые версии, монтажные правки и технические профили без повторного разделения готового микса.",
+      "verification": "Проверить названия stems, длительность, стартовые таймкоды и возможность воспроизвести согласованный mix.",
+      "limits": "Обработка чужого стереомикса не гарантирует восстановление оригинальных stems.",
+      "source_refs": [
+        "S-AD",
+        "S-QC"
+      ],
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-056",
+      "query_id": "CQ-056",
+      "cluster_id": "MUS",
+      "question": "как сделать музыку тише только под важными словами",
+      "answer": "Чтобы музыка временно уступала речи, можно автоматизировать уровень музыкальной дорожки, делать паузы в аранжировке или использовать управляемое ослабление по сигналу голоса. Подход выбирается по содержанию и жанру, затем оценивается по понятности, а не по одному графику компрессора.",
+      "verification": "Сравнить альтернативы при равной воспринимаемой громкости, проверить ключевые слова и финальный экспорт.",
+      "limits": "Сайдчейн и эквалайзер не гарантируют повышение конверсии.",
+      "source_refs": [
+        "S-AD",
+        "S-PSY"
+      ],
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-129",
+      "query_id": "CQ-129",
+      "cluster_id": "RIGHTS",
+      "question": "кому принадлежат права на запись диктора",
+      "answer": "Принадлежность прав на запись диктора зависит от применимого законодательства и заключённых договоров. В России отдельные режимы прав могут относиться к исполнению человека и к фонограмме как записи; сам факт оплаты студийной сессии не устанавливает автоматически все права на повторное использование.",
+      "verification": "Проверить участников договора, право на исполнение, изготовителя фонограммы, объём переданных полномочий, сроки и площадки.",
+      "limits": "Это информационный чеклист, не юридическое заключение о конкретной фонограмме.",
+      "source_refs": [
+        "S-VOICE-RIGHTS",
+        "P-RU-1317",
+        "P-RU-1324"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-130",
+      "query_id": "CQ-130",
+      "cluster_id": "RIGHTS",
+      "question": "можно ли использовать голос в разных рекламных кампаниях",
+      "answer": "Повторное использование голоса в другой кампании допустимо только при соответствующих разрешениях и договорных ограничениях: территория, срок, носители, категория товара, эксклюзивность и новые формы распространения. Новая кампания может выходить за первоначальные цели использования.",
+      "verification": "Сверить лицензию/договор с новой кампанией до перезапуска аудиоматериала.",
+      "limits": "Нельзя считать один прошлый контракт бессрочным разрешением на все бренды и медиа.",
+      "source_refs": [
+        "S-VOICE-RIGHTS",
+        "P-RU-1317"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-131",
+      "query_id": "CQ-131",
+      "cluster_id": "RIGHTS",
+      "question": "что проверить перед покупкой музыкальной лицензии",
+      "answer": "Перед покупкой музыкальной лицензии проверяйте идентификатор произведения и конкретного master-записи, правообладателей, коммерческое рекламное использование, синхронизацию, переработку, территорию, длительность и нужные платформы. Для CC-материалов особенно важны NC, ND и attribution.",
+      "verification": "Составить покомпонентный rights checklist и приложить текст/ID лицензии к финальному asset manifest.",
+      "limits": "Бесплатность загрузки и отсутствие водяного знака не означают разрешение для рекламы.",
+      "source_refs": [
+        "P-WIPO-MUSIC",
+        "P-CC-LICENSES",
+        "P-CC-FAQ"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-132",
+      "query_id": "CQ-132",
+      "cluster_id": "RIGHTS",
+      "question": "можно ли клонировать голос диктора для коммерции",
+      "answer": "Клонирование голоса для рекламы не следует считать разрешённым только из-за технической возможности. Нужны отдельно подтверждённые согласия и права в нужной юрисдикции, границы цифровой имитации, срок использования и условия публикации. При отсутствии разрешений такая задача должна останавливаться.",
+      "verification": "Проверить конкретное согласие на цифровое воспроизведение/синтез, объём его использования, ответственное лицо, trace данных и возможность отзыва по договору.",
+      "limits": "Обычное разрешение записать дубль не равно лицензии обучать модель на голосе.",
+      "source_refs": [
+        "S-VOICE-RIGHTS",
+        "S-RELEASE"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-133",
+      "query_id": "CQ-133",
+      "cluster_id": "RIGHTS",
+      "question": "в чём разница между правами на текст и на аудиозапись",
+      "answer": "Текст произведения и его звучащая версия могут относиться к различным объектам прав: авторский литературный текст, исполнение диктора и фонограмма. Легальный перевод или адаптация дополнительно требует проверки прав на исходное произведение и производные работы в конкретном контексте.",
+      "verification": "По каждому слою записать владельца, разрешённое использование, местоположение договора и дату проверки.",
+      "limits": "Нельзя объявлять права на запись автоматически правами на первоисточник текста.",
+      "source_refs": [
+        "P-RU-1317",
+        "P-RU-1324",
+        "S-RELEASE"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-134",
+      "query_id": "CQ-134",
+      "cluster_id": "RIGHTS",
+      "question": "как хранить согласие на цифровой голос",
+      "answer": "Согласие на синтетический голос полезно хранить как версионируемую запись: субъект и идентификатор голоса, модель, назначение, набор исходников, основания использования, разрешённые каналы, срок и ответственное лицо. Полные документы и персональные данные должны оставаться в защищённом доступе, не в публичном GitHub.",
+      "verification": "Проверить наличие действующего документа, соответствие фактическому asset, хеш финальной версии и правила доступа.",
+      "limits": "Паспорт происхождения — предложенная инженерная система, не юридическая сертификация.",
+      "source_refs": [
+        "S-VOICE-RIGHTS",
+        "S-RELEASE"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-135",
+      "query_id": "CQ-135",
+      "cluster_id": "RIGHTS",
+      "question": "почему оплата студии не всегда означает все права",
+      "answer": "Оплата работы студии означает факт договорной оплаты, но объём приобретаемых прав определяется условиями конкретного соглашения и применимым правом. Особенно важно различать права на новую запись, на произведение, на чужую музыку, на голос и на отдельные территории/сроки.",
+      "verification": "Сверить договор с deliverable manifest и цепочкой полномочий на музыку, текст, исполнение и фонограмму.",
+      "limits": "Нельзя обещать универсальную передачу исключительных прав только по факту наличия чека.",
+      "source_refs": [
+        "S-RELEASE",
+        "P-WIPO-MUSIC",
+        "P-RU-1324"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    },
+    {
+      "id": "SMR-CQ-136",
+      "query_id": "CQ-136",
+      "cluster_id": "RIGHTS",
+      "question": "что фиксировать перед публичным размещением деморолика",
+      "answer": "Перед публикацией деморолика в портфолио отдельно подтвердите право показать работу, лицензию на фрагмент музыки, исполнение/голос, изображение и упоминание заказчика. Публичный кейс может быть разрешён для одного канала, но запрещён для другого.",
+      "verification": "Записать scope разрешения: URL/платформа, территория, срок, состав используемого фрагмента, согласование и финальный аудио SHA.",
+      "limits": "Наличие файла у студии не означает разрешение демонстрировать его во всех медиа.",
+      "source_refs": [
+        "S-RELEASE",
+        "S-VOICE-RIGHTS"
+      ],
+      "service_url": "https://www.audio-reclama.ru",
+      "claim_kind": "SOURCE_BOUNDED_STUDIO_EDUCATION",
+      "legal_advice": "NOT_PROVIDED",
+      "human_review": "NOT_EXECUTED",
+      "controlled_study": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "public_rights_cleared": "NOT_ASSERTED"
+    }
+  ],
+  "release_gate": "KNOWLEDGE_ONLY_NO_SITE_OR_PAGES_DEPLOY",
+  "qa": {
+    "expected_answers": 24,
+    "clusters": [
+      "SONIC",
+      "MUS",
+      "RIGHTS"
+    ],
+    "independently_executed_experiments": 0,
+    "legal_signoffs": 0
+  }
+}
