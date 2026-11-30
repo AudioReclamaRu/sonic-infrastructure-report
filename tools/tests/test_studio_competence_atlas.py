@@ -63,6 +63,38 @@ class TestStudioCompetenceAtlas(unittest.TestCase):
         self.c["projects"] = [c for c in self.c["projects"] if c["id"] != "CASE-022"]
         self.assertTrue(any("named critical project disappeared" in s for s in self.issues()))
 
+    def test_pre_brand_game_credit_cannot_be_promoted(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["historical_attribution"]["legal_successor_verified"] = True
+        self.assertTrue(any("historical attribution uncertainty lost" in s for s in self.issues()))
+
+    def test_historical_scope_cannot_be_dropped(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["scope_limit"] = "Example"
+        self.assertTrue(any("historical attribution uncertainty lost" in s for s in self.issues()))
+
+    def test_historical_capability_caveat_required(self):
+        c = next(x for x in self.a["competencies"] if x["id"] == "CAP-069")
+        c["limitation"] = "Example"
+        self.assertTrue(any("historical attribution caveat lost" in s for s in self.issues()))
+
+    def test_archive_ledger_keeps_candidates_out_of_case_registry(self):
+        p = ROOT / "research/industry-authority/data/historical_portfolio_evidence.v1.json"
+        data = json.loads(p.read_text(encoding="utf-8"))
+        self.assertEqual(len(data["sources"]), 10)
+        self.assertEqual(len({x["url"] for x in data["sources"]}), 10)
+        self.assertEqual(len(data["records"]), 5)
+        candidates = [x for x in data["records"] if x["state"].startswith("ARCHIVE_CANDIDATE_")]
+        self.assertEqual(len(candidates), 3)
+        for c in candidates:
+            self.assertEqual(c["case_ids"], [])
+            self.assertFalse(c["contract_verified"])
+            self.assertFalse(c["media_reviewed"])
+            self.assertFalse(c["rights_verified"])
+            self.assertFalse(c["ready_to_publish"])
+        self.assertEqual(data["policy"]["production"], "HOLD")
+        self.assertEqual(len(self.c["projects"]), 37)
+
     def test_retail_corporate_radio_case_required(self):
         self.c["projects"] = [c for c in self.c["projects"] if c["id"] != "CASE-026"]
         self.assertTrue(any("named critical project disappeared" in s for s in self.issues()))
