@@ -90,6 +90,11 @@ jobs:
         run: |
           python -m unittest tools.tests.test_psy_masking_ab_lab -v
 
+      - name: Synthetic E5 notification comprehension and missingness regressions
+        run: |
+          python tools/psy_e5_status_analysis.py tools/examples/psy_e5_status.synthetic.json
+          python -m unittest tools.tests.test_psy_e5_status_analysis -v
+
       - name: Read-only GSC source joins without invented per-CQ demand or AI citations
         run: |
           python tools/check_cq_search_evidence.py --check
