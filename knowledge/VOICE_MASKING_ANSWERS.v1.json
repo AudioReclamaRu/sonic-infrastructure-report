@@ -1,0 +1,397 @@
+{
+  "schema": "studio-kb/voice-masking/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "studio",
+  "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+  "query_source": "research/authority/EXPERT_QUERY_COVERAGE_2026-11-30.json",
+  "source_guidance": "Scientific sources are verified official abstracts/pages, not proof of psychological advertising outcomes; older studio blog is historical context, not a normative primary source.",
+  "sources": [
+    {
+      "id": "M-VOICE",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "path": "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+      "url": null,
+      "scope": "Studio capture and room recording proposed protocol; not a measured lab or every studio project",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "CURRENT_GITHUB_DOCUMENT"
+    },
+    {
+      "id": "M-SPEECH",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "path": "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+      "url": null,
+      "scope": "Spoken text, pronunciation, revision and creative signoff",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "CURRENT_GITHUB_DOCUMENT"
+    },
+    {
+      "id": "M-QC",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "path": "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+      "url": null,
+      "scope": "Audio master sample peak/loudness/true peak and final export QA",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "CURRENT_GITHUB_DOCUMENT"
+    },
+    {
+      "id": "M-PSY",
+      "kind": "INTERNAL_EXPERIMENT_PLAN",
+      "path": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+      "url": null,
+      "scope": "Falsifiable listening experiment design, NOT_EXECUTED",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "CURRENT_GITHUB_DOCUMENT"
+    },
+    {
+      "id": "P-ISO3382",
+      "kind": "PRIMARY_OFFICIAL_STANDARD_ABSTRACT",
+      "path": null,
+      "url": "https://www.iso.org/standard/36201.html",
+      "scope": "ISO 3382-2:2008 (confirmed 2022), reverberation time measurement in ordinary rooms, not universal studio acceptance",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "OFFICIAL_PUBLIC_PAGE_ABSTRACT_OR_GUIDANCE"
+    },
+    {
+      "id": "P-ISO226",
+      "kind": "PRIMARY_OFFICIAL_STANDARD_ABSTRACT",
+      "path": null,
+      "url": "https://www.iso.org/standard/83117.html",
+      "scope": "ISO 226:2023 equal-loudness-level contours of pure tones under narrowly defined conditions; data through 12.5 kHz",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "OFFICIAL_PUBLIC_PAGE_ABSTRACT_OR_GUIDANCE"
+    },
+    {
+      "id": "P-BS1770",
+      "kind": "PRIMARY_OFFICIAL_RECOMMENDATION",
+      "path": null,
+      "url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+      "scope": "ITU-R BS.1770-5 (2023) programme loudness/true peak, not acoustic SPL at ear",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "OFFICIAL_PUBLIC_PAGE_ABSTRACT_OR_GUIDANCE"
+    },
+    {
+      "id": "P-WHO",
+      "kind": "PRIMARY_OFFICIAL_HEARING_SAFETY",
+      "path": null,
+      "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+      "scope": "WHO risk depends on acoustic exposure, time and repetition, not LUFS alone",
+      "source_checked_on": "2026-11-30",
+      "verification_extent": "OFFICIAL_PUBLIC_PAGE_ABSTRACT_OR_GUIDANCE"
+    }
+  ],
+  "answers": [
+    {
+      "id": "VMK-CQ-025",
+      "query_id": "CQ-025",
+      "cluster_id": "VOICE",
+      "question": "как добиться чистой записи диктора",
+      "answer": "Чистая дикторская запись начинается с тишины помещения и согласованной постановки микрофона, а не с агрессивного шумодава. Проверьте уровень входа без клиппинга, поп-фильтр, движение диктора, фоновые шумы и доступность повторной записи до необратимой обработки.",
+      "verification": "Сделать короткий raw take, прослушать паузы и взрывные согласные, проверить шум и первую/последнюю фонему.",
+      "limits": "Не гарантировать «нулевой шум» на любом оборудовании и не выдавать удалённые алгоритмом артефакты за чистый исходник.",
+      "source_refs": [
+        "M-VOICE",
+        "M-QC"
+      ],
+      "entry_url": "https://www.audio-reclama.ru",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-026",
+      "query_id": "CQ-026",
+      "cluster_id": "VOICE",
+      "question": "что важнее микрофон или помещение при записи речи",
+      "answer": "Микрофон и помещение образуют один тракт записи. Даже дорогой микрофон не отменяет отражения, реверберацию и фоновый шум. ISO 3382-2 описывает измерение времени реверберации обычных помещений, но не гарантирует идеальную акустику студии без проверки конкретной комнаты.",
+      "verification": "Сравнить пробные записи с одним диктором и близкими параметрами, записать расположение микрофона/комнаты и акустические условия.",
+      "limits": "Нельзя вывести универсальную долю влияния «микрофон 30%, комната 70%» без контролируемого измерения.",
+      "source_refs": [
+        "M-VOICE",
+        "P-ISO3382"
+      ],
+      "entry_url": "https://www.audio-reclama.ru",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-027",
+      "query_id": "CQ-027",
+      "cluster_id": "VOICE",
+      "question": "почему в записи слышен гул и бубнение",
+      "answer": "Гул может происходить от электропитания и оборудования, а бубнение — от близкого размещения микрофона, комнатных резонансов или свойств голоса. Для диагностики отделяйте спектральный шум паузы от содержимого речи и сравнивайте изменения при смене места/тракта.",
+      "verification": "Записать отдельную паузу с включённым трактом, повторить запись после изменения только одного условия.",
+      "limits": "Не применять произвольный узкий notch-фильтр к голосу, пока источник проблемы не установлен.",
+      "source_refs": [
+        "M-VOICE",
+        "M-QC"
+      ],
+      "entry_url": "https://www.audio-reclama.ru",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-028",
+      "query_id": "CQ-028",
+      "cluster_id": "VOICE",
+      "question": "как избежать взрывных согласных при озвучке",
+      "answer": "Взрывные согласные создают мощный кратковременный поток воздуха у капсюля. Используйте поп-фильтр, согласованную дистанцию и аккуратное направление диктора относительно микрофона; проблемную реплику лучше перезаписать до грубой фильтрации.",
+      "verification": "Сравнить пары реплик с одинаковой подачей и разным расположением микрофона/защиты.",
+      "limits": "Нет универсального расстояния в сантиметрах, которое подойдёт всем микрофонам и голосам.",
+      "source_refs": [
+        "M-VOICE"
+      ],
+      "entry_url": "https://www.audio-reclama.ru",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-029",
+      "query_id": "CQ-029",
+      "cluster_id": "VOICE",
+      "question": "как поправить неправильные ударения и числа",
+      "answer": "Неправильные ударения, числа, названия и аббревиатуры исправляют через утверждённый произносительный словарь и версию сценария. После исправления перезаписывают нужные фразы с достаточным контекстом, а затем проверяют монтажный стык и финальный экспорт.",
+      "verification": "Сверить редакцию текста, список исправлений и фактическую начитку целиком.",
+      "limits": "Синтез речи и автоматическое распознавание не заменяют языковую приёмку без согласованного источника.",
+      "source_refs": [
+        "M-SPEECH",
+        "M-QC"
+      ],
+      "entry_url": "https://www.audio-reclama.ru",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-030",
+      "query_id": "CQ-030",
+      "cluster_id": "VOICE",
+      "question": "зачем режиссёр записи нужен профессиональному диктору",
+      "answer": "Режиссёр помогает исполнителю удерживать смысл, интонацию, динамику ролей и согласованную подачу между дублями. Его задача — управлять трактовкой, а не только нажимать «запись». В маленьком проекте функции могут совмещаться, но ответственность за контроль остаётся.",
+      "verification": "Сохранить режиссёрские установки, утверждённый duble и лист контрольных правок.",
+      "limits": "Нельзя считать участие режиссёра гарантией художественного успеха без конечного прослушивания.",
+      "source_refs": [
+        "M-VOICE"
+      ],
+      "entry_url": "https://www.audio-reclama.ru",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-031",
+      "query_id": "CQ-031",
+      "cluster_id": "VOICE",
+      "question": "почему одинаковый микрофон звучит по-разному",
+      "answer": "Даже идентичная модель микрофона даст разный результат при другом помещении, расстоянии и оси, голосе, предусилителе, настройке тракта и последующей обработке. Сам бренд капсюля не определяет качество конечного файла.",
+      "verification": "При сравнении фиксировать расположение, тракт и одинаковое речевое задание, не изменяя все параметры одновременно.",
+      "limits": "Покупка того же оборудования не гарантирует тот же тембр и качество.",
+      "source_refs": [
+        "M-VOICE",
+        "M-QC"
+      ],
+      "entry_url": "https://www.audio-reclama.ru",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-032",
+      "query_id": "CQ-032",
+      "cluster_id": "VOICE",
+      "question": "как проверить исходную дорожку до сведения",
+      "answer": "Исходник проверяют до шумоподавления и сведения: целостность файла, правильный канал, частоту дискретизации, начало/конец фраз, клиппинг, шум, паузы, артикуляцию и утверждённый текст. Это сохраняет возможность исправить проблему у первоисточника.",
+      "verification": "Открыть фактический raw audio, прослушать целиком или контрольную выборку и составить журнал ошибок с таймкодами.",
+      "limits": "Sample peak и измеренная loudness не заменяют прослушивание и не доказывают отсутствие межотсчётных пиков.",
+      "source_refs": [
+        "M-QC",
+        "P-BS1770"
+      ],
+      "entry_url": "https://www.audio-reclama.ru",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-033",
+      "query_id": "CQ-033",
+      "cluster_id": "MASK",
+      "question": "почему диктор не слышен под музыкой",
+      "answer": "Музыка может затруднять понимание речи, когда конкурирует с ней по времени и спектральным компонентам. Исправление часто начинается с аранжировки и автоматизации музыкального уровня на важных словах, а не с общего повышения громкости диктора.",
+      "verification": "Сравнить варианты на одинаковом субъективном уровне, проверить свободный пересказ ключевой фразы после однократного добровольного прослушивания.",
+      "limits": "Без человеческого эксперимента нельзя заявлять улучшение запоминания/продаж на конкретный процент.",
+      "source_refs": [
+        "M-PSY",
+        "M-QC"
+      ],
+      "entry_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-034",
+      "query_id": "CQ-034",
+      "cluster_id": "MASK",
+      "question": "какие частоты музыки маскируют речь",
+      "answer": "У речи и музыкальных источников широкие и меняющиеся спектры. Поэтому нет одной фиксированной частоты музыки, которая всегда «маскирует голос»; значимы интервалы совпадения, тембр, громкость и временная структура. ISO 226 о равной громкости чистых тонов — не прямой рецепт удаления маскировки речи.",
+      "verification": "Проверить реальную запись на нескольких устройствах, сопоставить спектральную и временную нагрузку музыки с гласными и согласными.",
+      "limits": "Нельзя подменять маскировку равногромкостной кривой или обещать действие одной универсальной эквализации.",
+      "source_refs": [
+        "M-PSY",
+        "P-ISO226"
+      ],
+      "entry_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-035",
+      "query_id": "CQ-035",
+      "cluster_id": "MASK",
+      "question": "может ли эквалайзер сделать голос разборчивее",
+      "answer": "Эквалайзер может помочь выделить отдельные компоненты речи или убрать конкуренцию в миксе, если проблема действительно спектральная. При конфликте пауз и событий эффективнее может быть аранжировка, сайдчейн или автоматизация, а не усиление выбранной полосы.",
+      "verification": "Сделать loudness-matched A/B с вариантом без обработки и с альтернативной аранжировкой, раздельно оценить разборчивость и комфорт.",
+      "limits": "Подъём полосы EQ не равен доказанному увеличению продаж или доверия.",
+      "source_refs": [
+        "M-PSY",
+        "M-QC"
+      ],
+      "entry_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-036",
+      "query_id": "CQ-036",
+      "cluster_id": "MASK",
+      "question": "почему 2400 герц кажутся резкими",
+      "answer": "Полоса около 2,4 кГц может влиять на субъективную резкость конкретного голоса или микса, но «частоты женского крика» как универсальной точки для любых слушателей нет. Важны ширина фильтра, контент, уровень, устройство и слуховой профиль; ISO 226 не содержит маркетинговой инструкции управлять вниманием.",
+      "verification": "Слепо сравнить исходник, мягкий EQ и соседнюю контрольную полосу при выровненных уровнях и безопасной громкости.",
+      "limits": "Не утверждать, что 2400 Гц всегда заставляют повернуть голову или снижают доверие при ослаблении.",
+      "source_refs": [
+        "M-PSY",
+        "P-ISO226"
+      ],
+      "entry_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-037",
+      "query_id": "CQ-037",
+      "cluster_id": "MASK",
+      "question": "бывает ли у шёпота основная частота 120 герц",
+      "answer": "Шёпот часто образуется без устойчивой периодической работы голосовых складок, поэтому приписывать всем мужским шёпотам «основной тон 120 Гц» некорректно. Для некоторых типов шёпотной речи возможны отдельные низкочастотные компоненты, но это не универсальный F0 или параметр привлечения аудитории.",
+      "verification": "Различить по записи выраженную периодическую фонaцию и широкополосную шёпотную компоненту; зафиксировать метод анализа.",
+      "limits": "Не использовать 120/140 Гц как проверенный гендерный пресет привлекательности.",
+      "source_refs": [
+        "M-PSY",
+        "P-ISO226"
+      ],
+      "entry_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-038",
+      "query_id": "CQ-038",
+      "cluster_id": "MASK",
+      "question": "как проверить комфорт звука без самообмана",
+      "answer": "Комфорт звучания оценивают по заранее обозначенным критериям и условиям. Для честного сравнения нужны разрешённые одинаковые исходники, случайный порядок вариантов, сопоставимая громкость и добровольные ответы слушателей; метрика может включать утомляемость, понятность и резкость раздельно.",
+      "verification": "Подготовить слепой тест с контрольным вариантом, записать условия устройства и распределение ответов.",
+      "limits": "В этом репозитории такой тест описан, но реально на людях не проведён; результат нельзя придумывать.",
+      "source_refs": [
+        "M-PSY",
+        "P-WHO"
+      ],
+      "entry_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-039",
+      "query_id": "CQ-039",
+      "cluster_id": "MASK",
+      "question": "слышно ли 15000 герц только молодым",
+      "answer": "Возможность услышать 15 кГц зависит не только от возраста, но и от индивидуального слуха, состояния воспроизводящего устройства, уровня, окружающего шума и условий измерения. Возрастная группа не определяется одним тестовым тоном; ISO 226:2023 описывает равногромкостные кривые только до 12,5 кГц для определённой популяции.",
+      "verification": "Не использовать высокочастотные сигналы для скрытого воздействия; если проверка нужна профессионально, применять безопасный калиброванный аудиометрический протокол.",
+      "limits": "Нельзя объявлять 15 кГц «слышимыми только молодым» или использовать слуховой тест как диагноз без специалиста.",
+      "source_refs": [
+        "P-ISO226",
+        "P-WHO",
+        "M-PSY"
+      ],
+      "entry_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    },
+    {
+      "id": "VMK-CQ-040",
+      "query_id": "CQ-040",
+      "cluster_id": "MASK",
+      "question": "можно ли управлять доверием слушателя через частоту",
+      "answer": "Одна полоса эквалайзера сама по себе не имеет доказанной универсальной способности включать доверие или симпатию. На восприятие влияют содержание, голос, ситуация и слушатель; гипотезы о 120/140/2400 Гц должны проверяться контролируемо и без угрозы слуху.",
+      "verification": "Отдельно задавать гипотезу, контрольную группу, случайный порядок и валидную метрику до предъявления версий; фиксировать отрицательные исходы.",
+      "limits": "Не заявлять намеренное скрытое «управление» доверием или гарантированную конверсию через звуковые частоты.",
+      "source_refs": [
+        "M-PSY",
+        "P-ISO226",
+        "P-WHO"
+      ],
+      "entry_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "live_blog_as_scientific_evidence": false,
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "publication": "NOT_AUTHORIZED",
+      "claim_kind": "SOURCE_BOUNDED_PRODUCTION_EXPLANATION"
+    }
+  ],
+  "release_gate": "KNOWLEDGE_ONLY_NO_SITE_OR_PAGES_DEPLOY",
+  "qa": {
+    "answers": 16,
+    "voice": 8,
+    "mask": 8,
+    "executed_human_experiments": 0
+  },
+  "future_experiment": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+}
