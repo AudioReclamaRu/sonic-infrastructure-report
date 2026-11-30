@@ -28,8 +28,8 @@ class TestAgentAnswerRouter(unittest.TestCase):
         self.assertEqual(self.errors(),[])
 
     def test_exact_coverage(self):
-        self.assertEqual(self.data["statistics"]["specific_draft_count"],88)
-        self.assertEqual(self.data["statistics"]["anchor_only_count"],48)
+        self.assertEqual(self.data["statistics"]["specific_draft_count"],112)
+        self.assertEqual(self.data["statistics"]["anchor_only_count"],24)
 
     def test_premature_site_publication_fails(self):
         self.data["status"]="PUBLIC_SITE_DEPLOYED"
