@@ -77,3 +77,7 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/README.md, knowledge/TRANSLATION_
 ## IVR, радиореклама и корпоративные аудиопродукты
 
 [Материал](GSC_CORPORATE_AUDIO_DEMAND_AND_GAPS_2026-11-30.md) · [машинная матрица](GSC_CORPORATE_AUDIO_DEMAND_AND_GAPS_2026-11-30.v1.json). 20 измеренных пар, 16 инспекций Google, 8 редакционных кандидатов на существующих URL, 3 пробела точного CQ-маршрута, 6 системных гейтов. Источники и опыт не выдаются за новый SEO/AI-эффект. HOLD.
+
+## Международная индексация — новый срез
+
+[Материал](GSC_EN_INDEXABILITY_DELTA_2026-11-30.md) · [машинные наблюдения](GSC_EN_INDEXABILITY_DELTA_2026-11-30.v1.json). 2/6 indexed, 2/6 blocked at last crawl, 2/6 unknown. Сохранены улучшения относительно 21.11 и расхождение с исходником !167. Никаких изменений сайтов; HOLD.
