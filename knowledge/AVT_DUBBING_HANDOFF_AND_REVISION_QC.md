@@ -7,7 +7,7 @@ related: [standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md, knowledge
 ---
 # Дубляж кино и анимации: исходники, речевая режиссура, микс и изменения / Dubbing handoff and revision QC
 
-**Аудио-Реклама•ru.** Практическое продолжение существующих HTK-001–007 и HTK-015–018, TL-QA и производственной рамки AVT. Не новый перечень услуг и не переписанные ответы. Студия не заявляет о работе для Netflix или соответствии его спецификациям. Ниже публичные рекомендации одной платформы рассматриваются как пример реального производственного профиля, а не как универсальный стандарт.
+**Аудио-Реклама•ru.** Практическое продолжение существующих HTK-001–007 и HTK-015–018, TL-QA и производственной рамки AVT. Не новый перечень услуг и не переписанные ответы. Студия не заявляет о работе для Netflix или соответствии его спецификациям. Ниже публичные документы Netflix, Sony Pictures и Amazon MGM Studios рассматриваются как примеры реальных производственных профилей, а не универсальный стандарт или свидетельство партнёрства.
 
 **Почему тема выбрана:** [сохранённый снимок GSC](../research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json) за 27.08–27.11.2026: FILM-EDITORIAL — 82 817 показов и 1 334 клика; CARTOON-EXPERT — 12 592 и 302. Это показатели отдельных страниц органического поиска, не частотность новых вопросов, просмотры фильмов, коммерческие заявки или AI-цитаты. Проверить эффект нового знания отдельно. Не создавать страницы-дубли.
 
@@ -21,7 +21,7 @@ An audio localization handoff should distinguish the approved picture, dialogue 
 
 M&E — музыка и звуковые эффекты, подготовленные для локализованного микса. Слово fully-filled означает, что при подготовке материала предполагается восполнение необходимых звуковых элементов, исчезающих при удалении оригинального диалога. Название файла не доказывает полноту. Приёмка: сопоставить начало, конец, длительность и конфигурацию с монтажной версией; затем прослушать проблемные места с действием, где в исходном диалоговом тракте могли остаться шаги, одежда, удары, предметные шумы или атмосфера. Проверить, слышна ли нежелательная оригинальная речь. Зафиксировать дефекты по сценам и запросить решение владельца исходников. При корректном M&E не нужно автоматически пересводить всю музыку и эффекты.
 
-[Первоисточник N1](https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258693072403-Dubbing-Creative-Guidelines-Films-Series), Mixing / M&E; [N5](https://partnerhelp.netflixstudios.com/hc/en-us/articles/360002110287-Dubbing-and-Audio-Description-Archival-Asset-Specifications), Standard Archival Deliverables. Указанный порядок проверки — предлагаемый студийный метод. Отсутствие полноценного M&E меняет объём работ; исходное стерео и разделение нейросетью не гарантируют эквивалентного результата.
+[Первоисточник N1](https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258693072403-Dubbing-Creative-Guidelines-Films-Series), Mixing / M&E; [N5](https://partnerhelp.netflixstudios.com/hc/en-us/articles/360002110287-Dubbing-and-Audio-Description-Archival-Asset-Specifications), Standard Archival Deliverables; [S1, Appendix E / Music and Effects](https://partnerzone.sonypictures.com/master-and-archive.html), [A1, M&E](https://portal.amazonstudios.com/hc/en-us/articles/15986851525147-Delivery-QC). Указанный порядок проверки — предлагаемый студийный метод. Отсутствие полноценного M&E меняет объём работ; исходное стерео и разделение нейросетью не гарантируют эквивалентного результата.
 
 ### 2. Чем отличаются OV, print master, dialogue stem, M&E и optional tracks?
 
@@ -39,7 +39,7 @@ M&E — музыка и звуковые эффекты, подготовлен�
 
 Реплика персонажа включает не только слова. Неречевая реакция может передавать действие или эмоцию. До записи составить карту событий: идентификатор сцены, персонаж, функция звука, находится ли он в M&E/отдельном материале, требуется ли новое исполнение, кто разрешил использование оригинала. Например, в вымышленной сцене герой произносит фразу, падает и выдыхает; если падение уже в M&E, а выдох содержится в отдельной разрешённой дорожке, нельзя автоматически дублировать все три звука. Для массовки различать неразборчивую атмосферу и реплики, важные для сюжета. Проверить переходы между оригинальными и записанными элементами, отсутствие удвоения и случайного раскрытия языка.
 
-[N2, Breaths/efforts/reactions и Walla/group](https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258372720147-Dubbing-Creative-Guidelines-Animation-Anime). Конкретные решения и права зависят от проекта; ни старый голос, ни чужое исполнение не считаются свободно доступными.
+[N2, Breaths/efforts/reactions и Walla/group](https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258372720147-Dubbing-Creative-Guidelines-Animation-Anime). Сравнение профилей: Sony Pictures требует, чтобы вынесенный в optional материал не дублировался в основной M&E ([S1, Appendix E / Optional](https://partnerzone.sonypictures.com/master-and-archive.html)); Amazon MGM Studios дополнительно различает размещение неречевых реакций в зависимости от роли и соседнего диалога ([A1, M&E / Optional Stems](https://portal.amazonstudios.com/hc/en-us/articles/15986851525147-Delivery-QC)). Конкретные решения и права зависят от проекта; ни старый голос, ни чужое исполнение не считаются свободно доступными.
 
 ### 4. Почему голос в дубляже иногда звучит «поверх фильма», а не внутри сцены?
 
@@ -51,7 +51,7 @@ M&E — музыка и звуковые эффекты, подготовлен�
 
 В документальном материале исходный голос иногда остаётся слышимым намеренно; он подтверждает личность говорящего и манеру речи. Тогда работа может строиться на исходном сведении с управляемым понижением в нужных местах. В полной замене игрового диалога, напротив, необходим материал для новой речевой версии без случайного наложения оригинальной реплики. В учебной сцене оставить карту интервалов, где начинается исходная речь, вступает перевод и возвращается исходный звук. Убедиться, что ни перевод, ни обязательная оригинальная информация не потеряны. Не переносить режим одного проекта на другой.
 
-[N4, Nonfiction/Unscripted, Mixing / Print Master](https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258975253395-Dubbing-Creative-Guidelines-Nonfiction-Unscripted). Профиль Netflix — один производственный пример, а не обязательный уровень оригинала для каждого документального заказа.
+[N4, Nonfiction/Unscripted, Mixing / Print Master](https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258975253395-Dubbing-Creative-Guidelines-Nonfiction-Unscripted). В документации Amazon MGM Studios для документальных и unscripted материалов предусмотрена поставка mix-minus, а полнота M&E зависит от специальных требований ([A1, Documentary Style/Unscripted Additional Requirements](https://portal.amazonstudios.com/hc/en-us/articles/15986851525147-Delivery-QC)). Это не обязательный уровень оригинала для каждого документального заказа.
 
 ### 6. Какие моменты липсинка действительно критичны для адаптера?
 
@@ -102,13 +102,15 @@ M&E — музыка и звуковые эффекты, подготовлен�
 
 ## Первоисточники и пределы
 
-Публичные материалы проверены 30.11.2026. Снимки изменяемых страниц не закреплены архивными хешами; перед работой по контракту повторно сверить профиль получателя. N1–N5 принадлежат одной платформе и не являются пятью независимыми экспериментами.
+Публичные материалы проверены 30.11.2026. Снимки изменяемых страниц не закреплены архивными хешами; перед работой по контракту повторно сверить профиль получателя. N1–N5 принадлежат одной платформе; S1 и A1 — документы других получателей. Ни один из этих девяти документов не является экспериментом студии, а совпадение рекомендаций не доказывает универсальность.
 
 - N1: [Netflix, Dubbing Creative Guidelines — Films & Series](https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258693072403-Dubbing-Creative-Guidelines-Films-Series).
 - N2: [Netflix, Dubbing Creative Guidelines — Animation & Anime](https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258372720147-Dubbing-Creative-Guidelines-Animation-Anime).
 - N3: [Netflix, Mixing Style Guide for Dubbed Content](https://partnerhelp.netflixstudios.com/hc/en-us/articles/360017944573-Netflix-Mixing-Style-Guide-For-Dubbed-Content).
 - N4: [Netflix, Dubbing Creative Guidelines — Nonfiction/Unscripted](https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258975253395-Dubbing-Creative-Guidelines-Nonfiction-Unscripted).
 - N5: [Netflix, Dubbing and Audio Description Archival Asset Specifications](https://partnerhelp.netflixstudios.com/hc/en-us/articles/360002110287-Dubbing-and-Audio-Description-Archival-Asset-Specifications).
+- S1: [Sony Pictures Entertainment, Master and Archive Specifications](https://partnerzone.sonypictures.com/master-and-archive.html), Appendix E, Music and Effects / Optional, Appendix D.
+- A1: [Amazon MGM Studios, Delivery & QC](https://portal.amazonstudios.com/hc/en-us/articles/15986851525147-Delivery-QC), M&E, Optional Stems, Documentary Style/Unscripted Additional Requirements.
 - W3C WAI: [SC 1.2.2](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded), [SC 1.2.5](https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html).
 
 Существующие маршруты: [озвучивание видео](https://www.audio-reclama.ru/audio/ozvuchka-video.html), [перевод и локализация](https://www.audio-reclama.ru/perevodchiki/). Эти ссылки подтверждены ранее существующим руководством [Video voice-over](../guides/video-voiceover.md), не новое подтверждение актуальной цены или доступности исполнителя.
