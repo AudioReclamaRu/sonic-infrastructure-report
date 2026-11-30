@@ -142,6 +142,9 @@ jobs:
       - name: Spoken localization semantic fidelity fixtures
         run: node --test tools/tests/test_spoken_localization_numeric_fixtures.mjs
 
+      - name: Five-domain audio diagnostic counterexamples and knowledge navigation
+        run: node --test tools/tests/test_audio_diagnostic_counterexamples.mjs
+
       - name: First-party November organic attention and anti-fabrication gate
         run: |
           python tools/check_attention_gsc_november.py validate
