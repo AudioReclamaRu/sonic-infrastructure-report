@@ -7,6 +7,19 @@ name: pages
 on:
   push:
     branches: [main]
+    # Only public GEO surface inputs may trigger Pages. Research-only PRs
+    # must never cause an incidental website publication when merged.
+    paths:
+      - 'geo/**'
+      - 'entity/**'
+      - 'robots.txt'
+      - 'index.html'
+      - 'privacy-policy.html'
+      - 'terms-of-service.html'
+      - 'data-deletion.html'
+      - 'llms.txt'
+      - 'llms-full.txt'
+      - 'tools/build_geo_site.py'
   workflow_dispatch:
 
 permissions:
