@@ -261,12 +261,13 @@
     },
     {
       "id": "SRC-028",
-      "kind": "OWNER_AUDIOGUIDES",
+      "kind": "OWNER_ATTESTED",
       "url": null,
       "locator": "Прямое сообщение владельца 2026-11-30: неоднократно выпускались аудиогиды не только на русском",
       "observation": "OWNER_ATTESTED",
       "limitation": "Языки, названия проектов и права на повторное использование не перечислены",
-      "observed_on": "2026-11-30"
+      "observed_on": "2026-11-30",
+      "attestation_scope": "Historical multi-project and multilingual audioguide production owner statement; no individual foreign locales or client attribution"
     },
     {
       "id": "SRC-029",
