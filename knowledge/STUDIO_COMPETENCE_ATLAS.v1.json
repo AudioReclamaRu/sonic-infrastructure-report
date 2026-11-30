@@ -197,7 +197,7 @@
       "id": "CAP-009",
       "family": "TRANSLATION",
       "name": "Корректура и proofreading локализованных текстов",
-      "status": "SERVICE_LISTED",
+      "status": "SERVICE_AND_CASE",
       "source_ids": [
         "SRC-011"
       ],
@@ -206,7 +206,9 @@
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
-      "related_case_ids": [],
+      "related_case_ids": [
+        "CASE-003"
+      ],
       "knowledge_domain_ids": [
         "KB-012"
       ]
@@ -450,7 +452,13 @@
         "CASE-004",
         "CASE-008",
         "CASE-009",
-        "CASE-013"
+        "CASE-013",
+        "CASE-003",
+        "CASE-006",
+        "CASE-007",
+        "CASE-010",
+        "CASE-012",
+        "CASE-014"
       ],
       "knowledge_domain_ids": [
         "KB-005"
@@ -729,7 +737,10 @@
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-004",
-        "CASE-008"
+        "CASE-008",
+        "CASE-007",
+        "CASE-010",
+        "CASE-014"
       ],
       "knowledge_domain_ids": [
         "KB-002",
@@ -841,8 +852,7 @@
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-007",
-        "CASE-010",
-        "CASE-014"
+        "CASE-010"
       ],
       "knowledge_domain_ids": [
         "KB-009",
@@ -931,7 +941,6 @@
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
-        "CASE-013",
         "CASE-035"
       ],
       "knowledge_domain_ids": [
@@ -1644,7 +1653,12 @@
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-001",
-        "CASE-004"
+        "CASE-004",
+        "CASE-003",
+        "CASE-006",
+        "CASE-007",
+        "CASE-010",
+        "CASE-008"
       ],
       "knowledge_domain_ids": [
         "KB-020",
@@ -1894,5 +1908,210 @@
     "human_expert_review_completed": false,
     "official_website_write_authorized": false,
     "github_pages_deploy_authorized": false
+  },
+  "semantic_edge_reconciliation": {
+    "id": "INT-20261201-STUDIO-CASE-EDGE-RECONCILIATION",
+    "baseline": "4fcc67a509bcb897a891c8e31c9d79e1c981d98a",
+    "scope": "isolated knowledge-only semantic edge reconciliation; no new source ledger or claims",
+    "case_ids": 37,
+    "competence_ids": 80,
+    "edges_before": 95,
+    "edges_after": 108,
+    "added": 15,
+    "removed": 2,
+    "unchanged_edges": 93,
+    "fixed_label_sample_size": 21,
+    "before_correct": 4,
+    "after_correct": 21,
+    "reciprocity": "PASS",
+    "duplicate_edges": 0,
+    "original_case_evidence_preserved": true,
+    "negative_controls": 2,
+    "positive_controls": 2,
+    "independent_client_review": "NOT_EXECUTED",
+    "original_source_dates": "UNKNOWN where not established",
+    "handoff": "HANDOFF_UNVERIFIED",
+    "test_scope": "Authored fixed semantic labels, actual in-memory graph check; not independent verification or CI",
+    "changes": [
+      {
+        "case_id": "CASE-003",
+        "competence_id": "CAP-009",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Proofreading explicitly reported by project-page recheck INT-20261201-CASE-003.",
+        "source_url": "https://www.audio-reclama.ru/project/braun.html",
+        "evidence": "INT-20261201-CASE-003",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-003",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by same recheck.",
+        "source_url": "https://www.audio-reclama.ru/project/braun.html",
+        "evidence": "INT-20261201-CASE-003",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-003",
+        "competence_id": "CAP-076",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Rights transfer explicitly reported; no general licensing terms inferred.",
+        "source_url": "https://www.audio-reclama.ru/project/braun.html",
+        "evidence": "INT-20261201-CASE-003",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-006",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by INT-20261201-CASE-006.",
+        "source_url": "https://www.audio-reclama.ru/project/microsoft.html",
+        "evidence": "INT-20261201-CASE-006",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-006",
+        "competence_id": "CAP-076",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Rights transfer explicitly reported by same recheck.",
+        "source_url": "https://www.audio-reclama.ru/project/microsoft.html",
+        "evidence": "INT-20261201-CASE-006",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-007",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by INT-20261201-CASE-007.",
+        "source_url": "https://www.audio-reclama.ru/project/renessans-kredit.html",
+        "evidence": "INT-20261201-CASE-007",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-007",
+        "competence_id": "CAP-033",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Files prepared for bank system; not IT integration.",
+        "source_url": "https://www.audio-reclama.ru/project/renessans-kredit.html",
+        "evidence": "INT-20261201-CASE-007",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-007",
+        "competence_id": "CAP-076",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Rights transfer explicitly reported by same recheck.",
+        "source_url": "https://www.audio-reclama.ru/project/renessans-kredit.html",
+        "evidence": "INT-20261201-CASE-007",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-010",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by INT-20261201-CASE-010.",
+        "source_url": "https://www.audio-reclama.ru/project/sberbank.html",
+        "evidence": "INT-20261201-CASE-010",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-010",
+        "competence_id": "CAP-033",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Files prepared for bank system; not IT integration.",
+        "source_url": "https://www.audio-reclama.ru/project/sberbank.html",
+        "evidence": "INT-20261201-CASE-010",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-010",
+        "competence_id": "CAP-076",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Rights transfer explicitly reported by same recheck.",
+        "source_url": "https://www.audio-reclama.ru/project/sberbank.html",
+        "evidence": "INT-20261201-CASE-010",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-012",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by INT-20261201-CASE-012.",
+        "source_url": "https://www.audio-reclama.ru/project/nizhniy-800.html",
+        "evidence": "INT-20261201-CASE-012",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-014",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by INT-20261201-CASE-014.",
+        "source_url": "https://www.audio-reclama.ru/project/nss.html",
+        "evidence": "INT-20261201-CASE-014",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-014",
+        "competence_id": "CAP-033",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Preparation of files for upload explicitly reported by same recheck.",
+        "source_url": "https://www.audio-reclama.ru/project/nss.html",
+        "evidence": "INT-20261201-CASE-014",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-014",
+        "competence_id": "CAP-038",
+        "previous": true,
+        "reviewed": false,
+        "reason": "NSS case is a GSM operator, not a banking case; remove only unsupported sector edge.",
+        "source_url": "https://www.audio-reclama.ru/project/nss.html",
+        "evidence": "INT-20261201-CASE-014",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-013",
+        "competence_id": "CAP-042",
+        "previous": true,
+        "reviewed": false,
+        "reason": "48 business summaries support CAP-044, not a claim of full-length audiobooks.",
+        "source_url": "https://www.audio-reclama.ru/project/moscow-business-school.html",
+        "evidence": "EXISTING_CASE_RECORD",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-008",
+        "competence_id": "CAP-076",
+        "previous": false,
+        "reviewed": true,
+        "reason": "SRC-017: RZD project page expressly lists transfer of rights.",
+        "source_url": "https://www.audio-reclama.ru/project/rzhd.html",
+        "evidence": "CURRENT_WEB_CACHED_PAGE_TEXT",
+        "independent_client_confirmation": false
+      }
+    ],
+    "status_changes": [
+      {
+        "id": "CAP-009",
+        "previous": "SERVICE_LISTED",
+        "reviewed": "SERVICE_AND_CASE",
+        "reason": "Direct first-party Braun recheck establishes proofreading project evidence."
+      }
+    ],
+    "source_ledger_edition": "PENDING; retain original SRC IDs and source ledger unchanged"
   }
 }

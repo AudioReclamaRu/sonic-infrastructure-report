@@ -280,3 +280,30 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/STUDIO_COMPETENCE_ATLAS.v1.json, 
 - `CASE-014` — [страница проекта](https://www.audio-reclama.ru/project/nss.html): Страница описывает русскоязычный автоинформатор НСС: более 13 000 файлов за 7 лет сотрудничества; кастинг, запись, обработка, подготовка файлов к загрузке и юридическое сопровождение. **Граница:** Исторические объем и длительность по заявлению студии; не суммировать с другими кейсами как подтвержденный общий объем, не заявлять текущую связь или разработку АТС.
 
 Связность с ответами проверена на `be91a7281c9c8970cdd984644b10b83f8610d7b2`: 136 из 136 маршрутов имеют черновые ответы и связи; 48 из 80 CAP присутствуют среди capability_ids моста, 32 отсутствуют, 27 из 80 CAP не имеют related_case_ids в исходном атласе. Это не отсутствие соответствующих услуг или текстов во всей базе. Датированный GAP-004 сохраняется до экспертной валидации. Полное обновление нормализованного источникового реестра требует новой редакции и пересмотра теста, фиксирующего ровно 32 источника и дату 30.11.2026. Сайт, редакционные очереди и торговый контур не изменены.
+
+
+## Смысловая сверка связей CASE ↔ CAP — 2026-12-01
+
+Ревизия `4fcc67a509bcb897a891c8e31c9d79e1c981d98a` сохраняет прежний снимок. В текущей изолированной ветке исправлены связи, а не количество услуг или первоначальные свидетельства. НСС — GSM, не банковское меню; бизнес-саммари не доказательство выпуска полной аудиокниги. Первоисточник РЖД повторно прочитан в веб-снимке; остальные новые связи опираются на уже сохранённые `primary_page_recheck`. Дата исходной публикации, клиентская приёмка и права на повторную публикацию не установлены.
+
+| CASE | CAP | Решение | Основание |
+|---|---|---|---|
+| CASE-003 | CAP-009 | ADD | Proofreading explicitly reported by project-page recheck INT-20261201-CASE-003. [Источник](https://www.audio-reclama.ru/project/braun.html) |
+| CASE-003 | CAP-021 | ADD | Casting explicitly reported by same recheck. [Источник](https://www.audio-reclama.ru/project/braun.html) |
+| CASE-003 | CAP-076 | ADD | Rights transfer explicitly reported; no general licensing terms inferred. [Источник](https://www.audio-reclama.ru/project/braun.html) |
+| CASE-006 | CAP-021 | ADD | Casting explicitly reported by INT-20261201-CASE-006. [Источник](https://www.audio-reclama.ru/project/microsoft.html) |
+| CASE-006 | CAP-076 | ADD | Rights transfer explicitly reported by same recheck. [Источник](https://www.audio-reclama.ru/project/microsoft.html) |
+| CASE-007 | CAP-021 | ADD | Casting explicitly reported by INT-20261201-CASE-007. [Источник](https://www.audio-reclama.ru/project/renessans-kredit.html) |
+| CASE-007 | CAP-033 | ADD | Files prepared for bank system; not IT integration. [Источник](https://www.audio-reclama.ru/project/renessans-kredit.html) |
+| CASE-007 | CAP-076 | ADD | Rights transfer explicitly reported by same recheck. [Источник](https://www.audio-reclama.ru/project/renessans-kredit.html) |
+| CASE-010 | CAP-021 | ADD | Casting explicitly reported by INT-20261201-CASE-010. [Источник](https://www.audio-reclama.ru/project/sberbank.html) |
+| CASE-010 | CAP-033 | ADD | Files prepared for bank system; not IT integration. [Источник](https://www.audio-reclama.ru/project/sberbank.html) |
+| CASE-010 | CAP-076 | ADD | Rights transfer explicitly reported by same recheck. [Источник](https://www.audio-reclama.ru/project/sberbank.html) |
+| CASE-012 | CAP-021 | ADD | Casting explicitly reported by INT-20261201-CASE-012. [Источник](https://www.audio-reclama.ru/project/nizhniy-800.html) |
+| CASE-014 | CAP-021 | ADD | Casting explicitly reported by INT-20261201-CASE-014. [Источник](https://www.audio-reclama.ru/project/nss.html) |
+| CASE-014 | CAP-033 | ADD | Preparation of files for upload explicitly reported by same recheck. [Источник](https://www.audio-reclama.ru/project/nss.html) |
+| CASE-014 | CAP-038 | REMOVE | NSS case is a GSM operator, not a banking case; remove only unsupported sector edge. [Источник](https://www.audio-reclama.ru/project/nss.html) |
+| CASE-013 | CAP-042 | REMOVE | 48 business summaries support CAP-044, not a claim of full-length audiobooks. [Источник](https://www.audio-reclama.ru/project/moscow-business-school.html) |
+| CASE-008 | CAP-076 | ADD | SRC-017: RZD project page expressly lists transfer of rights. [Источник](https://www.audio-reclama.ru/project/rzhd.html) |
+
+Контроль: 95 → 108 связей; 93 сохранены; 37 кейсов, 80 компетенций; 0 дублей; двусторонняя целостность PASS. На авторской фиксированной выборке 4/21 → 21/21. Это не независимая оценка и не CI. `CAP-009` повышен из SERVICE_LISTED в SERVICE_AND_CASE по первой стороне. Исторический реестр источников, даты, коммерческие условия, права и флаги публикации не изменены. HANDOFF_UNVERIFIED; merge/deploy не выполнялись.

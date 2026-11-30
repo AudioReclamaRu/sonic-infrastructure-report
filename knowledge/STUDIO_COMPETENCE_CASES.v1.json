@@ -72,7 +72,10 @@
       ],
       "competence_ids": [
         "CAP-015",
-        "CAP-018"
+        "CAP-018",
+        "CAP-009",
+        "CAP-021",
+        "CAP-076"
       ],
       "documented_observation": "Страница локализации описывает адаптацию кампании Braun CoolTec под шесть рынков.",
       "scope_limit": "Тело отдельной страницы проекта в просмотре не загружено; нюансы языков и фактическую поставку сверять.",
@@ -152,7 +155,9 @@
       ],
       "competence_ids": [
         "CAP-031",
-        "CAP-072"
+        "CAP-072",
+        "CAP-021",
+        "CAP-076"
       ],
       "documented_observation": "На главной представлена озвучка презентационного видео Microsoft HoloLens.",
       "scope_limit": "Подробная страница проекта не была доступна; не реконструировать языки, даты или технические роли.",
@@ -187,7 +192,10 @@
       ],
       "competence_ids": [
         "CAP-037",
-        "CAP-038"
+        "CAP-038",
+        "CAP-021",
+        "CAP-033",
+        "CAP-076"
       ],
       "documented_observation": "Главная и страница IVR содержат примеры банковского голосового меню.",
       "scope_limit": "Не утверждать разработку сложной логики АТС по наличию голосовых записей.",
@@ -223,7 +231,8 @@
         "CAP-021",
         "CAP-027",
         "CAP-033",
-        "CAP-041"
+        "CAP-041",
+        "CAP-076"
       ],
       "documented_observation": "Страница фиксирует русскую и английскую версии оповещений для ряда направлений.",
       "scope_limit": "Не заявлять поставку поездных аудиосистем и ответственность за бортовую инфраструктуру.",
@@ -262,7 +271,10 @@
       ],
       "competence_ids": [
         "CAP-035",
-        "CAP-038"
+        "CAP-038",
+        "CAP-021",
+        "CAP-033",
+        "CAP-076"
       ],
       "documented_observation": "Главная представляет автоинформатор для Волго-Вятского банка Сбербанка России.",
       "scope_limit": "Подробное содержимое страницы проекта в этой проверке не извлечено.",
@@ -322,7 +334,8 @@
         "SRC-032"
       ],
       "competence_ids": [
-        "CAP-031"
+        "CAP-031",
+        "CAP-021"
       ],
       "documented_observation": "Главная показывает озвучку видео проекта Нижний 800.",
       "scope_limit": "Другие услуги/форматы без детальной страницы не выводить.",
@@ -357,7 +370,6 @@
       "competence_ids": [
         "CAP-021",
         "CAP-027",
-        "CAP-042",
         "CAP-044",
         "CAP-078"
       ],
@@ -378,7 +390,8 @@
       ],
       "competence_ids": [
         "CAP-035",
-        "CAP-038"
+        "CAP-021",
+        "CAP-033"
       ],
       "documented_observation": "Главная показывает автоинформатор для первого GSM-оператора России.",
       "scope_limit": "Не утверждать актуальность сотрудничества.",
@@ -823,5 +836,201 @@
     "source_ledger_normalization": "PENDING_VERSIONED_EDITION: current source validator and test lock 2026-11-30 and 32 entries.",
     "publication": "KNOWLEDGE_ONLY_NOT_AUTHORIZED_FOR_SITE_RELEASE",
     "source_snapshot_dates": "Cache ages are as reported by web extraction; original source publication dates not established."
+  },
+  "semantic_edge_reconciliation": {
+    "id": "INT-20261201-STUDIO-CASE-EDGE-RECONCILIATION",
+    "baseline": "4fcc67a509bcb897a891c8e31c9d79e1c981d98a",
+    "scope": "isolated knowledge-only semantic edge reconciliation; no new source ledger or claims",
+    "case_ids": 37,
+    "competence_ids": 80,
+    "edges_before": 95,
+    "edges_after": 108,
+    "added": 15,
+    "removed": 2,
+    "unchanged_edges": 93,
+    "fixed_label_sample_size": 21,
+    "before_correct": 4,
+    "after_correct": 21,
+    "reciprocity": "PASS",
+    "duplicate_edges": 0,
+    "original_case_evidence_preserved": true,
+    "negative_controls": 2,
+    "positive_controls": 2,
+    "independent_client_review": "NOT_EXECUTED",
+    "original_source_dates": "UNKNOWN where not established",
+    "handoff": "HANDOFF_UNVERIFIED",
+    "test_scope": "Authored fixed semantic labels, actual in-memory graph check; not independent verification or CI",
+    "changes": [
+      {
+        "case_id": "CASE-003",
+        "competence_id": "CAP-009",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Proofreading explicitly reported by project-page recheck INT-20261201-CASE-003.",
+        "source_url": "https://www.audio-reclama.ru/project/braun.html",
+        "evidence": "INT-20261201-CASE-003",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-003",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by same recheck.",
+        "source_url": "https://www.audio-reclama.ru/project/braun.html",
+        "evidence": "INT-20261201-CASE-003",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-003",
+        "competence_id": "CAP-076",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Rights transfer explicitly reported; no general licensing terms inferred.",
+        "source_url": "https://www.audio-reclama.ru/project/braun.html",
+        "evidence": "INT-20261201-CASE-003",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-006",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by INT-20261201-CASE-006.",
+        "source_url": "https://www.audio-reclama.ru/project/microsoft.html",
+        "evidence": "INT-20261201-CASE-006",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-006",
+        "competence_id": "CAP-076",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Rights transfer explicitly reported by same recheck.",
+        "source_url": "https://www.audio-reclama.ru/project/microsoft.html",
+        "evidence": "INT-20261201-CASE-006",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-007",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by INT-20261201-CASE-007.",
+        "source_url": "https://www.audio-reclama.ru/project/renessans-kredit.html",
+        "evidence": "INT-20261201-CASE-007",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-007",
+        "competence_id": "CAP-033",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Files prepared for bank system; not IT integration.",
+        "source_url": "https://www.audio-reclama.ru/project/renessans-kredit.html",
+        "evidence": "INT-20261201-CASE-007",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-007",
+        "competence_id": "CAP-076",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Rights transfer explicitly reported by same recheck.",
+        "source_url": "https://www.audio-reclama.ru/project/renessans-kredit.html",
+        "evidence": "INT-20261201-CASE-007",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-010",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by INT-20261201-CASE-010.",
+        "source_url": "https://www.audio-reclama.ru/project/sberbank.html",
+        "evidence": "INT-20261201-CASE-010",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-010",
+        "competence_id": "CAP-033",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Files prepared for bank system; not IT integration.",
+        "source_url": "https://www.audio-reclama.ru/project/sberbank.html",
+        "evidence": "INT-20261201-CASE-010",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-010",
+        "competence_id": "CAP-076",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Rights transfer explicitly reported by same recheck.",
+        "source_url": "https://www.audio-reclama.ru/project/sberbank.html",
+        "evidence": "INT-20261201-CASE-010",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-012",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by INT-20261201-CASE-012.",
+        "source_url": "https://www.audio-reclama.ru/project/nizhniy-800.html",
+        "evidence": "INT-20261201-CASE-012",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-014",
+        "competence_id": "CAP-021",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Casting explicitly reported by INT-20261201-CASE-014.",
+        "source_url": "https://www.audio-reclama.ru/project/nss.html",
+        "evidence": "INT-20261201-CASE-014",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-014",
+        "competence_id": "CAP-033",
+        "previous": false,
+        "reviewed": true,
+        "reason": "Preparation of files for upload explicitly reported by same recheck.",
+        "source_url": "https://www.audio-reclama.ru/project/nss.html",
+        "evidence": "INT-20261201-CASE-014",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-014",
+        "competence_id": "CAP-038",
+        "previous": true,
+        "reviewed": false,
+        "reason": "NSS case is a GSM operator, not a banking case; remove only unsupported sector edge.",
+        "source_url": "https://www.audio-reclama.ru/project/nss.html",
+        "evidence": "INT-20261201-CASE-014",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-013",
+        "competence_id": "CAP-042",
+        "previous": true,
+        "reviewed": false,
+        "reason": "48 business summaries support CAP-044, not a claim of full-length audiobooks.",
+        "source_url": "https://www.audio-reclama.ru/project/moscow-business-school.html",
+        "evidence": "EXISTING_CASE_RECORD",
+        "independent_client_confirmation": false
+      },
+      {
+        "case_id": "CASE-008",
+        "competence_id": "CAP-076",
+        "previous": false,
+        "reviewed": true,
+        "reason": "SRC-017: RZD project page expressly lists transfer of rights.",
+        "source_url": "https://www.audio-reclama.ru/project/rzhd.html",
+        "evidence": "CURRENT_WEB_CACHED_PAGE_TEXT",
+        "independent_client_confirmation": false
+      }
+    ]
   }
 }
