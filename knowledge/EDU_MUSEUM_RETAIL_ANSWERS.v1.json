@@ -1,0 +1,517 @@
+{
+  "schema": "studio-kb/edu-museum-retail-answer-pack/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "DRAFT_NEEDS_HUMAN_REVIEW_NOT_PUBLISHED",
+  "source_question_ledger": "research/authority/EXPERT_QUERY_COVERAGE_2026-11-30.json",
+  "source_anchor_ledger": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
+  "source_policy": "Internal production standards are proposed; external specifications apply only within their scope. No field studies, legal conclusions, performance claims or new commercial capabilities are implied.",
+  "external_context_sources": [
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html",
+      "scope": "Synchronized prerecorded media captions, not complete accessibility"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc5646.html",
+      "scope": "Language tag conventions, not translation quality"
+    },
+    {
+      "url": "https://www.iso.org/standard/59149.html",
+      "scope": "Translation process standard, not studio certification"
+    },
+    {
+      "url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+      "scope": "Programme loudness algorithms, not SPL in a room"
+    }
+  ],
+  "answers": [
+    {
+      "id": "EMR-CQ-105",
+      "query_id": "CQ-105",
+      "cluster_id": "EDU",
+      "question": "как озвучить обучающий курс без перегрузки",
+      "answer": "Разделяйте материал по учебным действиям, а не только на равные отрезки времени; связывайте реплику с экраном и оставляйте паузу для выполнения шага. Добавьте текстовую альтернативу и логичный повтор.",
+      "verification": "Проверьте на целевой аудитории правильность выполнения инструкции после прослушивания, ошибки и потребность в повторе.",
+      "limits": "Разделение на блоки само по себе не доказывает улучшение усвоения.",
+      "source_refs": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-106",
+      "query_id": "CQ-106",
+      "cluster_id": "EDU",
+      "question": "зачем озвучке обучающего видео субтитры",
+      "answer": "Субтитры позволяют читать синхронную речь при отключённом звуке и важны для части слушателей с нарушениями слуха; также они помогают распознавать термины. Для визуальных действий могут понадобиться иные альтернативы.",
+      "verification": "Сверьте субтитры с утверждённой речью, таймкодами и значимыми звуками в финальном видео.",
+      "limits": "Наличие субтитров не гарантирует полной доступности курса; требования зависят от типа медиа.",
+      "source_refs": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-107",
+      "query_id": "CQ-107",
+      "cluster_id": "EDU",
+      "question": "как проверить что слушатель понял инструкцию",
+      "answer": "Проверяйте понимание содержательным вопросом или практическим действием, а не только просьбой оценить приятность диктора. До теста задайте критерий правильности ответа.",
+      "verification": "Попросите выполнить действие без подсказок; запишите ошибки, используемое устройство и условия теста.",
+      "limits": "Без наблюдений на целевых слушателях нельзя заявлять рост эффективности обучения.",
+      "source_refs": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-108",
+      "query_id": "CQ-108",
+      "cluster_id": "EDU",
+      "question": "как озвучивать технические сокращения и термины",
+      "answer": "Ведите согласованный произносительный глоссарий: письменная и устная формы, ударение, локаль, единицы измерения, сокращения, ответственный редактор и версия.",
+      "verification": "Проверьте все появления терминов по line_id и словарю с профильным экспертом.",
+      "limits": "Спорное произношение не следует объявлять универсальной нормой без подтверждения.",
+      "source_refs": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-109",
+      "query_id": "CQ-109",
+      "cluster_id": "EDU",
+      "question": "как выбрать темп подачи сложного материала",
+      "answer": "Подбирайте темп под смысловую сложность, предшествующие знания слушателя и наличие действий на экране. Размечайте смысловые паузы и оставляйте слушателю возможность повтора.",
+      "verification": "Сравните восприятие разных темпов при одинаковом содержании и сопоставимом уровне звука.",
+      "limits": "Единой обязательной нормы слов в минуту для всех курсов нет.",
+      "source_refs": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-110",
+      "query_id": "CQ-110",
+      "cluster_id": "EDU",
+      "question": "как согласовать обновления голосового курса",
+      "answer": "Для обновлений поддерживайте утверждённый текст с module_id, line_id, locale и revision; журнал изменений определяет затронутые фрагменты, повторные записи и экспорт.",
+      "verification": "Сверьте список изменённых реплик, согласования и финальную сборку во всех затронутых версиях.",
+      "limits": "Исправление сценария не доказывает автоматического обновления файлов в LMS.",
+      "source_refs": [
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-111",
+      "query_id": "CQ-111",
+      "cluster_id": "EDU",
+      "question": "как хранить озвучку по модулям и версиям",
+      "answer": "Храните аудиокурс по идентификаторам модуля, фрагмента, локали и версии. Свяжите мастер с текстом, исполнителем, правами, датой и контрольной суммой; исходники и экспорт держите раздельно.",
+      "verification": "Для случайно выбранной реплики восстановите мастер, утверждённый текст и журнал правок.",
+      "limits": "Контрольная сумма доказывает идентичность байтов, но не правильность произношения.",
+      "source_refs": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-112",
+      "query_id": "CQ-112",
+      "cluster_id": "EDU",
+      "question": "какие аудиоформаты нужны LMS",
+      "answer": "Формат диктуют требования конкретной LMS, способ доставки и доступность: поток, файл, видео, офлайн. Перед экспортом уточните кодек, размер, работу паузы и наличие текстовой альтернативы.",
+      "verification": "Загрузите пробный файл в целевую LMS и проверьте на мобильных и настольных клиентах.",
+      "limits": "Нельзя обещать совместимость любого MP3 со всеми LMS без испытания.",
+      "source_refs": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "guides/audiobook-production.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-113",
+      "query_id": "CQ-113",
+      "cluster_id": "MUSEUM",
+      "question": "как написать текст музейного аудиогида",
+      "answer": "Сначала укажите узнаваемый экспонат и наблюдаемый ориентир, затем объясните одну историческую идею простыми устными фразами. Разделяйте подтверждённое описание и спорные реконструкции.",
+      "verification": "Куратор сверяет имена и датировки; слушатель проверяет текст возле экспоната.",
+      "limits": "Художественная убедительность рассказа не превращает спорную гипотезу в факт.",
+      "source_refs": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "guides/audiobook-production.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-114",
+      "query_id": "CQ-114",
+      "cluster_id": "MUSEUM",
+      "question": "каким должен быть хронометраж рассказа об экспонате",
+      "answer": "Длительность назначайте по функции остановки: распознавание объекта, контекст, дальнейшее действие. Для длинного рассказа предусмотрите отдельный необязательный слой.",
+      "verification": "На месте проверьте фактическую длительность остановки и возможность пропустить дополнительный контент.",
+      "limits": "Единой обязательной продолжительности рассказа на экспонат нет.",
+      "source_refs": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-115",
+      "query_id": "CQ-115",
+      "cluster_id": "MUSEUM",
+      "question": "как записать аудиогид на нескольких языках",
+      "answer": "Сохраните единый идентификатор экспоната, но подготовьте отдельный утверждённый сценарий для каждой локали. Учитывайте культурные пояснения, собственные имена и длину переведённой реплики.",
+      "verification": "Проверьте матрицу line_id × locale × revision и прослушайте финальные языковые версии на маршруте.",
+      "limits": "Список языков не доказывает наличие подрядчиков или прав на запись каждого языка.",
+      "source_refs": [
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-116",
+      "query_id": "CQ-116",
+      "cluster_id": "MUSEUM",
+      "question": "как работать со сложными историческими именами",
+      "answer": "Создайте словарь исторических имён: оригинальное написание, язык эпохи, версия чтения, ударение, источник выбора и ответственный куратор. Спорные реконструкции помечайте как варианты.",
+      "verification": "Проведите согласование с куратором и прослушивание каждого вхождения в окончательной записи.",
+      "limits": "Одну реконструкцию спорного имени нельзя автоматически выдавать за единственно верную.",
+      "source_refs": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-117",
+      "query_id": "CQ-117",
+      "cluster_id": "MUSEUM",
+      "question": "как сделать аудиогид понятным в шумном музее",
+      "answer": "Аудиогид должен быть различим в типичном фоне зала, отражениях и на реальном устройстве посетителя. Сокращайте перегруженные предложения и не маскируйте важные слова музыкой.",
+      "verification": "Проведите добровольный полевой тест понимания с целевым оборудованием в обычных условиях.",
+      "limits": "Простое увеличение громкости не доказывает разборчивости или безопасности.",
+      "source_refs": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-118",
+      "query_id": "CQ-118",
+      "cluster_id": "MUSEUM",
+      "question": "чем аудиогид отличается от подкаста",
+      "answer": "Подкаст должен работать как относительно самостоятельное повествование; аудиогид связан с конкретным местом, объектом, порядком остановок и навигацией. Дополнительные истории делайте опциональными.",
+      "verification": "Проверьте, понимает ли посетитель место остановки, содержание и следующее действие.",
+      "limits": "Форматы могут пересекаться; ни длительность, ни диктор сами по себе не определяют жанр.",
+      "source_refs": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "guides/audiobook-production.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-119",
+      "query_id": "CQ-119",
+      "cluster_id": "MUSEUM",
+      "question": "как проверять маршрут и указания аудиогида",
+      "answer": "Отделите исторический комментарий от навигационной команды. В указаниях давайте конкретный проверяемый ориентир, учитывайте альтернативные проходы и ограничения доступности.",
+      "verification": "Пройдите настоящий маршрут с финальным аудио и подтвердите ориентиры, переходы и безопасные точки остановки.",
+      "limits": "Студия не может гарантировать безопасность здания без согласования с музейной службой.",
+      "source_refs": [
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-120",
+      "query_id": "CQ-120",
+      "cluster_id": "MUSEUM",
+      "question": "какие права нужны на аудиофрагменты экспозиции",
+      "answer": "Определите права по каждому слою материала: текст и музыка, исполнение, фонограмма, архивный фрагмент, переводы и распространение. Уточните территорию, площадки, срок и переработку.",
+      "verification": "Сопоставьте каждый включённый файл и вид использования с разрешением; спорные случаи отправьте юристу.",
+      "limits": "Владение экспонатом или скачанным файлом не означает автоматического права на публикацию.",
+      "source_refs": [
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "standards/voice-provenance-passport.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-121",
+      "query_id": "CQ-121",
+      "cluster_id": "RETAIL",
+      "question": "как сделать объявление в торговом центре разборчивым",
+      "answer": "Для торгового объявления важны короткая фраза, конкретное действие, разборчивость речи на фоне музыки и акустика реального зала. Паузы и микс оценивают на установленной системе.",
+      "verification": "Прослушайте объявление в нескольких точках действующего помещения при типичном шуме.",
+      "limits": "Хороший студийный мастер не гарантирует разборчивость на неисследованной PA-системе.",
+      "source_refs": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-122",
+      "query_id": "CQ-122",
+      "cluster_id": "RETAIL",
+      "question": "почему покупатели устают от повторяющихся сообщений",
+      "answer": "Утомление может быть связано с частотой повторов, длительностью, уровнем и неожиданностью сообщения. Ненужные повторы разумно сокращать, но конкретный режим должен определяться измерением.",
+      "verification": "В добровольном сравнении расписаний измерьте понимание и комфорт при контроле громкости.",
+      "limits": "Нельзя объявлять сокращение повторов доказанным ростом продаж или снижением утомления без опыта.",
+      "source_refs": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-123",
+      "query_id": "CQ-123",
+      "cluster_id": "RETAIL",
+      "question": "как написать аудиоролик для магазина",
+      "answer": "В магазинном ролике обозначьте одно предложение, срок, условия и следующий шаг. Текст должен быть понятен человеку в движении, без необходимости видеть рекламный плакат.",
+      "verification": "Сверьте утверждённые условия акции и прослушайте ролик без письменного текста, проверив понимание.",
+      "limits": "Сценарий не заменяет проверку корректности цены, ограничений и юридических условий.",
+      "source_refs": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-124",
+      "query_id": "CQ-124",
+      "cluster_id": "RETAIL",
+      "question": "может ли музыка мешать объявлению о распродаже",
+      "answer": "Музыка может маскировать речь. Проверяйте динамику подложки, временные паузы и спектральное перекрытие в реальной среде, не применяя один универсальный EQ-рецепт.",
+      "verification": "Сравните музыкальную и контрольную версии при сопоставимом воспринимаемом уровне; проверьте распознавание оффера.",
+      "limits": "Универсальная частота усиления голоса и гарантированный эффект на продажи не установлены.",
+      "source_refs": [
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-125",
+      "query_id": "CQ-125",
+      "cluster_id": "RETAIL",
+      "question": "какой голос выбрать для торговой сети",
+      "answer": "Выбирайте голос по разборчивости, стилю бренда, произношению и возможности последующих обновлений. Для сети отдельно проверьте варианты по языкам и права на использование.",
+      "verification": "Сравните разрешённые демо на конечном оборудовании в слепом прослушивании.",
+      "limits": "Пол, возраст и тембр не гарантируют продажи; демо не является договором с диктором.",
+      "source_refs": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "standards/voice-provenance-passport.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-126",
+      "query_id": "CQ-126",
+      "cluster_id": "RETAIL",
+      "question": "как проверять уровень речевых объявлений в зале",
+      "answer": "Отдельно проверяйте цифровой мастер и реальную громкость в помещении: LUFS, пиковые значения и SPL относятся к разным этапам. Контрольные точки выбирайте там, где действительно находятся посетители.",
+      "verification": "Зафиксируйте оборудование, настройки, точки измерения, шумовой фон и понятность реплики.",
+      "limits": "Вещательная громкость не служит мерой безопасного SPL и не заменяет полевую акустическую проверку.",
+      "source_refs": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-127",
+      "query_id": "CQ-127",
+      "cluster_id": "RETAIL",
+      "question": "как согласовать сообщения на нескольких языках",
+      "answer": "Каждую языковую версию привязывайте к утверждённому смыслу акции, locale, revision и сроку действия. Учитывайте различную длительность речи и порядок воспроизведения.",
+      "verification": "Лингвист сверяет цены и ограничения; затем слушайте окончательный многоязычный плейлист на установленной системе.",
+      "limits": "Нельзя гарантировать понятность всем посетителям без сведений об аудитории и теста.",
+      "source_refs": [
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    },
+    {
+      "id": "EMR-CQ-128",
+      "query_id": "CQ-128",
+      "cluster_id": "RETAIL",
+      "question": "чем реклама в магазине отличается от радиоролика",
+      "answer": "Радиоролик обычно рассчитан на вещательный контекст; магазинное сообщение звучит в помещении с шумом, частыми повторами и частичным вниманием. Поэтому различаются монтаж, паузы, микс и условия проверки.",
+      "verification": "Сравните две версии в их настоящих каналах доставки, а не только на студийных мониторах.",
+      "limits": "Различие контекста не доказывает превосходства одного формата по продажам.",
+      "source_refs": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "claim_kind": "PROPOSED_EDITORIAL_METHOD",
+      "human_review": "NOT_EXECUTED",
+      "field_trial": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "commercial_effect": "NOT_MEASURED",
+      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+    }
+  ],
+  "aggregate": {
+    "specific_editorial_drafts": 24,
+    "human_reviews": 0,
+    "field_trials": 0,
+    "web_publications": 0,
+    "measured_query_volumes": 0
+  }
+}
