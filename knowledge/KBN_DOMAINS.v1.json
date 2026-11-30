@@ -247,7 +247,8 @@
       "coverage_type": "research_draft",
       "primary_repo_assets": [
         "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
-        "research/industry-authority/AUTH-002_CONTENT_BACKLOG.md"
+        "research/industry-authority/AUTH-002_CONTENT_BACKLOG.md",
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md"
       ],
       "open_gap": "Нужны испытания на узнаваемость и права на демонстрации",
       "publication_status": "KNOWLEDGE_ONLY",
