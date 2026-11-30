@@ -1,0 +1,489 @@
+{
+  "schema": "studio-psy/E5-synthetic/1",
+  "classification": "SYNTHETIC_ONLY",
+  "study": "E5",
+  "participants": [
+    {
+      "id": "S0001",
+      "device": "HEADPHONES",
+      "order": "AB",
+      "state": "COMPLETED",
+      "blocks": [
+        {
+          "condition": "A",
+          "comfort": 4,
+          "trials": [
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1000,
+              "replays": 0
+            },
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1000,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "UNKNOWN",
+              "perceived_emergency": false,
+              "latency_ms": 1000,
+              "replays": 1
+            }
+          ]
+        },
+        {
+          "condition": "B",
+          "comfort": 5,
+          "trials": [
+            {
+              "expected": "ERROR",
+              "response": "ACTION",
+              "perceived_emergency": true,
+              "latency_ms": 900,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "ACTION",
+              "perceived_emergency": false,
+              "latency_ms": 900,
+              "replays": 0
+            },
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 900,
+              "replays": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S0002",
+      "device": "HEADPHONES",
+      "order": "BA",
+      "state": "COMPLETED",
+      "blocks": [
+        {
+          "condition": "B",
+          "comfort": 5,
+          "trials": [
+            {
+              "expected": "ERROR",
+              "response": "ACTION",
+              "perceived_emergency": true,
+              "latency_ms": 950,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "ACTION",
+              "perceived_emergency": false,
+              "latency_ms": 950,
+              "replays": 0
+            },
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 950,
+              "replays": 0
+            }
+          ]
+        },
+        {
+          "condition": "A",
+          "comfort": 4,
+          "trials": [
+            {
+              "expected": "ACTION",
+              "response": "UNKNOWN",
+              "perceived_emergency": false,
+              "latency_ms": 1050,
+              "replays": 1
+            },
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1050,
+              "replays": 0
+            },
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1050,
+              "replays": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S0003",
+      "device": "HEADPHONES",
+      "order": "AB",
+      "state": "COMPLETED",
+      "blocks": [
+        {
+          "condition": "A",
+          "comfort": 4,
+          "trials": [
+            {
+              "expected": "ACTION",
+              "response": "UNKNOWN",
+              "perceived_emergency": false,
+              "latency_ms": 1100,
+              "replays": 1
+            },
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1100,
+              "replays": 0
+            },
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1100,
+              "replays": 0
+            }
+          ]
+        },
+        {
+          "condition": "B",
+          "comfort": 5,
+          "trials": [
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1000,
+              "replays": 0
+            },
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1000,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "ACTION",
+              "perceived_emergency": false,
+              "latency_ms": 1000,
+              "replays": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S0004",
+      "device": "HEADPHONES",
+      "order": "BA",
+      "state": "COMPLETED",
+      "blocks": [
+        {
+          "condition": "B",
+          "comfort": 5,
+          "trials": [
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1050,
+              "replays": 0
+            },
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1050,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "ACTION",
+              "perceived_emergency": false,
+              "latency_ms": 1050,
+              "replays": 0
+            }
+          ]
+        },
+        {
+          "condition": "A",
+          "comfort": 4,
+          "trials": [
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1150,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "UNKNOWN",
+              "perceived_emergency": false,
+              "latency_ms": 1150,
+              "replays": 1
+            },
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1150,
+              "replays": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S0005",
+      "device": "SPEAKER",
+      "order": "AB",
+      "state": "COMPLETED",
+      "blocks": [
+        {
+          "condition": "A",
+          "comfort": 4,
+          "trials": [
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1200,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "UNKNOWN",
+              "perceived_emergency": false,
+              "latency_ms": 1200,
+              "replays": 1
+            },
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1200,
+              "replays": 0
+            }
+          ]
+        },
+        {
+          "condition": "B",
+          "comfort": 5,
+          "trials": [
+            {
+              "expected": "ACTION",
+              "response": "ACTION",
+              "perceived_emergency": false,
+              "latency_ms": 1100,
+              "replays": 0
+            },
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1100,
+              "replays": 0
+            },
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1100,
+              "replays": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S0006",
+      "device": "SPEAKER",
+      "order": "BA",
+      "state": "COMPLETED",
+      "blocks": [
+        {
+          "condition": "B",
+          "comfort": 5,
+          "trials": [
+            {
+              "expected": "ACTION",
+              "response": "ACTION",
+              "perceived_emergency": false,
+              "latency_ms": 1150,
+              "replays": 0
+            },
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1150,
+              "replays": 0
+            },
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1150,
+              "replays": 0
+            }
+          ]
+        },
+        {
+          "condition": "A",
+          "comfort": 4,
+          "trials": [
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1250,
+              "replays": 0
+            },
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1250,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "UNKNOWN",
+              "perceived_emergency": false,
+              "latency_ms": 1250,
+              "replays": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S0007",
+      "device": "SPEAKER",
+      "order": "AB",
+      "state": "COMPLETED",
+      "blocks": [
+        {
+          "condition": "A",
+          "comfort": 4,
+          "trials": [
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1300,
+              "replays": 0
+            },
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1300,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "UNKNOWN",
+              "perceived_emergency": false,
+              "latency_ms": 1300,
+              "replays": 1
+            }
+          ]
+        },
+        {
+          "condition": "B",
+          "comfort": 5,
+          "trials": [
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1200,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "ACTION",
+              "perceived_emergency": false,
+              "latency_ms": 1200,
+              "replays": 0
+            },
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1200,
+              "replays": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S0008",
+      "device": "SPEAKER",
+      "order": "BA",
+      "state": "STOPPED",
+      "blocks": [
+        {
+          "condition": "B",
+          "comfort": 5,
+          "trials": [
+            {
+              "expected": "ERROR",
+              "response": "ERROR",
+              "perceived_emergency": false,
+              "latency_ms": 1250,
+              "replays": 0
+            },
+            {
+              "expected": "ACTION",
+              "response": "ACTION",
+              "perceived_emergency": false,
+              "latency_ms": 1250,
+              "replays": 0
+            },
+            {
+              "expected": "COMPLETE",
+              "response": "COMPLETE",
+              "perceived_emergency": false,
+              "latency_ms": 1250,
+              "replays": 0
+            }
+          ]
+        },
+        {
+          "condition": "A",
+          "comfort": null,
+          "trials": [
+            {
+              "expected": "ACTION",
+              "response": "UNKNOWN",
+              "perceived_emergency": false,
+              "latency_ms": 1350,
+              "replays": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

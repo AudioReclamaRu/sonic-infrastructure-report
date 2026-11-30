@@ -15,7 +15,9 @@
       "coverage_type": "research_index",
       "primary_repo_assets": [
         "research/psychoacoustics/README.md",
-        "research/psychoacoustics/data/psychoacoustics_claims.v1.json"
+        "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+        "research/psychoacoustics/PSY_LAB_003_E5_STATUS_COMPREHENSION.md",
+        "tools/psy_e5_status_analysis.py"
       ],
       "open_gap": "Проверить полные тексты научных источников и результаты собственных опытов",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -268,7 +270,9 @@
       "coverage_type": "research_draft",
       "primary_repo_assets": [
         "research/industry-authority/AUTH-004_PRODUCTION_PLAYBOOKS.md",
-        "standards/responsible-release.md"
+        "standards/responsible-release.md",
+        "research/psychoacoustics/PSY_LAB_003_E5_STATUS_COMPREHENSION.md",
+        "tools/psy_e5_status_analysis.py"
       ],
       "open_gap": "Сверить WCAG/площадку и провести реальные UX-тесты",
       "publication_status": "KNOWLEDGE_ONLY",
