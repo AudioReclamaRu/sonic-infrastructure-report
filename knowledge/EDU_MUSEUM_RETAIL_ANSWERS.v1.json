@@ -199,7 +199,8 @@
       "limits": "Художественная убедительность рассказа не превращает спорную гипотезу в факт.",
       "source_refs": [
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
-        "guides/audiobook-production.md"
+        "guides/audiobook-production.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
       "claim_kind": "PROPOSED_EDITORIAL_METHOD",
@@ -207,7 +208,10 @@
       "field_trial": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
       "commercial_effect": "NOT_MEASURED",
-      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+      "company_capability": "VERIFY_BEFORE_PUBLICATION",
+      "capability_evidence_manifest": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+      "site_evidence_type": "FIRST_PARTY_AUDIOGUIDE_SAMPLES_AND_OWNER_MULTILINGUAL_ATTESTATION",
+      "multilingual_locales": "NOT_SPECIFIED_FOR_INDIVIDUAL_ARCHIVE_EXAMPLES"
     },
     {
       "id": "EMR-CQ-114",
@@ -219,7 +223,8 @@
       "limits": "Единой обязательной продолжительности рассказа на экспонат нет.",
       "source_refs": [
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
-        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
       "claim_kind": "PROPOSED_EDITORIAL_METHOD",
@@ -227,7 +232,10 @@
       "field_trial": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
       "commercial_effect": "NOT_MEASURED",
-      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+      "company_capability": "VERIFY_BEFORE_PUBLICATION",
+      "capability_evidence_manifest": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+      "site_evidence_type": "FIRST_PARTY_AUDIOGUIDE_SAMPLES_AND_OWNER_MULTILINGUAL_ATTESTATION",
+      "multilingual_locales": "NOT_SPECIFIED_FOR_INDIVIDUAL_ARCHIVE_EXAMPLES"
     },
     {
       "id": "EMR-CQ-115",
@@ -239,7 +247,8 @@
       "limits": "Список языков не доказывает наличие подрядчиков или прав на запись каждого языка.",
       "source_refs": [
         "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
-        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
       "claim_kind": "PROPOSED_EDITORIAL_METHOD",
@@ -250,7 +259,10 @@
       "company_capability": "VERIFY_BEFORE_PUBLICATION",
       "primary_source_urls": [
         "https://www.iso.org/standard/59149.html"
-      ]
+      ],
+      "capability_evidence_manifest": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+      "site_evidence_type": "FIRST_PARTY_AUDIOGUIDE_SAMPLES_AND_OWNER_MULTILINGUAL_ATTESTATION",
+      "multilingual_locales": "NOT_SPECIFIED_FOR_INDIVIDUAL_ARCHIVE_EXAMPLES"
     },
     {
       "id": "EMR-CQ-116",
@@ -262,7 +274,8 @@
       "limits": "Одну реконструкцию спорного имени нельзя автоматически выдавать за единственно верную.",
       "source_refs": [
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
-        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
       "claim_kind": "PROPOSED_EDITORIAL_METHOD",
@@ -270,7 +283,10 @@
       "field_trial": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
       "commercial_effect": "NOT_MEASURED",
-      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+      "company_capability": "VERIFY_BEFORE_PUBLICATION",
+      "capability_evidence_manifest": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+      "site_evidence_type": "FIRST_PARTY_AUDIOGUIDE_SAMPLES_AND_OWNER_MULTILINGUAL_ATTESTATION",
+      "multilingual_locales": "NOT_SPECIFIED_FOR_INDIVIDUAL_ARCHIVE_EXAMPLES"
     },
     {
       "id": "EMR-CQ-117",
@@ -282,7 +298,8 @@
       "limits": "Простое увеличение громкости не доказывает разборчивости или безопасности.",
       "source_refs": [
         "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
-        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
       "claim_kind": "PROPOSED_EDITORIAL_METHOD",
@@ -290,7 +307,10 @@
       "field_trial": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
       "commercial_effect": "NOT_MEASURED",
-      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+      "company_capability": "VERIFY_BEFORE_PUBLICATION",
+      "capability_evidence_manifest": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+      "site_evidence_type": "FIRST_PARTY_AUDIOGUIDE_SAMPLES_AND_OWNER_MULTILINGUAL_ATTESTATION",
+      "multilingual_locales": "NOT_SPECIFIED_FOR_INDIVIDUAL_ARCHIVE_EXAMPLES"
     },
     {
       "id": "EMR-CQ-118",
@@ -302,7 +322,8 @@
       "limits": "Подкасты бывают посвящены музейным экспонатам, а аудиогиды — пригодными для самостоятельного прослушивания. Нельзя определять формат только длительностью или голосом.",
       "source_refs": [
         "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
-        "guides/audiobook-production.md"
+        "guides/audiobook-production.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
       "claim_kind": "PROPOSED_EDITORIAL_METHOD",
@@ -310,7 +331,10 @@
       "field_trial": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
       "commercial_effect": "NOT_MEASURED",
-      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+      "company_capability": "VERIFY_BEFORE_PUBLICATION",
+      "capability_evidence_manifest": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+      "site_evidence_type": "FIRST_PARTY_AUDIOGUIDE_SAMPLES_AND_OWNER_MULTILINGUAL_ATTESTATION",
+      "multilingual_locales": "NOT_SPECIFIED_FOR_INDIVIDUAL_ARCHIVE_EXAMPLES"
     },
     {
       "id": "EMR-CQ-119",
@@ -322,7 +346,8 @@
       "limits": "Студия не может гарантировать безопасность здания без согласования с музейной службой.",
       "source_refs": [
         "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
-        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
       "claim_kind": "PROPOSED_EDITORIAL_METHOD",
@@ -330,7 +355,10 @@
       "field_trial": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
       "commercial_effect": "NOT_MEASURED",
-      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+      "company_capability": "VERIFY_BEFORE_PUBLICATION",
+      "capability_evidence_manifest": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+      "site_evidence_type": "FIRST_PARTY_AUDIOGUIDE_SAMPLES_AND_OWNER_MULTILINGUAL_ATTESTATION",
+      "multilingual_locales": "NOT_SPECIFIED_FOR_INDIVIDUAL_ARCHIVE_EXAMPLES"
     },
     {
       "id": "EMR-CQ-120",
@@ -342,7 +370,8 @@
       "limits": "Владение экспонатом или скачанным файлом не означает автоматического права на публикацию.",
       "source_refs": [
         "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
-        "standards/voice-provenance-passport.md"
+        "standards/voice-provenance-passport.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md"
       ],
       "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
       "claim_kind": "PROPOSED_EDITORIAL_METHOD",
@@ -350,7 +379,10 @@
       "field_trial": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
       "commercial_effect": "NOT_MEASURED",
-      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+      "company_capability": "VERIFY_BEFORE_PUBLICATION",
+      "capability_evidence_manifest": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+      "site_evidence_type": "FIRST_PARTY_AUDIOGUIDE_SAMPLES_AND_OWNER_MULTILINGUAL_ATTESTATION",
+      "multilingual_locales": "NOT_SPECIFIED_FOR_INDIVIDUAL_ARCHIVE_EXAMPLES"
     },
     {
       "id": "EMR-CQ-121",
@@ -526,5 +558,6 @@
     "web_publications": 0,
     "measured_query_volumes": 0
   },
-  "desk_review": "knowledge/EDU_MUSEUM_RETAIL_DESK_AUDIT.v1.json"
+  "desk_review": "knowledge/EDU_MUSEUM_RETAIL_DESK_AUDIT.v1.json",
+  "related_production_evidence": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json"
 }
