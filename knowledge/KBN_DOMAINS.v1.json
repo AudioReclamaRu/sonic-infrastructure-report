@@ -186,7 +186,8 @@
         "knowledge/TRANSLATION_LOCALIZATION_DZEN_INVENTORY.v2.json",
         "knowledge/TRANSLATION_LOCALIZATION_INTENT_ROUTER.v1.json",
         "knowledge/TRANSLATION_INTENT_EVIDENCE_PACKETS.md",
-        "knowledge/TRANSLATION_INTENT_REVIEW_PLAN.v1.json"
+        "knowledge/TRANSLATION_INTENT_REVIEW_PLAN.v1.json",
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md"
       ],
       "open_gap": "Глубокая карта источников и профессиональных решений подготовлена; нет клиентских source/target/spoken/take masters и разрешений на новые публикации. 55 QA пунктов НЕ выполнялись как реальные тесты. Подтверждена авторская подпись Калинина в двух Дзен-статьях; третья без явной подписи. Нужна экспертная приёмка и конечная медиа/договорная сверка.",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -304,7 +305,8 @@
       "coverage_type": "method",
       "primary_repo_assets": [
         "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
-        "standards/verification-chain.md"
+        "standards/verification-chain.md",
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md"
       ],
       "open_gap": "Отдельные дорожные карты и критерии под каждого получателя",
       "publication_status": "KNOWLEDGE_ONLY",
