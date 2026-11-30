@@ -5,7 +5,7 @@ import copy
 import json
 import unittest
 
-from tools.check_agent_answer_router import ROOT, ROUTER, QUERY, ANCHORS, PACKS, check
+from tools.check_agent_answer_router import ROOT, ROUTER, QUERY, ANCHORS, PACKS, SECTOR_PACK, SECTOR_AUDIT, check, check_sector_review
 
 
 class TestAgentAnswerRouter(unittest.TestCase):
@@ -16,13 +16,20 @@ class TestAgentAnswerRouter(unittest.TestCase):
         cls.questions=rd(QUERY)
         cls.anchors=rd(ANCHORS)
         cls.packs={p:rd(p) for p,_,_,_,_ in PACKS}
+        cls.sector_pack_original=rd(SECTOR_PACK)
+        cls.sector_audit_original=rd(SECTOR_AUDIT)
 
     def setUp(self):
         self.data=copy.deepcopy(self.router)
         self.sources=copy.deepcopy(self.packs)
+        self.sector_pack=copy.deepcopy(self.sector_pack_original)
+        self.sector_audit=copy.deepcopy(self.sector_audit_original)
 
     def errors(self):
         return check(self.data,self.questions,self.anchors,self.sources)
+
+    def sector_errors(self):
+        return check_sector_review(ROOT,self.data,self.sector_pack,self.sector_audit)
 
     def test_baseline(self):
         self.assertEqual(self.errors(),[])
@@ -89,6 +96,48 @@ class TestAgentAnswerRouter(unittest.TestCase):
         p=PACKS[0][0]
         self.sources[p]["answers"][0]["answer"]="changed without regenerating index"
         self.assertTrue(any("route content drift" in e for e in self.errors()))
+
+
+    def test_sector_documentary_baseline(self):
+        self.assertEqual(self.sector_errors(),[])
+        self.assertEqual(len(self.sector_audit["reviews"]),24)
+        self.assertEqual(self.sector_audit["totals"]["independently_expert_approved"],0)
+        self.assertEqual(self.sector_audit["totals"]["field_tested"],0)
+
+    def test_sector_falsely_approved_human_review_fails(self):
+        self.sector_audit["reviews"][0]["independent_human_review"]="APPROVED"
+        self.assertTrue(any("false approval claim" in e for e in self.sector_errors()))
+
+    def test_sector_museum_service_overclaim_fails(self):
+        self.sector_audit["sector_public_scope"]["MUSEUM"]["status"]="CONFIRMED_PA_MUSEUM_SERVICE"
+        self.assertTrue(any("service scope overclaimed" in e for e in self.sector_errors()))
+
+    def test_sector_one_question_missing_fails(self):
+        self.sector_audit["reviews"].pop()
+        self.assertTrue(any("sector review count" in e for e in self.sector_errors()))
+
+    def test_sector_false_experiment_result_fails(self):
+        self.sector_pack["answers"][0]["field_trial"]="PASS"
+        self.assertTrue(any("false review" in e for e in self.sector_errors()))
+
+    def test_sector_source_ref_missing_fails(self):
+        self.sector_pack["answers"][0]["source_refs"]=["no/missing/file.md"]
+        self.assertTrue(any("source refs missing" in e for e in self.sector_errors()))
+
+    def test_sector_false_museum_site_approval_fails(self):
+        museum=next(x for x in self.sector_audit["reviews"] if x["query_id"]=="CQ-120")
+        museum["commercial_scope_approval"]="APPROVED"
+        self.assertTrue(any("false approval claim" in e for e in self.sector_errors()))
+
+    def test_sector_caption_primary_scope_required(self):
+        captions=next(x for x in self.sector_pack["answers"] if x["query_id"]=="CQ-106")
+        captions["primary_source_urls"]=[]
+        self.assertTrue(any("missing W3C caption scope" in e for e in self.sector_errors()))
+
+    def test_sector_route_source_cannot_silently_change(self):
+        museum=next(x for x in self.sector_audit["reviews"] if x["query_id"]=="CQ-114")
+        museum["official_page_checked"]="https://example.org"
+        self.assertTrue(any("official page origin changed" in e for e in self.sector_errors()))
 
     def test_cluster_count_and_ids(self):
         self.assertEqual(len(self.data["cluster_coverage"]),17)
