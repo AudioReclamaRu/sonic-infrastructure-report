@@ -608,6 +608,11 @@ function sourceCapturePlan(url,expectedBlob=null){
     if(typeof expectedBlob!=="string"||!/^[a-f0-9]{40}$/.test(expectedBlob))throw Error("EXPECTED_GIT_BLOB_REQUIRED");
     return {kind:"GIT_TEXT",url,source_url:"https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md",version:m[1],scope:"docs/VOICES.md",expectedBlob};
   }
+  const speech=/^https:\/\/raw\.githubusercontent\.com\/WebAudio\/web-speech-api\/([a-f0-9]{40})\/index\.bs$/.exec(url);
+  if(speech){
+    if(typeof expectedBlob!=="string"||!/^[a-f0-9]{40}$/.test(expectedBlob))throw Error("EXPECTED_GIT_BLOB_REQUIRED");
+    return {kind:"GIT_TEXT",url,source_url:"https://github.com/WebAudio/web-speech-api/blob/main/index.bs",version:speech[1],scope:"index.bs",expectedBlob};
+  }
   if((url==="https://www.court.gov.cn/zixun/xiangqing/511101.html"||url==="https://www.court.gov.cn/zixun/xiangqing/514921.html")&&expectedBlob===null)return {kind:"HTML_BODY",url,source_url:url,version:null,scope:"full-http-body",expectedBlob:null};
   throw Error("SOURCE_NOT_APPROVED");
 }
@@ -777,7 +782,9 @@ function reviewSourcePair(before,after,searchReport=null){
   }
   if(!verify(before)||!verify(after))return result;
   result.provenance="SUPPLIED_UTF8_BYTES_REVALIDATED_AGAINST_EXPECTED_GIT_BLOBS";
-  result.triage=classifyPiperVoiceList(before.content,after.content);
+  if(c.before.source_url==="https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md")result.triage=classifyPiperVoiceList(before.content,after.content);
+  else if(c.before.source_url==="https://github.com/WebAudio/web-speech-api/blob/main/index.bs")result.triage=classifySpeechApiDraft(before.content,after.content);
+  else result.triage={classification:"SOURCE_SCOPE_REVIEW_REQUIRED",priority:"REVIEW",capability_verified:false,automatic_suppression:false};
   return result;
 }
 
@@ -824,8 +831,100 @@ function reviewSelfTest(){
   return tests;
 }
 
+function classifySpeechApiDraft(before,after){
+  // Scope-specific triage for the Bikeshed Community Group draft. A new
+  // anchor proves a change to this source, not a new law or implementation.
+  const base={classification:"OTHER_SOURCE_TEXT_CHANGE_REVIEW",priority:"REVIEW",scope:"WEB_SPEECH_API_CG_DRAFT_ONLY",capability_verified:false,editorial_significance:"UNASSESSED",automatic_suppression:false,legal_effect:"NOT_ESTABLISHED",draft_anchors:null};
+  if(typeof before!=="string"||typeof after!=="string"||!before.trim()||!after.trim()||before.length>1048576||after.length>1048576)throw Error("Invalid draft source");
+  if(before===after)return {...base,classification:"EXACT_TEXT_UNCHANGED",priority:"NO_TEXT_DELTA_IN_PAIR"};
+  const stage=s=>{const m=[...s.matchAll(/^Status:\s*([A-Z-]+)\s*$/gm)];return m.length===1?m[0][1]:null;};
+  if(stage(before)!=="CG-DRAFT"||stage(after)!=="CG-DRAFT")return {...base,classification:"DRAFT_STATUS_REVIEW_REQUIRED"};
+  const ids=["req-user-input-training","req-cloud-transparency","req-download-masking","req-model-version"];
+  const extract=(s,id)=>{
+    const re=new RegExp("<p\\s+id=[\"']"+id+"[\"']\\s*>([\\s\\S]*?)<\\/p\\s*>","g");
+    const hits=[...s.matchAll(re)];
+    if(hits.length!==1||hits[0][1].includes("<p ")||hits[0][1].length>12000)return {state:hits.length===0?"ANCHOR_NOT_LOCATED":"ANCHOR_AMBIGUOUS",body:null};
+    return {state:"LOCATED",body:hits[0][1]};
+  };
+  const rows=ids.map(id=>{
+    const a=extract(before,id),b=extract(after,id);
+    let status="ANCHOR_NOT_LOCATED_IN_PAIR";
+    if(a.state==="ANCHOR_AMBIGUOUS"||b.state==="ANCHOR_AMBIGUOUS")status="ANCHOR_IDENTITY_REVIEW";
+    else if(a.body===null&&b.body!==null)status="NEW_LOCATED_ANCHOR_REVIEW";
+    else if(a.body!==null&&b.body===null)status="ANCHOR_NO_LONGER_LOCATED_REVIEW";
+    else if(a.body!==null&&b.body!==null)status=a.body===b.body?"EXACT_ANCHOR_TEXT_UNCHANGED":"ANCHOR_TEXT_CHANGED_REVIEW";
+    const terms=s=>s===null?[]:[...new Set([...s.matchAll(/<em class="rfc2119">(MUST NOT|MUST|SHOULD NOT|SHOULD|MAY)<\/em>/g)].map(m=>m[1]))].sort();
+    return {anchor:id,before:a.state,after:b.state,status,modal_markers_before:terms(a.body),modal_markers_after:terms(b.body)};
+  });
+  const changed=rows.some(x=>["NEW_LOCATED_ANCHOR_REVIEW","ANCHOR_NO_LONGER_LOCATED_REVIEW","ANCHOR_TEXT_CHANGED_REVIEW","ANCHOR_IDENTITY_REVIEW"].includes(x.status));
+  return {...base,classification:changed?"DRAFT_REQUIREMENT_ANCHOR_REVIEW":"OTHER_SOURCE_TEXT_CHANGE_REVIEW",priority:changed?"REQUIREMENT_SCOPE_FOLLOWUP":"REVIEW",draft_anchors:rows};
+}
+
+function correctionDependencyReview(packet){
+  // Explicit correction documents can have different URLs from originals.
+  // This is a scope router for reviewed supplied references, not a crawler,
+  // authentication of the notice, automatic withdrawal, or legal judgment.
+  const bounded=s=>typeof s==="string"&&s.trim()===s&&s.length>0&&s.length<=500;
+  const url=s=>bounded(s)&&/^https:\/\/[a-z0-9][a-z0-9.-]*(?:\/[^\s\\#]*)?$/i.test(s);
+  const day=s=>isoDay(s);
+  const fail=()=>{throw Error("Invalid correction review packet")};
+  if(!packet||packet.schema!=="kg-editorial-correction-review-input/1"||packet.editorial_research_only!==true||packet.publication_authorized!==false||packet.commercial_routing_authorized!==false||!day(packet.as_of)||!Array.isArray(packet.dependencies)||packet.dependencies.length>200)fail();
+  const n=packet.notice;
+  if(!n||!bounded(n.original_id)||!bounded(n.original_edition)||!bounded(n.correction_id)||n.original_id===n.correction_id||!url(n.original_url)||!url(n.correction_url)||n.original_url===n.correction_url||!day(n.notice_date)||n.notice_date>packet.as_of||!bounded(n.locator)||!bounded(n.review_reference)||!["METHOD","RESULT","ATTRIBUTION","OTHER"].includes(n.scope)||!["SUPPLIED_SOURCE_REVIEW","UNVERIFIED"].includes(n.relation_status))fail();
+  const seen=new Set(),rows=[];
+  for(const d of packet.dependencies){
+    if(!d||!bounded(d.id)||seen.has(d.id)||!bounded(d.source_id)||!(d.edition===null||bounded(d.edition))||!(d.locator===null||bounded(d.locator))||!["METHOD","RESULT","ATTRIBUTION","OTHER","UNKNOWN"].includes(d.scope))fail();
+    seen.add(d.id);
+    let status;
+    if(d.source_id!==n.original_id)status="NO_EXACT_SOURCE_MATCH";
+    else if(n.relation_status!=="SUPPLIED_SOURCE_REVIEW")status="HOLD_RELATION_UNVERIFIED";
+    else if(d.edition===null||d.locator===null||d.scope==="UNKNOWN")status="HOLD_DEPENDENCY_SCOPE_UNKNOWN";
+    else if(d.edition!==n.original_edition)status="DIFFERENT_EDITION_REVIEW";
+    else if(d.locator===n.locator&&d.scope===n.scope)status="MATCHED_CORRECTION_SCOPE_REVIEW";
+    else status="OTHER_SCOPE_REVIEW_NOT_PROOF_OF_NO_IMPACT";
+    rows.push({id:d.id,status,source_id:d.source_id,edition:d.edition,locator:d.locator,scope:d.scope});
+  }
+  return {schema:"kg-editorial-correction-dependency-review/1",editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,as_of:packet.as_of,notice:{original_id:n.original_id,original_edition:n.original_edition,correction_id:n.correction_id,original_url:n.original_url,correction_url:n.correction_url,notice_date:n.notice_date,locator:n.locator,scope:n.scope,review_reference:n.review_reference,relation_status:n.relation_status},provenance:"SUPPLIED_REVIEW_NOT_SOURCE_AUTHENTICATION",automatic_invalidation:false,automatic_suppression:false,editorial_verdict:"UNASSESSED",dependencies:rows};
+}
+
+function requirementSelfTest(){
+  const tests=[],test=(n,f)=>{if(!f())throw Error("FAIL requirement review "+n);tests.push(n)};
+  const throws=f=>{try{f();return false}catch{return true}};
+  const a="Status: CG-DRAFT\nOther text.",p='<p id="req-user-input-training">\nImplementations <em class="rfc2119">MUST NOT</em> train.\n</p>',b=a+"\n"+p;
+  const run=(x=a,y=b)=>classifySpeechApiDraft(x,y),anchor=r=>r.draft_anchors?.find(x=>x.anchor==="req-user-input-training");
+  test("new scoped draft anchor",()=>anchor(run()).status==="NEW_LOCATED_ANCHOR_REVIEW");
+  test("explicit modal marker",()=>anchor(run()).modal_markers_after[0]==="MUST NOT");
+  test("not a legal obligation or implementation",()=>run().legal_effect==="NOT_ESTABLISHED"&&!run().capability_verified);
+  test("changed anchor modal terms",()=>{const r=anchor(run(b,b.replace("MUST NOT","MAY")));return r.status==="ANCHOR_TEXT_CHANGED_REVIEW"&&r.modal_markers_after[0]==="MAY"});
+  test("missing anchor not repeal",()=>anchor(run(b,a)).status==="ANCHOR_NO_LONGER_LOCATED_REVIEW");
+  test("duplicate anchors held",()=>anchor(run(a,b+"\n"+p)).status==="ANCHOR_IDENTITY_REVIEW");
+  test("status changes review",()=>run(a,b.replace("CG-DRAFT","REC")).classification==="DRAFT_STATUS_REVIEW_REQUIRED");
+  test("unrelated change still review",()=>run(a,a+"\nnew note").classification==="OTHER_SOURCE_TEXT_CHANGE_REVIEW");
+  test("no automatic suppression",()=>!run().automatic_suppression);
+  const notice={original_id:"fixture-standard",original_edition:"2016",correction_id:"fixture-standard-cor1",original_url:"https://example.org/original",correction_url:"https://example.org/correction",notice_date:"2026-07-29",locator:"6.4",scope:"METHOD",review_reference:"fixture-review",relation_status:"SUPPLIED_SOURCE_REVIEW"};
+  const dep={id:"claim-1",source_id:"fixture-standard",edition:"2016",locator:"6.4",scope:"METHOD"};
+  const packet={schema:"kg-editorial-correction-review-input/1",editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,as_of:"2026-11-30",notice,dependencies:[dep]};
+  const audit=(deps=[dep],n=notice,patch={})=>correctionDependencyReview({...packet,notice:n,dependencies:deps,...patch});
+  const status=(d=dep,n=notice)=>audit([d],n).dependencies[0].status;
+  test("separate correction document linked to exact original scope",()=>status()==="MATCHED_CORRECTION_SCOPE_REVIEW");
+  test("unrelated source no exact match",()=>status({...dep,source_id:"other"})==="NO_EXACT_SOURCE_MATCH");
+  test("edition unknown held",()=>status({...dep,edition:null})==="HOLD_DEPENDENCY_SCOPE_UNKNOWN");
+  test("locator unknown held",()=>status({...dep,locator:null})==="HOLD_DEPENDENCY_SCOPE_UNKNOWN");
+  test("unknown scope held",()=>status({...dep,scope:"UNKNOWN"})==="HOLD_DEPENDENCY_SCOPE_UNKNOWN");
+  test("different edition review",()=>status({...dep,edition:"2026"})==="DIFFERENT_EDITION_REVIEW");
+  test("different clause not automatically cleared",()=>status({...dep,locator:"1"})==="OTHER_SCOPE_REVIEW_NOT_PROOF_OF_NO_IMPACT");
+  test("authorship correction does not automatically overturn results",()=>status({...dep,scope:"RESULT"},{...notice,scope:"ATTRIBUTION"})==="OTHER_SCOPE_REVIEW_NOT_PROOF_OF_NO_IMPACT");
+  test("unverified relationship held",()=>status(dep,{...notice,relation_status:"UNVERIFIED"})==="HOLD_RELATION_UNVERIFIED");
+  test("future correction refused",()=>throws(()=>audit([dep],{...notice,notice_date:"2026-12-01"})));
+  test("duplicate dependent identities refused",()=>throws(()=>audit([dep,dep])));
+  test("same URL not a distinct correction notice",()=>throws(()=>audit([dep],{...notice,correction_url:notice.original_url})));
+  test("no invented authority or auto release",()=>{const r=audit();return !r.automatic_invalidation&&!r.automatic_suppression&&!r.publication_authorized&&!r.commercial_routing_authorized&&r.provenance==="SUPPLIED_REVIEW_NOT_SOURCE_AUTHENTICATION"&&r.editorial_verdict==="UNASSESSED"});
+  test("publication flag fails closed",()=>throws(()=>audit([dep],notice,{publication_authorized:true})));
+  return tests;
+}
+
 function main(args){
-  if(args.length===1&&args[0]==="--self-test"){const t=[...selfTest(),...documentSelfTest(),...transportSelfTest(),...sourceCaptureSelfTest(),...reviewSelfTest()];console.log(JSON.stringify({passed:t.length,tests:t},null,2));return 0;}
+  if(args.length===1&&args[0]==="--self-test"){const t=[...selfTest(),...documentSelfTest(),...transportSelfTest(),...sourceCaptureSelfTest(),...reviewSelfTest(),...requirementSelfTest()];console.log(JSON.stringify({passed:t.length,tests:t},null,2));return 0;}
   if(args.length===1&&args[0]==="--plan"){console.log(JSON.stringify(makePlan(new Date().toISOString().slice(0,10)),null,2));return 0;}
   if(args.length===1&&args[0]==="--run"){
     const report=runWindows(makePlan(new Date().toISOString().slice(0,10)));
@@ -854,9 +953,14 @@ function main(args){
     const read=p=>{const s=fs.statSync(p);if(!s.isFile()||s.size>8388608)throw Error("Invalid review input");return JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(fs.readFileSync(p)));};
     console.log(JSON.stringify(reviewSourcePair(read(args[1]),read(args[2]),args.length===4?read(args[3]):null),null,2));return 0;
   }
-  throw Error("Usage: node tools/editorial_research_scan.cjs --self-test | --plan | --run | --compare before.json after.json | --compare-documents before.json after.json | --capture-source approved-url [expected-git-blob] | --review-source before.json after.json [research.json]");
+  if(args.length===2&&args[0]==="--review-correction"){
+    const fs=require("node:fs"),{TextDecoder}=require("node:util"),s=fs.statSync(args[1]);
+    if(!s.isFile()||s.size>8388608)throw Error("Invalid correction input");
+    console.log(JSON.stringify(correctionDependencyReview(JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(fs.readFileSync(args[1])))),null,2));return 0;
+  }
+  throw Error("Usage: node tools/editorial_research_scan.cjs --self-test | --plan | --run | --compare before.json after.json | --compare-documents before.json after.json | --capture-source approved-url [expected-git-blob] | --review-source before.json after.json [research.json] | --review-correction reviewed-packet.json");
 }
-module.exports={makePlan,collectResearch,compareResearch,compareDocuments,parseSearchTransport,selfTest,documentSelfTest,transportSelfTest,sourceCapturePlan,sourceReceipt,runSourceCapture,sourceCaptureSelfTest,classifyPiperVoiceList,bindSourceDiscovery,reviewSourcePair,reviewSelfTest};
+module.exports={makePlan,collectResearch,compareResearch,compareDocuments,parseSearchTransport,selfTest,documentSelfTest,transportSelfTest,sourceCapturePlan,sourceReceipt,runSourceCapture,sourceCaptureSelfTest,classifyPiperVoiceList,bindSourceDiscovery,reviewSourcePair,reviewSelfTest,classifySpeechApiDraft,correctionDependencyReview,requirementSelfTest};
 if(require.main===module){
   try{process.exitCode=main(process.argv.slice(2));}
   catch(e){console.error(e.message);process.exitCode=2;}
