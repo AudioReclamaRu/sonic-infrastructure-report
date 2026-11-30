@@ -34,7 +34,7 @@ def validate(root: Path = ROOT, sources=None) -> list[str]:
     source = plan.get("items", [])
     plan_by_id = {p["id"]: p for p in source}
     route_ids = {r["query_id"] for r in router["routes"]}
-    faq_ids = {int(x) for x in re.findall(r"^### ([0-9]+)\\.", d["faq"], flags=re.MULTILINE)}
+    faq_ids = {int(x) for x in re.findall(r"^### ([0-9]+)\.", d["faq"], flags=re.MULTILINE)}
     ids = [x.get("id") for x in items]
     if len(source) != 35 or len(items) != 35 or len(ids) != len(set(ids)) or set(ids) != set(plan_by_id):
         errors.append("35 exact unique AUTH-C IDs required")
@@ -105,7 +105,7 @@ def main():
         raise SystemExit("usage: python tools/check_authority_topic_dedup.py validate")
     errors = validate()
     if errors:
-        print("\\n".join("FAIL: " + e for e in errors))
+        print("\n".join("FAIL: " + e for e in errors))
         raise SystemExit(1)
     print("PASS: 35 AUTH topics / 25 FAQ items / 64 linked CQs; no website publication")
 
