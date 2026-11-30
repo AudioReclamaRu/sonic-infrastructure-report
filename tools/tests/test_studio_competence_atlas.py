@@ -76,7 +76,7 @@ class TestStudioCompetenceAtlas(unittest.TestCase):
         self.assertTrue(any("rights / client approvals invented" in s for s in self.issues()))
 
     def test_wrong_web_root_rejected(self):
-        self.a["official_site"] = "https://audio-reclama.ru"
+        self.a["official_site"] = self.a["official_site"].replace("www.", "")
         self.assertTrue(any("site URL identity changed" in s for s in self.issues()))
 
     def test_live_crawl_not_implied(self):
