@@ -95,6 +95,11 @@ jobs:
           python tools/psy_e5_status_analysis.py tools/examples/psy_e5_status.synthetic.json
           python -m unittest tools.tests.test_psy_e5_status_analysis -v
 
+      - name: Synthetic E3 unaided recall and brand attribution regressions
+        run: |
+          python tools/psy_e3_recall_scoring.py tools/examples/psy_e3_recall.synthetic.json
+          python -m unittest tools.tests.test_psy_e3_recall_scoring -v
+
       - name: Read-only GSC source joins without invented per-CQ demand or AI citations
         run: |
           python tools/check_cq_search_evidence.py --check
