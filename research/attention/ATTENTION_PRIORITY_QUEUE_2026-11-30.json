@@ -21,7 +21,7 @@
       "lane": "commercial",
       "name": "Перевод и локализация: текст до голоса и голос после текста",
       "route_id": "LOCALIZATION",
-      "why": "Стратегически сильная компетенция, отдельная текстовая и аудиовизуальная услуга; GSC page 1120 impressions /22 clicks; mixed translator-tool intent needs filtering",
+      "why": "Стратегически сильная компетенция, отдельная текстовая и аудиовизуальная услуга; GSC page 1120 impressions /22 clicks; mixed translator-tool intent needs filtering; отдельный пакет 18 ответов закрывает 7 текстовых, 5 предпроизводственных, 4 производственных, 2 постзаписных вопроса",
       "questions": [
         "чем локализация текста отличается от перевода",
         "когда нужна локализация до записи диктора",
@@ -35,7 +35,9 @@
       "answer_assets": [
         "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
         "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
-        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/TEXT_TRANSLATION_BEFORE_DURING_AFTER_VOICE.v1.json",
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
       ],
       "business_scope": "Textual translation, adaptation and linguistic review may be standalone; the precise contractual offer is project-specific",
       "exclusions": [
