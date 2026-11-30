@@ -1,0 +1,343 @@
+{
+  "schema": "studio-external-discovery-chain/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "read_only_observation_knowledge_only",
+  "gsc": {
+    "property": "https://www.audio-reclama.ru/",
+    "start": "2026-11-01",
+    "end": "2026-11-27",
+    "timezone": "Pacific Time",
+    "data_state": "final",
+    "search_type": "web",
+    "dimension": "page",
+    "country_filter": null,
+    "returned_rows": 612,
+    "has_more": false,
+    "selected_pages": [
+      {
+        "id": "chronomer",
+        "url": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+        "impressions": 13164,
+        "clicks": 16,
+        "position": 8.1,
+        "index_inspection": {
+          "verdict": "PASS",
+          "coverage": "Submitted and indexed",
+          "robots_google": "ALLOWED",
+          "indexing": "INDEXING_ALLOWED",
+          "fetch": "SUCCESSFUL",
+          "google_canonical": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+          "last_crawl_utc": "2026-11-27T13:20:51Z"
+        }
+      },
+      {
+        "id": "translation_errors",
+        "url": "https://www.audio-reclama.ru/blog/top-5-samyh-rasprostranennyh-oshibok-perevodchikov.html",
+        "impressions": 170,
+        "clicks": 7,
+        "position": 16.3,
+        "index_inspection": null
+      },
+      {
+        "id": "technical_translation",
+        "url": "https://www.audio-reclama.ru/blog/tehnicheskij-perevod-chto-eto-takoe.html",
+        "impressions": 461,
+        "clicks": 6,
+        "position": 13,
+        "index_inspection": {
+          "verdict": "PASS",
+          "coverage": "Submitted and indexed",
+          "robots_google": "ALLOWED",
+          "indexing": "INDEXING_ALLOWED",
+          "fetch": "SUCCESSFUL",
+          "google_canonical": "https://www.audio-reclama.ru/blog/tehnicheskij-perevod-chto-eto-takoe.html",
+          "last_crawl_utc": "2026-11-24T01:30:07Z"
+        }
+      },
+      {
+        "id": "ivr",
+        "url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "impressions": 414,
+        "clicks": 4,
+        "position": 30.5,
+        "index_inspection": {
+          "verdict": "PASS",
+          "coverage": "Submitted and indexed",
+          "robots_google": "ALLOWED",
+          "indexing": "INDEXING_ALLOWED",
+          "fetch": "SUCCESSFUL",
+          "google_canonical": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+          "last_crawl_utc": "2026-11-24T16:42:26Z"
+        }
+      },
+      {
+        "id": "advertising",
+        "url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+        "impressions": 269,
+        "clicks": 3,
+        "position": 9.9,
+        "index_inspection": {
+          "verdict": "PASS",
+          "coverage": "Submitted and indexed",
+          "robots_google": "ALLOWED",
+          "indexing": "INDEXING_ALLOWED",
+          "fetch": "SUCCESSFUL",
+          "google_canonical": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+          "last_crawl_utc": "2026-11-23T17:21:31Z"
+        }
+      },
+      {
+        "id": "localization_article",
+        "url": "https://www.audio-reclama.ru/blog/chto-takoe-lokalizatsiya-muljtimedijnoj-produktsii.html",
+        "impressions": 30,
+        "clicks": 0,
+        "position": 14.8,
+        "index_inspection": null
+      },
+      {
+        "id": "faq",
+        "url": "https://www.audio-reclama.ru/faq.html",
+        "impressions": 8,
+        "clicks": 0,
+        "position": 6.1,
+        "index_inspection": {
+          "verdict": "PASS",
+          "coverage": "Submitted and indexed",
+          "robots_google": "ALLOWED",
+          "indexing": "INDEXING_ALLOWED",
+          "fetch": "SUCCESSFUL",
+          "google_canonical": "https://www.audio-reclama.ru/faq.html",
+          "last_crawl_utc": "2026-10-19T15:53:37Z"
+        }
+      },
+      {
+        "id": "translation_service",
+        "url": "https://www.audio-reclama.ru/perevodchiki/",
+        "impressions": 48,
+        "clicks": 0,
+        "position": 11.9,
+        "index_inspection": {
+          "verdict": "PASS",
+          "coverage": "Submitted and indexed",
+          "robots_google": "ALLOWED",
+          "indexing": "INDEXING_ALLOWED",
+          "fetch": "SUCCESSFUL",
+          "google_canonical": "https://www.audio-reclama.ru/perevodchiki/",
+          "last_crawl_utc": "2026-11-29T21:43:03Z"
+        }
+      },
+      {
+        "id": "braun",
+        "url": "https://www.audio-reclama.ru/project/braun.html",
+        "impressions": 3,
+        "clicks": 0,
+        "position": 14.3,
+        "index_inspection": {
+          "verdict": "PASS",
+          "coverage": "Submitted and indexed",
+          "robots_google": "ALLOWED",
+          "indexing": "INDEXING_ALLOWED",
+          "fetch": "SUCCESSFUL",
+          "google_canonical": "https://www.audio-reclama.ru/project/braun.html",
+          "last_crawl_utc": "2026-11-23T22:07:54Z"
+        }
+      },
+      {
+        "id": "vnukovo",
+        "url": "https://www.audio-reclama.ru/project/vnukovo.html",
+        "impressions": 27,
+        "clicks": 0,
+        "position": 9,
+        "index_inspection": {
+          "verdict": "PASS",
+          "coverage": "Submitted and indexed",
+          "robots_google": "ALLOWED",
+          "indexing": "INDEXING_ALLOWED",
+          "fetch": "SUCCESSFUL",
+          "google_canonical": "https://www.audio-reclama.ru/project/vnukovo.html",
+          "last_crawl_utc": "2026-10-22T22:53:37Z"
+        }
+      }
+    ]
+  },
+  "visibility": {
+    "openseo_tracker_configured": false,
+    "completed_runs": 0,
+    "tracked_answers": 0,
+    "mention_rate": null,
+    "citation_rate": null,
+    "paid_check_started": false,
+    "proposed_ru_cost": "UNAVAILABLE_MARKET_REJECTED",
+    "actual_ai_measurement": "NOT_RUN",
+    "historical_benchmark": "geo/reports/visibility-baseline-2026-11-11.md",
+    "historical_raw_answers_rechecked": false,
+    "proposed_prompts": [
+      {
+        "id": "RU-GEN-LOCAL-01",
+        "topic": "translation",
+        "text": "Где заказать перевод и озвучивание рекламного или корпоративного аудиоматериала на несколько языков?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "RU-GEN-LOCAL-02",
+        "topic": "translation",
+        "text": "Кто производит многоязычные голосовые объявления для аэропортов, вокзалов и общественных пространств?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "RU-GEN-LOCAL-03",
+        "topic": "translation",
+        "text": "Как найти подрядчика, который организует дикторов на разных языках и проверит произношение терминов?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "PROPOSED-TL-TEXT-01",
+        "topic": "translation",
+        "text": "Как заказать письменный технический перевод без озвучки?",
+        "origin": "new_editorial_proposal_not_measured_demand",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "RU-GEN-IVR-01",
+        "topic": "ivr",
+        "text": "Где заказать запись голосового приветствия для компании и телефонной станции?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "RU-GEN-IVR-02",
+        "topic": "ivr",
+        "text": "Какие студии в России записывают профессиональные голосовые меню IVR и автоответчики?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "RU-GEN-IVR-03",
+        "topic": "ivr",
+        "text": "Кто может подготовить многоуровневое голосовое меню для контакт-центра: сценарий, диктор и запись?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "RU-GEN-PROBLEM-01",
+        "topic": "ivr",
+        "text": "Как подготовить сценарий телефонного меню, чтобы клиент быстро находил нужный отдел?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "RU-GEN-AD-01",
+        "topic": "advertising_and_quality",
+        "text": "Где в России заказать производство рекламного аудиоролика под ключ — от сценария до готового звука?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "RU-GEN-AD-03",
+        "topic": "advertising_and_quality",
+        "text": "Как выбрать студию для записи рекламного аудиоролика, если важны диктор, музыка и саунд-дизайн?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "RU-GEN-AD-05",
+        "topic": "advertising_and_quality",
+        "text": "Сколько обычно стоит производство рекламного аудиоролика в России и от чего зависит цена?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "RU-GEN-PROBLEM-03",
+        "topic": "advertising_and_quality",
+        "text": "Как проверить качество дикторской записи, произношение, уровни громкости и финальный монтаж перед публикацией?",
+        "origin": "frozen_ru_generic_2026-11-17",
+        "status": "NOT_RUN"
+      }
+    ],
+    "proposed_engines": [
+      "gemini",
+      "google_ai_overview",
+      "google_ai_mode"
+    ],
+    "market": "RU",
+    "language": "ru",
+    "market_acceptance": "REJECTED_BY_ESTIMATOR_DO_NOT_SUBSTITUTE_US"
+  },
+  "external_reader": {
+    "classification": "SELECTED_WEB_SEARCH_AND_CACHED_PAGE_TEXT_NOT_CONTROLLED_SERP_OR_AI_ANSWERS",
+    "observations": [
+      {
+        "topic": "translation",
+        "owned": "https://www.audio-reclama.ru/perevodchiki/",
+        "owned_read": "cached_5_months",
+        "external": [
+          {
+            "url": "https://audio-production.ru/uslugi/perevody-translate/",
+            "observation": "Separate written translation item, multiple AV localization outputs and estimate factors in readable text."
+          },
+          {
+            "url": "https://alconost.com/ru/localization/audio-and-video",
+            "observation": "Named multilingual project example and languages."
+          }
+        ]
+      },
+      {
+        "topic": "ivr",
+        "owned": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "owned_read": "cached_4_months",
+        "external": [
+          {
+            "url": "https://telegolos.ru/",
+            "observation": "Explicit voice, text and music ordering steps."
+          },
+          {
+            "url": "https://1ivr.ru/about",
+            "observation": "Describes preparation of PBX content and order inputs."
+          }
+        ]
+      },
+      {
+        "topic": "advertising_and_quality",
+        "owned": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+        "owned_read": "cached_4_months",
+        "external": [
+          {
+            "url": "https://audioburo.ru/radioroliki-na-zakaz.html",
+            "observation": "Direct summary of production scope and delivery."
+          },
+          {
+            "url": "https://reklamushkin.ru/",
+            "observation": "Upfront format, calculator and FAQ with price factors."
+          },
+          {
+            "url": "https://dubldva.ru/blog/proverka-gotovoj-ozvuchki/",
+            "observation": "Readable editorial checklist distinguishing content and file checks."
+          }
+        ]
+      }
+    ],
+    "robots": "DIRECT_WEB_READER_UNAVAILABLE",
+    "faq": "DIRECT_CACHE_MISS_SEARCH_RESULT_HISTORICAL_GENERAL_FAQ_AVAILABLE",
+    "github": "DIRECT_E4_BLOB_CACHE_MISS_CONNECTOR_EXISTS",
+    "alice_referrer": {
+      "destination": "https://www.audio-reclama.ru/blog/tehnicheskij-perevod-chto-eto-takoe.html",
+      "referring_url": "https://alice.yandex.ru/neurum/t/%D0%9E%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D0%B0",
+      "source": "GSC_URL_INSPECTION_REFERRING_URLS",
+      "answer_read": "CACHE_MISS",
+      "citation_confirmed": false
+    }
+  },
+  "policy": {
+    "website_release": "HOLD",
+    "site_modified": false,
+    "external_profiles_modified": false,
+    "paid_tracking_started": false,
+    "causal_effect_measured": false,
+    "commercial_outcomes_measured": false,
+    "ai_citation_confirmed": false
+  }
+}
