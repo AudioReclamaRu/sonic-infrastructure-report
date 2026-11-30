@@ -205,6 +205,11 @@ jobs:
           python tools/check_dzen_v2_source_bridge.py validate
           python -m unittest tools.tests.test_dzen_v2_source_bridge -v
 
+      - name: Selected Dzen editorial method lineage and source-bound retrieval
+        run: |
+          python tools/dzen_professional_lineage.py --check
+          python -m unittest tools.tests.test_dzen_professional_lineage -v
+
       - name: Read-only editorial live source identities
         run: |
           python tools/check_editorial_live_sources.py validate
