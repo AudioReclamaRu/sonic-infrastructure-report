@@ -1,0 +1,85 @@
+{
+  "schema": "studio-video/delivery-matrix/1",
+  "classification": "SYNTHETIC",
+  "scope": "DECLARATIONS_ONLY",
+  "requirements": [
+    {
+      "id": "master-ru",
+      "locale": "ru-RU",
+      "profile_revision": "profile-horizontal-r1",
+      "width": 1920,
+      "height": 1080,
+      "caption_mode": "SEPARATE",
+      "revisions": {
+        "picture": "cut-r3",
+        "script": "text-ru-r2",
+        "audio": "mix-ru-r4",
+        "graphics": "gfx-ru-r3",
+        "captions": "cap-ru-r2",
+        "rights": "rights-record-r1"
+      },
+      "duration_min_ms": 30000,
+      "duration_max_ms": 30200
+    },
+    {
+      "id": "short-en",
+      "locale": "en-GB",
+      "profile_revision": "profile-vertical-r1",
+      "width": 1080,
+      "height": 1920,
+      "caption_mode": "BURNED",
+      "revisions": {
+        "picture": "vertical-r2",
+        "script": "text-en-r3",
+        "audio": "mix-en-r2",
+        "graphics": "gfx-en-r2",
+        "captions": "cap-en-r1",
+        "rights": "rights-record-r1"
+      },
+      "duration_min_ms": 14900,
+      "duration_max_ms": 15100
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "master-ru",
+      "locale": "ru-RU",
+      "profile_revision": "profile-horizontal-r1",
+      "width": 1920,
+      "height": 1080,
+      "caption_mode": "SEPARATE",
+      "revisions": {
+        "picture": "cut-r3",
+        "script": "text-ru-r2",
+        "audio": "mix-ru-r4",
+        "graphics": "gfx-ru-r3",
+        "captions": "cap-ru-r2",
+        "rights": "rights-record-r1"
+      },
+      "duration_ms": 30040,
+      "artifact_id": "artifact-ru-001",
+      "caption_asset_id": "sidecar-ru-001",
+      "review": null
+    },
+    {
+      "id": "short-en",
+      "locale": "en-GB",
+      "profile_revision": "profile-vertical-r1",
+      "width": 1080,
+      "height": 1920,
+      "caption_mode": "BURNED",
+      "revisions": {
+        "picture": "vertical-r2",
+        "script": "text-en-r3",
+        "audio": "mix-en-r2",
+        "graphics": "gfx-en-r2",
+        "captions": "cap-en-r1",
+        "rights": "rights-record-r1"
+      },
+      "duration_ms": 15000,
+      "artifact_id": "artifact-en-001",
+      "caption_asset_id": null,
+      "review": null
+    }
+  ]
+}

@@ -253,6 +253,11 @@ jobs:
       - name: AVT revision impact and fail-closed review planning
         run: python -m unittest tools.tests.test_avt_revision_impact -v
 
+      - name: Full video delivery matrix and revision regressions
+        run: |
+          python tools/video_delivery_matrix.py tools/examples/video_delivery_matrix.synthetic.json
+          python -m unittest tools.tests.test_video_delivery_matrix -v
+
       - name: AV translation cue-sheet tool and synthetic regressions
         run: |
           python tools/avt_cue_sheet_lint.py tools/examples/avt_cue_sheet.synthetic.json
