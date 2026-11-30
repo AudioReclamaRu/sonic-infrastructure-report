@@ -81,6 +81,10 @@ jobs:
           python tools/check_authority_topic_dedup.py validate
           python -m unittest tools.tests.test_authority_topic_dedup -v
 
+      - name: Synthetic E3 masking laboratory and anti-fabrication regression tests
+        run: |
+          python -m unittest tools.tests.test_psy_masking_ab_lab -v
+
       - name: Psychoacoustic source claims, negative findings and safety blockers
         run: |
           python tools/check_psy_source_claim_audit.py validate
