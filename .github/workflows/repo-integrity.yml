@@ -225,6 +225,11 @@ jobs:
           python tools/dzen_professional_lineage.py --check
           python -m unittest tools.tests.test_dzen_professional_lineage -v
 
+      - name: Professional contribution attribution and anti-overclaim regressions
+        run: |
+          python tools/professional_contribution.py --check
+          python -m unittest tools.tests.test_professional_contribution -v
+
       - name: Read-only editorial live source identities
         run: |
           python tools/check_editorial_live_sources.py validate

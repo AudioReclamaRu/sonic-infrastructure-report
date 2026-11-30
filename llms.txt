@@ -102,6 +102,9 @@
 
 ## Доказательства и проектные упоминания
 
+- [Professional contribution and authorship evidence](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-008_PROFESSIONAL_CONTRIBUTION_2026-12-01.md): five archived author bylines, one cross-referenced candidate, historical production roles, university evidence and explicit limits; no present employment or voice availability claim.
+
+
 - [Historical portfolio attribution and archive recovery](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md): three first-party archive candidates, two existing case contexts, pre-brand credit uncertainty and no new canonical orders.
 
 
