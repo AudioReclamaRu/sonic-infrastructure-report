@@ -157,7 +157,8 @@
       "coverage_type": "guide_and_method",
       "primary_repo_assets": [
         "guides/airport-announcements.md",
-        "guides/multilingual-ivr-voice-production.md"
+        "guides/multilingual-ivr-voice-production.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
       ],
       "open_gap": "Не выдавать запись за сертификацию систем безопасности",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -171,7 +172,8 @@
       "coverage_type": "draft_framework",
       "primary_repo_assets": [
         "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
-        "guides/international-voice.md"
+        "guides/international-voice.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
       ],
       "open_gap": "Методика ожидает экспертного ревью и разрешённых примеров",
       "publication_status": "KNOWLEDGE_ONLY",
