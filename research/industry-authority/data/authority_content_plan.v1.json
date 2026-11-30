@@ -1,0 +1,357 @@
+{
+  "schema": "industry-authority.content-plan.v1",
+  "date": "2026-11-30",
+  "status": "RESEARCH_ONLY",
+  "items": [
+    {
+      "id": "AUTH-C01",
+      "cluster": "L",
+      "sector": "Локализация",
+      "title": "Локализация, перевод и дубляж: разные задачи",
+      "answer": "Тайминг, синхронность, местные нормы, работа голосом",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C02",
+      "cluster": "L",
+      "sector": "Локализация",
+      "title": "Глоссарий и pronunciation guide для многоязычного аудио",
+      "answer": "Термины, числа, имена, бренды, ударения и владельцы редакций",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C03",
+      "cluster": "L",
+      "sector": "Локализация",
+      "title": "Шесть классов ошибок дубляжа",
+      "answer": "Смысл, контекст, временная длина, произношение, права, технические форматы",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C04",
+      "cluster": "L",
+      "sector": "Локализация",
+      "title": "Как готовить source package для локализации видео",
+      "answer": "Сценарий, таймкоды, M&E, раздельные дорожки, спецификация доставки",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C05",
+      "cluster": "L",
+      "sector": "Локализация",
+      "title": "Кастинг на иностранном языке",
+      "answer": "Акцент, аудитория, voice direction, актёрская игра, проверка носителем",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C06",
+      "cluster": "L",
+      "sector": "Локализация",
+      "title": "Как тестировать языковую версию рекламы",
+      "answer": "Локальный редактор, проверка смысла и ритма, документирование корректировок",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C07",
+      "cluster": "I",
+      "sector": "IVR и контакт-центр",
+      "title": "IVR как продукт, а не файл с голосом",
+      "answer": "Маршруты, ошибки, повторы, таймаут, переключение на человека",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C08",
+      "cluster": "I",
+      "sector": "IVR и контакт-центр",
+      "title": "G.711 и PCM: звуковой файл для АТС",
+      "answer": "Условия назначения форматов, codeс, sample rate, mono, огибающая",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C09",
+      "cluster": "I",
+      "sector": "IVR и контакт-центр",
+      "title": "Многоязычное IVR без хаоса файлов",
+      "answer": "Идентификаторы prompt, языки, fallbacks и версии",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C10",
+      "cluster": "I",
+      "sector": "IVR и контакт-центр",
+      "title": "Банковское IVR: терминология и доверие",
+      "answer": "Одинаковые названия операций, паузы и безопасные формулировки",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C11",
+      "cluster": "I",
+      "sector": "IVR и контакт-центр",
+      "title": "Музыка ожидания и разборчивость речи",
+      "answer": "Маскировка, правильный уровень и тест через телефон",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C12",
+      "cluster": "I",
+      "sector": "IVR и контакт-центр",
+      "title": "Критерии приёмки голосового меню",
+      "answer": "Время маршрута, ошибки выбора, повтор, понятность, синхронность",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C13",
+      "cluster": "T",
+      "sector": "Транспорт и инфраструктура",
+      "title": "Тысячи фраз и языковые версии пассажирских объявлений",
+      "answer": "ID, словарь имен, матрица локалей, version control",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C14",
+      "cluster": "T",
+      "sector": "Транспорт и инфраструктура",
+      "title": "Акустика транспортного объявления",
+      "answer": "Шум, реверберация, приоритет, темп и ясность",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C15",
+      "cluster": "T",
+      "sector": "Транспорт и инфраструктура",
+      "title": "Произношение названий и станций",
+      "answer": "Фонетический словарь, двусторонняя редактура",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C16",
+      "cluster": "T",
+      "sector": "Транспорт и инфраструктура",
+      "title": "Точечная замена фраз в объявлении",
+      "answer": "Regression, обратимость, проверка связности и старых версий",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C17",
+      "cluster": "A",
+      "sector": "Аудиореклама и бренд-звук",
+      "title": "Что понял слушатель после одного ролика",
+      "answer": "Контрольный recall оффера и имени бренда",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C18",
+      "cluster": "A",
+      "sector": "Аудиореклама и бренд-звук",
+      "title": "Маскировка диктора под музыкой",
+      "answer": "Аранжировка, динамика, EQ и компромиссы",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C19",
+      "cluster": "A",
+      "sector": "Аудиореклама и бренд-звук",
+      "title": "Почему более громкая реклама не всегда работает",
+      "answer": "LUFS, real SPL, нормирование и понимание",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C20",
+      "cluster": "A",
+      "sector": "Аудиореклама и бренд-звук",
+      "title": "Звуковой логотип и узнавание через недели",
+      "answer": "Отложенное узнавание, ложные срабатывания, кодеки",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C21",
+      "cluster": "A",
+      "sector": "Аудиореклама и бренд-звук",
+      "title": "Психоакустика 100/120/140/2400 Гц без магии",
+      "answer": "История студийной практики и слепое тестирование",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C22",
+      "cluster": "A",
+      "sector": "Аудиореклама и бренд-звук",
+      "title": "Права на голос, музыку и мастер",
+      "answer": "Аудиовизуальная матрица использований, территории, сроки",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P0"
+    },
+    {
+      "id": "AUTH-C23",
+      "cluster": "V",
+      "sector": "Видео и доступность",
+      "title": "Субтитры, дубляж и аудиоописание",
+      "answer": "Какая информация нужна пользователю и требования WCAG",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C24",
+      "cluster": "V",
+      "sector": "Видео и доступность",
+      "title": "Что нужно для аудиоописания видео",
+      "answer": "Речь в паузах, визуальные действия, тест доступа",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C25",
+      "cluster": "V",
+      "sector": "Видео и доступность",
+      "title": "Как синхронизировать речь и продуктовый ролик",
+      "answer": "Cue sheet, edit decisions, локальная редактура",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C26",
+      "cluster": "V",
+      "sector": "Видео и доступность",
+      "title": "Звуковые сигналы для приложений",
+      "answer": "Неавтозапуск, доступность, понятность статуса",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C27",
+      "cluster": "E",
+      "sector": "Книги, культура и образование",
+      "title": "Аудиокнига без смены тембра между главами",
+      "answer": "QC сессий, единая речь и согласованный мастеринг",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C28",
+      "cluster": "E",
+      "sector": "Книги, культура и образование",
+      "title": "Аудиокурс как проверяемое понимание материала",
+      "answer": "Дробление блоков, паузы, контроль информации",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C29",
+      "cluster": "E",
+      "sector": "Книги, культура и образование",
+      "title": "Музейный аудиогид без перегрузки",
+      "answer": "Краткость, ориентация, имена, шум места и локализация",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C30",
+      "cluster": "E",
+      "sector": "Книги, культура и образование",
+      "title": "Как сохранить права на озвученные произведения",
+      "answer": "Права на произведение, исполнение, мастер и публикации",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C31",
+      "cluster": "S",
+      "sector": "Отраслевые производные",
+      "title": "Фарма: медицинские термины в аудио",
+      "answer": "Двойной контроль произношения и рекламных медицинских claims",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C32",
+      "cluster": "S",
+      "sector": "Отраслевые производные",
+      "title": "Ритейл: объявления и утомление слуха",
+      "answer": "Повторяемость, разборчивость, зона вещания",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C33",
+      "cluster": "S",
+      "sector": "Отраслевые производные",
+      "title": "Недвижимость: точность рекламного сценария",
+      "answer": "Проверка фактов, цены, сроков и условий",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C34",
+      "cluster": "S",
+      "sector": "Отраслевые производные",
+      "title": "HoReCa: многоязычное приветствие",
+      "answer": "Удобные меню бронирования и часы работы",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    },
+    {
+      "id": "AUTH-C35",
+      "cluster": "S",
+      "sector": "Отраслевые производные",
+      "title": "Геймдев: звук как версионируемый ассет",
+      "answer": "Line ID, локаль, действие, lip sync, QA",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "status": "NOT_PUBLISHED",
+      "priority": "P1"
+    }
+  ]
+}
