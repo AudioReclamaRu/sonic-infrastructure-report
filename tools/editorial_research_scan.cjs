@@ -920,6 +920,13 @@ function requirementSelfTest(){
   test("same URL not a distinct correction notice",()=>throws(()=>audit([dep],{...notice,correction_url:notice.original_url})));
   test("no invented authority or auto release",()=>{const r=audit();return !r.automatic_invalidation&&!r.automatic_suppression&&!r.publication_authorized&&!r.commercial_routing_authorized&&r.provenance==="SUPPLIED_REVIEW_NOT_SOURCE_AUTHENTICATION"&&r.editorial_verdict==="UNASSESSED"});
   test("publication flag fails closed",()=>throws(()=>audit([dep],notice,{publication_authorized:true})));
+  // Real publisher-described corrections with deliberately synthetic
+  // downstream dependencies. No claim that these dependencies exist in production.
+  const realITU={original_id:"11.1002/1000/12750",original_edition:"2016",correction_id:"11.1002/1000/16868",original_url:"https://www.itu.int/rec/T-REC-P.807-201602-I/_page.print",correction_url:"https://www.itu.int/dms_pubrec/itu-t/rec/p/T-REC-P.807-202607-I%21Cor1%21SUM-HTM-E.htm",notice_date:"2026-07-29",locator:"6.4",scope:"METHOD",review_reference:"ITU AAP 11553: approved 2026-07-29; source summary reviewed",relation_status:"SUPPLIED_SOURCE_REVIEW"};
+  const realFrontiers={original_id:"10.3389/fdgth.2024.1440986",original_edition:"2024",correction_id:"10.3389/fdgth.2024.1488178",original_url:"https://doi.org/10.3389/fdgth.2024.1440986",correction_url:"https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2024.1488178/full",notice_date:"2024-11-13",locator:"author-list",scope:"ATTRIBUTION",review_reference:"Publisher correction: author list and contributions amended; scientific conclusions reported unchanged",relation_status:"SUPPLIED_SOURCE_REVIEW"};
+  test("ITU actual correction identity routes clause 6.4 method dependency",()=>{const r=audit([{...dep,source_id:realITU.original_id,edition:"2016",locator:"6.4",scope:"METHOD"}],realITU);return r.dependencies[0].status==="MATCHED_CORRECTION_SCOPE_REVIEW"&&r.notice.correction_id===realITU.correction_id});
+  test("ITU original and corrigendum are distinct identifiers",()=>audit([{...dep,source_id:realITU.correction_id}],realITU).dependencies[0].status==="NO_EXACT_SOURCE_MATCH");
+  test("Frontiers actual correction routes attribution without withdrawing scientific result",()=>{const r=audit([{...dep,id:"synthetic-attribution",source_id:realFrontiers.original_id,edition:"2024",locator:"author-list",scope:"ATTRIBUTION"},{...dep,id:"synthetic-result",source_id:realFrontiers.original_id,edition:"2024",locator:"results",scope:"RESULT"}],realFrontiers);return r.dependencies[0].status==="MATCHED_CORRECTION_SCOPE_REVIEW"&&r.dependencies[1].status==="OTHER_SCOPE_REVIEW_NOT_PROOF_OF_NO_IMPACT"&&!r.automatic_invalidation});
   return tests;
 }
 
