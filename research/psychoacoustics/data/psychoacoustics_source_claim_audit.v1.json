@@ -317,7 +317,7 @@
         "doi": "10.3390/healthcare13233033"
       },
       "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
-      "inference_guard": "Improved sound appeal but impaired recognition for low/medium alerts; explicitly preserve this adverse trade-off"
+      "inference_guard": "77 participants: sound appeal rose, low- and medium-priority recognition fell, but high-priority recognition improved. Do not suppress favorable or unfavorable outcomes, or claim causal marketing safety."
     },
     {
       "id": "S20",
@@ -371,7 +371,7 @@
         "doi": "10.1038/s41598-024-61064-9"
       },
       "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
-      "inference_guard": "Direct paper title says voice averaging DID NOT increase attractiveness; only pitch correlations were observed"
+      "inference_guard": "Original article: averaging lowered distinctiveness but did not raise attractiveness; F0 associations differed by voice sex, no significant formant relation."
     },
     {
       "id": "S23",
@@ -419,7 +419,7 @@
         "doi": "10.1177/17470218261442535"
       },
       "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
-      "inference_guard": "Two China student experiments with thirst contingent effect; not proof of generalized covert persuasion"
+      "inference_guard": "Publisher abstract only; effects tied to thirst motivation in two student experiments, with no meaningful change between reported repetition conditions; no covert client application."
     },
     {
       "id": "S26",
@@ -747,8 +747,8 @@
         "S19"
       ],
       "supplementary_source_urls": [],
-      "exact_supported_inference": "2025 Zurich pre/post n=77: sound appeal improved while low/medium priority recognition declined",
-      "application_limits": "Affective preference cannot be a proxy for alarm safety",
+      "exact_supported_inference": "The 2025 Zurich pre/post n=77 study found appeal improvement (+0.51; CI 0.37–0.64); low-priority recognition traditional 95.2% vs refined 87.5%, medium 81.1% vs 62.0%, and high 81.4% vs 89.0%.",
+      "application_limits": "Comfort and alarm recognition differ by priority; improvements for high-priority warnings coexist with lower accuracy for low and medium. A pre/post study does not justify blanket marketing or patient safety promises.",
       "commercial_policy": "MANDATORY_TRADEOFF_DISCLOSURE",
       "full_text_review": "NOT_EXECUTED",
       "human_expert_review": "NOT_EXECUTED",
@@ -780,8 +780,8 @@
         "S22"
       ],
       "supplementary_source_urls": [],
-      "exact_supported_inference": "2024 three-study paper: sex-dependent association of F0 with rated attractiveness; average-voice manipulation did not improve attractiveness",
-      "application_limits": "Voice F0 not EQ, formant relations null; cannot offer a universal pitch attractiveness recipe",
+      "exact_supported_inference": "Averaging reduced distinctiveness (Study 1) but did not significantly improve attractiveness (Study 2); F0 correlated with ratings, while formants did not in Study 3.",
+      "application_limits": "Contextual, correlational F0 observation is not an EQ treatment, neither averaging nor formants establish a universal aesthetic response.",
       "commercial_policy": "MANDATORY_NULL_RESULT_DISCLOSURE",
       "full_text_review": "NOT_EXECUTED",
       "human_expert_review": "NOT_EXECUTED",
@@ -948,8 +948,8 @@
         "S25"
       ],
       "supplementary_source_urls": [],
-      "exact_supported_inference": "2026 two experiments n=370 Chinese students report subtle thirst-goal contingent masked prime effects",
-      "application_limits": "No general covert influence recipe; hidden manipulation excluded from client materials",
+      "exact_supported_inference": "Two masked-priming experiments in 370 Chinese undergraduates reported subtle goal-contingent brand-preference effects; repetition-frequency conditions did not differ significantly.",
+      "application_limits": "Publisher abstract only; no universal covert persuasion or ethically justified commercial manipulation.",
       "commercial_policy": "BLOCK_COVERT_MANIPULATION",
       "full_text_review": "NOT_EXECUTED",
       "human_expert_review": "NOT_EXECUTED",

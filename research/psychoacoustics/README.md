@@ -17,11 +17,12 @@ related: [AGENTS.md, FACT-METHOD.md, strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md
 2. [PSY-001: исторические 100/120/140/2400/15000 Гц](PSY-001_120_140_2400_EVIDENCE_AND_TEST_PLAN.md) — факт, эвристика, фальсификация.
 3. [PSY-003: 24 механизма и 34 источника](PSY-003_COMBAT_PSYCHOACOUSTICS_EVIDENCE_ATLAS.md) — тематическая карта и библиографический черновик.
 4. [Проверка 34 источников и 24 утверждений](PSY_VERIFY_001_SOURCE_CLAIM_AUDIT_2026-11-30.md) — обнаруженные отрицательные результаты, методологические границы и ссылки на [машинную таблицу](data/psychoacoustics_source_claim_audit.v1.json); публикация запрещена.
-5. [Машиночитаемые утверждения](data/psychoacoustics_claims.v1.json) — 24 claim ID, evidence, limits, associated experiment.
-5. [PSY-004: пять безопасных протоколов](PSY-004_EXPERIMENTS_PROTOCOL.md) — независимые E1–E5.
-6. [PSY-005: безопасность и запрещённые обещания](PSY-005_SAFETY_AND_THREAT_MODEL.md).
-7. [PSY-002: FAQ-кандидаты и статья](PSY-002_FAQ_AND_ARTICLE_CANDIDATE.md) — не публиковать до редакторского/правового допуска.
-8. [PSY-006: приёмка и выпуск](PSY-006_PRECOMMIT_ACCEPTANCE_AND_PUBLICATION_MAP.md) — исходный снимок проверки; не подменять им свежий CI.
+5. [PSY-VERIFY-002: выборочное чтение семи наиболее спорных первоисточников](PSY_VERIFY_002_PRIORITY_SOURCE_REVIEW_2026-11-30.md) — [машинная карта доступа и отрицательных результатов](data/psychoacoustics_priority_source_review.v1.json), две открытые статьи, докладный материал, четыре ограниченно доступных источника.
+6. [Машиночитаемые утверждения](data/psychoacoustics_claims.v1.json) — 24 claim ID, evidence, limits, associated experiment.
+7. [PSY-004: пять безопасных протоколов](PSY-004_EXPERIMENTS_PROTOCOL.md) — независимые E1–E5.
+8. [PSY-005: безопасность и запрещённые обещания](PSY-005_SAFETY_AND_THREAT_MODEL.md).
+9. [PSY-002: FAQ-кандидаты и статья](PSY-002_FAQ_AND_ARTICLE_CANDIDATE.md) — не публиковать до редакторского/правового допуска.
+10. [PSY-006: приёмка и выпуск](PSY-006_PRECOMMIT_ACCEPTANCE_AND_PUBLICATION_MAP.md) — исходный снимок проверки; не подменять им свежий CI.
 
 ## Инженерный стенд без испытаний на людях
 
