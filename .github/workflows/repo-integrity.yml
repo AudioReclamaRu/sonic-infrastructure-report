@@ -157,3 +157,8 @@ jobs:
           python tools/check_agent_answer_router.py validate
           python tools/rebuild_agent_answer_router.py --check
           python -m unittest tools.tests.test_agent_answer_router tools.tests.test_router_rebuild -v
+
+      - name: Voice capture and psychoacoustic masking knowledge
+        run: |
+          python tools/check_voice_masking.py validate
+          python -m unittest tools.tests.test_voice_masking -v
