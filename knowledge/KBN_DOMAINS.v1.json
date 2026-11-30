@@ -17,7 +17,9 @@
         "research/psychoacoustics/README.md",
         "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
         "research/psychoacoustics/PSY_LAB_003_E5_STATUS_COMPREHENSION.md",
-        "tools/psy_e5_status_analysis.py"
+        "tools/psy_e5_status_analysis.py",
+        "research/psychoacoustics/PSY_LAB_004_E3_OFFER_BRAND_RECALL.md",
+        "tools/psy_e3_recall_scoring.py"
       ],
       "open_gap": "Проверить полные тексты научных источников и результаты собственных опытов",
       "publication_status": "KNOWLEDGE_ONLY",
@@ -115,7 +117,9 @@
       "coverage_type": "guide_and_draft",
       "primary_repo_assets": [
         "guides/audio-advertising-production.md",
-        "research/industry-authority/AUTH-004_PRODUCTION_PLAYBOOKS.md"
+        "research/industry-authority/AUTH-004_PRODUCTION_PLAYBOOKS.md",
+        "research/psychoacoustics/PSY_LAB_004_E3_OFFER_BRAND_RECALL.md",
+        "tools/psy_e3_recall_scoring.py"
       ],
       "open_gap": "Проверить реальные мастер-файлы и условия площадок",
       "publication_status": "KNOWLEDGE_ONLY",

@@ -1,0 +1,433 @@
+{
+  "schema": "studio-psy/E3-recall/1",
+  "classification": "SYNTHETIC_ONLY",
+  "plan": {
+    "study": "E3",
+    "design": "PARALLEL_SINGLE_EXPOSURE",
+    "primary_metric": "offer_recall",
+    "primary_contrast": "B_MINUS_A",
+    "rubric_revision": "rubric-r1",
+    "window_revision": "window-r1",
+    "strata": [
+      {
+        "id": "stratum-1",
+        "scenario": "scenario-1",
+        "device": "HEADPHONES",
+        "stimuli": {
+          "A": "scenario-1-A-r1",
+          "B": "scenario-1-B-r1",
+          "C": "scenario-1-C-r1"
+        },
+        "assignments": [
+          {
+            "id": "S0001",
+            "arm": "A"
+          },
+          {
+            "id": "S0002",
+            "arm": "B"
+          },
+          {
+            "id": "S0003",
+            "arm": "C"
+          }
+        ]
+      },
+      {
+        "id": "stratum-2",
+        "scenario": "scenario-1",
+        "device": "SPEAKER",
+        "stimuli": {
+          "A": "scenario-1-A-r1",
+          "B": "scenario-1-B-r1",
+          "C": "scenario-1-C-r1"
+        },
+        "assignments": [
+          {
+            "id": "S0004",
+            "arm": "A"
+          },
+          {
+            "id": "S0005",
+            "arm": "B"
+          },
+          {
+            "id": "S0006",
+            "arm": "C"
+          }
+        ]
+      },
+      {
+        "id": "stratum-3",
+        "scenario": "scenario-2",
+        "device": "HEADPHONES",
+        "stimuli": {
+          "A": "scenario-2-A-r1",
+          "B": "scenario-2-B-r1",
+          "C": "scenario-2-C-r1"
+        },
+        "assignments": [
+          {
+            "id": "S0007",
+            "arm": "A"
+          },
+          {
+            "id": "S0008",
+            "arm": "B"
+          },
+          {
+            "id": "S0009",
+            "arm": "C"
+          }
+        ]
+      },
+      {
+        "id": "stratum-4",
+        "scenario": "scenario-2",
+        "device": "SPEAKER",
+        "stimuli": {
+          "A": "scenario-2-A-r1",
+          "B": "scenario-2-B-r1",
+          "C": "scenario-2-C-r1"
+        },
+        "assignments": [
+          {
+            "id": "S0010",
+            "arm": "A"
+          },
+          {
+            "id": "S0011",
+            "arm": "B"
+          },
+          {
+            "id": "S0012",
+            "arm": "C"
+          }
+        ]
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "id": "S0001",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-1-A-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "OMITTED",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        }
+      },
+      "adjudication": {
+        "condition": "CORRECT"
+      }
+    },
+    {
+      "id": "S0002",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-1-B-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "WRONG",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "WRONG",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        }
+      },
+      "adjudication": {}
+    },
+    {
+      "id": "S0003",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-1-C-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        }
+      },
+      "adjudication": {}
+    },
+    {
+      "id": "S0004",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-1-A-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        }
+      },
+      "adjudication": {}
+    },
+    {
+      "id": "S0005",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-1-B-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "OMITTED",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "OMITTED",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        }
+      },
+      "adjudication": {}
+    },
+    {
+      "id": "S0006",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-1-C-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        }
+      },
+      "adjudication": {}
+    },
+    {
+      "id": "S0007",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-2-A-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "WRONG",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "OMITTED"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "WRONG",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "OMITTED"
+        }
+      },
+      "adjudication": {}
+    },
+    {
+      "id": "S0008",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-2-B-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "OMITTED",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "CORRECT",
+          "brand": "OMITTED",
+          "action": "CORRECT",
+          "story": "CORRECT"
+        }
+      },
+      "adjudication": {}
+    },
+    {
+      "id": "S0009",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-2-C-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "OMITTED",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "OMITTED"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "OMITTED",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "OMITTED"
+        }
+      },
+      "adjudication": {}
+    },
+    {
+      "id": "S0010",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-2-A-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "OMITTED",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "OMITTED"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "CORRECT",
+          "condition": "OMITTED",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "OMITTED"
+        }
+      },
+      "adjudication": {}
+    },
+    {
+      "id": "S0011",
+      "state": "MISSING",
+      "phase": null,
+      "exposure_count": null,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-2-B-r1",
+      "ratings": null,
+      "adjudication": null
+    },
+    {
+      "id": "S0012",
+      "state": "KNOWN",
+      "phase": "FREE_UNAIDED",
+      "exposure_count": 1,
+      "rubric_revision": "rubric-r1",
+      "window_revision": "window-r1",
+      "stimulus_revision": "scenario-2-C-r1",
+      "ratings": {
+        "R1": {
+          "product": "CORRECT",
+          "offer": "OMITTED",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "OMITTED"
+        },
+        "R2": {
+          "product": "CORRECT",
+          "offer": "OMITTED",
+          "condition": "CORRECT",
+          "brand": "CORRECT",
+          "action": "CORRECT",
+          "story": "OMITTED"
+        }
+      },
+      "adjudication": {}
+    }
+  ]
+}
