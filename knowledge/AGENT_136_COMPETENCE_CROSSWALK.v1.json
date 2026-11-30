@@ -2746,26 +2746,32 @@
       "answer_id": "CVA-CQ-089",
       "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
       "capability_ids": [
+        "CAP-072",
         "CAP-031",
         "CAP-032",
         "CAP-059"
       ],
       "contextual_case_ids": [
-        "CASE-027",
-        "CASE-011"
+        "CASE-006",
+        "CASE-029",
+        "CASE-031",
+        "CASE-032",
+        "CASE-033",
+        "CASE-034"
       ],
       "contextual_translation_case_ids": [
         "TL-C008",
         "TL-C009"
       ],
       "source_ids": [
-        "SRC-004",
+        "SRC-008",
         "SRC-001",
+        "SRC-004",
         "SRC-009",
         "SRC-022"
       ],
-      "service_route_id": "video_voiceover_production",
-      "service_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "service_route_id": "presentation_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html",
       "question_canonical_url": "https://www.audio-reclama.ru",
       "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
       "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
