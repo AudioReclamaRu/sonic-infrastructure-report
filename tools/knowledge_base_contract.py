@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOMAIN_FILE = "knowledge/KBN_DOMAINS.v1.json"
 CLAIMS_FILE = "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json"
 ANSWERS_FILE = "knowledge/CORE_PRIMARY_SOURCE_ANSWERS.md"
+EDITORIAL_FILE = "knowledge/EDITORIAL_LINEAGE.v1.json"
 REQUIRED_DOCS = [
     "knowledge/README.md",
     "knowledge/SOURCE_AND_EDITORIAL_PROVENANCE.md",
@@ -150,6 +151,43 @@ def validate(root: Path = ROOT) -> list[str]:
             for link in links:
                 if link not in ids:
                     issues.append(f"{i}: unknown domain {link}")
+    editorial = read_json(root, EDITORIAL_FILE, issues)
+    if editorial.get("schema") != "studio-canonical-kb/editorial-lineage/1":
+        issues.append("editorial lineage: invalid schema")
+    if editorial.get("fulltext_corpus_imported") is not False:
+        issues.append("editorial lineage: archive must not be claimed imported")
+    if not valid_local_path(root, editorial.get("source_audit")):
+        issues.append("editorial lineage: missing dated source audit")
+    entries = editorial.get("items")
+    if not isinstance(entries, list) or not entries:
+        issues.append("editorial lineage: no mapped entries")
+        entries = []
+    editorial_ids: set[str] = set()
+    for entry in entries:
+        if not isinstance(entry, dict):
+            issues.append("editorial lineage: invalid item")
+            continue
+        i = entry.get("id")
+        if not isinstance(i, str) or not re.fullmatch(r"DZK-[0-9]{3}", i):
+            issues.append(f"editorial lineage: bad id {i!r}")
+            continue
+        if i in editorial_ids:
+            issues.append(f"editorial lineage: duplicate id {i}")
+        editorial_ids.add(i)
+        if entry.get("fulltext_import_status") != "MAPPED_ONLY":
+            issues.append(f"{i}: no verified full-text import")
+        if entry.get("rights_status") != "NOT_RECHECKED_FOR_REUSE":
+            issues.append(f"{i}: unsupported copyright clearance")
+        u = urlparse(entry.get("publication_url", ""))
+        if u.scheme != "https" or u.hostname != "dzen.ru" or not u.path.startswith("/a/"):
+            issues.append(f"{i}: not a dated corporate archive article URL")
+        refs = entry.get("linked_repo_assets")
+        if not isinstance(refs, list) or not refs:
+            issues.append(f"{i}: no linked knowledge")
+        else:
+            for ref in refs:
+                if not valid_local_path(root, ref):
+                    issues.append(f"{i}: missing editorial link {ref}")
     try:
         markdown = (root / ANSWERS_FILE).read_text(encoding="utf-8")
         if not markdown.startswith("---\n"):
