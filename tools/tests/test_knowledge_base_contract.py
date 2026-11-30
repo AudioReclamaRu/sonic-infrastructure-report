@@ -53,6 +53,20 @@ class TestStudioKnowledgeBaseContract(unittest.TestCase):
         (self.root / "knowledge/CORE_PRIMARY_SOURCE_ANSWERS.md").write_text(
             "---\ntype: doc\n---\n## KBC-001. Question?\n", encoding="utf-8"
         )
+        audit = self.root / "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md"
+        audit.parent.mkdir(parents=True, exist_ok=True)
+        audit.write_text("---\\ntype: report\\n---\\n", encoding="utf-8")
+        self.editorial = {
+            "schema": "studio-canonical-kb/editorial-lineage/1",
+            "source_audit": "problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md",
+            "fulltext_corpus_imported": False,
+            "items": [{
+                "id": "DZK-001", "publication_url": "https://dzen.ru/a/example",
+                "fulltext_import_status": "MAPPED_ONLY",
+                "rights_status": "NOT_RECHECKED_FOR_REUSE",
+                "linked_repo_assets": ["guides/fixture.md"],
+            }],
+        }
         self.write_fixtures()
 
     def tearDown(self):
@@ -62,6 +76,7 @@ class TestStudioKnowledgeBaseContract(unittest.TestCase):
         for name, value in [
             ("knowledge/KBN_DOMAINS.v1.json", self.domains),
             ("knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json", self.claims),
+            ("knowledge/EDITORIAL_LINEAGE.v1.json", self.editorial),
         ]:
             (self.root / name).write_text(
                 json.dumps(value, ensure_ascii=False), encoding="utf-8"
@@ -104,6 +119,16 @@ class TestStudioKnowledgeBaseContract(unittest.TestCase):
         p = self.root / "knowledge/CORE_PRIMARY_SOURCE_ANSWERS.md"
         p.write_text("---\ntype: doc\n---\n## KBC-002. Wrong\n", encoding="utf-8")
         self.assertTrue(any("do not match" in e for e in validate(self.root)))
+
+    def test_editorial_claim_of_completed_import_rejected(self):
+        self.editorial["fulltext_corpus_imported"] = True
+        self.write_fixtures()
+        self.assertTrue(any("archive must not be claimed imported" in e for e in validate(self.root)))
+
+    def test_missing_editorial_link_rejected(self):
+        self.editorial["items"][0]["linked_repo_assets"] = ["nonexistent.md"]
+        self.write_fixtures()
+        self.assertTrue(any("missing editorial link" in e for e in validate(self.root)))
 
     def test_missing_frontmatter_rejected(self):
         (self.root / "knowledge/README.md").write_text("# No header", encoding="utf-8")
