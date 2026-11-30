@@ -1,0 +1,319 @@
+{
+  "schema": "studio-attention/gsc-november25-and-ai-readiness/1",
+  "snapshot_date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source": {
+    "connector": "Windsor.ai Google Search Console",
+    "property": "https://www.audio-reclama.ru/",
+    "date_start": "2026-11-01",
+    "date_end": "2026-11-25",
+    "dimensions": {
+      "pages": [
+        "page",
+        "clicks",
+        "impressions",
+        "ctr",
+        "position"
+      ],
+      "queries": [
+        "query",
+        "clicks",
+        "impressions",
+        "ctr",
+        "position"
+      ]
+    },
+    "query_rows_returned": 2895,
+    "page_rows_returned": 604,
+    "query_rows_clicks_sum": 540,
+    "query_rows_impressions_sum": 62333,
+    "page_rows_clicks_sum": 1787,
+    "page_rows_impressions_sum": 137557,
+    "search_type": "Google organic site property, not AI search answers"
+  },
+  "pages": [
+    {
+      "id": "FILM-EDITORIAL",
+      "url": "https://www.audio-reclama.ru/blog/top-8-studiy-ozvuchivaniya-filmov-i-serialov-18.html",
+      "clicks": 362,
+      "impressions": 22649,
+      "ctr": 0.016,
+      "avg_position": 5.4179,
+      "intent_classification": "INDUSTRY_EDUCATION_NOT_IMPLIED_CLIENT",
+      "review_action": "Preserve historical list; explain translation/dubbing distinctions and refer to authentic studio case",
+      "status": "MEASURED_ORGANIC_SEARCH_ONLY",
+      "buyer_actions_or_orders": "UNKNOWN",
+      "ai_mentions": "UNKNOWN"
+    },
+    {
+      "id": "VIDEO-HOWTO",
+      "url": "https://www.audio-reclama.ru/blog/kak-ozvuchit-videorolik-sovety-dlya-novichkov.html",
+      "clicks": 83,
+      "impressions": 3712,
+      "ctr": 0.0224,
+      "avg_position": 5.5312,
+      "intent_classification": "DIY_EXPERTISE_MIXED",
+      "review_action": "Preserve tutorials and authorship; cross-reference studio audio service only where relevant",
+      "status": "MEASURED_ORGANIC_SEARCH_ONLY",
+      "buyer_actions_or_orders": "UNKNOWN",
+      "ai_mentions": "UNKNOWN"
+    },
+    {
+      "id": "EN-VOICES",
+      "url": "https://www.audio-reclama.ru/diktoryi/filter/language-english/",
+      "clicks": 57,
+      "impressions": 564,
+      "ctr": 0.1011,
+      "avg_position": 4.6968,
+      "intent_classification": "VOICE_BUYER_INTENT_POSSIBLE",
+      "review_action": "Check individual locale/availability/rights before commercial promise",
+      "status": "MEASURED_ORGANIC_SEARCH_ONLY",
+      "buyer_actions_or_orders": "UNKNOWN",
+      "ai_mentions": "UNKNOWN"
+    },
+    {
+      "id": "CHRONOMER",
+      "url": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "clicks": 14,
+      "impressions": 12309,
+      "ctr": 0.0011,
+      "avg_position": 8.1039,
+      "intent_classification": "TOOLS_INTENT_NOT_IMPLIED_BUYER",
+      "review_action": "Correct never-wrong voice timing claim and link to written translation without changing calculator",
+      "status": "MEASURED_ORGANIC_SEARCH_ONLY",
+      "buyer_actions_or_orders": "UNKNOWN",
+      "ai_mentions": "UNKNOWN"
+    },
+    {
+      "id": "AUDIOBOOK",
+      "url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "clicks": 31,
+      "impressions": 216,
+      "ctr": 0.1435,
+      "avg_position": 19.6852,
+      "intent_classification": "MIXED_PROFESSIONAL",
+      "review_action": "Retain audio books, education and three audioguide demos; no new claim of foreign locales per file",
+      "status": "MEASURED_ORGANIC_SEARCH_ONLY",
+      "buyer_actions_or_orders": "UNKNOWN",
+      "ai_mentions": "UNKNOWN"
+    },
+    {
+      "id": "FAMOUS-VOICE",
+      "url": "https://www.audio-reclama.ru/diktoryi/muzhskie-diktor-golosa/russian-diktor-sergey-chonishvili.html",
+      "clicks": 83,
+      "impressions": 9621,
+      "ctr": 0.0086,
+      "avg_position": 9.168,
+      "intent_classification": "ENTERTAINMENT_AND_VOICE",
+      "review_action": "No unlicensed endorsement, active booking, pricing or rights assumption",
+      "status": "MEASURED_ORGANIC_SEARCH_ONLY",
+      "buyer_actions_or_orders": "UNKNOWN",
+      "ai_mentions": "UNKNOWN"
+    },
+    {
+      "id": "STUDIO-CATALOG",
+      "url": "https://www.audio-reclama.ru/diktoryi/",
+      "clicks": 58,
+      "impressions": 1925,
+      "ctr": 0.0301,
+      "avg_position": 9.6587,
+      "intent_classification": "CASTING_AND_EDUCATION",
+      "review_action": "Do not publish inconsistent dynamic speaker count",
+      "status": "MEASURED_ORGANIC_SEARCH_ONLY",
+      "buyer_actions_or_orders": "UNKNOWN",
+      "ai_mentions": "UNKNOWN"
+    },
+    {
+      "id": "STUDIO-HOME",
+      "url": "https://www.audio-reclama.ru/",
+      "clicks": 21,
+      "impressions": 426,
+      "ctr": 0.0493,
+      "avg_position": 6.8521,
+      "intent_classification": "BRAND_B2B",
+      "review_action": "Maintain exact canonical brand and site identity",
+      "status": "MEASURED_ORGANIC_SEARCH_ONLY",
+      "buyer_actions_or_orders": "UNKNOWN",
+      "ai_mentions": "UNKNOWN"
+    }
+  ],
+  "queries": [
+    {
+      "query": "хрономер",
+      "impressions": 10076,
+      "clicks": 7,
+      "ctr": 0.0007,
+      "avg_position": 8.1263,
+      "intent_classification": "UTILITY_INFO",
+      "ai_response_prompt_executed": false
+    },
+    {
+      "query": "озвучка фильмов",
+      "impressions": 4754,
+      "clicks": 24,
+      "ctr": 0.005,
+      "avg_position": 6.8378,
+      "intent_classification": "INDUSTRY_AND_ENTERTAINMENT",
+      "ai_response_prompt_executed": false
+    },
+    {
+      "query": "диктор по английскому языку",
+      "impressions": 114,
+      "clicks": 15,
+      "ctr": 0.1316,
+      "avg_position": 1.9035,
+      "intent_classification": "LANGUAGE_VOICE_MIXED",
+      "ai_response_prompt_executed": false
+    },
+    {
+      "query": "как озвучивать видео",
+      "impressions": 73,
+      "clicks": 13,
+      "ctr": 0.1781,
+      "avg_position": 1.8493,
+      "intent_classification": "INDUSTRY_EDUCATION",
+      "ai_response_prompt_executed": false
+    },
+    {
+      "query": "как озвучить видео",
+      "impressions": 215,
+      "clicks": 8,
+      "ctr": 0.0372,
+      "avg_position": 1.9628,
+      "intent_classification": "INDUSTRY_EDUCATION",
+      "ai_response_prompt_executed": false
+    },
+    {
+      "query": "студии озвучки",
+      "impressions": 75,
+      "clicks": 7,
+      "ctr": 0.0933,
+      "avg_position": 2.4933,
+      "intent_classification": "COMPARATIVE_DISCOVERY",
+      "ai_response_prompt_executed": false
+    },
+    {
+      "query": "озвучка книги цена",
+      "impressions": 19,
+      "clicks": 5,
+      "ctr": 0.2632,
+      "avg_position": 11.5263,
+      "intent_classification": "BUYER_INTENT_POSSIBLE",
+      "ai_response_prompt_executed": false
+    },
+    {
+      "query": "сергей чонишвили",
+      "impressions": 3927,
+      "clicks": 13,
+      "ctr": 0.0033,
+      "avg_position": 10.6068,
+      "intent_classification": "PERSON_DISCOVERY_NOT_BOOKING",
+      "ai_response_prompt_executed": false
+    },
+    {
+      "query": "юрий брежнев",
+      "impressions": 2523,
+      "clicks": 0,
+      "ctr": 0,
+      "avg_position": 1.2144,
+      "intent_classification": "PERSON_DISCOVERY_NOT_BOOKING",
+      "ai_response_prompt_executed": false
+    }
+  ],
+  "secondary_source_checks": {
+    "bing_webmaster": {
+      "date_start": "2026-11-01",
+      "date_end": "2026-11-25",
+      "query_rows": 6,
+      "query_clicks_sum": 1,
+      "query_impressions_sum": 10,
+      "scope": "very small sample no inferences"
+    },
+    "google_analytics_4": {
+      "connected": true,
+      "returned_rows": 0,
+      "interpretation": "UNAVAILABLE_NOT_ZERO_TRAFFIC"
+    },
+    "yandex_metrica": {
+      "connected": true,
+      "comparably_aggregated_sessions": "NOT_VERIFIED"
+    }
+  },
+  "open_seo": {
+    "project_domain": "audio-reclama.ru",
+    "project_name": "Аудио-Реклама•ru — AI Discovery",
+    "configured_ai_visibility_tracker": false,
+    "ai_mentions_measured": 0,
+    "ai_citation_measurements": 0,
+    "default_market": "United States / English (not representative of RU market)",
+    "paid_tracking_authorized": false
+  },
+  "methodology": [
+    "GSC query and page totals are not equivalent: Google may suppress some query rows for privacy and fragments #1 etc can be counted as separate page dimension rows",
+    "Average positions describe selected search impression rows, not global SERP rank",
+    "No brand attention uplift, AI citation, orders, leads, sales or causal CTR increase measured",
+    "Historical 3-month snapshot overlaps this shorter window, so do not claim independent trend or compute rate of improvement",
+    "Human-readable page link is not evidence that current user journey or media original audio works",
+    "The highest traffic editorial film query can be entertainment intent, not B2B buyer demand"
+  ],
+  "site_status": "HOLD",
+  "knowledge_record_status": "SOURCE_DATA_SNAPSHOT_ONLY",
+  "related_github_assets": [
+    "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json",
+    "research/attention/ATTENTION_PRIORITY_QUEUE_2026-11-30.json",
+    "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json",
+    "knowledge/AGENT_136_COMPETENCE_CROSSWALK.v1.json"
+  ],
+  "current_source_candidate": {
+    "repo": "audioreclama/audio-reclama-ru-site",
+    "merge_request": 174,
+    "branch": "seo/attention-chronomer-evidence-20261130",
+    "status": "DRAFT_SOURCE_PATCH_NOT_PRODUCTION",
+    "file": "ext/chronomer.php",
+    "change": "Replace false 2 words/sec always-accurate claim with estimate and refer to spoken timing and translation",
+    "pipeline": "MISSING_CI_CONFIG_FILE_CANNOT_CLAIM_PASS"
+  },
+  "attention_all_green_gates": [
+    {
+      "id": "A1",
+      "criterion": "Document organic attention baseline on canonical property and window",
+      "status": "PASS_SOURCE_SNAPSHOT"
+    },
+    {
+      "id": "A2",
+      "criterion": "Preserve all proven studio knowledge and exact case/route boundaries",
+      "status": "PASS_GITHUB_TECHNICAL"
+    },
+    {
+      "id": "A3",
+      "criterion": "Verify and approve candidate source changes by scoped PHP and functional tests",
+      "status": "BLOCKED_CI_AND_FULL_SITE_REGRESSION"
+    },
+    {
+      "id": "A4",
+      "criterion": "Promote combined studio release only after external comparator and fully working original audio",
+      "status": "HOLD_NOT_PERFORMED"
+    },
+    {
+      "id": "A5",
+      "criterion": "Neutral AI mentions and owned-page citations measured by actual engines and country",
+      "status": "NOT_MEASURED_NO_TRACKER"
+    },
+    {
+      "id": "A6",
+      "criterion": "Compare equivalent post-release organic periods and test attribution",
+      "status": "NOT_YET_DEPLOYED_OR_ELAPSED"
+    },
+    {
+      "id": "A7",
+      "criterion": "Confirm independent media/legal rights, author review and third-party citation accuracy",
+      "status": "OPEN_PARTIAL_EVIDENCE"
+    },
+    {
+      "id": "A8",
+      "criterion": "Measure qualified visitors and outcomes separately from entertainment queries",
+      "status": "ANALYTICS_GAP"
+    }
+  ]
+}
