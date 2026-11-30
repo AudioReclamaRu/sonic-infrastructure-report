@@ -1,0 +1,407 @@
+{
+  "schema": "studio/verified-search-page-cq-join-input/1",
+  "observed_on": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "source": {
+    "type": "GOOGLE_SEARCH_CONSOLE_CONNECTED_READ_ONLY",
+    "connector": "Windsor.ai searchconsole",
+    "property": "https://www.audio-reclama.ru/",
+    "window_from": "2026-11-01",
+    "window_to": "2026-11-26",
+    "window_days": 26,
+    "retrieved_on": "2026-11-30",
+    "dimensions_page": [
+      "page"
+    ],
+    "dimensions_query": [
+      "page",
+      "query"
+    ],
+    "selection": "10 exact professional-service URLs carried from the previous source snapshot; no global property or all-page coverage",
+    "provenance_previous_snapshot": "ops/ai-discoverability/RECENT_SERVICE_ROUTE_SEARCHCONSOLE_OBSERVATION.json",
+    "query_selection": "Top 3 by clicks then impressions for each selected page; 25 examples from 121 returned query-page rows"
+  },
+  "scope": {
+    "market": "PROPERTY_ALL_COUNTRIES_NOT_RU_ONLY",
+    "traffic_kind": "GOOGLE_SEARCH_ANALYTICS_ONLY_NOT_AI_ANSWERS",
+    "branded_split": "NOT_CLASSIFIED",
+    "ga4_visits": "NOT_MEASURED",
+    "lead_conversions": "NOT_MEASURED",
+    "sales": "NOT_MEASURED",
+    "query_to_cq_attribution": "NOT_SUPPORTED",
+    "page_to_cq_attribution": "ASSOCIATION_ONLY_NO_SPLIT",
+    "old_snapshot_direct_trend": "NOT_COMPARABLE_DATES"
+  },
+  "statistics": {
+    "selected_pages": 10,
+    "clicks": 46,
+    "impressions": 1221,
+    "weighted_ctr": 0.03767404,
+    "page_query_rows_returned": 121,
+    "page_query_rows_clicks_visible": 41,
+    "page_query_rows_impressions_visible": 660,
+    "selected_query_examples": 25
+  },
+  "pages": [
+    {
+      "route_id": "audiobook_production",
+      "url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "google_search_clicks": 31,
+      "google_search_impressions": 222,
+      "google_search_ctr": 0.1396,
+      "google_search_average_position": 19.7883,
+      "metric_granularity": "EXACT_PAGE_ONLY_NO_CQ_ALLOCATION"
+    },
+    {
+      "route_id": "corporate_song_anthem_production",
+      "url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+      "google_search_clicks": 0,
+      "google_search_impressions": 13,
+      "google_search_ctr": 0,
+      "google_search_average_position": 10.4615,
+      "metric_granularity": "EXACT_PAGE_ONLY_NO_CQ_ALLOCATION"
+    },
+    {
+      "route_id": "ivr_voice_production",
+      "url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "google_search_clicks": 4,
+      "google_search_impressions": 400,
+      "google_search_ctr": 0.01,
+      "google_search_average_position": 30.5825,
+      "metric_granularity": "EXACT_PAGE_ONLY_NO_CQ_ALLOCATION"
+    },
+    {
+      "route_id": "jingle_production",
+      "url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "google_search_clicks": 3,
+      "google_search_impressions": 100,
+      "google_search_ctr": 0.03,
+      "google_search_average_position": 20.89,
+      "metric_granularity": "EXACT_PAGE_ONLY_NO_CQ_ALLOCATION"
+    },
+    {
+      "route_id": "multilingual_localization",
+      "url": "https://www.audio-reclama.ru/perevodchiki/",
+      "google_search_clicks": 0,
+      "google_search_impressions": 46,
+      "google_search_ctr": 0,
+      "google_search_average_position": 11.1522,
+      "metric_granularity": "EXACT_PAGE_ONLY_NO_CQ_ALLOCATION"
+    },
+    {
+      "route_id": "presentation_voiceover_production",
+      "url": "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html",
+      "google_search_clicks": 0,
+      "google_search_impressions": 9,
+      "google_search_ctr": 0,
+      "google_search_average_position": 2.7778,
+      "metric_granularity": "EXACT_PAGE_ONLY_NO_CQ_ALLOCATION"
+    },
+    {
+      "route_id": "radio_advertising_production",
+      "url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "google_search_clicks": 3,
+      "google_search_impressions": 268,
+      "google_search_ctr": 0.0112,
+      "google_search_average_position": 9.9552,
+      "metric_granularity": "EXACT_PAGE_ONLY_NO_CQ_ALLOCATION"
+    },
+    {
+      "route_id": "scriptwriting",
+      "url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "google_search_clicks": 3,
+      "google_search_impressions": 98,
+      "google_search_ctr": 0.0306,
+      "google_search_average_position": 10.7653,
+      "metric_granularity": "EXACT_PAGE_ONLY_NO_CQ_ALLOCATION"
+    },
+    {
+      "route_id": "video_production",
+      "url": "https://www.audio-reclama.ru/video/videoroliki-zakaz.html",
+      "google_search_clicks": 0,
+      "google_search_impressions": 11,
+      "google_search_ctr": 0,
+      "google_search_average_position": 10.5455,
+      "metric_granularity": "EXACT_PAGE_ONLY_NO_CQ_ALLOCATION"
+    },
+    {
+      "route_id": "video_voiceover_production",
+      "url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "google_search_clicks": 2,
+      "google_search_impressions": 54,
+      "google_search_ctr": 0.037,
+      "google_search_average_position": 26.7407,
+      "metric_granularity": "EXACT_PAGE_ONLY_NO_CQ_ALLOCATION"
+    }
+  ],
+  "selected_query_examples": [
+    {
+      "route_id": "audiobook_production",
+      "page": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "query": "сколько стоит озвучка аудиокниги",
+      "clicks": 5,
+      "impressions": 23,
+      "ctr": 0.2174,
+      "average_position": 18.1739,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "audiobook_production",
+      "page": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "query": "озвучка книги цена",
+      "clicks": 5,
+      "impressions": 20,
+      "ctr": 0.25,
+      "average_position": 12.05,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "audiobook_production",
+      "page": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "query": "сколько стоит озвучить книгу 300 страниц",
+      "clicks": 5,
+      "impressions": 10,
+      "ctr": 0.5,
+      "average_position": 36.9,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "corporate_song_anthem_production",
+      "page": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+      "query": "корпоративный гимн",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "average_position": 26,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "ivr_voice_production",
+      "page": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "query": "записать голосовое приветствие для компании",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 0.1429,
+      "average_position": 20.2857,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "ivr_voice_production",
+      "page": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "query": "запись ivr",
+      "clicks": 1,
+      "impressions": 18,
+      "ctr": 0.0556,
+      "average_position": 46.2778,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "ivr_voice_production",
+      "page": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "query": "голосовое приветствие для атс",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "average_position": 25.2,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "jingle_production",
+      "page": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "query": "джинглы это что такое",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "average_position": 33.75,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "jingle_production",
+      "page": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "query": "примеры джинглов",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "average_position": 32.4286,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "jingle_production",
+      "page": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "query": "что такое джинглы",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "average_position": 36.2857,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "multilingual_localization",
+      "page": "https://www.audio-reclama.ru/perevodchiki/",
+      "query": "переводчик с озвучкой",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "average_position": 17.3333,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "multilingual_localization",
+      "page": "https://www.audio-reclama.ru/perevodchiki/",
+      "query": "переводчик с озвучкой текста",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "average_position": 13,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "multilingual_localization",
+      "page": "https://www.audio-reclama.ru/perevodchiki/",
+      "query": "перевод с озвучкой текста",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "average_position": 9,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "radio_advertising_production",
+      "page": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "query": "запись аудиоролика",
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.0667,
+      "average_position": 10.0667,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "radio_advertising_production",
+      "page": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "query": "запись аудиороликов для рекламы",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.1429,
+      "average_position": 11.1429,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "radio_advertising_production",
+      "page": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "query": "заказать аудиоролик",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "average_position": 6.6,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "scriptwriting",
+      "page": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "query": "сценарий рекламы",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 0.1429,
+      "average_position": 8.1429,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "scriptwriting",
+      "page": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "query": "сценарий для рекламы",
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 0.0769,
+      "average_position": 7.5385,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "scriptwriting",
+      "page": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "query": "сценарий промо ролика",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "average_position": 9,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "video_production",
+      "page": "https://www.audio-reclama.ru/video/videoroliki-zakaz.html",
+      "query": "видеоролик",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "average_position": 9.4286,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "video_production",
+      "page": "https://www.audio-reclama.ru/video/videoroliki-zakaz.html",
+      "query": "відеоролик",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "average_position": 9,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "video_production",
+      "page": "https://www.audio-reclama.ru/video/videoroliki-zakaz.html",
+      "query": "создание видеороликов на заказ",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "average_position": 29,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "video_voiceover_production",
+      "page": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "query": "озвучка ролика стоимость",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 0.1429,
+      "average_position": 52.5714,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "video_voiceover_production",
+      "page": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "query": "озвучка видеороликов цена",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "average_position": 19.6667,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    },
+    {
+      "route_id": "video_voiceover_production",
+      "page": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "query": "озвучка видеороликов",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "average_position": 41,
+      "scope": "SELECTED_PAGE_QUERY_OBSERVATION_NOT_CQ_VOLUME"
+    }
+  ],
+  "ai_visibility": {
+    "observation_source": "OpenSEO project Аудио-Реклама•ru — AI Discovery",
+    "project_id": "f868933a-0943-4722-b8f1-d54ceb5d34a9",
+    "configured": false,
+    "latest_run_id": null,
+    "neutral_answers_collected": 0,
+    "mention_rate": null,
+    "own_domain_citation_rate": null,
+    "collected_status": "NOT_COLLECTED",
+    "note": "Project tracker checked 2026-11-30; no completed runs. Provider default US/en cannot substitute RU consumer-UI baseline. No paid checks authorized or started."
+  },
+  "release": {
+    "github_repository_only": true,
+    "website": "HOLD",
+    "content_publish_authorized": false,
+    "independent_expert_review": "NOT_EXECUTED"
+  }
+}
