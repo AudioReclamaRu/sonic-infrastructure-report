@@ -11,6 +11,11 @@ import json
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
+import sys
+
+ROOT_DIR = Path(__file__).resolve().parents[1]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
 
 from tools.agent_answer_packet import (
     ROOT, PacketError, check_graph as check_answer_graph, load_sources as load_answer_sources,
@@ -112,7 +117,7 @@ def _clean_urls(source: dict) -> tuple[dict, dict, dict]:
         clicks, impressions = example.get("clicks"), example.get("impressions")
         _require(isinstance(clicks, int) and isinstance(impressions, int)
                  and 0 <= clicks <= impressions
-                 and impressions <= page["google_search_impressions"],
+                 and 0 < impressions <= page["google_search_impressions"],
                  "invalid query-page counts")
         _require(type(example.get("ctr")) in (float, int) and
                  abs(example["ctr"] - clicks / impressions) <= .00015,
