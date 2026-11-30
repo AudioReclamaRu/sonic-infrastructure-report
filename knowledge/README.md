@@ -18,7 +18,7 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/SOURCE_AND_EDITORIAL_PROVENANCE.m
 3. **Найди домен** — [KBN_DOMAINS.v1.json](KBN_DOMAINS.v1.json): 25 областей студии + один отложенный продуктовый слой Audio+. Все ссылки в реестре проверены на существование в GitHub; **это не равно экспертному одобрению текста**.
 4. **Найди ответ** — [CORE_PRIMARY_SOURCE_ANSWERS.md](CORE_PRIMARY_SOURCE_ANSWERS.md) и [машиночитаемые утверждения](CORE_PRIMARY_SOURCE_CLAIMS.v1.json), существующие `knowledge/faq/faq.json`, `research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json`, `research/authority/EXPERT_QUERY_COVERAGE_2026-11-30.json`.
 5. **Найди ремесло и границы** — `standards/`, `problem-solutions/`, `guides/`, `research/industry-authority/`, `research/psychoacoustics/`. Существующие методы использовать прежде создания новых.
-6. **Найди свидетельство собственного опыта** — `entity/audio-reclama-studio.md` и `research/authority/reputation_evidence_2026-11-30.json`; не превращай признание за одну работу в доказательство эффективности всех работ.
+6. **Найди свидетельство собственного опыта** — `entity/` и `research/authority/reputation_evidence_2026-11-30.json`; не превращай признание за одну работу в доказательство эффективности всех работ.
 7. **Найди культуру языка** — `canon/`, `standards/x10-human-signal.md`, `standards/x11-editorial-height.md`, `problem-solutions/DZEN_TO_GIT_KNOWLEDGE_MAP_2026-11-14.md`. Редакционная интерпретация не подменяет научный источник.
 
 ## 9 связанных слоёв
