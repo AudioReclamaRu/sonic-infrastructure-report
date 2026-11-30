@@ -247,7 +247,10 @@
       "field_trial": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
       "commercial_effect": "NOT_MEASURED",
-      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+      "company_capability": "VERIFY_BEFORE_PUBLICATION",
+      "primary_source_urls": [
+        "https://www.iso.org/standard/59149.html"
+      ]
     },
     {
       "id": "EMR-CQ-116",
@@ -467,7 +470,10 @@
       "field_trial": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
       "commercial_effect": "NOT_MEASURED",
-      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+      "company_capability": "VERIFY_BEFORE_PUBLICATION",
+      "primary_source_urls": [
+        "https://www.itu.int/rec/R-REC-BS.1770/en"
+      ]
     },
     {
       "id": "EMR-CQ-127",
@@ -487,7 +493,10 @@
       "field_trial": "NOT_EXECUTED",
       "site_publication": "NOT_AUTHORIZED",
       "commercial_effect": "NOT_MEASURED",
-      "company_capability": "VERIFY_BEFORE_PUBLICATION"
+      "company_capability": "VERIFY_BEFORE_PUBLICATION",
+      "primary_source_urls": [
+        "https://www.rfc-editor.org/rfc/rfc5646"
+      ]
     },
     {
       "id": "EMR-CQ-128",
@@ -516,5 +525,6 @@
     "field_trials": 0,
     "web_publications": 0,
     "measured_query_volumes": 0
-  }
+  },
+  "desk_review": "knowledge/EDU_MUSEUM_RETAIL_DESK_AUDIT.v1.json"
 }
