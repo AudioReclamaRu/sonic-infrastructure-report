@@ -344,12 +344,10 @@
         "CQ-069",
         "CQ-072"
       ],
-      "linked_faq_numbers": [
-        5
-      ],
+      "linked_faq_numbers": [],
       "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
       "route_authorization": "EDITORIAL_CANDIDATE",
-      "unique_improvement": "Регресс сценария из успешных/ошибочных/таймаутных переходов и rollback manifest",
+      "unique_improvement": "Регресс сценария из успешных/ошибочных/таймаутных переходов и rollback manifest; перекрёстная опора на FAQ №5 без второго владения записью.",
       "verification_method": "Синтетический граф обязан отвергнуть отсутствующий переход или циклический тупик",
       "falsifier": "Фикстура с зелёным тестом не подтверждает исполнение в реальной АТС",
       "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
@@ -457,12 +455,10 @@
         "CQ-084",
         "CQ-086"
       ],
-      "linked_faq_numbers": [
-        10
-      ],
+      "linked_faq_numbers": [],
       "source_service_route": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
       "route_authorization": "EDITORIAL_CANDIDATE",
-      "unique_improvement": "Протокол обратимого обновления фразы с зависимостями и контрольными суммами",
+      "unique_improvement": "Протокол обратимого обновления фразы с зависимостями и контрольными суммами; FAQ №10 уже канонически привязан к AUTH-C13.",
       "verification_method": "Сравнить затронутые и неизменные ID до и после синтетического релиза",
       "falsifier": "При удалении прежнего мастера rollback невозможен",
       "limitations": "Сопоставление основано на проверенных путях репозитория и существующих редакционных источниках, не на подтверждённой полноте живого сайта или экспертной приёмке.",
