@@ -86,3 +86,7 @@ All current service pages remain the primary sources for commercial scope. Repos
 ## Task-first corporate multimedia buyer guide
 
 [Русский: корпоративный звук, презентации, видео и гимны](corporate-multimedia-production.ru.md) — a shared buyer guide for three distinct existing service destinations and related audio tasks. The [explicit task resolver](../tools/portfolio_task_router.py) retrieves portfolio evidence and boundaries from existing canonical ledgers. Current commercial terms, rights and live behaviour remain unverified.
+
+## Independent written translation and text-to-voice localization
+
+[Eleven language drafts: six source-bound translation intents](../knowledge/TRANSLATION_INTERNATIONAL_DISCOVERY_2026-11-30.md) — includes text-only technical translation and interface text, advertising adaptation, speakable scripts, dubbing versus voice-over and learning/audio-guide localization. [Exact resolver](../tools/translation_international_discovery.mjs); all native and semantic reviews, AI visibility and demand remain unverified.
