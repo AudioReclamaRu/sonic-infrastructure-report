@@ -5,7 +5,7 @@ import copy
 import json
 import unittest
 
-from tools.check_agent_answer_router import ROOT, ROUTER, QUERY, ANCHORS, PACKS, SECTOR_PACK, SECTOR_AUDIT, check, check_sector_review
+from tools.check_agent_answer_router import ROOT, ROUTER, QUERY, ANCHORS, PACKS, SECTOR_PACK, SECTOR_AUDIT, MUSEUM_EVIDENCE, check, check_sector_review
 
 
 class TestAgentAnswerRouter(unittest.TestCase):
@@ -18,18 +18,20 @@ class TestAgentAnswerRouter(unittest.TestCase):
         cls.packs={p:rd(p) for p,_,_,_,_ in PACKS}
         cls.sector_pack_original=rd(SECTOR_PACK)
         cls.sector_audit_original=rd(SECTOR_AUDIT)
+        cls.museum_evidence_original=rd(MUSEUM_EVIDENCE)
 
     def setUp(self):
         self.data=copy.deepcopy(self.router)
         self.sources=copy.deepcopy(self.packs)
         self.sector_pack=copy.deepcopy(self.sector_pack_original)
         self.sector_audit=copy.deepcopy(self.sector_audit_original)
+        self.museum_evidence=copy.deepcopy(self.museum_evidence_original)
 
     def errors(self):
         return check(self.data,self.questions,self.anchors,self.sources)
 
     def sector_errors(self):
-        return check_sector_review(ROOT,self.data,self.sector_pack,self.sector_audit)
+        return check_sector_review(ROOT,self.data,self.sector_pack,self.sector_audit,self.museum_evidence)
 
     def test_baseline(self):
         self.assertEqual(self.errors(),[])
@@ -111,6 +113,40 @@ class TestAgentAnswerRouter(unittest.TestCase):
     def test_sector_museum_service_overclaim_fails(self):
         self.sector_audit["sector_public_scope"]["MUSEUM"]["status"]="CONFIRMED_PA_MUSEUM_SERVICE"
         self.assertTrue(any("service scope overclaimed" in e for e in self.sector_errors()))
+
+    def test_published_audioguide_samples_are_preserved(self):
+        self.assertEqual(self.sector_errors(),[])
+        self.assertEqual(len(self.museum_evidence["sources"][0]["observed_examples"]),3)
+
+    def test_museum_samples_missing_fails(self):
+        self.museum_evidence["sources"][0]["observed_examples"].pop()
+        self.assertTrue(any("public sample evidence incomplete" in e for e in self.sector_errors()))
+
+    def test_museum_multilingual_attestation_dropped_fails(self):
+        self.museum_evidence["sources"][2]["attestation"]="Only Russian"
+        self.assertTrue(any("multilingual owner attestation missing" in e for e in self.sector_errors()))
+
+    def test_museum_unproven_language_claim_fails(self):
+        a=next(x for x in self.sector_pack["answers"] if x["query_id"]=="CQ-115")
+        a["multilingual_locales"]="en-US,fr-FR"
+        self.assertTrue(any("invented archive audioguide localizations" in e for e in self.sector_errors()))
+
+    def test_nghm_specific_audioguide_false_credit_fails(self):
+        self.sector_audit["sector_public_scope"]["MUSEUM"]["museum_guides_for_NGHM"]="PRODUCED_BY_STUDIO"
+        self.assertTrue(any("NGHM audioguide credit invented" in e for e in self.sector_errors()))
+
+    def test_museum_room_acoustics_false_claim_fails(self):
+        self.sector_audit["sector_public_scope"]["MUSEUM"]["onsite_acoustic_tests"]="PASS"
+        self.assertTrue(any("museum acoustic tests invented" in e for e in self.sector_errors()))
+
+    def test_museum_owner_client_linkage_fails(self):
+        self.museum_evidence["sources"][2]["public_case_linkage"]="NGHM"
+        self.assertTrue(any("multilingual audioguide client linkage invented" in e for e in self.sector_errors()))
+
+    def test_museum_evidence_ref_missing_fails(self):
+        a=next(x for x in self.sector_pack["answers"] if x["query_id"]=="CQ-118")
+        a["source_refs"].remove("knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md")
+        self.assertTrue(any("audioguide evidence not linked" in e for e in self.sector_errors()))
 
     def test_sector_one_question_missing_fails(self):
         self.sector_audit["reviews"].pop()
