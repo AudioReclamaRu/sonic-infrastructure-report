@@ -101,6 +101,8 @@ jobs:
           python -m unittest tools.tests.test_portfolio_task_router -v
           python tools/portfolio_semantic_catalog.py --check
           python -m unittest tools.tests.test_portfolio_semantic_catalog -v
+          python tools/sector_deliverable_bridge.py --check
+          python -m unittest tools.tests.test_sector_deliverable_bridge -v
 
       - name: Source-bounded psychoacoustic evidence in 136-question buyer router
         run: |
