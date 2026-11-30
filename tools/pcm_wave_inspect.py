@@ -24,7 +24,8 @@ def dbfs(amplitude):
     return None if amplitude == 0 else round(20 * math.log10(amplitude), 6)
 
 
-def inspect_wave(raw: bytes) -> dict:
+def parse_wave(raw: bytes):
+    """Return validated PCM data and format, with the original strict subset."""
     if len(raw) > MAX_BYTES:
         raise InputError("file exceeds local inspection size cap")
     if len(raw) < 12 or raw[:4] != b"RIFF" or raw[8:12] != b"WAVE":
@@ -71,6 +72,13 @@ def inspect_wave(raw: bytes) -> dict:
     if not len(audio) or len(audio) % align:
         raise InputError("empty or incomplete PCM frame data")
 
+    return audio, channels, rate, bits, skipped_chunks
+
+
+def inspect_wave(raw: bytes) -> dict:
+    audio, channels, rate, bits, skipped_chunks = parse_wave(raw)
+    width = bits // 8
+    align = channels * width
     frames = len(audio) // align
     scale = 1 << (bits - 1)
     minima = [scale] * channels

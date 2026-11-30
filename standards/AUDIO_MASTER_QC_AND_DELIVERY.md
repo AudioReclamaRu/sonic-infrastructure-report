@@ -215,6 +215,8 @@ Checksum подтверждает идентичность байтов, но с
 
 ## Связанные материалы
 
+- [Локальное сравнение исходника и обработанного экспорта](../knowledge/AUDIO_PROCESSING_WINDOW_DIAGNOSTICS_2026-11-30.md) — цифровая диагностика, не допуск мастера.
+
 - standards/responsible-release.md — содержательная проверка и границы решения о выпуске.
 - standards/verification-chain.md — идентификация версии и цепочка целостности.
 - problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md — контролируемые тесты записи и обработки.
