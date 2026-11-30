@@ -36,6 +36,22 @@ jobs:
           node tools/editorial_scan_archive_audit.cjs --self-test
           node tools/editorial_scan_archive_audit.cjs --from 2026-09-11 --through 2026-09-23 > "$RUNNER_TEMP/kg-archive-audit.json"
           node tools/editorial_research_scan.cjs --self-test
+          node <<'NODE'
+          const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process'),assert=require('node:assert/strict');
+          const dir=fs.mkdtempSync(path.join(process.env.RUNNER_TEMP,'kg-doc-pair-'));
+          const a=path.join(dir,'before.json'),b=path.join(dir,'after.json');
+          const capture={schema:'kg-editorial-document-observation/1',editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,source_url:'https://example.org/doc',resource_url:'https://example.org/doc',capture_url:'https://example.org/doc/v1',source_version:'v1',observed_at_utc:'2026-11-30T20:00:00.000Z',capture_method:'fixture-source-text/1',scope_id:'full-doc',representation:'SOURCE_FILE_TEXT_UTF8',capture_status:'CAPTURED',content:'One\nArabic'};
+          const next={...capture,capture_url:'https://example.org/doc/v2',source_version:'v2',observed_at_utc:'2026-11-30T21:00:00.000Z',content:'One\n<span dir="rtl">Arabic</span>'};
+          const hash=s=>crypto.createHash('sha256').update(s,'utf8').digest('hex');
+          const compare=()=>JSON.parse(cp.execFileSync(process.execPath,['tools/editorial_research_scan.cjs','--compare-documents',a,b],{encoding:'utf8'}));
+          try{
+            fs.writeFileSync(a,JSON.stringify(capture));fs.writeFileSync(b,JSON.stringify(next));
+            const r=compare();assert.equal(r.status,'SOURCE_TEXT_DIFFERENT_REVIEW');assert.equal(r.before.text_utf8_sha256,hash(capture.content));assert.equal(r.after.text_utf8_sha256,hash(next.content));assert.equal(r.before.capture_url,capture.capture_url);assert.equal(r.after.capture_url,next.capture_url);assert.equal(r.publication_authorized,false);assert.equal(r.commercial_routing_authorized,false);assert.equal(r.editorial_significance,'UNASSESSED');assert.equal(r.before.content,undefined);assert.equal(r.source_change_at,null);
+            fs.writeFileSync(b,JSON.stringify({...next,capture_status:'ACCESS_FAILED',content:null}));const unavailable=compare();assert.equal(unavailable.status,'CAPTURE_UNAVAILABLE_NOT_REMOVAL');assert.equal(unavailable.after.text_utf8_sha256,null);
+            fs.writeFileSync(b,Buffer.from([0xff,0xfe]));const invalid=cp.spawnSync(process.execPath,['tools/editorial_research_scan.cjs','--compare-documents',a,b]);assert.equal(invalid.status,2);
+            console.log('Document comparison CLI: hashes, capture provenance, unavailable response, malformed UTF-8 PASS');
+          }finally{fs.rmSync(dir,{recursive:true,force:true});}
+          NODE
           pwsh -NoLogo -NoProfile -NonInteractive -File tools/signal-scan.ps1 -EditorialPlan > "$RUNNER_TEMP/kg-research-plan.json"
           node -e 'const p=require(process.argv[1]); if(p.schema!=="kg-editorial-research-plan/1" || p.queries.length!==11 || p.commercial_routing_authorized!==false || p.publication_authorized!==false) process.exit(1)' "$RUNNER_TEMP/kg-research-plan.json"
           set +e
