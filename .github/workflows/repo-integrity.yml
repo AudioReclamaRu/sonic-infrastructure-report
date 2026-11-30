@@ -86,6 +86,11 @@ jobs:
           python tools/knowledge_base_contract.py validate
           python -m unittest tools.tests.test_knowledge_base_contract -v
 
+      - name: Studio evidence-backed competence atlas and anti-overclaim regressions
+        run: |
+          python tools/check_studio_competence_atlas.py validate
+          python -m unittest tools.tests.test_studio_competence_atlas -v
+
       - name: Editorial archive 40-article audit
         run: |
           python tools/check_dzen_40_archive_map.py validate
