@@ -145,6 +145,9 @@
     "The Dzen archive map holds article URLs and editorial relationships, not full original text.",
     "Owner confirmed Kirill Kalinin authored several studio Dzen posts, but not the byline of any of the three selected records.",
     "Academic qualifications are publicly verifiable; producer workflow and rights still require sign-off.",
-    "No changes to live site, no publication authorized."
-  ]
+    "No changes to live site, no publication authorized.",
+    "Historical UNKNOWN_PER_ARTICLE values are preserved as the original observation; use subsequent_author_attribution_registry for the 2026-12-01 archive review, not as evidence that no signatures exist."
+  ],
+  "attribution_snapshot_status": "HISTORICAL_BASELINE_BEFORE_PINNED_BYLINE_REVIEW",
+  "subsequent_author_attribution_registry": "research/industry-authority/data/professional_contribution_evidence.v1.json"
 }
