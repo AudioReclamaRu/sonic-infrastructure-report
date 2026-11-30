@@ -85,6 +85,11 @@ jobs:
         run: |
           python -m unittest tools.tests.test_psy_masking_ab_lab -v
 
+      - name: Source-bounded psychoacoustic evidence in 136-question buyer router
+        run: |
+          python tools/check_psy_buyer_query_bridge.py validate
+          python -m unittest tools.tests.test_psy_buyer_query_bridge -v
+
       - name: Priority psychoacoustic source reading and counterevidence regressions
         run: |
           python tools/check_psy_priority_source_review.py validate
