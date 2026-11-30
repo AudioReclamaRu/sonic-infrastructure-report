@@ -1,0 +1,706 @@
+{
+  "schema": "studio/competence-case-ledger/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "FIRST_PARTY_CASES_AND_DEMOS_NOT_INDEPENDENT_CLIENT_VERIFIED",
+  "source_ledger": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
+  "competence_atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+  "notes": "37 uniquely named cases/demos from accessible site sources; absence of case from this list is not proof of no production. Source evidence is first-party and may be historical, individual media playbacks and rights not independently tested.",
+  "counts": {
+    "NAMED_PROJECT_PAGE": 8,
+    "FIRST_PARTY_SERVICE_EXAMPLE": 2,
+    "HOME_FEATURED_CARD": 4,
+    "PUBLIC_AUDIO_SAMPLE": 12,
+    "PUBLIC_AUDIOVISUAL_SAMPLE": 3,
+    "PUBLIC_VIDEO_SAMPLE": 4,
+    "PUBLIC_PRESENTATION_SAMPLE": 4
+  },
+  "projects": [
+    {
+      "id": "CASE-001",
+      "name": "Глобус Групп — радиоролик",
+      "proof_level": "NAMED_PROJECT_PAGE",
+      "source_ids": [
+        "SRC-018"
+      ],
+      "competence_ids": [
+        "CAP-001",
+        "CAP-025",
+        "CAP-027",
+        "CAP-076"
+      ],
+      "documented_observation": "Страница проекта описывает создание радиоролика Halloween, кастинг, монтаж, обработку, правовое сопровождение и указывает WOW Awards 2018.",
+      "scope_limit": "Точное название награждённой работы расходится с исследовательским реестром; разрешить до внешней атрибуции.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-002",
+      "name": "ABBYY — IVR на четырёх языках",
+      "proof_level": "NAMED_PROJECT_PAGE",
+      "source_ids": [
+        "SRC-016"
+      ],
+      "competence_ids": [
+        "CAP-017",
+        "CAP-020",
+        "CAP-021",
+        "CAP-037",
+        "CAP-039"
+      ],
+      "documented_observation": "В кейсе названы русский, английский, французский, немецкий и 214 готовых файлов.",
+      "scope_limit": "Не приписывать собственную разработку/администрирование телефонной АТС.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-003",
+      "name": "Braun — адаптация рекламного видео для шести рынков",
+      "proof_level": "FIRST_PARTY_SERVICE_EXAMPLE",
+      "source_ids": [
+        "SRC-011",
+        "SRC-001"
+      ],
+      "competence_ids": [
+        "CAP-015",
+        "CAP-018"
+      ],
+      "documented_observation": "Страница локализации описывает адаптацию кампании Braun CoolTec под шесть рынков.",
+      "scope_limit": "Тело отдельной страницы проекта в просмотре не загружено; нюансы языков и фактическую поставку сверять.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-004",
+      "name": "Внуково — многоязычное аэропортовое оповещение",
+      "proof_level": "NAMED_PROJECT_PAGE",
+      "source_ids": [
+        "SRC-015"
+      ],
+      "competence_ids": [
+        "CAP-021",
+        "CAP-027",
+        "CAP-033",
+        "CAP-040",
+        "CAP-074",
+        "CAP-076"
+      ],
+      "documented_observation": "Кейс заявляет 11 языков и свыше 7 000 треков, кастинг, запись, обработку и подготовку файлов.",
+      "scope_limit": "Объёмы со слов самой студии; нельзя выводить разработку или эксплуатацию системы оповещения.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-005",
+      "name": "Peg Perego — рекламное видео",
+      "proof_level": "NAMED_PROJECT_PAGE",
+      "source_ids": [
+        "SRC-019"
+      ],
+      "competence_ids": [
+        "CAP-002",
+        "CAP-056",
+        "CAP-057",
+        "CAP-058"
+      ],
+      "documented_observation": "В проекте описаны разработка сценария, кастинг актёров, съёмка и лицензионная музыка.",
+      "scope_limit": "Не подтверждены действующие отношения или право повторного использования фрагментов.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-006",
+      "name": "Microsoft HoloLens — презентационное видео",
+      "proof_level": "HOME_FEATURED_CARD",
+      "source_ids": [
+        "SRC-001",
+        "SRC-032"
+      ],
+      "competence_ids": [
+        "CAP-031",
+        "CAP-072"
+      ],
+      "documented_observation": "На главной представлена озвучка презентационного видео Microsoft HoloLens.",
+      "scope_limit": "Подробная страница проекта не была доступна; не реконструировать языки, даты или технические роли.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-007",
+      "name": "Ренессанс Кредит — IVR",
+      "proof_level": "FIRST_PARTY_SERVICE_EXAMPLE",
+      "source_ids": [
+        "SRC-003",
+        "SRC-032"
+      ],
+      "competence_ids": [
+        "CAP-037",
+        "CAP-038"
+      ],
+      "documented_observation": "Главная и страница IVR содержат примеры банковского голосового меню.",
+      "scope_limit": "Не утверждать разработку сложной логики АТС по наличию голосовых записей.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-008",
+      "name": "РЖД — сообщения для Стриж и Сапсан",
+      "proof_level": "NAMED_PROJECT_PAGE",
+      "source_ids": [
+        "SRC-017"
+      ],
+      "competence_ids": [
+        "CAP-021",
+        "CAP-027",
+        "CAP-033",
+        "CAP-041"
+      ],
+      "documented_observation": "Страница фиксирует русскую и английскую версии оповещений для ряда направлений.",
+      "scope_limit": "Не заявлять поставку поездных аудиосистем и ответственность за бортовую инфраструктуру.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-009",
+      "name": "Mercedes-Benz — английский пэкшот",
+      "proof_level": "NAMED_PROJECT_PAGE",
+      "source_ids": [
+        "SRC-021"
+      ],
+      "competence_ids": [
+        "CAP-020",
+        "CAP-021",
+        "CAP-054",
+        "CAP-073"
+      ],
+      "documented_observation": "Указана англоязычная запись, организованная на BBC London по заказу BBDO Moscow.",
+      "scope_limit": "BBC London — место организации записи в этом кейсе, а не собственный филиал.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-010",
+      "name": "Сбербанк — автоинформатор",
+      "proof_level": "HOME_FEATURED_CARD",
+      "source_ids": [
+        "SRC-001",
+        "SRC-032"
+      ],
+      "competence_ids": [
+        "CAP-035",
+        "CAP-038"
+      ],
+      "documented_observation": "Главная представляет автоинформатор для Волго-Вятского банка Сбербанка России.",
+      "scope_limit": "Подробное содержимое страницы проекта в этой проверке не извлечено.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-011",
+      "name": "Нижегородский государственный художественный музей — видеоконтент",
+      "proof_level": "NAMED_PROJECT_PAGE",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "competence_ids": [
+        "CAP-057",
+        "CAP-058",
+        "CAP-059",
+        "CAP-060",
+        "CAP-061",
+        "CAP-062",
+        "CAP-063",
+        "CAP-067",
+        "CAP-068"
+      ],
+      "documented_observation": "На странице указано 29 выпусков, два цикла видеоподкастов, клип и онлайн-концерт 2020.",
+      "scope_limit": "Не заявлять, что показанные демо аудиогидов делались именно для этого музея.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-012",
+      "name": "Нижний 800 — озвучка видео",
+      "proof_level": "HOME_FEATURED_CARD",
+      "source_ids": [
+        "SRC-001",
+        "SRC-032"
+      ],
+      "competence_ids": [
+        "CAP-031"
+      ],
+      "documented_observation": "Главная показывает озвучку видео проекта Нижний 800.",
+      "scope_limit": "Другие услуги/форматы без детальной страницы не выводить.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-013",
+      "name": "Moscow Business School — бизнес-саммари",
+      "proof_level": "NAMED_PROJECT_PAGE",
+      "source_ids": [
+        "SRC-020"
+      ],
+      "competence_ids": [
+        "CAP-021",
+        "CAP-027",
+        "CAP-042",
+        "CAP-044",
+        "CAP-078"
+      ],
+      "documented_observation": "В кейсе указаны 48 записанных бизнес-саммари, кастинг, сведение, разработка фирменного стиля.",
+      "scope_limit": "Подтверждённый архивный объём не доказывает текущую производительность.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-014",
+      "name": "НСС — автоинформатор GSM-оператора",
+      "proof_level": "HOME_FEATURED_CARD",
+      "source_ids": [
+        "SRC-001",
+        "SRC-032"
+      ],
+      "competence_ids": [
+        "CAP-035",
+        "CAP-038"
+      ],
+      "documented_observation": "Главная показывает автоинформатор для первого GSM-оператора России.",
+      "scope_limit": "Не утверждать актуальность сотрудничества.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-015",
+      "name": "Аудиогид — Зоопарк",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "competence_ids": [
+        "CAP-045"
+      ],
+      "documented_observation": "Отдельная аудиодемонстрация с таким названием на странице аудиокниг; указан диктор Алексей Елёв.",
+      "scope_limit": "Не утверждать заказчика, место, год и иностранный язык этого примера.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-016",
+      "name": "Аудиогид — Музейный город",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "competence_ids": [
+        "CAP-045"
+      ],
+      "documented_observation": "Отдельная аудиодемонстрация; указан диктор Алексей Елёв.",
+      "scope_limit": "Не связывать автоматически с НГХМ или иностранной локалью.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-017",
+      "name": "Аудиогид — Вашингтон",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "competence_ids": [
+        "CAP-045"
+      ],
+      "documented_observation": "Отдельная аудиодемонстрация; указан диктор Алексей Елёв.",
+      "scope_limit": "Название «Вашингтон» не доказывает английский язык записи или заказ из США.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-018",
+      "name": "Обучающий курс — Axalta Coating Systems",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "competence_ids": [
+        "CAP-047"
+      ],
+      "documented_observation": "Заявлен отдельный образец курса с диктором Алексеем Елёвым.",
+      "scope_limit": "Не заявлять эффективность обучения без слушательского испытания.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-019",
+      "name": "Обучающий курс — Иркутскэнерго",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "competence_ids": [
+        "CAP-047"
+      ],
+      "documented_observation": "Заявлен отдельный образец курса с диктором Алексеем Елёвым.",
+      "scope_limit": "Не заявлять LMS-интеграцию.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-020",
+      "name": "Обучающий курс — Пиццерия Папа Джонс",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "competence_ids": [
+        "CAP-047"
+      ],
+      "documented_observation": "Заявлен отдельный образец курса с диктором Алексеем Елёвым.",
+      "scope_limit": "Не предполагать систему доставки учебных модулей.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-021",
+      "name": "Обучающий курс — Физика 7 класс",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "competence_ids": [
+        "CAP-047"
+      ],
+      "documented_observation": "Заявлен образец учебной озвучки по физике, диктор Алексей Елёв.",
+      "scope_limit": "Не утверждать принадлежность авторских прав на учебник.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-022",
+      "name": "Бельтион: Свод равновесия — персонажи RPG",
+      "proof_level": "PUBLIC_AUDIOVISUAL_SAMPLE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "competence_ids": [
+        "CAP-022",
+        "CAP-069"
+      ],
+      "documented_observation": "Портфолио прямо описывает озвучивание персонажей компьютерной RPG.",
+      "scope_limit": "Это не доказательство разработки игры или локализации всей игры.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-023",
+      "name": "Князь — документально-публицистический фильм",
+      "proof_level": "PUBLIC_AUDIOVISUAL_SAMPLE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "competence_ids": [
+        "CAP-028",
+        "CAP-030",
+        "CAP-031",
+        "CAP-053"
+      ],
+      "documented_observation": "Портфолио указывает создание фонограммы: атмосферы, эффекты, музыка, закадровый голос.",
+      "scope_limit": "Не утверждать студийные права на картину в целом.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-024",
+      "name": "EXEN — логотип-заставка",
+      "proof_level": "PUBLIC_AUDIOVISUAL_SAMPLE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "competence_ids": [
+        "CAP-052",
+        "CAP-060"
+      ],
+      "documented_observation": "Портфолио показывает логотип-заставку для презентации EXEN.",
+      "scope_limit": "Не считать зарегистрированным звуковым товарным знаком.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-025",
+      "name": "CAAS — музыкальный дингл",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "competence_ids": [
+        "CAP-049",
+        "CAP-050"
+      ],
+      "documented_observation": "Портфолио приводит дингл для сети салонов кожгалантереи.",
+      "scope_limit": "Встречаются повторяющиеся подписи, не считать повторы отдельными проектами.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-026",
+      "name": "Корпоративное радио — аудиопрограммы",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "competence_ids": [
+        "CAP-055",
+        "CAP-071"
+      ],
+      "documented_observation": "Страница описывает создание радиопрограмм для офисных/корпоративных сетей и торговых центров.",
+      "scope_limit": "Не подтверждает технический монтаж трансляционной сети.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-027",
+      "name": "IGLA — французская озвучка инфографики",
+      "proof_level": "PUBLIC_VIDEO_SAMPLE",
+      "source_ids": [
+        "SRC-004"
+      ],
+      "competence_ids": [
+        "CAP-018",
+        "CAP-031",
+        "CAP-066"
+      ],
+      "documented_observation": "Пример французской озвучки инфографики для системы IGLA.",
+      "scope_limit": "Не приписывать студии создание всей исходной графики.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-028",
+      "name": "JokaSafe — русскоязычная озвучка",
+      "proof_level": "PUBLIC_VIDEO_SAMPLE",
+      "source_ids": [
+        "SRC-004"
+      ],
+      "competence_ids": [
+        "CAP-019",
+        "CAP-031"
+      ],
+      "documented_observation": "Пример русской озвучки ролика финской компании.",
+      "scope_limit": "Не утверждать участие в переводе без отдельного подтверждения.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-029",
+      "name": "Avansa — озвучка презентации сервиса",
+      "proof_level": "PUBLIC_VIDEO_SAMPLE",
+      "source_ids": [
+        "SRC-004"
+      ],
+      "competence_ids": [
+        "CAP-031",
+        "CAP-072"
+      ],
+      "documented_observation": "Пример озвучки презентации интернет-сервиса.",
+      "scope_limit": "Не утверждать производство исходного видеоряда.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-030",
+      "name": "SpeedFit — обучающее видео",
+      "proof_level": "PUBLIC_VIDEO_SAMPLE",
+      "source_ids": [
+        "SRC-004"
+      ],
+      "competence_ids": [
+        "CAP-031",
+        "CAP-047"
+      ],
+      "documented_observation": "Пример озвучивания обучающего видео по установке фитингов.",
+      "scope_limit": "Не заявлять наличие записи теста понимания обучающихся.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-031",
+      "name": "MaxClean — озвучка презентации",
+      "proof_level": "PUBLIC_PRESENTATION_SAMPLE",
+      "source_ids": [
+        "SRC-008"
+      ],
+      "competence_ids": [
+        "CAP-072"
+      ],
+      "documented_observation": "Указана озвучка презентации; диктор Марина Никитина.",
+      "scope_limit": "Тело страницы доступно как индексный фрагмент, не живой тест встроенного плеера.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-032",
+      "name": "Easy Ride — озвучка презентации",
+      "proof_level": "PUBLIC_PRESENTATION_SAMPLE",
+      "source_ids": [
+        "SRC-008"
+      ],
+      "competence_ids": [
+        "CAP-072"
+      ],
+      "documented_observation": "Указана озвучка презентации; диктор Анна Геллер.",
+      "scope_limit": "Не подтверждает актуальное участие диктора.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-033",
+      "name": "CentrSvet Group — озвучка презентации",
+      "proof_level": "PUBLIC_PRESENTATION_SAMPLE",
+      "source_ids": [
+        "SRC-008"
+      ],
+      "competence_ids": [
+        "CAP-072"
+      ],
+      "documented_observation": "Указана озвучка презентации; диктор Александр Хонин.",
+      "scope_limit": "Не подтверждает актуальные права на демонстрацию в иных каналах.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-034",
+      "name": "DHL — озвучка презентации",
+      "proof_level": "PUBLIC_PRESENTATION_SAMPLE",
+      "source_ids": [
+        "SRC-008"
+      ],
+      "competence_ids": [
+        "CAP-072"
+      ],
+      "documented_observation": "Указана озвучка презентации; диктор Константин Гайчук.",
+      "scope_limit": "Не считать независимой рекомендацией бренда.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-035",
+      "name": "Женщина с большой буквы Ж — аудиокнига",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "competence_ids": [
+        "CAP-042"
+      ],
+      "documented_observation": "Примеры аудиокниги Эльвиры Барякиной с диктором Ольгой Салем.",
+      "scope_limit": "Право на публикацию всей книги не установлено.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-036",
+      "name": "Лабиринт отражений — фрагмент аудиоспектакля",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "competence_ids": [
+        "CAP-043"
+      ],
+      "documented_observation": "Показан фрагмент на основе произведения Сергея Лукьяненко.",
+      "scope_limit": "Не заявлять права на весь оригинальный роман.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CASE-037",
+      "name": "Идеи — бизнес-саммари в аудио",
+      "proof_level": "PUBLIC_AUDIO_SAMPLE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "competence_ids": [
+        "CAP-044"
+      ],
+      "documented_observation": "На странице аудиокниг представлены фрагменты проекта «Идеи».",
+      "scope_limit": "Не считать все серии коммерчески действующими.",
+      "claims_current_relationship": false,
+      "rights_for_republication": "NOT_CHECKED",
+      "independent_client_confirmed": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED"
+    }
+  ]
+}
