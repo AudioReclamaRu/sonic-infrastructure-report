@@ -15,42 +15,67 @@
       "kind": "INTERNAL_PROPOSED_METHOD",
       "locator": "guides/audio-advertising-production.md or guides/audiobook-production.md",
       "url": null,
-      "scope": "Рекомендуемая организация производства, не научное исследование и не универсальный договор"
+      "scope": "Рекомендуемая организация производства, не научное исследование и не универсальный договор",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "GITHUB_REPOSITORY_DOC",
+      "local_paths": [
+        "guides/audiobook-production.md",
+        "guides/audio-advertising-production.md"
+      ]
     },
     {
       "id": "S-SPEECH",
       "kind": "INTERNAL_PROPOSED_METHOD",
       "locator": "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
       "url": null,
-      "scope": "Редакторский контроль устной речи до записи"
+      "scope": "Редакторский контроль устной речи до записи",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "GITHUB_REPOSITORY_DOC",
+      "local_paths": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ]
     },
     {
       "id": "S-QC",
       "kind": "INTERNAL_PROPOSED_METHOD",
       "locator": "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
       "url": null,
-      "scope": "Контроль содержательного и технического экспортного файла"
+      "scope": "Контроль содержательного и технического экспортного файла",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "GITHUB_REPOSITORY_DOC",
+      "local_paths": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ]
     },
     {
       "id": "P-W3C-AUDIOBOOKS",
       "kind": "PRIMARY_PUBLIC_STANDARD",
       "locator": "W3C Audiobooks Recommendation, §§4.2, 5.2, 5.6, 5.7",
       "url": "https://www.w3.org/TR/audiobooks/",
-      "scope": "Стандарт веб-публикации аудиокниг и упорядоченных ресурсов; не тарифный/всеформатный стандарт для любой платформы"
+      "scope": "Стандарт веб-публикации аудиокниг и упорядоченных ресурсов; не тарифный/всеформатный стандарт для любой платформы",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "OFFICIAL_PUBLIC_PAGE_AND_SUMMARY",
+      "local_paths": []
     },
     {
       "id": "P-BS1770",
       "kind": "PRIMARY_PUBLIC_STANDARD",
       "locator": "ITU-R BS.1770-5 (11/2023), Recommendation title and scope",
       "url": "https://www.itu.int/rec/R-REC-BS.1770/en",
-      "scope": "Алгоритм loudness и true-peak, не target delivery конкретного издателя/радиостанции"
+      "scope": "Алгоритм loudness и true-peak, не target delivery конкретного издателя/радиостанции",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "OFFICIAL_PUBLIC_PAGE_AND_SUMMARY",
+      "local_paths": []
     },
     {
       "id": "P-EBUR128",
       "kind": "PRIMARY_PUBLIC_STANDARD",
       "locator": "EBU R 128 Version 5.0 (November 2023)",
       "url": "https://tech.ebu.ch/publications/r128",
-      "scope": "EBU broadcast loudness; не единый лимит цифровых платформ"
+      "scope": "EBU broadcast loudness; не единый лимит цифровых платформ",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "OFFICIAL_PUBLIC_PAGE_AND_SUMMARY",
+      "local_paths": []
     }
   ],
   "answers": [
