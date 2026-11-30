@@ -41,17 +41,6 @@
         "lt"
       ],
       "translation_proof": "STUDIO_SITE_DOCUMENTS_TRANSLATION_AND_ADAPTATION",
-      "documented_or_proposed_stages": [
-        "T0",
-        "T1",
-        "T2",
-        "T3",
-        "T4",
-        "T5",
-        "T7",
-        "T8",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-007",
         "CAP-015",
@@ -66,7 +55,19 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T0",
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C002",
@@ -84,15 +85,6 @@
         "de"
       ],
       "translation_proof": "STUDIO_EXPLICITLY_DESCRIBES_EN_TRANSLATION_OTHER_TARGET_TEXT_ORIGIN_UNKNOWN",
-      "documented_or_proposed_stages": [
-        "T0",
-        "T1",
-        "T3",
-        "T5",
-        "T7",
-        "T8",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-017",
         "CAP-020",
@@ -107,7 +99,17 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T0",
+        "T1",
+        "T3",
+        "T5",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C003",
@@ -126,20 +128,12 @@
         "el",
         "tr",
         "az",
-        "ro-MD",
+        "moldavian_label_not_iso_code",
         "uz",
         "tg",
         "kk"
       ],
       "translation_proof": "FIRST_PARTY_HOME_LABEL_TRANSLATION_CASE_DETAILS_RECORDING_AND_DELIVERY",
-      "documented_or_proposed_stages": [
-        "T0",
-        "T2",
-        "T5",
-        "T7",
-        "T8",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-020",
         "CAP-021",
@@ -149,12 +143,21 @@
         "CAP-074"
       ],
       "observed_facts": "На сайте описаны 11 языковых направлений, кастинг, организация записи, монтаж, обработка и подготовка треков под систему аэропорта.",
-      "limits": "Молдавский в источнике назван так; тег ro-MD — нормализующая рабочая гипотеза, не утверждённая клиентская локаль. Нельзя утверждать собственный перевод всех 7 000 текстов или разработку системы.",
+      "limits": "Молдавский в источнике назван так; в источнике использовано название «молдавский», корректный код локали не согласован с заказчиком. Нельзя утверждать собственный перевод всех 7 000 текстов или разработку системы.",
       "project_body_or_audio_assets_verified": "NOT_EXECUTED",
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T0",
+        "T2",
+        "T5",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C004",
@@ -169,13 +172,6 @@
         "en"
       ],
       "translation_proof": "MULTILINGUAL_VOICE_RECORDING_TRANSLATION_AUTHORSHIP_NOT_DOCUMENTED",
-      "documented_or_proposed_stages": [
-        "T0",
-        "T5",
-        "T7",
-        "T8",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-020",
         "CAP-021",
@@ -188,7 +184,15 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T0",
+        "T5",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C005",
@@ -203,17 +207,6 @@
         "en"
       ],
       "translation_proof": "STUDIO_EDITORIAL_DOCUMENTS_RU_TO_EN_TRANSLATION",
-      "documented_or_proposed_stages": [
-        "T0",
-        "T1",
-        "T3",
-        "T4",
-        "T5",
-        "T6",
-        "T7",
-        "T8",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-007",
         "CAP-017",
@@ -227,7 +220,19 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T0",
+        "T1",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C006",
@@ -242,14 +247,6 @@
         "am"
       ],
       "translation_proof": "STUDIO_EDITORIAL_DESCRIBES_TRANSLATION_ADAPTATION_AND_RECORDING",
-      "documented_or_proposed_stages": [
-        "T0",
-        "T3",
-        "T4",
-        "T5",
-        "T7",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-017",
         "CAP-018",
@@ -262,7 +259,16 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T0",
+        "T3",
+        "T4",
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C007",
@@ -276,12 +282,6 @@
         "en"
       ],
       "translation_proof": "FOREIGN_LANGUAGE_VOICE_NO_SOURCE_TRANSLATION_EVIDENCE",
-      "documented_or_proposed_stages": [
-        "T0",
-        "T5",
-        "T7",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-020",
         "CAP-021",
@@ -294,7 +294,14 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T0",
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C008",
@@ -308,11 +315,6 @@
         "fr"
       ],
       "translation_proof": "FOREIGN_LANGUAGE_VOICE_TRANSLATION_ROLE_NOT_DOCUMENTED",
-      "documented_or_proposed_stages": [
-        "T5",
-        "T7",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-018",
         "CAP-020",
@@ -325,7 +327,13 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C009",
@@ -339,11 +347,6 @@
         "ru"
       ],
       "translation_proof": "RUSSIAN_VOICE_TARGET_SOURCE_LANGUAGE_UNKNOWN",
-      "documented_or_proposed_stages": [
-        "T5",
-        "T7",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-019",
         "CAP-031"
@@ -354,7 +357,13 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C010",
@@ -367,12 +376,6 @@
       "source_locale": "NOT_SPECIFIED",
       "target_locale": [],
       "translation_proof": "OWNER_CONFIRMS_NON_RUSSIAN_PRODUCTION_NOT_SPECIFIC_TRANSLATION",
-      "documented_or_proposed_stages": [
-        "T0",
-        "T5",
-        "T7",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-045",
         "CAP-046"
@@ -383,7 +386,14 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T0",
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C011",
@@ -395,11 +405,6 @@
       "source_locale": "NOT_SPECIFIED",
       "target_locale": [],
       "translation_proof": "FOREIGN_LANGUAGE_OR_TRANSLATION_UNPROVEN_FOR_INDIVIDUAL_DEMOS",
-      "documented_or_proposed_stages": [
-        "T5",
-        "T7",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-045"
       ],
@@ -409,7 +414,13 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C012",
@@ -421,11 +432,6 @@
       "source_locale": "NOT_SPECIFIED",
       "target_locale": [],
       "translation_proof": "VOICE_NARRATION_DOCUMENTED_TRANSLATION_NOT_PROVEN",
-      "documented_or_proposed_stages": [
-        "T5",
-        "T7",
-        "T9"
-      ],
       "related_cap_ids": [
         "CAP-047"
       ],
@@ -435,7 +441,13 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T5",
+        "T7",
+        "T9"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C013",
@@ -449,13 +461,6 @@
         "ru"
       ],
       "translation_proof": "STUDENT_TRANSLATION_EXERCISE_NOT_STUDIO_DELIVERABLE",
-      "documented_or_proposed_stages": [
-        "T1",
-        "T3",
-        "T4",
-        "T5",
-        "T6"
-      ],
       "related_cap_ids": [
         "CAP-017"
       ],
@@ -465,7 +470,15 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T1",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C014",
@@ -479,12 +492,6 @@
         "en"
       ],
       "translation_proof": "PEDAGOGICAL_EXAMPLE_SOURCE_ORIGINAL_NOT_KNOWN",
-      "documented_or_proposed_stages": [
-        "T1",
-        "T3",
-        "T4",
-        "T5"
-      ],
       "related_cap_ids": [
         "CAP-008",
         "CAP-017"
@@ -495,7 +502,14 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T1",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C015",
@@ -508,12 +522,6 @@
       "source_locale": "NOT_APPLICABLE",
       "target_locale": [],
       "translation_proof": "ACADEMIC_WORKSHOP_PROFESSIONAL_RELATIONSHIP_ONLY",
-      "documented_or_proposed_stages": [
-        "T1",
-        "T3",
-        "T5",
-        "T7"
-      ],
       "related_cap_ids": [
         "CAP-018"
       ],
@@ -523,7 +531,14 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T1",
+        "T3",
+        "T5",
+        "T7"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C016",
@@ -540,13 +555,6 @@
         "en"
       ],
       "translation_proof": "ANALYTICAL_CROSS_CASE_LINK_NOT_NEW_DELIVERY",
-      "documented_or_proposed_stages": [
-        "T0",
-        "T2",
-        "T8",
-        "T9",
-        "T10"
-      ],
       "related_cap_ids": [
         "CAP-017",
         "CAP-033",
@@ -560,7 +568,15 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T0",
+        "T2",
+        "T8",
+        "T9",
+        "T10"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C017",
@@ -574,11 +590,6 @@
       "source_locale": "NOT_APPLICABLE",
       "target_locale": [],
       "translation_proof": "EDITORIAL_FORMAT_CHOICE_NOT_COMPLETED_PRODUCTION",
-      "documented_or_proposed_stages": [
-        "T0",
-        "T1",
-        "T5"
-      ],
       "related_cap_ids": [
         "CAP-018"
       ],
@@ -588,7 +599,13 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T0",
+        "T1",
+        "T5"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     },
     {
       "id": "TL-C018",
@@ -601,13 +618,6 @@
       "source_locale": "NOT_APPLICABLE",
       "target_locale": [],
       "translation_proof": "EDITORIAL_METHOD_ORIGINAL_IN_TEXT_AUTHORSHIP_NOT_FULLY_VERIFIED",
-      "documented_or_proposed_stages": [
-        "T1",
-        "T3",
-        "T5",
-        "T6",
-        "T7"
-      ],
       "related_cap_ids": [
         "CAP-017"
       ],
@@ -617,7 +627,15 @@
       "contract_or_client_corrob": "NOT_EXECUTED",
       "rights_for_republication": "NOT_CHECKED",
       "recent_client_relationship": "NOT_CLAIMED",
-      "site_release": "NOT_AUTHORIZED"
+      "site_release": "NOT_AUTHORIZED",
+      "related_qa_stage_ids": [
+        "T1",
+        "T3",
+        "T5",
+        "T6",
+        "T7"
+      ],
+      "actual_stages_independently_verified": "NOT_EXECUTED"
     }
   ]
 }
