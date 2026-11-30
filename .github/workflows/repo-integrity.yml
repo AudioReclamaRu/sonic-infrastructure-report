@@ -241,6 +241,9 @@ jobs:
           python tools/rebuild_agent_answer_router.py --check
           python -m unittest tools.tests.test_agent_answer_router tools.tests.test_router_rebuild -v
 
+      - name: PCM WAVE byte-level inspection and synthetic regressions
+        run: python -m unittest tools.tests.test_pcm_wave_inspect -v
+
       - name: Voice capture and psychoacoustic masking knowledge
         run: |
           python tools/check_voice_masking.py validate
