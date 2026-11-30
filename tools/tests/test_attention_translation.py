@@ -35,7 +35,8 @@ class TestAttentionTranslation(unittest.TestCase):
         for path in set(assets):
             f = self.root / path
             f.parent.mkdir(parents=True, exist_ok=True)
-            f.write_text("test fixture", encoding="utf-8")
+            if not f.exists():
+                f.write_text("test fixture", encoding="utf-8")
 
     def tearDown(self):
         self.temp.cleanup()
