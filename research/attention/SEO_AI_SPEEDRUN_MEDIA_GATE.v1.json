@@ -61,19 +61,45 @@
       "id": "S09",
       "url": "https://www.audio-reclama.ru",
       "section": "Extracted public homepage text, two voice catalogue counters",
-      "kind": "first_party_observation"
+      "kind": "first_party_observation",
+      "recheck_2026_11_30": {
+        "method": "web_reader_cached_text",
+        "reported_crawl_age": "about 3 months",
+        "live_verified": false
+      }
     },
     {
       "id": "S10",
       "url": "https://www.audio-reclama.ru/faq.html",
       "section": "Extracted public FAQ, audio format and product payment questions",
-      "kind": "first_party_observation"
+      "kind": "first_party_observation",
+      "recheck_2026_11_30": {
+        "method": "search_indexed_excerpt",
+        "reported_crawl_age": "about 1 week",
+        "direct_open": "CACHE_MISS",
+        "live_verified": false
+      }
     },
     {
       "id": "S11",
       "url": "https://audio.plus/",
       "section": "Extracted public homepage text, examples, packages and order entry",
-      "kind": "first_party_observation"
+      "kind": "first_party_observation",
+      "recheck_2026_11_30": {
+        "method": "web_reader_cached_text",
+        "reported_crawl_age": "about 5 months",
+        "live_verified": false
+      }
+    },
+    {
+      "id": "S12",
+      "url": "https://developers.google.com/search/updates",
+      "section": "May 8, June 15 and November 27 2026 documentation updates",
+      "kind": "primary_guidance",
+      "recheck_2026_11_30": {
+        "method": "web_reader",
+        "reported_crawl_age": "today"
+      }
     }
   ],
   "observations": [
@@ -83,9 +109,24 @@
       "source_ids": [
         "S09"
       ],
-      "status": "OBSERVED_CONFLICT",
-      "description": "Один текстовый снимок главной содержит 620 дикторов в одном блоке и 618 в другом. Это конфликт отображаемых счётчиков, а не проверка фактического размера каталога.",
-      "action": "Установить источник и единое определение счётчика; до сверки не переносить число в AI-ответы или JSON-LD."
+      "status": "CONFLICT_REPRODUCED_IN_CACHED_TEXT",
+      "description": "Повторное чтение поискового снимка главной обнаружило 622 в блоке статистики и 620 в заголовке каталога. В родительском коммите были записаны 620 и 618; те значения повторно не воспроизведены. Возраст снимка по инструменту — около трёх месяцев; текущий размер каталога UNKNOWN.",
+      "action": "Установить источник и единое определение счётчика; до сверки не переносить число в AI-ответы или JSON-LD.",
+      "previous_report": {
+        "description": "Один текстовый снимок главной содержит 620 дикторов в одном блоке и 618 в другом. Это конфликт отображаемых счётчиков, а не проверка фактического размера каталога.",
+        "status": "REPORTED_IN_PARENT_COMMIT_NOT_INDEPENDENTLY_REPRODUCED",
+        "commit": "9149a1d1db4dc6397ac3cb249bf6ccc8ff272350"
+      },
+      "recheck": {
+        "date": "2026-11-30",
+        "access_method": "web_reader_cached_text",
+        "reported_crawl_age": "about 3 months",
+        "observed_counters": [
+          622,
+          620
+        ],
+        "live_catalogue_count": null
+      }
     },
     {
       "id": "OBS-02",
@@ -115,8 +156,8 @@
         "S09",
         "S10"
       ],
-      "status": "TEXT_RETRIEVED",
-      "description": "В текстовом представлении получены главная, меню услуг, ссылки на кейсы и FAQ. Это не raw HTML, браузерный DOM, индексирование или тест JavaScript.",
+      "status": "CACHED_TEXT_RETRIEVED",
+      "description": "Получены поисковый снимок главной, меню услуг и ссылки на кейсы; FAQ получен через поисковую выдачу после cache miss прямого открытия. Это не raw HTML, браузерный DOM, индексирование текущей версии или тест JavaScript.",
       "action": "Сохранить семантический каркас в кандидате и проверить его отдельными raw/rendered тестами."
     },
     {
@@ -125,9 +166,19 @@
       "source_ids": [
         "S11"
       ],
-      "status": "TEXT_RETRIEVED",
+      "status": "CACHED_TEXT_RETRIEVED",
       "description": "Получены заголовки заказа, примеры, пакеты и маршрут оформления. Цены не переносятся из снимка в универсальное предложение.",
       "action": "Сохранить полезные текстовые маршруты и сравнить с кандидатным HTML, а не только с визуальным макетом."
+    },
+    {
+      "id": "OBS-06",
+      "entity": "studio",
+      "source_ids": [
+        "S10"
+      ],
+      "status": "OBSERVED_UNIT_AMBIGUITY",
+      "description": "Индексированный FAQ в примерах форматов АТС содержит запись 11025 kHz. Если предполагалась частота 11025 Hz, эквивалент — 11,025 кГц; исходное написание отличается по масштабу в тысячу раз. Намерение автора и реальный профиль устройства не проверены.",
+      "action": "Сверить с исходным ТЗ или профилем принимающей АТС; после подтверждения исправить единицу и отдельно обозначить контейнер, кодек, частоту дискретизации, каналы, а для применимых форматов — разрядность. Не объявлять единый универсальный формат."
     }
   ],
   "inaccessible": [
@@ -190,7 +241,8 @@
       "source_ids": [
         "S06",
         "S07",
-        "S08"
+        "S08",
+        "S12"
       ],
       "status": "NOT_EXECUTED",
       "blocking": true
@@ -294,7 +346,8 @@
       "evidence": "URL Inspection where available, exact neutral prompts, raw answers, source URLs, dates and locale",
       "source_ids": [
         "S06",
-        "S08"
+        "S08",
+        "S12"
       ],
       "status": "NOT_EXECUTED",
       "blocking": true
@@ -314,7 +367,54 @@
     "No direct HTTP headers or raw HTML captured by the web reader.",
     "No real browser playback or staging end-to-end tests executed.",
     "No field or lab speed measurements; no actual AI response tests.",
-    "No official-site writes, pricing publication, merge, or deploy."
+    "No official-site writes, pricing publication, merge, or deploy.",
+    "Cached or indexed source text is not the current live HTML; reported crawl age preserved. Previous 620/618 counter observation was not independently reproduced in recheck.",
+    "Search policy updates are documented guidance, not site test results."
   ],
-  "release": "HOLD"
+  "release": "HOLD",
+  "search_policy_updates": [
+    {
+      "id": "POL-01",
+      "date": "2026-05-07",
+      "documentation_date": "2026-05-08",
+      "source_id": "S12",
+      "status": "DOCUMENTED",
+      "fact": "Google Search discontinued FAQ rich results starting May 7, 2026; documentation was removed June 15.",
+      "application": "Keep useful visible FAQ and answer links; do not set a Google FAQ rich-result KPI. Do not remove useful content or markup merely because the feature was discontinued.",
+      "not_proven": "Effect on search traffic or citations for either site."
+    },
+    {
+      "id": "POL-02",
+      "date": "2026-06-15",
+      "source_id": "S12",
+      "status": "DOCUMENTED",
+      "fact": "Google clarified that llms.txt is not needed for Google Search and does not affect its visibility or rankings.",
+      "application": "Maintain a truthful optional machine-readable index when useful to other agents. Prioritize crawlable, indexable, helpful content and actual citation evidence.",
+      "not_proven": "Use of llms.txt by any particular non-Google agent or a citation effect."
+    },
+    {
+      "id": "POL-03",
+      "date": "2026-11-27",
+      "source_id": "S12",
+      "status": "DOCUMENTED_CLARIFICATION",
+      "fact": "Google ported prior guidance into current docs: nested sitemap indexes are unsupported and HTML sitemaps cannot be submitted through Search Console. Its 404 guide was also expanded.",
+      "application": "Verify sitemap index references actual XML sitemaps rather than nested index files. Keep HTML navigation for people. For genuinely removed URLs evaluate intended 404/410 or a relevant replacement, and remove obsolete sitemap entries; avoid blanket redirects to the homepage or masking 404 with robots.txt.",
+      "not_proven": "Existence of nested indexes, removed-URL defects or improved crawl results on either site."
+    }
+  ],
+  "recheck_2026_11_30": {
+    "status": "CACHED_TEXT_AND_PRIMARY_GUIDANCE",
+    "parent_commit": "9149a1d1db4dc6397ac3cb249bf6ccc8ff272350",
+    "failed_ci": {
+      "run_id": 46409153622,
+      "job_id": 141815190623,
+      "reason": "Technical GitLab project path triggered canonical naming regex; reference changed to numeric project ID and item number."
+    },
+    "policy_source": "S12",
+    "direct_faq_open": "CACHE_MISS",
+    "faq_alternative": "INDEXED_TEXT_RETRIEVED",
+    "technical_routes_rechecked": 6,
+    "http_statuses_known": 0,
+    "actual_browser_tests": 0
+  }
 }
