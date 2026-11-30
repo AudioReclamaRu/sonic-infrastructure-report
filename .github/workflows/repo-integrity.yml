@@ -85,6 +85,11 @@ jobs:
         run: |
           python -m unittest tools.tests.test_psy_masking_ab_lab -v
 
+      - name: Assemble complete 136-CQ evidence packets without false site release
+        run: |
+          python tools/agent_answer_packet.py --check
+          python -m unittest tools.tests.test_agent_answer_packet -v
+
       - name: Source-bounded psychoacoustic evidence in 136-question buyer router
         run: |
           python tools/check_psy_buyer_query_bridge.py validate
