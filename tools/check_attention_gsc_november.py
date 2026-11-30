@@ -110,7 +110,7 @@ def check(root: Path = ROOT, data: dict | None = None, prose: str | None = None)
         issues.append("readable report missing " + str(err))
         md = ""
     for needle in ("ALL GREEN внимания", "12 309", "22 649", "Missing CI config file", "NOT_MEASURED_NO_TRACKER", "HOLD"):
-        if needle not in md:
+        if needle not in md.replace("\u202f", " ").replace("\u00a0", " "):
             issues.append("readable audit lost disclaimer/evidence: " + needle)
     return issues
 
