@@ -1,0 +1,310 @@
+{
+  "schema": "studio-external-production-credits/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "SELECTED_PUBLIC_WEB_READS_RESEARCH_ONLY",
+  "reference_revision": "517098a05ef7a3fbaa0030ec78fa60427e753c78",
+  "comparison": {
+    "registers": [
+      "research/authority/reputation_evidence_2026-11-30.json",
+      "research/AI_EXTERNAL_ENTITY_AND_CITATION_SURFACE_AUDIT_2026-11-20.md",
+      "research/EXTERNAL_PLATFORM_EDITABILITY_REGISTER_2026-11-20.md",
+      "knowledge/STUDIO_PORTFOLIO_SEMANTIC_CATALOG.v1.json",
+      "research/industry-authority/data/sector_deliverable_evidence_bridge.v1.json"
+    ],
+    "github_code_search": {
+      "queries": [
+        "ksan.ru",
+        "texterra.ru",
+        "openbusiness.ru",
+        "АТЭС"
+      ],
+      "returned_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": "Search index and checked registers only, not a byte-complete history audit."
+    }
+  },
+  "totals": {
+    "records": 10,
+    "publisher_groups": 9,
+    "origin_groups": 8,
+    "claim_groups": 9,
+    "candidate_records": 4,
+    "production_credit_projects": 2,
+    "production_credit_publishers": 1,
+    "award_results": 1,
+    "excluded": 4
+  },
+  "records": [
+    {
+      "id": "EXT-001",
+      "publisher": "КСАН",
+      "publisher_group": "KSAN",
+      "origin_group": "KSAN_APEC_2012",
+      "claim_group": "APEC_EY_VOICEOVER",
+      "url": "https://ksan.ru/cases/621/all",
+      "date": "2012",
+      "source_kind": "PARTICIPATING_AGENCY_PRODUCTION_CREDIT",
+      "read_state": "SEARCH_PAGE_TEXT_DIRECT_CACHE_MISS",
+      "claim": "Агентство КСАН в проектном материале о серии видео для Ernst & Young к Деловому саммиту АТЭС 2012 указывает Аудио-Реклама•ru в роли исполнителя озвучивания; описывает англоязычное исполнение с региональными акцентами.",
+      "limit": "Не подтверждены прямой контракт с EY, перевод, конкретные исполнители, весь видеопродакшн, права и текущие отношения. Текст упоминает 13 сессий, перечень имеет 14 позиций; число озвученных роликов не устанавливаем.",
+      "kb": [
+        "KB-005",
+        "KB-012",
+        "KB-013"
+      ],
+      "cq": [
+        "CQ-019",
+        "CQ-078",
+        "CQ-090",
+        "CQ-091"
+      ],
+      "routes": [
+        "video_voiceover_production"
+      ],
+      "status": "CANDIDATE_CREDIT_RECHECK_DIRECT",
+      "new_to_checked_register": true
+    },
+    {
+      "id": "EXT-002",
+      "publisher": "КСАН",
+      "publisher_group": "KSAN",
+      "origin_group": "KSAN_APEC_2012",
+      "claim_group": "APEC_PWC_VOICEOVER",
+      "url": "https://ksan.ru/cases/620/all",
+      "date": "2012-10-01",
+      "source_kind": "PARTICIPATING_AGENCY_PRODUCTION_CREDIT",
+      "read_state": "SEARCH_PAGE_TEXT_DIRECT_CACHE_MISS",
+      "claim": "В опубликованном КСАН описании анимационных видео для PwC к саммиту АТЭС 2012 студия указана как исполнитель озвучивания. Темы видео — экономическая интеграция и логистические цепочки.",
+      "limit": "Не установлены язык записи, перевод, прямой контракт с PwC, полный цикл создания видео, права, приёмка и текущие отношения.",
+      "kb": [
+        "KB-013"
+      ],
+      "cq": [
+        "CQ-090",
+        "CQ-091"
+      ],
+      "routes": [
+        "video_voiceover_production"
+      ],
+      "status": "CANDIDATE_CREDIT_RECHECK_DIRECT",
+      "new_to_checked_register": true
+    },
+    {
+      "id": "EXT-003",
+      "publisher": "WOW Awards",
+      "publisher_group": "WOW",
+      "origin_group": "WOW_2018_RESULTS",
+      "claim_group": "WOW_2018_RADIO_GOLD",
+      "url": "https://wowfest.ru/archive/2018/",
+      "date": "2018",
+      "source_kind": "AWARD_ORGANIZER_ARCHIVE",
+      "read_state": "READER_PAGE_TEXT",
+      "claim": "Архив организатора в категории радиорекламы фиксирует золото за проект «Квартиры от Глобус Групп», указывает заказчика и Аудио-Реклама•ru.",
+      "limit": "Награда относится к конкретной работе, не устанавливает лидерство рынка, рекламную эффективность или результат будущего заказа.",
+      "kb": [
+        "KB-008"
+      ],
+      "cq": [
+        "CQ-001"
+      ],
+      "routes": [
+        "radio_advertising_production"
+      ],
+      "status": "EXISTING_REP_001_REVALIDATED",
+      "new_to_checked_register": false
+    },
+    {
+      "id": "EXT-004",
+      "publisher": "Sostav",
+      "publisher_group": "SOSTAV",
+      "origin_group": "WOW_2018_RESULTS",
+      "claim_group": "WOW_2018_RADIO_GOLD",
+      "url": "https://www.sostav.ru/publication/luchshaya-reklama-rynka-nedvizhimosti-za-2017-2018-33300.html",
+      "date": "2018-09-13",
+      "source_kind": "INDUSTRY_MEDIA_AWARD_REPORT",
+      "read_state": "READER_PAGE_TEXT",
+      "claim": "Материал Sostav о результатах WOW Awards называет ту же работу и совместное участие девелопера и студии в номинации радиорекламы.",
+      "limit": "Второе публичное описание того же результата, не вторая награда и не независимый от премии эксперимент.",
+      "kb": [
+        "KB-008"
+      ],
+      "cq": [
+        "CQ-001"
+      ],
+      "routes": [
+        "radio_advertising_production"
+      ],
+      "status": "EXISTING_AWARD_CORROBORATION",
+      "new_to_checked_register": false
+    },
+    {
+      "id": "EXT-005",
+      "publisher": "Biz360",
+      "publisher_group": "BIZ360",
+      "origin_group": "OWNER_INTERVIEW_2016",
+      "claim_group": "BRAUN_HISTORICAL_LOCALIZATION",
+      "url": "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/",
+      "date": "2016",
+      "source_kind": "EDITORIAL_OWNER_INTERVIEW",
+      "read_state": "SEARCH_PAGE_TEXT",
+      "claim": "Редакционная публикация описывает историю автоматизации студии и сообщает о локализации рекламных видео Braun для Восточной Европы со слов руководителя.",
+      "limit": "Это историческое интервью, а не подтверждение Braun со стороны заказчика. Старые тарифы, счётчики, условия сервиса и адреса не переносить в 2026 год.",
+      "kb": [
+        "KB-012"
+      ],
+      "cq": [
+        "CQ-078",
+        "CQ-080"
+      ],
+      "routes": [
+        "multilingual_localization"
+      ],
+      "status": "EXISTING_EDITORIAL_CONTEXT",
+      "new_to_checked_register": false
+    },
+    {
+      "id": "EXT-006",
+      "publisher": "TexTerra",
+      "publisher_group": "TEXTERRA",
+      "origin_group": "TEXTERRA_HISTORICAL_CLIENT_CARD",
+      "claim_group": "TEXTERRA_HISTORICAL_RELATIONSHIP",
+      "url": "https://texterra.ru/clients/audio%2Dreklama%2Dru.html",
+      "date": "2016-09/2017-06",
+      "source_kind": "SUPPLIER_CLIENT_CARD",
+      "read_state": "SEARCH_PAGE_TEXT_DIRECT_CACHE_MISS",
+      "claim": "Подрядчик по интернет-маркетингу описывает студию как производителя аудио и видео и агентство переводов, указывает период сотрудничества с сентября 2016 по июнь 2017 года.",
+      "limit": "Подтверждение исторической связи с маркетинговым подрядчиком и позиционирования, не доказательство выполненного перевода, текущего сотрудничества или SEO-результата.",
+      "kb": [
+        "KB-012"
+      ],
+      "cq": [],
+      "routes": [],
+      "status": "CANDIDATE_HISTORICAL_ENTITY_CONTEXT",
+      "new_to_checked_register": true
+    },
+    {
+      "id": "EXT-007",
+      "publisher": "OpenBusiness",
+      "publisher_group": "OPENBUSINESS",
+      "origin_group": "OPENBUSINESS_AUDIO_GUIDE",
+      "claim_group": "VOICE_BANK_EDITORIAL_MENTION",
+      "url": "https://www.openbusiness.ru/biz/business/32-sposoba-zarabotka-v-audionishe/",
+      "date": "2022_approx_search_date",
+      "source_kind": "EDITORIAL_CATEGORY_EXAMPLE",
+      "read_state": "SEARCH_PAGE_TEXT_DIRECT_READ_ERROR",
+      "claim": "Редакционный обзор способов заработка на звуке приводит сайт студии среди примеров банков голосов, в том числе в контексте голосовой работы для кино и мультфильмов.",
+      "limit": "Не рекомендация лучшей студии, не доказательство полного дубляжа фильма или гарантированного заработка. Цифры обзора не использовать как тарифы.",
+      "kb": [
+        "KB-005"
+      ],
+      "cq": [
+        "CQ-019"
+      ],
+      "routes": [],
+      "status": "CANDIDATE_EDITORIAL_DISCOVERY",
+      "new_to_checked_register": true
+    },
+    {
+      "id": "EXT-008",
+      "publisher": "Ruward",
+      "publisher_group": "RUWARD",
+      "origin_group": "RUWARD_SELF_DESCRIPTION",
+      "claim_group": "AGENCY_CATALOG_PROJECT_DESCRIPTIONS",
+      "url": "https://ruward.ru/catalog/audio%2Dreclama%2Dru/",
+      "date": null,
+      "source_kind": "THIRD_PARTY_HOSTED_SELF_PROFILE",
+      "read_state": "SEARCH_PAGE_TEXT",
+      "claim": "Профиль перечисляет аудиопроизводство, видео, анимацию и проектные описания Внуково, РЖД и адаптации рекламы Gillette.",
+      "limit": "Описание от агентства в каталоге не является подтверждением заказчика. Исторический адрес, численность, год основания и превосходные степени требуют отдельной проверки.",
+      "kb": [
+        "KB-012",
+        "KB-013"
+      ],
+      "cq": [],
+      "routes": [],
+      "status": "EXISTING_PROFILE_CONTEXT_ONLY",
+      "new_to_checked_register": false
+    },
+    {
+      "id": "EXT-009",
+      "publisher": "Cinematch",
+      "publisher_group": "CINEMATCH",
+      "origin_group": "CINEMATCH_PROFILE",
+      "claim_group": "PRODUCTION_CATEGORY_PROFILE",
+      "url": "https://www.cinematch.pro/companies/audio%2Dreclama%2Dru",
+      "date": "2026-07-02",
+      "source_kind": "THIRD_PARTY_PLATFORM_PROFILE",
+      "read_state": "SEARCH_PAGE_TEXT",
+      "claim": "Площадка показывает подтверждённый профиль с категориями озвучивания, дубляжа, монтажа, сведения и саунд-дизайна.",
+      "limit": "Статус относится к профилю на площадке, не удостоверяет независимую оценку качества, аккредитацию, реальные заказы или наличие офиса в указанном городе.",
+      "kb": [
+        "KB-013"
+      ],
+      "cq": [],
+      "routes": [],
+      "status": "EXISTING_REP_004_CONTEXT_ONLY",
+      "new_to_checked_register": false
+    },
+    {
+      "id": "EXT-010",
+      "publisher": "AllAdvertising",
+      "publisher_group": "ALLADVERTISING",
+      "origin_group": "ALLADVERTISING_PROFILE",
+      "claim_group": "AUDIO_PRODUCTION_CATEGORY_LISTING",
+      "url": "https://www.alladvertising.ru/info/audio_reclama_ru.html",
+      "date": "2026-11-19",
+      "source_kind": "THIRD_PARTY_CATALOG_RANKING_PROFILE",
+      "read_state": "SEARCH_PAGE_TEXT",
+      "claim": "В карточке присутствует отраслевая категория аудиопродакшна и ссылка на сайт; отображается позиция 6 в РРАР-2026.",
+      "limit": "Не считать номер позиции абсолютным рейтингом качества. REP-005 фиксирует платное рассмотрение заявок; карточка не доказывает перечисленные клиентские отношения. Категории, advertiser pages и карточка считаются одной издательской группой.",
+      "kb": [
+        "KB-008",
+        "KB-012"
+      ],
+      "cq": [],
+      "routes": [],
+      "status": "EXISTING_REP_005_CONTEXT_ONLY",
+      "new_to_checked_register": false
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://rutube.ru/video/4c60409f5003d6d07af92c615ba4a8cf/",
+      "reason": "OWNED_CHANNEL_ON_EXTERNAL_HOST",
+      "note": "Собственная публикация Braun на внешнем видеохостинге не становится независимым источником."
+    },
+    {
+      "url": "https://msk.interpreters.pro/ru/coms",
+      "reason": "DIRECTORY_WITH_UNVERIFIED_ADDRESS",
+      "note": "Присутствие в рубрике переводческих компаний — потенциальный классификационный след. Не подтверждены актуальность адреса, происхождение данных и выполненные проекты."
+    },
+    {
+      "url": "https://www.kuponika.ru/company/audio%2Dreclama/",
+      "reason": "UNVERIFIED_USER_REVIEWS_AND_STALE_LISTING",
+      "note": "Видны старые разнонаправленные отзывы и прежние адреса. Не использовать как оценку текущего качества, гарантии или повод к выборочной публикации; исторические отзывы не верифицированы."
+    },
+    {
+      "url": "https://businessmens.ru/article/kak-zarabotat-den-gi-v-internete",
+      "reason": "GENERIC_CATEGORY_EXAMPLE_POSSIBLE_DERIVATION",
+      "note": "Повторяет похожий список банков голосов, не установлена редакционная независимость от других обзоров. Не считать ещё одним проектным подтверждением."
+    }
+  ],
+  "policy": {
+    "canonical_case_registry_changed": false,
+    "external_profiles_modified": false,
+    "outreach_sent": false,
+    "site_modified": false,
+    "production": "HOLD",
+    "ai_answers_collected": 0,
+    "ai_citation_rate": null,
+    "link_attribute_verified": false,
+    "client_contract_verified": false,
+    "media_rights_verified": false,
+    "paid_checks_started": false
+  }
+}

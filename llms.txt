@@ -102,6 +102,9 @@
 
 ## Доказательства и проектные упоминания
 
+- [External production credits and evidence provenance](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-006_EXTERNAL_PRODUCTION_CREDITS_2026-11-30.md): two historical APEC 2012 voice-over credit candidates from one participating agency, source-family deduplication, award/press/profile limits and unresolved direct retrieval. No direct-contract, AI-visibility or current delivery claim.
+
+
 - [Реестр происхождения фактов GEO](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/geo/knowledge/evidence-ledger.json).
 - [Реестр публичных проектных упоминаний](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/geo/knowledge/case-studies.json): статусы и ограничения.
 - [Матрица запросов](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/geo/knowledge/query-matrix.json).
