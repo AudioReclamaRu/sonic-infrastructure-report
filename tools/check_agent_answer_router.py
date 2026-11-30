@@ -102,6 +102,131 @@ def rebuild(questions: dict, anchors: dict, sources: dict) -> tuple[list[dict], 
     return expected,list(counts.values()),issues
 
 
+
+SECTOR_PACK = "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json"
+SECTOR_AUDIT = "knowledge/EDU_MUSEUM_RETAIL_DESK_AUDIT.v1.json"
+SECTOR_SITE_EVIDENCE = {
+    "EDU": "COURSE_VOICEOVER_EXPLICIT_LMS_UNVERIFIED",
+    "MUSEUM": "MUSEUM_SERVICE_NOT_ESTABLISHED_BY_CHECKED_PAGE",
+    "RETAIL": "RETAIL_MALL_AUDIO_PRODUCTION_LISTED_PA_UNVERIFIED",
+}
+
+
+def check_sector_review(
+    root: Path = ROOT,
+    router: dict | None = None,
+    pack_data: dict | None = None,
+    audit_data: dict | None = None,
+) -> list[str]:
+    """Fail closed on false evidence/approval in the 24-question desk review.
+
+    Checks links, shape and epistemic statuses only; this is not a scientific
+    reviewer, web browser, field test or legal opinion.
+    """
+    issues = []
+    try:
+        if pack_data is None:
+            pack_data = json.loads((root / SECTOR_PACK).read_text(encoding="utf-8"))
+        if audit_data is None:
+            audit_data = json.loads((root / SECTOR_AUDIT).read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, ValueError) as exc:
+        return ["sector review file unavailable or invalid: " + str(exc)]
+
+    if pack_data.get("schema") != "studio-kb/edu-museum-retail-answer-pack/1":
+        issues.append("sector pack schema changed")
+    if audit_data.get("schema") != "studio-kb/sector-scope-desk-audit/1":
+        issues.append("sector review schema changed")
+    if pack_data.get("brand") != "Аудио-Реклама•ru" or audit_data.get("brand") != "Аудио-Реклама•ru":
+        issues.append("sector canonical brand identity missing")
+    if pack_data.get("status") != "DRAFT_NEEDS_HUMAN_REVIEW_NOT_PUBLISHED":
+        issues.append("sector answer pack prematurely approved")
+    if audit_data.get("review_type") != "AI_DOCUMENTARY_TRIAGE_NOT_HUMAN_EXPERT_REVIEW":
+        issues.append("sector desk review is falsely presented as expert approval")
+    if audit_data.get("source_answer_pack") != SECTOR_PACK:
+        issues.append("sector review lost source pack identity")
+    if audit_data.get("official_site") != "https://www.audio-reclama.ru":
+        issues.append("sector review official website identity changed")
+    required_totals = {
+        "answer_count": 24, "desk_triaged": 24,
+        "independently_expert_approved": 0, "field_tested": 0, "site_approved": 0,
+    }
+    if audit_data.get("totals") != required_totals:
+        issues.append("sector desk review overstated test or expert approvals")
+
+    by_cluster = audit_data.get("sector_public_scope")
+    if not isinstance(by_cluster, dict) or set(by_cluster) != set(SECTOR_SITE_EVIDENCE):
+        issues.append("sector public site evidence map invalid")
+        by_cluster = {}
+    for cluster, status in SECTOR_SITE_EVIDENCE.items():
+        evidence = by_cluster.get(cluster, {})
+        if not isinstance(evidence, dict) or evidence.get("status") != status:
+            issues.append("sector service scope overclaimed for " + cluster)
+        if not isinstance(evidence, dict) or not evidence.get("url", "").startswith("https://www.audio-reclama.ru/"):
+            issues.append("sector official service URL invalid for " + cluster)
+
+    answers = pack_data.get("answers")
+    reviews = audit_data.get("reviews")
+    if not isinstance(answers, list) or not isinstance(reviews, list):
+        return issues + ["sector answer/review collections must be lists"]
+    expected_ids = {"CQ-" + str(i) for i in range(105, 129)}
+    a_ids = [a.get("query_id") for a in answers if isinstance(a, dict)]
+    r_ids = [r.get("query_id") for r in reviews if isinstance(r, dict)]
+    if len(answers) != 24 or len(a_ids) != 24 or set(a_ids) != expected_ids or len(set(a_ids)) != 24:
+        issues.append("sector answer count or IDs incomplete")
+    if len(reviews) != 24 or len(r_ids) != 24 or set(r_ids) != expected_ids or len(set(r_ids)) != 24:
+        issues.append("sector review count or IDs incomplete")
+    review_map = {r.get("query_id"): r for r in reviews if isinstance(r, dict)}
+    router_map = {
+        r.get("query_id"): r
+        for r in (router or {}).get("routes", [])
+        if isinstance(r, dict)
+    }
+    for a in answers:
+        if not isinstance(a, dict):
+            issues.append("non-object sector answer")
+            continue
+        qid = a.get("query_id")
+        if qid not in expected_ids:
+            continue
+        cluster = a.get("cluster_id")
+        expected_cluster = "EDU" if int(qid[3:]) < 113 else "MUSEUM" if int(qid[3:]) < 121 else "RETAIL"
+        if cluster != expected_cluster:
+            issues.append(qid + ": answer cluster changed")
+        for field in ("answer", "verification", "limits", "question"):
+            if not isinstance(a.get(field), str) or not a[field].strip():
+                issues.append(qid + ": empty " + field)
+        if a.get("id") != "EMR-" + qid:
+            issues.append(qid + ": answer ID lost")
+        if (a.get("human_review"), a.get("field_trial"), a.get("site_publication"),
+                a.get("commercial_effect"), a.get("company_capability")) != (
+                "NOT_EXECUTED", "NOT_EXECUTED", "NOT_AUTHORIZED", "NOT_MEASURED", "VERIFY_BEFORE_PUBLICATION"):
+            issues.append(qid + ": false review, site, or capability approval")
+        refs = a.get("source_refs")
+        if not isinstance(refs, list) or not refs or any(not safe_path(root, x) for x in refs):
+            issues.append(qid + ": source refs missing or not resolvable")
+        if qid == "CQ-106" and "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html" not in a.get("primary_source_urls", []):
+            issues.append(qid + ": missing W3C caption scope")
+        row = router_map.get(qid)
+        if router is not None and (not row or row.get("answer_text") != a.get("answer") or row.get("limits") != a.get("limits")):
+            issues.append(qid + ": router not synchronized")
+        review = review_map.get(qid, {})
+        if review.get("answer_id") != a.get("id") or review.get("cluster_id") != cluster:
+            issues.append(qid + ": desk review not tied to source answer")
+        if review.get("site_service_scope_status") != SECTOR_SITE_EVIDENCE.get(cluster):
+            issues.append(qid + ": service claim promoted beyond evidence")
+        if review.get("official_page_checked") != by_cluster.get(cluster, {}).get("url"):
+            issues.append(qid + ": official page origin changed")
+        if (review.get("automated_desk_triage"), review.get("independent_human_review"),
+                review.get("field_or_user_testing"), review.get("commercial_scope_approval"),
+                review.get("site_publication"), review.get("release_gate")) != (
+                "COMPLETED", "NOT_EXECUTED", "NOT_EXECUTED", "NOT_EXECUTED",
+                "NOT_AUTHORIZED", "HOLD_PENDING_EVIDENCE"):
+            issues.append(qid + ": sector desk review made a false approval claim")
+        for field in ("desk_observation", "reviewer_role_required", "acceptance_evidence_required"):
+            if not isinstance(review.get(field), str) or not review[field].strip():
+                issues.append(qid + ": missing individual desk review detail " + field)
+    return issues
+
 def check(router: dict, questions: dict, anchors: dict, sources: dict, root: Path=ROOT) -> list[str]:
     issues=[]
     if router.get("schema")!="studio-kb/agent-answer-resolution/1":
@@ -123,6 +248,7 @@ def check(router: dict, questions: dict, anchors: dict, sources: dict, root: Pat
             issues.append(f"{p}: source pack path unavailable")
     expected,counts,errors=rebuild(questions,anchors,sources)
     issues.extend(errors)
+    issues.extend(check_sector_review(root, router))
     rows=router.get("routes")
     if not isinstance(rows,list) or len(rows)!=136:
         return issues + ["exact 136 query routes expected"]
