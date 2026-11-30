@@ -105,6 +105,17 @@ def validate(root: Path = ROOT, sources=None) -> list[str]:
         for term in MUST_RETAIN[ident]:
             if term not in check_text:
                 errors.append(f"{ident}: required counter-evidence missing: {term}")
+        negative_rules = {
+            "PSY-P11": ("decreased", "improved"),
+            "PSY-P13": ("null attractiveness", "non-significant"),
+            "PSY-P19": ("not establish", "not justify"),
+            "PSY-P23": ("no statistically significant",),
+            "PSY-P24": ("size condition was null", "could not exclude"),
+        }
+        negative_text = r.get("negative_or_null_finding", "").lower()
+        for term in negative_rules.get(ident, ()):
+            if term not in negative_text:
+                errors.append(f"{ident}: mandatory negative-result disclosure missing: {term}")
         if r.get("scientific_status") != "PARTIAL_SOURCE_REVIEW_NOT_PEER_SIGNOFF":
             errors.append(f"{ident}: unsupported scientific certification")
         if access.startswith("OPEN_ACCESS_ORIGINAL"):
