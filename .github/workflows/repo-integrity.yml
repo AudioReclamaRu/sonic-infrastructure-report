@@ -110,3 +110,8 @@ jobs:
         run: |
           python tools/check_attention_translation.py validate
           python -m unittest tools.tests.test_attention_translation -v
+
+      - name: Owner Dzen 116/172 discovery integrity
+        run: |
+          python tools/check_dzen_discovery_index.py validate
+          python -m unittest tools.tests.test_dzen_discovery_index -v
