@@ -1,0 +1,557 @@
+{
+  "schema": "studio-kb/buyer-audiobook-radio-script/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "studio",
+  "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+  "priority_source": "research/attention/ATTENTION_PRIORITY_QUEUE_2026-11-30.json",
+  "query_source": "research/authority/EXPERT_QUERY_COVERAGE_2026-11-30.json",
+  "audience": "Qualified order intent and adjacent production knowledge; GSC page impressions are not proof of purchase",
+  "legal_claims": "NO_LEGAL_ADVICE",
+  "pricing": "NO_FIXED_PRICE_2026_CLAIM",
+  "sources": [
+    {
+      "id": "S-PRODUCTION",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "locator": "guides/audio-advertising-production.md or guides/audiobook-production.md",
+      "url": null,
+      "scope": "Рекомендуемая организация производства, не научное исследование и не универсальный договор",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "GITHUB_REPOSITORY_DOC",
+      "local_paths": [
+        "guides/audiobook-production.md",
+        "guides/audio-advertising-production.md"
+      ]
+    },
+    {
+      "id": "S-SPEECH",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "locator": "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+      "url": null,
+      "scope": "Редакторский контроль устной речи до записи",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "GITHUB_REPOSITORY_DOC",
+      "local_paths": [
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ]
+    },
+    {
+      "id": "S-QC",
+      "kind": "INTERNAL_PROPOSED_METHOD",
+      "locator": "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+      "url": null,
+      "scope": "Контроль содержательного и технического экспортного файла",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "GITHUB_REPOSITORY_DOC",
+      "local_paths": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ]
+    },
+    {
+      "id": "P-W3C-AUDIOBOOKS",
+      "kind": "PRIMARY_PUBLIC_STANDARD",
+      "locator": "W3C Audiobooks Recommendation, §§4.2, 5.2, 5.6, 5.7",
+      "url": "https://www.w3.org/TR/audiobooks/",
+      "scope": "Стандарт веб-публикации аудиокниг и упорядоченных ресурсов; не тарифный/всеформатный стандарт для любой платформы",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "OFFICIAL_PUBLIC_PAGE_AND_SUMMARY",
+      "local_paths": []
+    },
+    {
+      "id": "P-BS1770",
+      "kind": "PRIMARY_PUBLIC_STANDARD",
+      "locator": "ITU-R BS.1770-5 (11/2023), Recommendation title and scope",
+      "url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+      "scope": "Алгоритм loudness и true-peak, не target delivery конкретного издателя/радиостанции",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "OFFICIAL_PUBLIC_PAGE_AND_SUMMARY",
+      "local_paths": []
+    },
+    {
+      "id": "P-EBUR128",
+      "kind": "PRIMARY_PUBLIC_STANDARD",
+      "locator": "EBU R 128 Version 5.0 (November 2023)",
+      "url": "https://tech.ebu.ch/publications/r128",
+      "scope": "EBU broadcast loudness; не единый лимит цифровых платформ",
+      "source_checked_on": "2026-11-30",
+      "check_extent": "OFFICIAL_PUBLIC_PAGE_AND_SUMMARY",
+      "local_paths": []
+    }
+  ],
+  "answers": [
+    {
+      "id": "BRS-CQ-097",
+      "query_id": "CQ-097",
+      "cluster_id": "BOOK",
+      "source_query": "как подготовить рукопись к записи аудиокниги",
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question": "Как подготовить рукопись к записи аудиокниги?",
+      "answer": "Зафиксируйте окончательную редакцию рукописи, оглавление, правила чтения сносок, таблиц и сокращений. Дайте диктору произносительный словарь и разметку мест, где чтение текста требует редакторского решения. Всякая правка после согласования исходника должна попадать в журнал редакций.",
+      "verification": "Сверить утверждённые версии глав с идентификаторами записи, списком имен и правками.",
+      "limits": "Не объявлять подготовку рукописи юридической экспертизой её прав.",
+      "source_refs": [
+        "S-PRODUCTION",
+        "P-W3C-AUDIOBOOKS"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-098",
+      "query_id": "CQ-098",
+      "cluster_id": "BOOK",
+      "source_query": "зачем нужен редактор произношения имён в книге",
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question": "Зачем нужен редактор произношения имён в аудиокниге?",
+      "answer": "Один и тот же антропоним, топоним или термин должен одинаково звучать между главами и сессиями. Редактор отмечает ударение, локаль и допустимые варианты до записи; трудные случаи решаются с правообладателем или профильным консультантом.",
+      "verification": "Провести выборочную проверку всех употреблений по словарю и журналу дублей.",
+      "limits": "Редактор не гарантирует универсальное произношение спорных исторических имён.",
+      "source_refs": [
+        "S-SPEECH"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-099",
+      "query_id": "CQ-099",
+      "cluster_id": "BOOK",
+      "source_query": "как не потерять единый голос между главами",
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question": "Как сохранить единый голос между главами?",
+      "answer": "Сохраняйте референс ранней сессии, положение и цепочку микрофона, режиссёрские установки, темп и манеру речи. Согласованность контролируется прослушиванием произвольно выбранных переходов между главами; измерения громкости дополняют, но не заменяют эту проверку.",
+      "verification": "Прослушать переходы между не соседними сессиями, проверить тембр и читательские интонации.",
+      "limits": "Совпадение LUFS само по себе не означает одинаковый тембр.",
+      "source_refs": [
+        "S-PRODUCTION"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-100",
+      "query_id": "CQ-100",
+      "cluster_id": "BOOK",
+      "source_query": "как организовать исправления после записи книги",
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question": "Как организовать исправления после записи книги?",
+      "answer": "Каждую правку связывайте с номером главы, таймкодом, словом из исходника, типом ошибки, дублем и статусом согласования. После вставки перепроверьте стык и конечный экспорт, не только фразу, которую перезаписали.",
+      "verification": "По patch-list сверить исходную и конечную версию; выбрать случайные исправленные стыки.",
+      "limits": "Не обещать нулевые ошибки без фактической вычитки каждого файла.",
+      "source_refs": [
+        "S-QC"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-101",
+      "query_id": "CQ-101",
+      "cluster_id": "BOOK",
+      "source_query": "как нормировать громкость длинной аудиокниги",
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question": "Как нормировать громкость длинной аудиокниги?",
+      "answer": "Сначала запросите технические требования конкретного издателя или платформы. Измерьте loudness, true peak, и равномерность глав, но нормируйте по их целевой спецификации, а не по произвольно выбранной эфирной цели: ITU-R BS.1770 описывает измерение, а EBU R 128 — вещательную нормализацию.",
+      "verification": "Проверить целевой профиль, измеренные параметры каждой главы и финальные экспортированные файлы.",
+      "limits": "−23 LUFS из EBU R 128 не является универсальной нормой для аудиокниг.",
+      "source_refs": [
+        "S-QC",
+        "P-BS1770",
+        "P-EBUR128"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-102",
+      "query_id": "CQ-102",
+      "cluster_id": "BOOK",
+      "source_query": "можно ли публиковать фрагмент аудиокниги на сайте",
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question": "Можно ли размещать фрагмент аудиокниги в портфолио студии?",
+      "answer": "Только когда проверены применимые права и разрешения на исходное произведение, конкретную запись и публичное использование отрывка. Производственный договор сам по себе не означает неограниченного разрешения на публикацию в портфолио.",
+      "verification": "Зафиксировать письменные разрешения, площадки, фрагмент, срок и право на демонстрацию.",
+      "limits": "Это контрольный список договорной проверки, не индивидуальное юридическое заключение.",
+      "source_refs": [
+        "S-PRODUCTION"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-103",
+      "query_id": "CQ-103",
+      "cluster_id": "BOOK",
+      "source_query": "как избежать усталости слушателя в длинной речи",
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question": "Как снизить утомляемость от длительного слушания?",
+      "answer": "В длинной речевой форме особенно важны стабильный тембр, понятная дикция, естественные паузы и отсутствие раздражающих монтажных артефактов. Настройте референс главы и проводите добровольные прослушивания образцов на обычных устройствах.",
+      "verification": "Оценить комфорт, понимание и монтажные переходы при равных условиях громкости.",
+      "limits": "Нет одной частоты EQ, гарантированно устраняющей усталость у всех слушателей.",
+      "source_refs": [
+        "S-QC"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-104",
+      "query_id": "CQ-104",
+      "cluster_id": "BOOK",
+      "source_query": "чем аудиокнига отличается от аудиоспектакля",
+      "public_service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question": "Чем аудиокнига отличается от аудиоспектакля?",
+      "answer": "Аудиокнига прежде всего организована вокруг чтения произведения; аудиоспектакль может включать несколько актёров, диалоговую режиссуру, драматургию сцен, музыку и эффекты. От этого зависят бюджет, время производства, права на музыку, число ролей и требуемые исходники.",
+      "verification": "Сравнить согласованный сценарий, число ролей и требования к финальному продукту.",
+      "limits": "Договорное наименование и классификация на площадке могут отличаться; не путать жанр со стандартом W3C Audiobooks.",
+      "source_refs": [
+        "S-PRODUCTION",
+        "P-W3C-AUDIOBOOKS"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-001",
+      "query_id": "CQ-001",
+      "cluster_id": "RAD",
+      "source_query": "как сделать радиоролик, который поймут с первого раза",
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question": "Как сделать радиоролик, который поймут с первого раза?",
+      "answer": "В начале брифа запишите одно целевое сообщение: кто предлагает что, для кого и какое следующее действие ожидается. Уберите второстепенные подробности, обеспечьте слышимость ключевых слов и проверьте после одного добровольного прослушивания, что слушатель воспроизвёл основную мысль.",
+      "verification": "Проверить свободный пересказ оффера и бренда, а не только субъективную оценку красивого звука.",
+      "limits": "Запоминаемость конкретного ролика не доказывает рост продаж; собственные испытания ещё не проведены.",
+      "source_refs": [
+        "S-PRODUCTION"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-002",
+      "query_id": "CQ-002",
+      "cluster_id": "RAD",
+      "source_query": "какой длины должен быть рекламный аудиоролик",
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question": "Какой длины должен быть рекламный аудиоролик?",
+      "answer": "Хронометраж определяется требованиями размещения и задачей ролика. Оценивать его нужно контрольным прочтением с паузами, музыкой и обязательными формулировками; число букв или стандартная скорость чтения не гарантируют итоговой длительности.",
+      "verification": "Записать тестовую подачу, измерить длительность с пэкшотом и проверить спецификацию площадки.",
+      "limits": "Не утверждать, что всем рекламодателям всегда подходят 15, 20 или 30 секунд.",
+      "source_refs": [
+        "S-SPEECH"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-003",
+      "query_id": "CQ-003",
+      "cluster_id": "RAD",
+      "source_query": "нужен ли диктор или можно сделать музыкальную рекламу",
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question": "Нужен ли диктор, или можно сделать музыкальную рекламу?",
+      "answer": "Возможны обе формы: музыка, фирменный звук, шумовая сцена и речь решают разные коммуникативные задачи. Выбор зависит от узнаваемости бренда, содержания сообщения и контекста размещения; без слов сложнее передать новую цену, адрес или юридически значимый текст.",
+      "verification": "На нескольких вариантах проверить узнавание бренда и правильное понимание оффера.",
+      "limits": "Не приписывать конкретному варианту более высокую конверсию без контролируемых измерений.",
+      "source_refs": [
+        "S-PRODUCTION"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-004",
+      "query_id": "CQ-004",
+      "cluster_id": "RAD",
+      "source_query": "чем информационный ролик отличается от постановочного",
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question": "Чем информационный аудиоролик отличается от постановочного?",
+      "answer": "Информационный формат ставит в центр ясность фактов и логическую последовательность; постановочный строит ситуацию с персонажами, действием, музыкальным или шумовым оформлением. Приёмка обоих обязана проверять смысл, но у постановочного добавляются роли, режиссура, монтаж сцен и права на дополнительные материалы.",
+      "verification": "Сопоставить тип сценария, число реплик, ассеты, согласования и реальный результат.",
+      "limits": "Граница жанров условна, а не юридическая классификация рекламы.",
+      "source_refs": [
+        "S-PRODUCTION"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-005",
+      "query_id": "CQ-005",
+      "cluster_id": "RAD",
+      "source_query": "как звучит хороший финальный пэкшот в рекламе",
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question": "Как проверить финальный пэкшот в рекламе?",
+      "answer": "Пэкшот должен сохранить различимые название бренда, ключевое предложение и призыв, если они предусмотрены сценарием. Нельзя позволять музыкальному акценту, компрессии или укороченной паузе скрывать важные слова в концовке.",
+      "verification": "Сверить пэкшот с утверждённым текстом и провести пробное прослушивание на разных устройствах.",
+      "limits": "Не обещать идеальное запоминание одной только эквализацией.",
+      "source_refs": [
+        "S-QC"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-006",
+      "query_id": "CQ-006",
+      "cluster_id": "RAD",
+      "source_query": "как готовить радиорекламу под эфирные требования",
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question": "Как подготовить радиорекламу под эфирные требования?",
+      "answer": "До мастеринга получите точную спецификацию конкретного вещателя: формат, каналы, длительность, допустимую громкость и пики, контейнер и метаданные. Измерения могут опираться на ITU-R BS.1770; EBU R 128 относится к вещательному контексту, но не отменяет требований получателя.",
+      "verification": "Сопоставить фактический финальный экспорт с письмом или технической спецификацией станции.",
+      "limits": "Не считать любую радиостанцию автоматически работающей по −23 LUFS или одинаковому true peak.",
+      "source_refs": [
+        "S-QC",
+        "P-EBUR128",
+        "P-BS1770"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-007",
+      "query_id": "CQ-007",
+      "cluster_id": "RAD",
+      "source_query": "почему рекламный ролик звучит тихо после эфира",
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question": "Почему рекламный ролик может звучать тише после эфира?",
+      "answer": "Вещатель или платформа могут менять громкость и динамику при подготовке и воспроизведении контента. Отдельно влияют мастер-файл, передающий тракт, уровень устройства и субъективный баланс частот. До вывода о причине нужна запись фактического выхода или технический отчёт оператора.",
+      "verification": "Сравнить исходный файл и доступный снятый выход по уровням, динамике и целевому профилю.",
+      "limits": "Без фактического тракта нельзя утверждать, что снижение вызвано именно нормализацией, кодеком или компрессией станции.",
+      "source_refs": [
+        "S-QC",
+        "P-BS1770"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-008",
+      "query_id": "CQ-008",
+      "cluster_id": "RAD",
+      "source_query": "что проверять перед сдачей радиоролика",
+      "public_service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question": "Что проверять перед сдачей радиоролика?",
+      "answer": "Проверьте утверждённый текст и ударения, хронометраж, рекламные юридические ограничения, права на музыку и голоса, целевую спецификацию, loudness и true peak при необходимости, отсутствие щелчков и корректность конечного файла. Принять следует воспроизводимый экспорт, а не сессию проекта.",
+      "verification": "Оформить delivery checklist с фактическим именем, хешем, длительностью и прослушанным итоговым файлом.",
+      "limits": "Прохождение цифровой проверки не заменяет юридическое или содержательное согласование.",
+      "source_refs": [
+        "S-QC"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-009",
+      "query_id": "CQ-009",
+      "cluster_id": "SCR",
+      "source_query": "как написать сценарий радиорекламы без воды",
+      "public_service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question": "Как написать сценарий радиорекламы без воды?",
+      "answer": "Сначала определите единственную мысль, которую необходимо сохранить, затем напишите произносимый текст и прочитайте его вслух. Всё, что не меняет понимание оффера и действия, кандидат на сокращение. Уточнения и оговорки удалять нельзя, если их требует согласованный бриф.",
+      "verification": "Контрольное прочтение и проверка свободного пересказа, затем сверка обязательных условий.",
+      "limits": "Краткость не даёт разрешения скрывать существенные сведения о товаре.",
+      "source_refs": [
+        "S-SPEECH"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-010",
+      "query_id": "CQ-010",
+      "cluster_id": "SCR",
+      "source_query": "сколько слов поместится в 20 секунд озвучки",
+      "public_service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question": "Сколько слов помещается в 20 секунд озвучки?",
+      "answer": "Нет универсального числа: оно зависит от языка, интонации, сложности имён и цифр, количества смысловых пауз и финальной звуковой конструкции. Сначала измеряют пробную актёрскую подачу конкретного текста, затем адаптируют редакцию под заданное окно.",
+      "verification": "Считать длительность реальной контрольной записи вместе с пэкшотом и обязательными паузами.",
+      "limits": "Нельзя обещать хронометраж по одному количеству слов или символов.",
+      "source_refs": [
+        "S-SPEECH"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-011",
+      "query_id": "CQ-011",
+      "cluster_id": "SCR",
+      "source_query": "как вписать юридическую оговорку в короткий ролик",
+      "public_service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question": "Как поместить юридическую оговорку в короткий ролик?",
+      "answer": "До записи согласуйте формулировку с ответственным за содержание и правовую проверку. Если оговорка объективно не помещается и остаётся разборчивой, пересмотрите сценарий или формат размещения, а не ускоряйте её до потери понимания.",
+      "verification": "Выполнить контрольную запись оговорки, измерить длительность и проверить смысловую разборчивость.",
+      "limits": "Студия не заменяет юриста и не может самостоятельно снять обязательную правовую формулировку.",
+      "source_refs": [
+        "S-SPEECH"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-012",
+      "query_id": "CQ-012",
+      "cluster_id": "SCR",
+      "source_query": "когда нужен сценарист для простого аудио",
+      "public_service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question": "Когда нужен сценарист для простого аудио?",
+      "answer": "Если заказчику уже известны точный текст, аудитория, тон и действие, может хватить редакторской подготовки к записи. Сценарист нужен, когда требуется сформулировать предложение, собрать драматургию и выстроить последовательность сообщения. Решение принимают по конкретному брифу, не по длине ролика.",
+      "verification": "Сопоставить входные материалы с необходимыми работами: текст, смысл, роли, реплики, адаптация.",
+      "limits": "Нельзя считать любую запись автоматически заказом полного креативного сценария.",
+      "source_refs": [
+        "S-PRODUCTION"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-013",
+      "query_id": "CQ-013",
+      "cluster_id": "SCR",
+      "source_query": "как передать одно предложение разными интонациями",
+      "public_service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question": "Как передать одно предложение разными интонациями?",
+      "answer": "Задайте диктору контекст адресата, цель реплики, смысловое ударение и отношение персонажа. Запишите несколько вариантов с одинаковым текстом и разной режиссёрской задачей, затем сравните их при близких уровнях громкости.",
+      "verification": "Проверить, слышат ли редакторы/клиент нужное смысловое различие без подсказки.",
+      "limits": "Тональность сама по себе не гарантирует доверие, симпатию или продажи.",
+      "source_refs": [
+        "S-SPEECH"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-014",
+      "query_id": "CQ-014",
+      "cluster_id": "SCR",
+      "source_query": "как выбрать начало ролика, чтобы не потерять смысл",
+      "public_service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question": "Как выбрать начало рекламного ролика, чтобы не потерять смысл?",
+      "answer": "В первой фразе обозначьте ситуацию или вопрос, ради которого слушатель должен остаться, но не оттягивайте название предложения настолько, что основное сообщение пропадает. Оценивайте начало вместе с концовкой и музыкой, а не отдельным эффектным звуком.",
+      "verification": "Сравнить два вступления на одной смысловой задаче с оценкой понимания полного ролика.",
+      "limits": "Захват внимания не равен пониманию, а намеренно пугающие сигналы не входят в безопасный метод.",
+      "source_refs": [
+        "S-PRODUCTION"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-015",
+      "query_id": "CQ-015",
+      "cluster_id": "SCR",
+      "source_query": "какие ошибки делают в тексте для автоответчика",
+      "public_service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question": "Какие ошибки делают в тексте автоответчика?",
+      "answer": "Частые проектные ошибки — слишком длинное вступление, отсутствие понятного следующего действия, сложные номера и сокращения без пауз, неверные часы работы или обещание соединения, которого нет. Редактура нужна ещё до записи.",
+      "verification": "Проверить реальный маршрут звонка, актуальность контактов, время работы и доступный способ ответа.",
+      "limits": "Не утверждать, что студия сама настроила АТС по одному заказу текста.",
+      "source_refs": [
+        "S-SPEECH"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    },
+    {
+      "id": "BRS-CQ-016",
+      "query_id": "CQ-016",
+      "cluster_id": "SCR",
+      "source_query": "как согласовать финальный текст до записи диктора",
+      "public_service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question": "Как утвердить финальный текст до записи диктора?",
+      "answer": "Создайте версию сценария с устойчивым номером, отдельным списком имён/чисел/ударений, правовой отметкой и ответственным за согласование. Перед записью заморозьте текст для выбранной локали; любое изменение оформляйте новой версией.",
+      "verification": "Сверить итоговую запись по script_revision, просмотреть историю внесённых правок.",
+      "limits": "Предложенная процедура — методика, а не доказательство конкретного регламента каждого прошлогоднего заказа.",
+      "source_refs": [
+        "S-SPEECH"
+      ],
+      "human_review": "NOT_EXECUTED",
+      "experiment": "NOT_EXECUTED",
+      "site_publication": "NOT_AUTHORIZED",
+      "claim_kind": "EDITORIAL_PRODUCTION_METHOD",
+      "current_price_claim": false
+    }
+  ],
+  "release_gate": "KNOWLEDGE_ONLY_NO_SITE_OR_PAGES_DEPLOY",
+  "qa": {
+    "expected_answers": 24,
+    "expected_clusters": [
+      "BOOK",
+      "RAD",
+      "SCR"
+    ],
+    "matched_existing_query_ids": 24,
+    "source_level": "official standard landing pages and internal proposed methods; no human listening studies performed"
+  }
+}

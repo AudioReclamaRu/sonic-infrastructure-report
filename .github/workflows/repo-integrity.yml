@@ -125,3 +125,8 @@ jobs:
         run: |
           python tools/check_editorial_live_sources.py validate
           python -m unittest tools.tests.test_editorial_live_sources -v
+
+      - name: Buyer audiobook / radio / script knowledge
+        run: |
+          python tools/check_buyer_knowledge.py validate
+          python -m unittest tools.tests.test_buyer_knowledge -v
