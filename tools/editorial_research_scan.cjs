@@ -275,8 +275,11 @@ function collectResearch(plan,receipts){
     if(!r)continue;
     if(!utcStamp(r.observed_at_utc)||r.observed_at_utc.slice(0,10)<plan.day){a.status="INVALID_RECEIPT_TIME";continue}
     a.observed_at_utc=r.observed_at_utc;
+    if(typeof r.diagnostic==="string"&&/^[A-Z_]{1,80}$/.test(r.diagnostic))a.provider_diagnostic=r.diagnostic;
+    if(Number.isInteger(r.http_status)&&r.http_status>=100&&r.http_status<=599)a.http_status=r.http_status;
+    if(Number.isInteger(r.curl_exit)&&r.curl_exit>=0&&r.curl_exit<=255)a.curl_exit=r.curl_exit;
     if(r.transport!=="OK"){
-      a.status=["FAILED","TIMED_OUT","INVALID_RESPONSE"].includes(r.transport)?r.transport:"INVALID_TRANSPORT_STATUS";
+      a.status=["FAILED","TIMED_OUT","INVALID_RESPONSE","HTTP_ERROR"].includes(r.transport)?r.transport:"INVALID_TRANSPORT_STATUS";
       continue;
     }
     if(!Array.isArray(r.rows)||r.rows.length>q.max_results){a.status="INVALID_RESULT_COUNT";continue}
@@ -359,6 +362,104 @@ function selfTest(){
  return tests;
 }
 
+function parseSearchTransport(v,q){
+  const reject=(status,diagnostic,http_status=null,curl_exit=null)=>({transport:status,rows:[],diagnostic,http_status,curl_exit});
+  if(!v||v.schema!=="kg-search-transport/1"||v.origin!=="NATIVE_TRANSPORT"||v.provider!=="duckduckgo-html"||v.query!==q.query||!Number.isInteger(q.max_results)||q.max_results<1||q.max_results>5)return reject("INVALID_RESPONSE","ENVELOPE_IDENTITY");
+  const http=v.http_status===null?null:v.http_status,exit=v.curl_exit===null?null:v.curl_exit;
+  if((http!==null&&(!Number.isInteger(http)||http<100||http>599))||(exit!==null&&(!Number.isInteger(exit)||exit<0||exit>255)))return reject("INVALID_RESPONSE","INVALID_STATUS_FIELDS");
+  const bad=(s,d)=>reject(s,d,http,exit);
+  if(v.status==="TIMED_OUT"&&exit===28&&v.html===null)return bad("TIMED_OUT","CURL_TIMEOUT");
+  if(v.status==="HTTP_ERROR"&&exit===0&&http!==null&&http!==200&&v.html===null)return bad("HTTP_ERROR","HTTP_NON_200");
+  if(v.status==="FAILED"&&exit!==0&&v.html===null)return bad("FAILED","TRANSPORT_FAILED");
+  if(v.status==="INVALID_RESPONSE"&&v.html===null)return bad("INVALID_RESPONSE","TRANSPORT_INVALID_RESPONSE");
+  if(v.status!=="HTTP_OK_UNPARSED"||http!==200||exit!==0||typeof v.html!=="string"||!v.html.trim()||v.html.length>524288||v.html.includes("\uFFFD"))return bad("INVALID_RESPONSE","INCONSISTENT_SUCCESS");
+  const html=v.html;
+  if(/<form\b[^>]*(?:anomaly\.js|captcha)[^>]*>|id\s*=\s*["']anomaly-modal["']/i.test(html))return bad("INVALID_RESPONSE","CHALLENGE_PAGE");
+  // A conservative, bounded parser for the provider's expected markup, NOT a
+  // general HTML parser. Unsupported/ambiguous layouts fail closed.
+  const decode=s=>s.replace(/&(#x[0-9a-f]{1,6}|#\d{1,7}|amp|quot|apos|lt|gt|nbsp);/gi,(m,k)=>{
+    const named={amp:"&",quot:'"',apos:"'",lt:"<",gt:">",nbsp:" "};k=k.toLowerCase();
+    if(k[0]!=="#")return named[k]??m;
+    const n=k[1]==="x"?parseInt(k.slice(2),16):Number(k.slice(1));
+    return Number.isInteger(n)&&n>0&&n<=0x10ffff&&(n<0xd800||n>0xdfff)?String.fromCodePoint(n):"\uFFFD";
+  });
+  const clean=s=>decode(s.replace(/<[^>]*>/g," ")).replace(/\s+/g," ").trim();
+  const attr=(s,k)=>{
+    const re=new RegExp("(?:^|\\s)"+k+"\\s*=\\s*(?:\"([^\"]*)\"|'([^']*)')","gi"),a=[...s.matchAll(re)];
+    return a.length===1?decode(a[0][1]??a[0][2]):null;
+  };
+  const classes=s=>(attr(s,"class")??"").split(/\s+/);
+  const target=s=>{
+    if(typeof s!=="string")return null;
+    const wrapper=/^(?:https:\/\/|\/\/)duckduckgo\.com\/l\/\?([^#]+)$/i.exec(s);
+    if(wrapper){
+      const params=wrapper[1].split("&").filter(x=>x.startsWith("uddg="));
+      if(params.length!==1)return null;
+      try{s=decodeURIComponent(params[0].slice(5).replace(/\+/g," "));}catch{return null;}
+    }
+    if(!/^https?:\/\/[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?(?::[0-9]{1,5})?(?:[/?#][^\s\\<>]*)?$/i.test(s)||s.length>4096||s.includes("\uFFFD"))return null;
+    return s;
+  };
+  const markers=[...html.matchAll(/<div\b([^>]{0,4000})>/gi)].filter(m=>classes(m[1]).includes("result"));
+  const empty=[...html.matchAll(/<(?:div|p)\b([^>]{0,4000})>/gi)].some(m=>classes(m[1]).includes("no-results"));
+  if(!markers.length)return empty?{transport:"OK",rows:[],diagnostic:"EXPLICIT_EMPTY_UNVERIFIED",http_status:http,curl_exit:exit}:bad("INVALID_RESPONSE","UNRECOGNIZED_LAYOUT");
+  if(empty||markers.length>100)return bad("INVALID_RESPONSE","AMBIGUOUS_LAYOUT");
+  const rows=[];
+  for(let i=0;i<markers.length;i++){
+    const m=markers[i];
+    if(classes(m[1]).includes("result--ad"))continue;
+    const chunk=html.slice(m.index+m[0].length,i+1<markers.length?markers[i+1].index:html.length);
+    const links=[...chunk.matchAll(/<a\b([^>]{0,4000})>([\s\S]*?)<\/a\s*>/gi)];
+    const titles=links.filter(a=>classes(a[1]).includes("result__a"));
+    const snippets=links.filter(a=>classes(a[1]).includes("result__snippet"));
+    if(titles.length!==1||snippets.length>1)return bad("INVALID_RESPONSE","AMBIGUOUS_RESULT_BLOCK");
+    const title=clean(titles[0][2]),url=target(attr(titles[0][1],"href")),snippet=snippets.length?clean(snippets[0][2]):"";
+    if(!url||!title||title.length>2000||snippet.length>12000||title.includes("\uFFFD")||snippet.includes("\uFFFD"))return bad("INVALID_RESPONSE","INVALID_RESULT_BLOCK");
+    rows.push({url,title,snippet});
+  }
+  if(!rows.length)return bad("INVALID_RESPONSE","NO_ORGANIC_RESULTS");
+  return {transport:"OK",rows:rows.slice(0,q.max_results),diagnostic:"RESULT_BLOCKS_PARSED_UNVERIFIED",http_status:http,curl_exit:exit};
+}
+
+function transportSelfTest(){
+  const tests=[],test=(n,fn)=>{if(!fn())throw Error("FAIL transport "+n);tests.push(n)};
+  const q={query:"声 우",max_results:5};
+  const item=(u,t,s)=>'<div class="result results_links"><a href="'+u+'" class="result__a">'+t+'</a>'+(s===null?"":'<a class="result__snippet" href="'+u+'">'+s+'</a>')+'</div>';
+  const html=item("https://example.org/a","A",null)+item("https://example.org/b","B","Second &amp; text");
+  const v={schema:"kg-search-transport/1",origin:"NATIVE_TRANSPORT",provider:"duckduckgo-html",query:q.query,curl_exit:0,http_status:200,status:"HTTP_OK_UNPARSED",html};
+  const run=(o={},qq=q)=>parseSearchTransport({...v,...o},qq);
+  test("missing snippet does not shift next result",()=>{const r=run();return r.transport==="OK"&&r.rows.length===2&&r.rows[0].snippet===""&&r.rows[1].snippet==="Second & text"});
+  test("preserve query and bound rows",()=>run({}, {...q,max_results:1}).rows.length===1);
+  test("mismatched query rejected",()=>run({query:"other"}).diagnostic==="ENVELOPE_IDENTITY");
+  test("legacy payload rejected",()=>parseSearchTransport({provider:"duckduckgo-html",query:q.query,results:[]},q).transport==="INVALID_RESPONSE");
+  test("fixture origin not accepted",()=>run({origin:"FIXTURE"}).transport==="INVALID_RESPONSE");
+  test("nonzero curl exit not successful",()=>run({curl_exit:7}).transport==="INVALID_RESPONSE");
+  test("native timeout explicit",()=>run({curl_exit:28,http_status:null,status:"TIMED_OUT",html:null}).transport==="TIMED_OUT");
+  test("native failure explicit",()=>run({curl_exit:7,http_status:null,status:"FAILED",html:null}).transport==="FAILED");
+  test("http denial not empty",()=>{const r=run({http_status:403,status:"HTTP_ERROR",html:null});return r.transport==="HTTP_ERROR"&&r.http_status===403});
+  test("rate limit distinct http",()=>run({http_status:429,status:"HTTP_ERROR",html:null}).http_status===429);
+  test("redirect not followed",()=>run({http_status:302,status:"HTTP_ERROR",html:null}).transport==="HTTP_ERROR");
+  test("challenge not empty",()=>run({html:'<form action="/anomaly.js"></form><div class="no-results"></div>'}).diagnostic==="CHALLENGE_PAGE");
+  test("arbitrary html not no results",()=>run({html:"<html>OK</html>"}).diagnostic==="UNRECOGNIZED_LAYOUT");
+  test("explicit empty remains unverified",()=>run({html:'<div class="no-results">No results</div>'}).diagnostic==="EXPLICIT_EMPTY_UNVERIFIED");
+  test("malformed status fields rejected",()=>run({http_status:"200"}).diagnostic==="INVALID_STATUS_FIELDS");
+  test("empty plus results is ambiguous",()=>run({html:html+'<div class="no-results"></div>'}).diagnostic==="AMBIGUOUS_LAYOUT");
+  test("duplicate title held",()=>run({html:'<div class="result"><a class="result__a" href="https://example.org/a">A</a><a class="result__a" href="https://example.org/b">B</a></div>'}).diagnostic==="AMBIGUOUS_RESULT_BLOCK");
+  test("decode provider redirect",()=>run({html:item("//duckduckgo.com/l/?uddg=https%3A%2F%2Fexample.org%2Fa%3Fx%3D1%26y%3D2&amp;rut=z","A","B")}).rows[0].url==="https://example.org/a?x=1&y=2");
+  test("reject unsafe schemes",()=>run({html:item("file:///etc/passwd","A",null)}).transport==="INVALID_RESPONSE");
+  test("reject URL credentials",()=>run({html:item("https://u@example.org/a","A",null)}).transport==="INVALID_RESPONSE");
+  test("no fabricated snippet",()=>run({html:item("https://example.org/a","A",null)}).rows[0].snippet==="");
+  test("decode numeric entities",()=>run({html:item("https://example.org/a","&#22768; &#x97f3;","&lt;literal&gt;")}).rows[0].title==="声 音");
+  test("ads are not organic hits",()=>run({html:'<div class="result result--ad"><a class="result__a" href="https://example.org/ad">Ad</a></div>'+html}).rows.length===2);
+  test("only ads not empty",()=>run({html:'<div class="result result--ad">Ad</div>'}).diagnostic==="NO_ORGANIC_RESULTS");
+  test("empty success body rejected",()=>run({html:""}).transport==="INVALID_RESPONSE");
+  test("oversized response rejected",()=>run({html:"a".repeat(524289)}).transport==="INVALID_RESPONSE");
+  test("invalid UTF8 marker rejected",()=>run({html:"\uFFFD"}).transport==="INVALID_RESPONSE");
+  test("invalid bounds rejected",()=>run({}, {...q,max_results:6}).transport==="INVALID_RESPONSE");
+  test("duplicate redirect parameters rejected",()=>run({html:item("//duckduckgo.com/l/?uddg=https%3A%2F%2Fexample.org%2Fa&uddg=https%3A%2F%2Fexample.org%2Fb","A",null)}).transport==="INVALID_RESPONSE");
+  return tests;
+}
+
 function runWindows(plan){
   if(process.platform!=="win32")throw Error("Live research mode requires the existing Windows search-web.ps1 provider; no fallback");
   const fs=require("node:fs"),path=require("node:path"),os=require("node:os"),cp=require("node:child_process");
@@ -370,20 +471,21 @@ function runWindows(plan){
   try{
     for(let i=0;i<plan.queries.length;i++){
       const q=plan.queries[i],file=path.join(tmp,"result-"+i+".json");
-      let transport="FAILED",rows=[];
+      let result={transport:"FAILED",rows:[],diagnostic:"PROCESS_FAILED",http_status:null,curl_exit:null};
       try{
-        const p=cp.spawnSync(ps,["-NoProfile","-NonInteractive","-File",provider,"-Query",q.query,"-Out",file,"-Max",String(q.max_results)],{shell:false,windowsHide:true,encoding:"utf8",timeout:90000,maxBuffer:1048576});
-        if(p.error?.code==="ETIMEDOUT")transport="TIMED_OUT";
-        else if(p.error||p.status!==0)transport="FAILED";
+        const p=cp.spawnSync(ps,["-NoProfile","-NonInteractive","-File",provider,"-Query",q.query,"-Out",file,"-Max",String(q.max_results),"-EditorialTransport"],{shell:false,windowsHide:true,encoding:"utf8",timeout:90000,maxBuffer:1048576});
+        if(p.error?.code==="ETIMEDOUT")result={transport:"TIMED_OUT",rows:[],diagnostic:"PROCESS_TIMEOUT",http_status:null,curl_exit:null};
+        else if(p.error||p.status!==0)result={transport:"FAILED",rows:[],diagnostic:"PROCESS_FAILED",http_status:null,curl_exit:null};
         else{
-          transport="INVALID_RESPONSE";
-          if(fs.existsSync(file)&&fs.statSync(file).isFile()&&fs.statSync(file).size<=2097152){
-            const v=JSON.parse(fs.readFileSync(file,"utf8").replace(/^\uFEFF/,""));
-            if(v.provider==="duckduckgo-html"&&v.query===q.query&&Array.isArray(v.results)&&v.count===v.results.length&&v.results.length<=q.max_results){transport="OK";rows=v.results;}
+          result={transport:"INVALID_RESPONSE",rows:[],diagnostic:"ENVELOPE_MISSING",http_status:null,curl_exit:null};
+          if(fs.existsSync(file)&&fs.statSync(file).isFile()&&fs.statSync(file).size<=4194304){
+            const {TextDecoder}=require("node:util");
+            const v=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(fs.readFileSync(file)));
+            result=parseSearchTransport(v,q);
           }
         }
-      }catch{if(transport==="OK")transport="INVALID_RESPONSE";}
-      receipts.push({query_id:q.id,observed_at_utc:new Date().toISOString(),transport,rows});
+      }catch{result={transport:"INVALID_RESPONSE",rows:[],diagnostic:"ENVELOPE_READ_FAILED",http_status:null,curl_exit:null};}
+      receipts.push({query_id:q.id,observed_at_utc:new Date().toISOString(),...result});
     }
   }finally{fs.rmSync(tmp,{recursive:true,force:true});}
   return collectResearch(plan,receipts);
@@ -479,7 +581,7 @@ function documentSelfTest(){
 }
 
 function main(args){
-  if(args.length===1&&args[0]==="--self-test"){const t=[...selfTest(),...documentSelfTest()];console.log(JSON.stringify({passed:t.length,tests:t},null,2));return 0;}
+  if(args.length===1&&args[0]==="--self-test"){const t=[...selfTest(),...documentSelfTest(),...transportSelfTest()];console.log(JSON.stringify({passed:t.length,tests:t},null,2));return 0;}
   if(args.length===1&&args[0]==="--plan"){console.log(JSON.stringify(makePlan(new Date().toISOString().slice(0,10)),null,2));return 0;}
   if(args.length===1&&args[0]==="--run"){
     const report=runWindows(makePlan(new Date().toISOString().slice(0,10)));
@@ -500,7 +602,7 @@ function main(args){
   }
   throw Error("Usage: node tools/editorial_research_scan.cjs --self-test | --plan | --run | --compare before.json after.json | --compare-documents before.json after.json");
 }
-module.exports={makePlan,collectResearch,compareResearch,compareDocuments,selfTest,documentSelfTest};
+module.exports={makePlan,collectResearch,compareResearch,compareDocuments,parseSearchTransport,selfTest,documentSelfTest,transportSelfTest};
 if(require.main===module){
   try{process.exitCode=main(process.argv.slice(2));}
   catch(e){console.error(e.message);process.exitCode=2;}
