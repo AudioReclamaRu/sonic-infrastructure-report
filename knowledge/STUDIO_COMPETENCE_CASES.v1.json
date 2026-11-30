@@ -53,7 +53,10 @@
         "CAP-037",
         "CAP-039",
         "CAP-026",
-        "CAP-029"
+        "CAP-029",
+        "CAP-027",
+        "CAP-033",
+        "CAP-035"
       ],
       "documented_observation": "В кейсе названы русский, английский, французский, немецкий и 214 готовых файлов.",
       "scope_limit": "Не приписывать собственную разработку/администрирование телефонной АТС.",
@@ -75,7 +78,8 @@
         "CAP-018",
         "CAP-009",
         "CAP-021",
-        "CAP-076"
+        "CAP-076",
+        "CAP-017"
       ],
       "documented_observation": "Страница локализации описывает адаптацию кампании Braun CoolTec под шесть рынков.",
       "scope_limit": "Тело отдельной страницы проекта в просмотре не загружено; нюансы языков и фактическую поставку сверять.",
@@ -1032,5 +1036,739 @@
         "independent_client_confirmation": false
       }
     ]
+  },
+  "portfolio_source_recovery_20261201": {
+    "proof": {
+      "id": "INT-20261201-STUDIO-PORTFOLIO-SOURCE-RECOVERY",
+      "baseline": "ddaa920d30a9fa444d4d602597dd258c35b828ac",
+      "scope": "existing evidence graph and supplemental source observations, not new canonical cases",
+      "case_count": 37,
+      "capability_count": 80,
+      "canonical_edges_before": 108,
+      "canonical_edges_after": 112,
+      "old_edges_preserved": 108,
+      "duplicate_edges": 0,
+      "reciprocity": "PASS",
+      "observations": 26,
+      "by_family": {
+        "ivr": 12,
+        "script_groups": 5,
+        "corporate_music": 9
+      },
+      "script_variants": 8,
+      "unique_active_media_references": 28,
+      "excluded_commented_hymn_refs": 2,
+      "script_text_only_placeholder": 1,
+      "exact_named_duplicate_in_case_and_geo_ledgers": 0,
+      "global_semantic_dedup": "NOT_ESTABLISHED",
+      "source_observation_status": "STAGED",
+      "independent_review": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED"
+    },
+    "translation_scope_corrections": [
+      {
+        "case_id": "CASE-002",
+        "id": "INT-20261201-ABBYY-TRANSLATION-SCOPE",
+        "source_id": "SRC-016",
+        "source_url": "https://www.audio-reclama.ru/project/abbyy.html",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "web_cache_age": "5 months ago",
+        "observation": "Голосовое меню московского офиса, четыре языка записи (русский, французский, английский, немецкий), 214 файлов MP3 256 кбит/с; в перечне работ явно назван перевод на английский. Наличие четырех языков записи не доказывает выполнение студией перевода на все три иностранных языка.",
+        "scope_limit": "Исторический проект; не переносить его формат на все АТС и не заявлять IT-интеграцию."
+      },
+      {
+        "case_id": "CASE-003",
+        "id": "INT-20261201-BRAUN-SOURCE-LANGUAGE",
+        "source_id": "SRC-011",
+        "source_url": "https://www.audio-reclama.ru/perevodchiki/",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "web_cache_age": "5 months ago",
+        "observation": "Страница переводческих услуг прямо называет английский исходный язык и шесть регионов Европы и Северной Африки. Это дополняет прежний recheck проектной страницы; отдельные страны, контракты и исполнитель перевода по каждой локали не установлены.",
+        "scope_limit": "Прямой повторный доступ к странице /project/braun.html в этом прогоне не состоялся (cache miss); уточнение основано на отдельной официальной странице услуги."
+      }
+    ],
+    "added_existing_case_edges": [
+      {
+        "case_id": "CASE-002",
+        "capability_id": "CAP-027",
+        "reason": "SRC-016: монтаж и три вида обработки прямо указаны."
+      },
+      {
+        "case_id": "CASE-002",
+        "capability_id": "CAP-033",
+        "reason": "SRC-016: выпуск в заданном формате MP3 256 кбит/с."
+      },
+      {
+        "case_id": "CASE-002",
+        "capability_id": "CAP-035",
+        "reason": "SRC-016: производство готовых автоответчиков."
+      },
+      {
+        "case_id": "CASE-003",
+        "capability_id": "CAP-017",
+        "reason": "SRC-011: английский исходник переводился для локализации видео; конкретные исполнители письменного перевода по языкам не установлены."
+      }
+    ],
+    "observations": [
+      {
+        "id": "PORTFOLIO-IVR-rts",
+        "name": "Ассоциация ПН РТС",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/NP-RTS-IVR.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-hankook",
+        "name": "HANKOOK",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/hankook_ivr.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-rosteh",
+        "name": "Ростех",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/rosteh_ivr.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-lukoil-garant",
+        "name": "НПФ Лукоил-Гарант",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/lukoil-garant_ivr.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-bulgari",
+        "name": "Bulgari",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/bulgari-russia_ivr.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-fireline",
+        "name": "Стрелковый клуб FireLine",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/FireLine_1.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-kalinov-rodnik",
+        "name": "Калинов родник",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/kalinov-rodnik.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-finardi",
+        "name": "Финарди",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/Finardi.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-dom-kvn",
+        "name": "Дом КВН",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/KVN.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-duo",
+        "name": "Кофейня DUO",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/DUO.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-crazy-tattoo",
+        "name": "Crazy Tattoo",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/Crazy-Tatoo-Rus-1.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-IVR-uyutniy-dom",
+        "name": "Хостел Уютный дом",
+        "candidate_capability_ids": [
+          "CAP-035"
+        ],
+        "source_id": "SRC-003",
+        "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ivr.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный пример телефонного приветствия в веб-снимке и активная ссылка MP3 в исходнике.",
+        "media_paths": [
+          "/playerOk/mp3/ivr/uyutniy-dom.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "4 months ago"
+      },
+      {
+        "id": "PORTFOLIO-SCRIPT-chistiy-gorod",
+        "name": "Автокомплекс «Чистый город»",
+        "candidate_capability_ids": [
+          "CAP-001"
+        ],
+        "source_id": "SRC-010",
+        "source_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/scenariy.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанные сценарные примеры в портфолио; содержание сценария не принимается за достоверные свойства рекламируемого товара.",
+        "media_paths": [
+          "/playerOk/mp3/script/chistiy-gorod-1.mp3",
+          "/playerOk/mp3/script/chistiy-gorod-2.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "8 months ago",
+        "script_variants": 2,
+        "media_link_state": "SOURCE_PATH_PRESENT"
+      },
+      {
+        "id": "PORTFOLIO-SCRIPT-buket-chuvashii",
+        "name": "Букет Чувашии",
+        "candidate_capability_ids": [
+          "CAP-001"
+        ],
+        "source_id": "SRC-010",
+        "source_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/scenariy.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанные сценарные примеры в портфолио; содержание сценария не принимается за достоверные свойства рекламируемого товара.",
+        "media_paths": [
+          "/playerOk/mp3/script/buket-chuvashii-1.mp3",
+          "/playerOk/mp3/script/buket-chuvashii-2.mp3",
+          "/playerOk/mp3/script/buket-chuvashii-3.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "8 months ago",
+        "script_variants": 3,
+        "media_link_state": "SOURCE_PATH_PRESENT"
+      },
+      {
+        "id": "PORTFOLIO-SCRIPT-fo-viet",
+        "name": "Кафе «Фо Вьет»",
+        "candidate_capability_ids": [
+          "CAP-001"
+        ],
+        "source_id": "SRC-010",
+        "source_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/scenariy.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанные сценарные примеры в портфолио; содержание сценария не принимается за достоверные свойства рекламируемого товара.",
+        "media_paths": [
+          "/playerOk/mp3/script/Fov'et_1.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "8 months ago",
+        "script_variants": 1,
+        "media_link_state": "SOURCE_PATH_PRESENT"
+      },
+      {
+        "id": "PORTFOLIO-SCRIPT-almaz-2000",
+        "name": "Алмаз-2000",
+        "candidate_capability_ids": [
+          "CAP-001"
+        ],
+        "source_id": "SRC-010",
+        "source_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/scenariy.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанные сценарные примеры в портфолио; содержание сценария не принимается за достоверные свойства рекламируемого товара.",
+        "media_paths": [
+          "/playerOk/mp3/script/almaz-2000.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "8 months ago",
+        "script_variants": 1,
+        "media_link_state": "SOURCE_PATH_PRESENT"
+      },
+      {
+        "id": "PORTFOLIO-SCRIPT-burger-days",
+        "name": "Burger Days",
+        "candidate_capability_ids": [
+          "CAP-001"
+        ],
+        "source_id": "SRC-010",
+        "source_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/scenariy.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанные сценарные примеры в портфолио; содержание сценария не принимается за достоверные свойства рекламируемого товара.",
+        "media_paths": [],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "WEB_TEXT_AND_RELEASE_SOURCE",
+        "web_cache_age": "8 months ago",
+        "script_variants": 1,
+        "media_link_state": "PLACEHOLDER_HASH_ONLY"
+      },
+      {
+        "id": "PORTFOLIO-SONG-lesopozharniy-centr",
+        "name": "Красноярский краевой лесопожарный центр",
+        "candidate_capability_ids": [
+          "CAP-051"
+        ],
+        "source_id": "SRC-007",
+        "source_url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный alt изображения и связанная ссылка MP3 в активном блоке портфолио.",
+        "media_paths": [
+          "/playerOk/mp3/gimn/lesopozharniy-centr-gimn.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "RELEASE_SOURCE_NAMED_CARD_WEB_SECTION_ONLY",
+        "filter_category": "CORPORATE_ANTHEM",
+        "web_cache_age": "7 months ago"
+      },
+      {
+        "id": "PORTFOLIO-SONG-luidor",
+        "name": "Луидор",
+        "candidate_capability_ids": [
+          "CAP-051"
+        ],
+        "source_id": "SRC-007",
+        "source_url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный alt изображения и связанная ссылка MP3 в активном блоке портфолио.",
+        "media_paths": [
+          "/playerOk/mp3/gimn/001-gimn-luidor.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "RELEASE_SOURCE_NAMED_CARD_WEB_SECTION_ONLY",
+        "filter_category": "CORPORATE_ANTHEM",
+        "web_cache_age": "7 months ago"
+      },
+      {
+        "id": "PORTFOLIO-SONG-ruspolimet",
+        "name": "Русполимет",
+        "candidate_capability_ids": [
+          "CAP-051"
+        ],
+        "source_id": "SRC-007",
+        "source_url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный alt изображения и связанная ссылка MP3 в активном блоке портфолио.",
+        "media_paths": [
+          "/playerOk/mp3/gimn/002-gimn-ruspolimet.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "RELEASE_SOURCE_NAMED_CARD_WEB_SECTION_ONLY",
+        "filter_category": "CORPORATE_ANTHEM",
+        "web_cache_age": "7 months ago"
+      },
+      {
+        "id": "PORTFOLIO-SONG-tns",
+        "name": "ТНС энерго",
+        "candidate_capability_ids": [
+          "CAP-051"
+        ],
+        "source_id": "SRC-007",
+        "source_url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный alt изображения и связанная ссылка MP3 в активном блоке портфолио.",
+        "media_paths": [
+          "/playerOk/mp3/gimn/003-gimn-tns.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "RELEASE_SOURCE_NAMED_CARD_WEB_SECTION_ONLY",
+        "filter_category": "CORPORATE_ANTHEM",
+        "web_cache_age": "7 months ago"
+      },
+      {
+        "id": "PORTFOLIO-SONG-kub",
+        "name": "Торговый центр «КУБ»",
+        "candidate_capability_ids": [
+          "CAP-051"
+        ],
+        "source_id": "SRC-007",
+        "source_url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный alt изображения и связанная ссылка MP3 в активном блоке портфолио.",
+        "media_paths": [
+          "/playerOk/mp3/gimn/004-gimn-kub.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "RELEASE_SOURCE_NAMED_CARD_WEB_SECTION_ONLY",
+        "filter_category": "CORPORATE_ANTHEM",
+        "web_cache_age": "7 months ago"
+      },
+      {
+        "id": "PORTFOLIO-SONG-teplichniy",
+        "name": "АО «Совхоз Тепличный»",
+        "candidate_capability_ids": [
+          "CAP-051"
+        ],
+        "source_id": "SRC-007",
+        "source_url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный alt изображения и связанная ссылка MP3 в активном блоке портфолио.",
+        "media_paths": [
+          "/playerOk/mp3/gimn/sovhoz-teplichniy.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "RELEASE_SOURCE_NAMED_CARD_WEB_SECTION_ONLY",
+        "filter_category": "CORPORATE_SONG",
+        "web_cache_age": "7 months ago"
+      },
+      {
+        "id": "PORTFOLIO-SONG-si-nergy",
+        "name": "SI-NERGY",
+        "candidate_capability_ids": [
+          "CAP-051"
+        ],
+        "source_id": "SRC-007",
+        "source_url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный alt изображения и связанная ссылка MP3 в активном блоке портфолио.",
+        "media_paths": [
+          "/playerOk/mp3/gimn/sinerdzhi-pesnya.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "RELEASE_SOURCE_NAMED_CARD_WEB_SECTION_ONLY",
+        "filter_category": "CORPORATE_SONG",
+        "web_cache_age": "7 months ago"
+      },
+      {
+        "id": "PORTFOLIO-SONG-fakel",
+        "name": "Центр охраны и безопасности «Факел»",
+        "candidate_capability_ids": [
+          "CAP-051"
+        ],
+        "source_id": "SRC-007",
+        "source_url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный alt изображения и связанная ссылка MP3 в активном блоке портфолио.",
+        "media_paths": [
+          "/playerOk/mp3/gimn/005-song-fakel.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "RELEASE_SOURCE_NAMED_CARD_WEB_SECTION_ONLY",
+        "filter_category": "CORPORATE_SONG",
+        "web_cache_age": "7 months ago"
+      },
+      {
+        "id": "PORTFOLIO-SONG-nizhegorodptica",
+        "name": "Торговая компания «Нижегородская птица»",
+        "candidate_capability_ids": [
+          "CAP-051"
+        ],
+        "source_id": "SRC-007",
+        "source_url": "https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_template": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "observation": "Подписанный alt изображения и связанная ссылка MP3 в активном блоке портфолио.",
+        "media_paths": [
+          "/playerOk/mp3/gimn/006-song-nizhegorodptica.mp3"
+        ],
+        "media_playback": "NOT_EXECUTED",
+        "status": "STAGED_PORTFOLIO_OBSERVATION",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "scope_limit": "Именованная карточка/пример в источнике; не доказательство отдельного договора, текущего сотрудничества, полной производственной роли, эффекта или права перепубликовать медиа.",
+        "evidence_grade": "RELEASE_SOURCE_NAMED_CARD_WEB_SECTION_ONLY",
+        "filter_category": "CORPORATE_SONG",
+        "web_cache_age": "7 months ago"
+      }
+    ],
+    "excluded": [
+      {
+        "path": "/playerOk/mp3/gimn/007-song-pesni-v-podarok.mp3",
+        "reason": "PHP block comment"
+      },
+      {
+        "path": "/playerOk/mp3/gimn/008-song-kvn.mp3",
+        "reason": "PHP block comment"
+      }
+    ],
+    "promotion_policy": "Не увеличивать число CASE до отдельной семантической дедупликации, проверки уровня доказательности и нормализации реестра. Демо без прослушивания не считать подтвержденной поставкой."
   }
 }

@@ -358,7 +358,8 @@
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
-        "CASE-002"
+        "CASE-002",
+        "CASE-003"
       ],
       "knowledge_domain_ids": [
         "KB-012"
@@ -592,7 +593,8 @@
         "CASE-001",
         "CASE-004",
         "CASE-008",
-        "CASE-013"
+        "CASE-013",
+        "CASE-002"
       ],
       "knowledge_domain_ids": [
         "KB-002",
@@ -740,7 +742,8 @@
         "CASE-008",
         "CASE-007",
         "CASE-010",
-        "CASE-014"
+        "CASE-014",
+        "CASE-002"
       ],
       "knowledge_domain_ids": [
         "KB-002",
@@ -784,7 +787,8 @@
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-010",
-        "CASE-014"
+        "CASE-014",
+        "CASE-002"
       ],
       "knowledge_domain_ids": [
         "KB-009",
@@ -2113,5 +2117,67 @@
       }
     ],
     "source_ledger_edition": "PENDING; retain original SRC IDs and source ledger unchanged"
+  },
+  "portfolio_source_recovery_20261201": {
+    "proof": {
+      "id": "INT-20261201-STUDIO-PORTFOLIO-SOURCE-RECOVERY",
+      "baseline": "ddaa920d30a9fa444d4d602597dd258c35b828ac",
+      "scope": "existing evidence graph and supplemental source observations, not new canonical cases",
+      "case_count": 37,
+      "capability_count": 80,
+      "canonical_edges_before": 108,
+      "canonical_edges_after": 112,
+      "old_edges_preserved": 108,
+      "duplicate_edges": 0,
+      "reciprocity": "PASS",
+      "observations": 26,
+      "by_family": {
+        "ivr": 12,
+        "script_groups": 5,
+        "corporate_music": 9
+      },
+      "script_variants": 8,
+      "unique_active_media_references": 28,
+      "excluded_commented_hymn_refs": 2,
+      "script_text_only_placeholder": 1,
+      "exact_named_duplicate_in_case_and_geo_ledgers": 0,
+      "global_semantic_dedup": "NOT_ESTABLISHED",
+      "source_observation_status": "STAGED",
+      "independent_review": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED"
+    },
+    "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json#portfolio_source_recovery_20261201",
+    "candidate_counts_by_capability": {
+      "CAP-035": 12,
+      "CAP-001": 5,
+      "CAP-051": 9
+    },
+    "translation_scope_corrections": [
+      {
+        "case_id": "CASE-002",
+        "id": "INT-20261201-ABBYY-TRANSLATION-SCOPE",
+        "source_id": "SRC-016",
+        "source_url": "https://www.audio-reclama.ru/project/abbyy.html",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "web_cache_age": "5 months ago",
+        "observation": "Голосовое меню московского офиса, четыре языка записи (русский, французский, английский, немецкий), 214 файлов MP3 256 кбит/с; в перечне работ явно назван перевод на английский. Наличие четырех языков записи не доказывает выполнение студией перевода на все три иностранных языка.",
+        "scope_limit": "Исторический проект; не переносить его формат на все АТС и не заявлять IT-интеграцию."
+      },
+      {
+        "case_id": "CASE-003",
+        "id": "INT-20261201-BRAUN-SOURCE-LANGUAGE",
+        "source_id": "SRC-011",
+        "source_url": "https://www.audio-reclama.ru/perevodchiki/",
+        "source_published_at": null,
+        "observed_on": "2026-12-01",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "web_cache_age": "5 months ago",
+        "observation": "Страница переводческих услуг прямо называет английский исходный язык и шесть регионов Европы и Северной Африки. Это дополняет прежний recheck проектной страницы; отдельные страны, контракты и исполнитель перевода по каждой локали не установлены.",
+        "scope_limit": "Прямой повторный доступ к странице /project/braun.html в этом прогоне не состоялся (cache miss); уточнение основано на отдельной официальной странице услуги."
+      }
+    ],
+    "source_ledger_unchanged": true
   }
 }
