@@ -90,3 +90,8 @@ jobs:
         run: |
           python tools/check_dzen_40_archive_map.py validate
           python -m unittest tools.tests.test_dzen_40_archive_map -v
+
+      - name: Intercycle knowledge integrity
+        run: |
+          python tools/check_knowledge_intercycle.py validate
+          python -m unittest tools.tests.test_knowledge_intercycle -v

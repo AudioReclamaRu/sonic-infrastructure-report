@@ -1,0 +1,1581 @@
+{
+  "schema": "studio-kb/intercycle-baseline/1",
+  "captured_on": "2026-11-30",
+  "description": "Minimum preserved objects and stable identities across subsequent knowledge cycles. NOT evidence that individual assertions are true.",
+  "comparison": "Additions permitted; deletions, identity reassignment and registry replacement fail. Updating a baseline requires visible PR diff and external review, not automatic generation.",
+  "source_branch": "main",
+  "collections": [
+    {
+      "name": "domains",
+      "path": "knowledge/KBN_DOMAINS.v1.json",
+      "array_key": "domains",
+      "origin_blob_sha": "9607a886676f181cb3535bae5807a26e34566012",
+      "stable_fields": [
+        "id",
+        "scope"
+      ],
+      "count_at_baseline": 26,
+      "protected_records": [
+        {
+          "id": "KB-001",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-002",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-003",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-004",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-005",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-006",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-007",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-008",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-009",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-010",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-011",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-012",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-013",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-014",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-015",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-016",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-017",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-018",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-019",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-020",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-021",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-022",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-023",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-024",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-025",
+          "scope": "studio"
+        },
+        {
+          "id": "KB-026",
+          "scope": "audio_plus_deferred"
+        }
+      ]
+    },
+    {
+      "name": "primary_claims",
+      "path": "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json",
+      "array_key": "claims",
+      "origin_blob_sha": "a8c7e3fe56125585851f8ad42d5ed43af366603c",
+      "stable_fields": [
+        "id",
+        "source"
+      ],
+      "count_at_baseline": 9,
+      "protected_records": [
+        {
+          "id": "KBC-001",
+          "source": "https://www.iso.org/standard/83117.html"
+        },
+        {
+          "id": "KBC-002",
+          "source": "https://www.itu.int/rec/R-REC-BS.1770/en"
+        },
+        {
+          "id": "KBC-003",
+          "source": "https://tech.ebu.ch/publications/r128"
+        },
+        {
+          "id": "KBC-004",
+          "source": "https://webstore.iec.ch/en/publication/26771"
+        },
+        {
+          "id": "KBC-005",
+          "source": "https://www.itu.int/rec/T-REC-G.711/en"
+        },
+        {
+          "id": "KBC-006",
+          "source": "https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html"
+        },
+        {
+          "id": "KBC-007",
+          "source": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html"
+        },
+        {
+          "id": "KBC-008",
+          "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+        },
+        {
+          "id": "KBC-009",
+          "source": "https://www.itu.int/rec/R-REC-BS.1116/"
+        }
+      ]
+    },
+    {
+      "name": "dzen_archive",
+      "path": "knowledge/DZEN_40_ARCHIVE_MAP.v1.json",
+      "array_key": "items",
+      "origin_blob_sha": "9359937703b681a301773f47c71c4abda03877b2",
+      "stable_fields": [
+        "id",
+        "article_url",
+        "audit_sequence"
+      ],
+      "count_at_baseline": 40,
+      "protected_records": [
+        {
+          "id": "DZ40-001",
+          "article_url": "https://dzen.ru/a/avagDFFR62Fd5a90",
+          "audit_sequence": 1
+        },
+        {
+          "id": "DZ40-002",
+          "article_url": "https://dzen.ru/a/avLBlVFR62Fd5Rvb",
+          "audit_sequence": 2
+        },
+        {
+          "id": "DZ40-003",
+          "article_url": "https://dzen.ru/a/avAa7FFR62Fd5MBa",
+          "audit_sequence": 3
+        },
+        {
+          "id": "DZ40-004",
+          "article_url": "https://dzen.ru/a/au1B51FR62Fd5GNH",
+          "audit_sequence": 4
+        },
+        {
+          "id": "DZ40-005",
+          "article_url": "https://dzen.ru/a/aurWl1FR62Fd5AiA",
+          "audit_sequence": 5
+        },
+        {
+          "id": "DZ40-006",
+          "article_url": "https://dzen.ru/a/auhExrSAqUsEVFB0",
+          "audit_sequence": 6
+        },
+        {
+          "id": "DZ40-007",
+          "article_url": "https://dzen.ru/a/augxqVFR62Fd47M3",
+          "audit_sequence": 7
+        },
+        {
+          "id": "DZ40-008",
+          "article_url": "https://dzen.ru/a/augfqVFR62Fd47A2",
+          "audit_sequence": 8
+        },
+        {
+          "id": "DZ40-009",
+          "article_url": "https://dzen.ru/a/augfhVFR62Fd47Al",
+          "audit_sequence": 9
+        },
+        {
+          "id": "DZ40-010",
+          "article_url": "https://dzen.ru/a/augfY1FR62Fd47AY",
+          "audit_sequence": 10
+        },
+        {
+          "id": "DZ40-011",
+          "article_url": "https://dzen.ru/a/aufE5E0n9k5drE8v",
+          "audit_sequence": 11
+        },
+        {
+          "id": "DZ40-012",
+          "article_url": "https://dzen.ru/a/at2lkhWZ0xTfFDQ7",
+          "audit_sequence": 12
+        },
+        {
+          "id": "DZ40-013",
+          "article_url": "https://dzen.ru/a/atsCp4rQR3Gk0Y2B",
+          "audit_sequence": 13
+        },
+        {
+          "id": "DZ40-014",
+          "article_url": "https://dzen.ru/a/atnZ0orQR3Gk0W2h",
+          "audit_sequence": 14
+        },
+        {
+          "id": "DZ40-015",
+          "article_url": "https://dzen.ru/a/atnZzIrQR3Gk0W2f",
+          "audit_sequence": 15
+        },
+        {
+          "id": "DZ40-016",
+          "article_url": "https://dzen.ru/a/atnZyIrQR3Gk0W2d",
+          "audit_sequence": 16
+        },
+        {
+          "id": "DZ40-017",
+          "article_url": "https://dzen.ru/a/atnZxorQR3Gk0W2b",
+          "audit_sequence": 17
+        },
+        {
+          "id": "DZ40-018",
+          "article_url": "https://dzen.ru/a/asdghi2itH9nXdTE",
+          "audit_sequence": 18
+        },
+        {
+          "id": "DZ40-019",
+          "article_url": "https://dzen.ru/a/aq44gmJSZDo2fGUv",
+          "audit_sequence": 19
+        },
+        {
+          "id": "DZ40-020",
+          "article_url": "https://dzen.ru/a/apPJlcnPKxt-VPh7",
+          "audit_sequence": 20
+        },
+        {
+          "id": "DZ40-021",
+          "article_url": "https://dzen.ru/a/aoxmD0GXt1_IMSvl",
+          "audit_sequence": 21
+        },
+        {
+          "id": "DZ40-022",
+          "article_url": "https://dzen.ru/a/anzz-or4NVwmxuPt",
+          "audit_sequence": 22
+        },
+        {
+          "id": "DZ40-023",
+          "article_url": "https://dzen.ru/a/anmhEpOadgUr3Gil",
+          "audit_sequence": 23
+        },
+        {
+          "id": "DZ40-024",
+          "article_url": "https://dzen.ru/a/anTCMCsbdyt6V670",
+          "audit_sequence": 24
+        },
+        {
+          "id": "DZ40-025",
+          "article_url": "https://dzen.ru/a/anINi8zAZ2K2vNiX",
+          "audit_sequence": 25
+        },
+        {
+          "id": "DZ40-026",
+          "article_url": "https://dzen.ru/a/am3Qi0UQRRD5eJYl",
+          "audit_sequence": 26
+        },
+        {
+          "id": "DZ40-027",
+          "article_url": "https://dzen.ru/a/al3b03bwE2JhxTfE",
+          "audit_sequence": 27
+        },
+        {
+          "id": "DZ40-028",
+          "article_url": "https://dzen.ru/a/alN4f2C-VUo0LOI5",
+          "audit_sequence": 28
+        },
+        {
+          "id": "DZ40-029",
+          "article_url": "https://dzen.ru/a/akwEDqnBkQUlYkkP",
+          "audit_sequence": 29
+        },
+        {
+          "id": "DZ40-030",
+          "article_url": "https://dzen.ru/a/aktCWlrFY0Mv4oUN",
+          "audit_sequence": 30
+        },
+        {
+          "id": "DZ40-031",
+          "article_url": "https://dzen.ru/a/aeVAVdnrCGJ4MFTE",
+          "audit_sequence": 31
+        },
+        {
+          "id": "DZ40-032",
+          "article_url": "https://dzen.ru/a/aeT_vIRoKzDjEoS8",
+          "audit_sequence": 32
+        },
+        {
+          "id": "DZ40-033",
+          "article_url": "https://dzen.ru/a/aVKo-bKXRRwLgqAu",
+          "audit_sequence": 33
+        },
+        {
+          "id": "DZ40-034",
+          "article_url": "https://dzen.ru/a/aOZFOGFxXWhWoyTX",
+          "audit_sequence": 34
+        },
+        {
+          "id": "DZ40-035",
+          "article_url": "https://dzen.ru/a/aMajflt5JBk27TN2",
+          "audit_sequence": 35
+        },
+        {
+          "id": "DZ40-036",
+          "article_url": "https://dzen.ru/a/aL2AII5851n4tuoU",
+          "audit_sequence": 36
+        },
+        {
+          "id": "DZ40-037",
+          "article_url": "https://dzen.ru/a/aLQ_OZtyxwcn99P9",
+          "audit_sequence": 37
+        },
+        {
+          "id": "DZ40-038",
+          "article_url": "https://dzen.ru/a/aKrCC7tcORy6ZLCR",
+          "audit_sequence": 38
+        },
+        {
+          "id": "DZ40-039",
+          "article_url": "https://dzen.ru/a/aKGCkVEHwhbdMDhG",
+          "audit_sequence": 39
+        },
+        {
+          "id": "DZ40-040",
+          "article_url": "https://dzen.ru/a/aJi_cLOUSC_OwHVH",
+          "audit_sequence": 40
+        }
+      ]
+    },
+    {
+      "name": "editorial_lineage",
+      "path": "knowledge/EDITORIAL_LINEAGE.v1.json",
+      "array_key": "items",
+      "origin_blob_sha": "476c0ed7bf2caee91a788ea45d424a2a16c6baf9",
+      "stable_fields": [
+        "id",
+        "publication_url"
+      ],
+      "count_at_baseline": 13,
+      "protected_records": [
+        {
+          "id": "DZK-001",
+          "publication_url": "https://dzen.ru/a/avagDFFR62Fd5a90"
+        },
+        {
+          "id": "DZK-002",
+          "publication_url": "https://dzen.ru/a/avLBlVFR62Fd5Rvb"
+        },
+        {
+          "id": "DZK-003",
+          "publication_url": "https://dzen.ru/a/avAa7FFR62Fd5MBa"
+        },
+        {
+          "id": "DZK-004",
+          "publication_url": "https://dzen.ru/a/au1B51FR62Fd5GNH"
+        },
+        {
+          "id": "DZK-010",
+          "publication_url": "https://dzen.ru/a/augfY1FR62Fd47AY"
+        },
+        {
+          "id": "DZK-015",
+          "publication_url": "https://dzen.ru/a/atnZzIrQR3Gk0W2f"
+        },
+        {
+          "id": "DZK-016",
+          "publication_url": "https://dzen.ru/a/atnZyIrQR3Gk0W2d"
+        },
+        {
+          "id": "DZK-017",
+          "publication_url": "https://dzen.ru/a/atnZxorQR3Gk0W2b"
+        },
+        {
+          "id": "DZK-031",
+          "publication_url": "https://dzen.ru/a/aeVAVdnrCGJ4MFTE"
+        },
+        {
+          "id": "DZK-034",
+          "publication_url": "https://dzen.ru/a/aOZFOGFxXWhWoyTX"
+        },
+        {
+          "id": "DZK-035",
+          "publication_url": "https://dzen.ru/a/aMajflt5JBk27TN2"
+        },
+        {
+          "id": "DZK-036",
+          "publication_url": "https://dzen.ru/a/aL2AII5851n4tuoU"
+        },
+        {
+          "id": "DZK-040",
+          "publication_url": "https://dzen.ru/a/aJi_cLOUSC_OwHVH"
+        }
+      ]
+    },
+    {
+      "name": "expert_queries",
+      "path": "research/authority/EXPERT_QUERY_COVERAGE_2026-11-30.json",
+      "array_key": "questions",
+      "origin_blob_sha": "7f007b3390f73194fe7a1aefae02e8244b35b0ac",
+      "stable_fields": [
+        "id",
+        "question",
+        "cluster_id"
+      ],
+      "count_at_baseline": 136,
+      "protected_records": [
+        {
+          "id": "CQ-001",
+          "question": "как сделать радиоролик, который поймут с первого раза",
+          "cluster_id": "RAD"
+        },
+        {
+          "id": "CQ-002",
+          "question": "какой длины должен быть рекламный аудиоролик",
+          "cluster_id": "RAD"
+        },
+        {
+          "id": "CQ-003",
+          "question": "нужен ли диктор или можно сделать музыкальную рекламу",
+          "cluster_id": "RAD"
+        },
+        {
+          "id": "CQ-004",
+          "question": "чем информационный ролик отличается от постановочного",
+          "cluster_id": "RAD"
+        },
+        {
+          "id": "CQ-005",
+          "question": "как звучит хороший финальный пэкшот в рекламе",
+          "cluster_id": "RAD"
+        },
+        {
+          "id": "CQ-006",
+          "question": "как готовить радиорекламу под эфирные требования",
+          "cluster_id": "RAD"
+        },
+        {
+          "id": "CQ-007",
+          "question": "почему рекламный ролик звучит тихо после эфира",
+          "cluster_id": "RAD"
+        },
+        {
+          "id": "CQ-008",
+          "question": "что проверять перед сдачей радиоролика",
+          "cluster_id": "RAD"
+        },
+        {
+          "id": "CQ-009",
+          "question": "как написать сценарий радиорекламы без воды",
+          "cluster_id": "SCR"
+        },
+        {
+          "id": "CQ-010",
+          "question": "сколько слов поместится в 20 секунд озвучки",
+          "cluster_id": "SCR"
+        },
+        {
+          "id": "CQ-011",
+          "question": "как вписать юридическую оговорку в короткий ролик",
+          "cluster_id": "SCR"
+        },
+        {
+          "id": "CQ-012",
+          "question": "когда нужен сценарист для простого аудио",
+          "cluster_id": "SCR"
+        },
+        {
+          "id": "CQ-013",
+          "question": "как передать одно предложение разными интонациями",
+          "cluster_id": "SCR"
+        },
+        {
+          "id": "CQ-014",
+          "question": "как выбрать начало ролика, чтобы не потерять смысл",
+          "cluster_id": "SCR"
+        },
+        {
+          "id": "CQ-015",
+          "question": "какие ошибки делают в тексте для автоответчика",
+          "cluster_id": "SCR"
+        },
+        {
+          "id": "CQ-016",
+          "question": "как согласовать финальный текст до записи диктора",
+          "cluster_id": "SCR"
+        },
+        {
+          "id": "CQ-017",
+          "question": "какой голос лучше для рекламы премиального продукта",
+          "cluster_id": "CAST"
+        },
+        {
+          "id": "CQ-018",
+          "question": "нужен ли известный диктор или достаточно профессионального",
+          "cluster_id": "CAST"
+        },
+        {
+          "id": "CQ-019",
+          "question": "как провести профессиональный кастинг голоса",
+          "cluster_id": "CAST"
+        },
+        {
+          "id": "CQ-020",
+          "question": "как проверить дикцию перед записью",
+          "cluster_id": "CAST"
+        },
+        {
+          "id": "CQ-021",
+          "question": "может ли один диктор озвучивать несколько брендов",
+          "cluster_id": "CAST"
+        },
+        {
+          "id": "CQ-022",
+          "question": "как выбрать мужской или женский голос для автоответчика",
+          "cluster_id": "CAST"
+        },
+        {
+          "id": "CQ-023",
+          "question": "как сравнить демо голосов без обмана громкостью",
+          "cluster_id": "CAST"
+        },
+        {
+          "id": "CQ-024",
+          "question": "как закрепить голос бренда на годы",
+          "cluster_id": "CAST"
+        },
+        {
+          "id": "CQ-025",
+          "question": "как добиться чистой записи диктора",
+          "cluster_id": "VOICE"
+        },
+        {
+          "id": "CQ-026",
+          "question": "что важнее микрофон или помещение при записи речи",
+          "cluster_id": "VOICE"
+        },
+        {
+          "id": "CQ-027",
+          "question": "почему в записи слышен гул и бубнение",
+          "cluster_id": "VOICE"
+        },
+        {
+          "id": "CQ-028",
+          "question": "как избежать взрывных согласных при озвучке",
+          "cluster_id": "VOICE"
+        },
+        {
+          "id": "CQ-029",
+          "question": "как поправить неправильные ударения и числа",
+          "cluster_id": "VOICE"
+        },
+        {
+          "id": "CQ-030",
+          "question": "зачем режиссёр записи нужен профессиональному диктору",
+          "cluster_id": "VOICE"
+        },
+        {
+          "id": "CQ-031",
+          "question": "почему одинаковый микрофон звучит по-разному",
+          "cluster_id": "VOICE"
+        },
+        {
+          "id": "CQ-032",
+          "question": "как проверить исходную дорожку до сведения",
+          "cluster_id": "VOICE"
+        },
+        {
+          "id": "CQ-033",
+          "question": "почему диктор не слышен под музыкой",
+          "cluster_id": "MASK"
+        },
+        {
+          "id": "CQ-034",
+          "question": "какие частоты музыки маскируют речь",
+          "cluster_id": "MASK"
+        },
+        {
+          "id": "CQ-035",
+          "question": "может ли эквалайзер сделать голос разборчивее",
+          "cluster_id": "MASK"
+        },
+        {
+          "id": "CQ-036",
+          "question": "почему 2400 герц кажутся резкими",
+          "cluster_id": "MASK"
+        },
+        {
+          "id": "CQ-037",
+          "question": "бывает ли у шёпота основная частота 120 герц",
+          "cluster_id": "MASK"
+        },
+        {
+          "id": "CQ-038",
+          "question": "как проверить комфорт звука без самообмана",
+          "cluster_id": "MASK"
+        },
+        {
+          "id": "CQ-039",
+          "question": "слышно ли 15000 герц только молодым",
+          "cluster_id": "MASK"
+        },
+        {
+          "id": "CQ-040",
+          "question": "можно ли управлять доверием слушателя через частоту",
+          "cluster_id": "MASK"
+        },
+        {
+          "id": "CQ-041",
+          "question": "зачем бизнесу звуковой логотип",
+          "cluster_id": "SONIC"
+        },
+        {
+          "id": "CQ-042",
+          "question": "как сделать короткий узнаваемый аудиосигнал",
+          "cluster_id": "SONIC"
+        },
+        {
+          "id": "CQ-043",
+          "question": "чем саунд-лого отличается от джингла",
+          "cluster_id": "SONIC"
+        },
+        {
+          "id": "CQ-044",
+          "question": "как проверить запоминаемость звуковой подписи",
+          "cluster_id": "SONIC"
+        },
+        {
+          "id": "CQ-045",
+          "question": "какие права нужны на фирменный звук",
+          "cluster_id": "SONIC"
+        },
+        {
+          "id": "CQ-046",
+          "question": "как использовать один звук в приложении и ролике",
+          "cluster_id": "SONIC"
+        },
+        {
+          "id": "CQ-047",
+          "question": "почему звуковой логотип не должен раздражать",
+          "cluster_id": "SONIC"
+        },
+        {
+          "id": "CQ-048",
+          "question": "как оценить узнаваемость бренда на слух",
+          "cluster_id": "SONIC"
+        },
+        {
+          "id": "CQ-049",
+          "question": "где брать музыку для коммерческого ролика",
+          "cluster_id": "MUS"
+        },
+        {
+          "id": "CQ-050",
+          "question": "что входит в музыкальное оформление рекламы",
+          "cluster_id": "MUS"
+        },
+        {
+          "id": "CQ-051",
+          "question": "как выбрать темп музыки под дикторскую речь",
+          "cluster_id": "MUS"
+        },
+        {
+          "id": "CQ-052",
+          "question": "почему лицензия на трек не всегда разрешает любую рекламу",
+          "cluster_id": "MUS"
+        },
+        {
+          "id": "CQ-053",
+          "question": "можно ли заказать уникальный джингл",
+          "cluster_id": "MUS"
+        },
+        {
+          "id": "CQ-054",
+          "question": "как согласовать музыкальное настроение бренда",
+          "cluster_id": "MUS"
+        },
+        {
+          "id": "CQ-055",
+          "question": "что такое stems и зачем они заказчику",
+          "cluster_id": "MUS"
+        },
+        {
+          "id": "CQ-056",
+          "question": "как сделать музыку тише только под важными словами",
+          "cluster_id": "MUS"
+        },
+        {
+          "id": "CQ-057",
+          "question": "чем телефонное приветствие отличается от IVR",
+          "cluster_id": "GRT"
+        },
+        {
+          "id": "CQ-058",
+          "question": "каким должно быть первое сообщение при звонке",
+          "cluster_id": "GRT"
+        },
+        {
+          "id": "CQ-059",
+          "question": "как озвучить часы работы компании",
+          "cluster_id": "GRT"
+        },
+        {
+          "id": "CQ-060",
+          "question": "какие фразы нужны автоответчику в выходные",
+          "cluster_id": "GRT"
+        },
+        {
+          "id": "CQ-061",
+          "question": "как сделать приветствие на двух языках",
+          "cluster_id": "GRT"
+        },
+        {
+          "id": "CQ-062",
+          "question": "почему длинный автоответчик раздражает звонящих",
+          "cluster_id": "GRT"
+        },
+        {
+          "id": "CQ-063",
+          "question": "как записать голосовое сообщение для АТС",
+          "cluster_id": "GRT"
+        },
+        {
+          "id": "CQ-064",
+          "question": "нужна ли музыка в начале звонка",
+          "cluster_id": "GRT"
+        },
+        {
+          "id": "CQ-065",
+          "question": "как спроектировать меню IVR для банка",
+          "cluster_id": "IVR"
+        },
+        {
+          "id": "CQ-066",
+          "question": "что делать если клиент застревает в голосовом меню",
+          "cluster_id": "IVR"
+        },
+        {
+          "id": "CQ-067",
+          "question": "как тестировать маршрут звонящего без реальной АТС",
+          "cluster_id": "IVR"
+        },
+        {
+          "id": "CQ-068",
+          "question": "как организовать выход к оператору из IVR",
+          "cluster_id": "IVR"
+        },
+        {
+          "id": "CQ-069",
+          "question": "как проверить ошибки выбора и тайм-ауты",
+          "cluster_id": "IVR"
+        },
+        {
+          "id": "CQ-070",
+          "question": "почему IVR нельзя оценивать только по голосу",
+          "cluster_id": "IVR"
+        },
+        {
+          "id": "CQ-071",
+          "question": "как версионировать сотни фраз телефонного меню",
+          "cluster_id": "IVR"
+        },
+        {
+          "id": "CQ-072",
+          "question": "как понять что обновление IVR ничего не сломало",
+          "cluster_id": "IVR"
+        },
+        {
+          "id": "CQ-073",
+          "question": "чем дубляж отличается от закадрового перевода",
+          "cluster_id": "LOC"
+        },
+        {
+          "id": "CQ-074",
+          "question": "как выбрать диктора носителя языка для рекламы",
+          "cluster_id": "LOC"
+        },
+        {
+          "id": "CQ-075",
+          "question": "как перевести ролик на десять языков без потери смысла",
+          "cluster_id": "LOC"
+        },
+        {
+          "id": "CQ-076",
+          "question": "что делать когда перевод не укладывается в хронометраж",
+          "cluster_id": "LOC"
+        },
+        {
+          "id": "CQ-077",
+          "question": "почему адаптация рекламного текста важнее буквального перевода",
+          "cluster_id": "LOC"
+        },
+        {
+          "id": "CQ-078",
+          "question": "как подготовить исходники для локализации видео",
+          "cluster_id": "LOC"
+        },
+        {
+          "id": "CQ-079",
+          "question": "как проверить иностранные имена и названия брендов",
+          "cluster_id": "LOC"
+        },
+        {
+          "id": "CQ-080",
+          "question": "какие права нужны при локализации рекламного видео",
+          "cluster_id": "LOC"
+        },
+        {
+          "id": "CQ-081",
+          "question": "как озвучить объявления для аэропорта на разных языках",
+          "cluster_id": "PA"
+        },
+        {
+          "id": "CQ-082",
+          "question": "как проверить слышимость объявлений в шуме терминала",
+          "cluster_id": "PA"
+        },
+        {
+          "id": "CQ-083",
+          "question": "как поддерживать библиотеку из тысяч голосовых фраз",
+          "cluster_id": "PA"
+        },
+        {
+          "id": "CQ-084",
+          "question": "почему нельзя механически склеивать разные объявления",
+          "cluster_id": "PA"
+        },
+        {
+          "id": "CQ-085",
+          "question": "как согласовать топонимы и номера рейсов",
+          "cluster_id": "PA"
+        },
+        {
+          "id": "CQ-086",
+          "question": "как заменить одну фразу не разрушив систему оповещения",
+          "cluster_id": "PA"
+        },
+        {
+          "id": "CQ-087",
+          "question": "чем объявление на вокзале отличается от радиорекламы",
+          "cluster_id": "PA"
+        },
+        {
+          "id": "CQ-088",
+          "question": "какие риски возникают при переводе пассажирских объявлений",
+          "cluster_id": "PA"
+        },
+        {
+          "id": "CQ-089",
+          "question": "как синхронизировать речь и изображение в презентации",
+          "cluster_id": "VIDEO"
+        },
+        {
+          "id": "CQ-090",
+          "question": "какой голос выбрать для корпоративного видео",
+          "cluster_id": "VIDEO"
+        },
+        {
+          "id": "CQ-091",
+          "question": "как правильно передать студии видео для озвучивания",
+          "cluster_id": "VIDEO"
+        },
+        {
+          "id": "CQ-092",
+          "question": "почему звук отстаёт от видео после экспорта",
+          "cluster_id": "VIDEO"
+        },
+        {
+          "id": "CQ-093",
+          "question": "чем voice over отличается от дубляжа",
+          "cluster_id": "VIDEO"
+        },
+        {
+          "id": "CQ-094",
+          "question": "что делать если в видео уже записана музыка",
+          "cluster_id": "VIDEO"
+        },
+        {
+          "id": "CQ-095",
+          "question": "как получить раздельные звуковые дорожки для видео",
+          "cluster_id": "VIDEO"
+        },
+        {
+          "id": "CQ-096",
+          "question": "как проверить финальный экспорт на телефоне",
+          "cluster_id": "VIDEO"
+        },
+        {
+          "id": "CQ-097",
+          "question": "как подготовить рукопись к записи аудиокниги",
+          "cluster_id": "BOOK"
+        },
+        {
+          "id": "CQ-098",
+          "question": "зачем нужен редактор произношения имён в книге",
+          "cluster_id": "BOOK"
+        },
+        {
+          "id": "CQ-099",
+          "question": "как не потерять единый голос между главами",
+          "cluster_id": "BOOK"
+        },
+        {
+          "id": "CQ-100",
+          "question": "как организовать исправления после записи книги",
+          "cluster_id": "BOOK"
+        },
+        {
+          "id": "CQ-101",
+          "question": "как нормировать громкость длинной аудиокниги",
+          "cluster_id": "BOOK"
+        },
+        {
+          "id": "CQ-102",
+          "question": "можно ли публиковать фрагмент аудиокниги на сайте",
+          "cluster_id": "BOOK"
+        },
+        {
+          "id": "CQ-103",
+          "question": "как избежать усталости слушателя в длинной речи",
+          "cluster_id": "BOOK"
+        },
+        {
+          "id": "CQ-104",
+          "question": "чем аудиокнига отличается от аудиоспектакля",
+          "cluster_id": "BOOK"
+        },
+        {
+          "id": "CQ-105",
+          "question": "как озвучить обучающий курс без перегрузки",
+          "cluster_id": "EDU"
+        },
+        {
+          "id": "CQ-106",
+          "question": "зачем озвучке обучающего видео субтитры",
+          "cluster_id": "EDU"
+        },
+        {
+          "id": "CQ-107",
+          "question": "как проверить что слушатель понял инструкцию",
+          "cluster_id": "EDU"
+        },
+        {
+          "id": "CQ-108",
+          "question": "как озвучивать технические сокращения и термины",
+          "cluster_id": "EDU"
+        },
+        {
+          "id": "CQ-109",
+          "question": "как выбрать темп подачи сложного материала",
+          "cluster_id": "EDU"
+        },
+        {
+          "id": "CQ-110",
+          "question": "как согласовать обновления голосового курса",
+          "cluster_id": "EDU"
+        },
+        {
+          "id": "CQ-111",
+          "question": "как хранить озвучку по модулям и версиям",
+          "cluster_id": "EDU"
+        },
+        {
+          "id": "CQ-112",
+          "question": "какие аудиоформаты нужны LMS",
+          "cluster_id": "EDU"
+        },
+        {
+          "id": "CQ-113",
+          "question": "как написать текст музейного аудиогида",
+          "cluster_id": "MUSEUM"
+        },
+        {
+          "id": "CQ-114",
+          "question": "каким должен быть хронометраж рассказа об экспонате",
+          "cluster_id": "MUSEUM"
+        },
+        {
+          "id": "CQ-115",
+          "question": "как записать аудиогид на нескольких языках",
+          "cluster_id": "MUSEUM"
+        },
+        {
+          "id": "CQ-116",
+          "question": "как работать со сложными историческими именами",
+          "cluster_id": "MUSEUM"
+        },
+        {
+          "id": "CQ-117",
+          "question": "как сделать аудиогид понятным в шумном музее",
+          "cluster_id": "MUSEUM"
+        },
+        {
+          "id": "CQ-118",
+          "question": "чем аудиогид отличается от подкаста",
+          "cluster_id": "MUSEUM"
+        },
+        {
+          "id": "CQ-119",
+          "question": "как проверять маршрут и указания аудиогида",
+          "cluster_id": "MUSEUM"
+        },
+        {
+          "id": "CQ-120",
+          "question": "какие права нужны на аудиофрагменты экспозиции",
+          "cluster_id": "MUSEUM"
+        },
+        {
+          "id": "CQ-121",
+          "question": "как сделать объявление в торговом центре разборчивым",
+          "cluster_id": "RETAIL"
+        },
+        {
+          "id": "CQ-122",
+          "question": "почему покупатели устают от повторяющихся сообщений",
+          "cluster_id": "RETAIL"
+        },
+        {
+          "id": "CQ-123",
+          "question": "как написать аудиоролик для магазина",
+          "cluster_id": "RETAIL"
+        },
+        {
+          "id": "CQ-124",
+          "question": "может ли музыка мешать объявлению о распродаже",
+          "cluster_id": "RETAIL"
+        },
+        {
+          "id": "CQ-125",
+          "question": "какой голос выбрать для торговой сети",
+          "cluster_id": "RETAIL"
+        },
+        {
+          "id": "CQ-126",
+          "question": "как проверять уровень речевых объявлений в зале",
+          "cluster_id": "RETAIL"
+        },
+        {
+          "id": "CQ-127",
+          "question": "как согласовать сообщения на нескольких языках",
+          "cluster_id": "RETAIL"
+        },
+        {
+          "id": "CQ-128",
+          "question": "чем реклама в магазине отличается от радиоролика",
+          "cluster_id": "RETAIL"
+        },
+        {
+          "id": "CQ-129",
+          "question": "кому принадлежат права на запись диктора",
+          "cluster_id": "RIGHTS"
+        },
+        {
+          "id": "CQ-130",
+          "question": "можно ли использовать голос в разных рекламных кампаниях",
+          "cluster_id": "RIGHTS"
+        },
+        {
+          "id": "CQ-131",
+          "question": "что проверить перед покупкой музыкальной лицензии",
+          "cluster_id": "RIGHTS"
+        },
+        {
+          "id": "CQ-132",
+          "question": "можно ли клонировать голос диктора для коммерции",
+          "cluster_id": "RIGHTS"
+        },
+        {
+          "id": "CQ-133",
+          "question": "в чём разница между правами на текст и на аудиозапись",
+          "cluster_id": "RIGHTS"
+        },
+        {
+          "id": "CQ-134",
+          "question": "как хранить согласие на цифровой голос",
+          "cluster_id": "RIGHTS"
+        },
+        {
+          "id": "CQ-135",
+          "question": "почему оплата студии не всегда означает все права",
+          "cluster_id": "RIGHTS"
+        },
+        {
+          "id": "CQ-136",
+          "question": "что фиксировать перед публичным размещением деморолика",
+          "cluster_id": "RIGHTS"
+        }
+      ]
+    },
+    {
+      "name": "expert_clusters",
+      "path": "research/authority/EXPERT_QUERY_COVERAGE_2026-11-30.json",
+      "array_key": "clusters",
+      "origin_blob_sha": "7f007b3390f73194fe7a1aefae02e8244b35b0ac",
+      "stable_fields": [
+        "id"
+      ],
+      "count_at_baseline": 17,
+      "protected_records": [
+        {
+          "id": "BOOK"
+        },
+        {
+          "id": "CAST"
+        },
+        {
+          "id": "EDU"
+        },
+        {
+          "id": "GRT"
+        },
+        {
+          "id": "IVR"
+        },
+        {
+          "id": "LOC"
+        },
+        {
+          "id": "MASK"
+        },
+        {
+          "id": "MUS"
+        },
+        {
+          "id": "MUSEUM"
+        },
+        {
+          "id": "PA"
+        },
+        {
+          "id": "RAD"
+        },
+        {
+          "id": "RETAIL"
+        },
+        {
+          "id": "RIGHTS"
+        },
+        {
+          "id": "SCR"
+        },
+        {
+          "id": "SONIC"
+        },
+        {
+          "id": "VIDEO"
+        },
+        {
+          "id": "VOICE"
+        }
+      ]
+    },
+    {
+      "name": "expert_answers",
+      "path": "research/authority/EXPERT_ANSWER_ANCHORS_2026-11-30.json",
+      "array_key": "anchors",
+      "origin_blob_sha": "f6836c9dee37b970fe5240ce642d431d9df5f9e4",
+      "stable_fields": [
+        "id",
+        "cluster_id"
+      ],
+      "count_at_baseline": 17,
+      "protected_records": [
+        {
+          "id": "AUTH-ANS-BOOK",
+          "cluster_id": "BOOK"
+        },
+        {
+          "id": "AUTH-ANS-CAST",
+          "cluster_id": "CAST"
+        },
+        {
+          "id": "AUTH-ANS-EDU",
+          "cluster_id": "EDU"
+        },
+        {
+          "id": "AUTH-ANS-GRT",
+          "cluster_id": "GRT"
+        },
+        {
+          "id": "AUTH-ANS-IVR",
+          "cluster_id": "IVR"
+        },
+        {
+          "id": "AUTH-ANS-LOC",
+          "cluster_id": "LOC"
+        },
+        {
+          "id": "AUTH-ANS-MASK",
+          "cluster_id": "MASK"
+        },
+        {
+          "id": "AUTH-ANS-MUS",
+          "cluster_id": "MUS"
+        },
+        {
+          "id": "AUTH-ANS-MUSEUM",
+          "cluster_id": "MUSEUM"
+        },
+        {
+          "id": "AUTH-ANS-PA",
+          "cluster_id": "PA"
+        },
+        {
+          "id": "AUTH-ANS-RAD",
+          "cluster_id": "RAD"
+        },
+        {
+          "id": "AUTH-ANS-RETAIL",
+          "cluster_id": "RETAIL"
+        },
+        {
+          "id": "AUTH-ANS-RIGHTS",
+          "cluster_id": "RIGHTS"
+        },
+        {
+          "id": "AUTH-ANS-SCR",
+          "cluster_id": "SCR"
+        },
+        {
+          "id": "AUTH-ANS-SONIC",
+          "cluster_id": "SONIC"
+        },
+        {
+          "id": "AUTH-ANS-VIDEO",
+          "cluster_id": "VIDEO"
+        },
+        {
+          "id": "AUTH-ANS-VOICE",
+          "cluster_id": "VOICE"
+        }
+      ]
+    },
+    {
+      "name": "reputation",
+      "path": "research/authority/reputation_evidence_2026-11-30.json",
+      "array_key": "records",
+      "origin_blob_sha": "32ecc5a035d9aebfcb95cae35a659a7d67536674",
+      "stable_fields": [
+        "id"
+      ],
+      "count_at_baseline": 6,
+      "protected_records": [
+        {
+          "id": "REP-001"
+        },
+        {
+          "id": "REP-002"
+        },
+        {
+          "id": "REP-003"
+        },
+        {
+          "id": "REP-004"
+        },
+        {
+          "id": "REP-005"
+        },
+        {
+          "id": "REP-006"
+        }
+      ]
+    },
+    {
+      "name": "industry_topics",
+      "path": "research/industry-authority/data/authority_content_plan.v1.json",
+      "array_key": "items",
+      "origin_blob_sha": "d59a9d4183393da61c3c94889055aa57cf67d116",
+      "stable_fields": [
+        "id"
+      ],
+      "count_at_baseline": 35,
+      "protected_records": [
+        {
+          "id": "AUTH-C01"
+        },
+        {
+          "id": "AUTH-C02"
+        },
+        {
+          "id": "AUTH-C03"
+        },
+        {
+          "id": "AUTH-C04"
+        },
+        {
+          "id": "AUTH-C05"
+        },
+        {
+          "id": "AUTH-C06"
+        },
+        {
+          "id": "AUTH-C07"
+        },
+        {
+          "id": "AUTH-C08"
+        },
+        {
+          "id": "AUTH-C09"
+        },
+        {
+          "id": "AUTH-C10"
+        },
+        {
+          "id": "AUTH-C11"
+        },
+        {
+          "id": "AUTH-C12"
+        },
+        {
+          "id": "AUTH-C13"
+        },
+        {
+          "id": "AUTH-C14"
+        },
+        {
+          "id": "AUTH-C15"
+        },
+        {
+          "id": "AUTH-C16"
+        },
+        {
+          "id": "AUTH-C17"
+        },
+        {
+          "id": "AUTH-C18"
+        },
+        {
+          "id": "AUTH-C19"
+        },
+        {
+          "id": "AUTH-C20"
+        },
+        {
+          "id": "AUTH-C21"
+        },
+        {
+          "id": "AUTH-C22"
+        },
+        {
+          "id": "AUTH-C23"
+        },
+        {
+          "id": "AUTH-C24"
+        },
+        {
+          "id": "AUTH-C25"
+        },
+        {
+          "id": "AUTH-C26"
+        },
+        {
+          "id": "AUTH-C27"
+        },
+        {
+          "id": "AUTH-C28"
+        },
+        {
+          "id": "AUTH-C29"
+        },
+        {
+          "id": "AUTH-C30"
+        },
+        {
+          "id": "AUTH-C31"
+        },
+        {
+          "id": "AUTH-C32"
+        },
+        {
+          "id": "AUTH-C33"
+        },
+        {
+          "id": "AUTH-C34"
+        },
+        {
+          "id": "AUTH-C35"
+        }
+      ]
+    },
+    {
+      "name": "psycho_claims",
+      "path": "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+      "array_key": "claims",
+      "origin_blob_sha": "3f4bd809f417270432fc9c37a907863f12d67e93",
+      "stable_fields": [
+        "id"
+      ],
+      "count_at_baseline": 24,
+      "protected_records": [
+        {
+          "id": "PSY-P01"
+        },
+        {
+          "id": "PSY-P02"
+        },
+        {
+          "id": "PSY-P03"
+        },
+        {
+          "id": "PSY-P04"
+        },
+        {
+          "id": "PSY-P05"
+        },
+        {
+          "id": "PSY-P06"
+        },
+        {
+          "id": "PSY-P07"
+        },
+        {
+          "id": "PSY-P08"
+        },
+        {
+          "id": "PSY-P09"
+        },
+        {
+          "id": "PSY-P10"
+        },
+        {
+          "id": "PSY-P11"
+        },
+        {
+          "id": "PSY-P12"
+        },
+        {
+          "id": "PSY-P13"
+        },
+        {
+          "id": "PSY-P14"
+        },
+        {
+          "id": "PSY-P15"
+        },
+        {
+          "id": "PSY-P16"
+        },
+        {
+          "id": "PSY-P17"
+        },
+        {
+          "id": "PSY-P18"
+        },
+        {
+          "id": "PSY-P19"
+        },
+        {
+          "id": "PSY-P20"
+        },
+        {
+          "id": "PSY-P21"
+        },
+        {
+          "id": "PSY-P22"
+        },
+        {
+          "id": "PSY-P23"
+        },
+        {
+          "id": "PSY-P24"
+        }
+      ]
+    },
+    {
+      "name": "observed_faq",
+      "path": "knowledge/faq/faq.json",
+      "array_key": "items",
+      "origin_blob_sha": "f9beb11d745f04713c602fcbc46c2ec61a3634bc",
+      "stable_fields": [
+        "id"
+      ],
+      "count_at_baseline": 5,
+      "protected_records": [
+        {
+          "id": "F1"
+        },
+        {
+          "id": "F2"
+        },
+        {
+          "id": "F3"
+        },
+        {
+          "id": "F4"
+        },
+        {
+          "id": "F5"
+        }
+      ]
+    },
+    {
+      "name": "historical_price_ids",
+      "path": "knowledge/pricing/prices.json",
+      "array_key": "entries",
+      "origin_blob_sha": "4d6d3a67ee3c5eb576cae9cc5723bba75937e675",
+      "stable_fields": [
+        "id"
+      ],
+      "count_at_baseline": 6,
+      "protected_records": [
+        {
+          "id": "P-AUDIOPLUS-EDIT"
+        },
+        {
+          "id": "P-AUDIOPLUS-ORDER"
+        },
+        {
+          "id": "P-AUDIOPLUS-PACK10"
+        },
+        {
+          "id": "P-AUDIOPLUS-PACK20"
+        },
+        {
+          "id": "P-AUDIOPLUS-PACK30"
+        },
+        {
+          "id": "P-IVR-INDIVIDUAL"
+        }
+      ]
+    }
+  ],
+  "release_policy": "KNOWLEDGE_ONLY_NO_SITE_OR_PAGES_DEPLOY"
+}
