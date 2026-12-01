@@ -68,6 +68,91 @@ def safe_header(value):
     return str(value or "")[:512]
 
 
+SEARCH_TOKENS = ("OAI-SearchBot", "Claude-SearchBot", "PerplexityBot",
+                 "MistralAI-Index", "Googlebot", "Bingbot", "Yandex")
+# User-triggered agents and training tokens are separate observations, not search scores.
+POLICY_TOKENS = SEARCH_TOKENS + ("ChatGPT-User", "Claude-User", "Perplexity-User",
+                               "MistralAI-User", "GPTBot", "ClaudeBot")
+PUBLIC_PATHS = ("/", "/faq.html", "/perevodchiki/",
+                "/audio/golosovoe-privetstvie-menu-ivr.html", "/feedbacks.html",
+                "/llms.txt", "/sitemap.xml", "/robots.txt")
+# Synthetic paths are NEVER requested. They are only evaluated against policy text.
+SYNTHETIC_PATHS = ("/uploads/demos/observer-example.mp3",
+                   "/invoices/observer-example",
+                   "/chat/observer-example",
+                   "/audioplus/order/observer-example",
+                   "/faq.html?observer=1")
+
+
+def parse_groups(text):
+    groups, agents, rules, saw_rule = [], [], [], False
+    for line in text.splitlines():
+        field, sep, value = line.split("#", 1)[0].partition(":")
+        if not sep:
+            continue
+        field, value = field.strip().lower(), value.strip()
+        if field == "user-agent":
+            if saw_rule:
+                groups.append((agents, rules))
+                agents, rules, saw_rule = [], [], False
+            if value:
+                agents.append(value.lower())
+        elif field in {"allow", "disallow"} and agents:
+            saw_rule = True
+            if value:
+                rules.append((field, value))
+    if agents:
+        groups.append((agents, rules))
+    return groups
+
+
+def policy_for(groups, token, path):
+    # Scoped ASCII path model: exact product tokens and wildcard fallback only.
+    # Unknown on ambiguous agent syntax, percent encodings, or unsupported rules.
+    if path == "/robots.txt":
+        return "ALLOW_IMPLICIT_ROBOTS"
+    token = token.lower()
+    exact = [r for a, r in groups if token in a]
+    fallback = [r for a, r in groups if "*" in a]
+    if any(a != "*" and a != token and
+           (token.startswith(a.rstrip("*")) or a.rstrip("*").startswith(token))
+           and ("*" in a or "/" in a)
+           for agents, _ in groups for a in agents):
+        return "UNKNOWN_AGENT_SYNTAX"
+    selected = exact or fallback
+    matches = []
+    for rules in selected:
+        for field, rule in rules:
+            if (not rule.isascii() or "%" in rule or
+                    not rule.startswith(("/", "*")) or "$" in rule[:-1]):
+                return "UNKNOWN_RULE_SYNTAX"
+            pattern = rule[:-1] if rule.endswith("$") else rule
+            pattern = re.escape(pattern).replace(r"\*", ".*")
+            if rule.endswith("$"):
+                pattern += "$"
+            if re.match(pattern, path):
+                matches.append((len(rule), field == "allow"))
+    if not matches:
+        return "ALLOW_NO_MATCH"
+    return "ALLOW_RULE" if max(matches)[1] else "DISALLOW_RULE"
+
+
+def robots_matrix(text):
+    groups = parse_groups(text)
+    if not groups:
+        return {"status": "UNKNOWN_NO_PARSED_GROUPS"}
+    return {"status": "SCOPED_ASCII_RULE_MODEL_NOT_CRAWLER_ACCESS",
+            "model": "exact token groups merged; wildcard fallback; longest rule; allow tie",
+            "search_tokens": list(SEARCH_TOKENS),
+            "public_paths": list(PUBLIC_PATHS),
+            "synthetic_paths_not_requested": list(SYNTHETIC_PATHS),
+            "tokens": {token: {"group": "EXACT" if any(token.lower() in a for a, _ in groups)
+                               else "WILDCARD_OR_NONE",
+                               "public": [policy_for(groups, token, p) for p in PUBLIC_PATHS],
+                               "synthetic": [policy_for(groups, token, p) for p in SYNTHETIC_PATHS]}
+                       for token in POLICY_TOKENS}}
+
+
 def analyze(kind, data, complete):
     # All markers are observations, not validity / indexability verdicts.
     text = data.decode("utf-8-sig", errors="replace")
@@ -81,7 +166,9 @@ def analyze(kind, data, complete):
     if kind == "robots":
         return {"user_agent_lines": len(re.findall(r"(?im)^\s*user-agent\s*:", text)),
                 "sitemap_lines": [line.strip()[:512] for line in text.splitlines()
-                                  if re.match(r"(?i)^\s*sitemap\s*:", line)][:16]}
+                                  if re.match(r"(?i)^\s*sitemap\s*:", line)][:16],
+                "policy_matrix": robots_matrix(text) if complete else
+                {"status": "UNKNOWN_TRUNCATED"}}
     if kind == "text":
         return {"brand_literal_observed": "Аудио-Реклама•ru" in text,
                 "repository_public_review_locator_observed":
@@ -97,7 +184,10 @@ def analyze(kind, data, complete):
         loc = [x.text.strip() for x in root.iter()
                if x.tag.rsplit("}", 1)[-1] == "loc" and x.text and x.text.strip()]
         return {"xml_status": "WELL_FORMED", "root_tag": tag, "loc_count": len(loc),
-                "unique_loc_count": len(set(loc)), "not_a_sitemap_index_expansion": True}
+                "unique_loc_count": len(set(loc)), "not_a_sitemap_index_expansion": True,
+                "loc_sha256_sorted": sorted(sha256(u.encode("utf-8")).hexdigest()
+                                            for u in set(loc)) if tag == "urlset" else [],
+                "loc_identity": "EXACT_XML_DECODED_TRIMMED_TEXT_UTF8"}
     return {}
 
 

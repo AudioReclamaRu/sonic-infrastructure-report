@@ -91,7 +91,7 @@ class PortfolioTaskTests(unittest.TestCase):
             Resolver(*items)
 
     def test_file_backed(self):
-        self.assertEqual(len(load().tasks), 26)
+        self.assertEqual(len(load().tasks), 31)
 
 
     def test_five_project_backed_production_briefs(self):
@@ -394,6 +394,67 @@ class PortfolioTaskTests(unittest.TestCase):
     def test_hold_never_returns_source_cards(self):
         for value in ("купить пакет аудио+", "неизвестная задача"):
             self.assertEqual(self.r.resolve(value)["source_observations"], [])
+    def test_observed_search_query_samples_are_source_bound(self):
+        ledger = read(ROOT, "knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json")
+        source = read(ROOT, "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json")
+        self.assertEqual(ledger["source"]["path"], "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json")
+        self.assertEqual(ledger["source"]["git_blob_sha"], "f132a190b8ffc57483e8a3138f45cc2296ca5afc")
+        self.assertEqual(ledger["source"]["window"], source["window"])
+        self.assertEqual(ledger["source"]["observed_on"], source["observed_on"])
+        expected = [(p["route_id"], i + 1, q["query"]) for p in source["page_metrics"]
+                    for i, q in enumerate((p.get("query_sample") or {}).get("rows", []))]
+        rows = ledger["observations"]
+        self.assertEqual([(x["source_page_id"], x["source_row"], x["query"]) for x in rows], expected)
+        self.assertEqual(len(rows), 82)
+        self.assertEqual(ledger["counts"], {"PRODUCTION_SCOPE_CANDIDATE": 18,
+                         "COST_REVIEW_NOT_ORDER": 9, "CLARIFY_SCOPE": 2, "UNMAPPED_REQUIRES_CONTEXT": 53})
+        actual = {}
+        for row in rows:
+            with self.subTest(query=row["query"]):
+                key = row["disposition"]
+                actual[key] = actual.get(key, 0) + 1
+                packet = self.r.resolve(row["query"])
+                if key == "UNMAPPED_REQUIRES_CONTEXT":
+                    self.assertIsNone(row["task_id"])
+                    self.assertIsNone(packet["route"])
+                    self.assertEqual(packet["status"], "HOLD_UNMAPPED_OR_MIXED")
+                elif key == "CLARIFY_SCOPE":
+                    self.assertEqual(packet["task_id"], row["task_id"])
+                    self.assertIsNone(packet["route"])
+                    self.assertEqual(packet["status"], "HOLD_SCOPE_OR_TERMS")
+                else:
+                    self.assertIn(key, {"PRODUCTION_SCOPE_CANDIDATE", "COST_REVIEW_NOT_ORDER"})
+                    self.assertEqual(packet["task_id"], row["task_id"])
+                    self.assertEqual(packet["route"]["id"], row["service_route_id"])
+                    self.assertEqual(packet["status"], "CANDIDATE_SCOPE_REVIEW_REQUIRED")
+                    self.assertEqual(key == "COST_REVIEW_NOT_ORDER", row["task_id"].endswith("_quote_review"))
+                self.assertFalse(packet["policy"]["automatic_client_reply_permitted"])
+                self.assertFalse(packet["policy"]["commercial_terms_verified"])
+        self.assertEqual(actual, ledger["counts"])
+        self.assertIsNone(ledger["release"]["orders"])
+        self.assertIsNone(ledger["release"]["ai_citations"])
+        self.assertFalse(ledger["release"]["commercial_intent_verified"])
+
+    def test_ordinary_ivr_does_not_assume_multilingual_or_system_installation(self):
+        p = self.r.resolve("нужны фразы для голосового меню")
+        self.assertEqual(p["task_id"], "ivr_menu_recording")
+        self.assertEqual(self.r.resolve("записать меню телефона на нескольких языках")["task_id"], "multilingual_ivr")
+        self.assertEqual(self.r.resolve("запись голосового приветствия")["task_id"], "telephone_greeting_recording")
+        self.assertIsNone(self.r.resolve("создание голосового меню для атс")["route"])
+        self.assertIsNone(self.r.resolve("установить колл центр под ключ")["route"])
+
+    def test_price_queries_are_review_not_a_current_offer_or_job(self):
+        for phrase, task_id in (
+            ("сколько стоит озвучить книгу 300 страниц", "audiobook_quote_review"),
+            ("озвучка ролика стоимость", "video_voice_quote_review"),
+        ):
+            packet = self.r.resolve(phrase)
+            self.assertEqual(packet["task_id"], task_id)
+            self.assertFalse(packet["policy"]["commercial_terms_verified"])
+            self.assertFalse(packet["policy"]["automatic_client_reply_permitted"])
+        self.assertEqual(self.r.resolve("заказать озвучку книги")["task_id"], "audiobook_recording")
+        self.assertEqual(self.r.resolve("озвучить серию бизнес саммари")["task_id"], "business_summary_series")
+
 
 if __name__ == "__main__":
     unittest.main()

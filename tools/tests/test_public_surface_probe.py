@@ -1,7 +1,7 @@
 import io
 import unittest
 from urllib.error import URLError
-from tools.public_surface_probe import analyze, allowed, observe, STUDIO, PAGES
+from tools.public_surface_probe import analyze, allowed, observe, STUDIO, PAGES, parse_groups, policy_for, robots_matrix
 
 
 class Response(io.BytesIO):
@@ -63,6 +63,34 @@ class PublicSurfaceTest(unittest.TestCase):
     def test_pages_scope(self):
         self.assertTrue(allowed(PAGES + "/geo/", PAGES + "/"))
         self.assertFalse(allowed("https://audioreclamaru.github.io/other/", PAGES + "/"))
+
+    def test_exact_sitemap_identity_hashes(self):
+        from hashlib import sha256
+        data = b"<urlset><url><loc> https://example.invalid/a?x=1&amp;y=2 </loc></url><url><loc>https://example.invalid/a?x=1&amp;y=2</loc></url></urlset>"
+        r = analyze("xml", data, True)
+        self.assertEqual(r["loc_count"], 2)
+        self.assertEqual(r["loc_sha256_sorted"], [sha256(b"https://example.invalid/a?x=1&y=2").hexdigest()])
+        self.assertEqual(analyze("xml", b"<sitemapindex/>", True)["loc_sha256_sorted"], [])
+
+    def test_robot_exact_groups_merge_and_ignore_wildcard(self):
+        g = parse_groups("User-agent: *\nDisallow: /\nUser-agent: A\nDisallow: /hidden\nUser-agent: a\nAllow: /hidden/public")
+        self.assertEqual(policy_for(g, "A", "/"), "ALLOW_NO_MATCH")
+        self.assertEqual(policy_for(g, "A", "/hidden"), "DISALLOW_RULE")
+        self.assertEqual(policy_for(g, "A", "/hidden/public"), "ALLOW_RULE")
+        self.assertEqual(policy_for(g, "B", "/"), "DISALLOW_RULE")
+
+    def test_robot_longest_tie_and_wildcard_anchor(self):
+        g = parse_groups("User-agent: *\nDisallow: /assets/\nAllow: /assets/*.mp3$\nDisallow: /same\nAllow: /same")
+        self.assertEqual(policy_for(g, "A", "/assets/a.mp3"), "ALLOW_RULE")
+        self.assertEqual(policy_for(g, "A", "/assets/a.mp3?x=1"), "DISALLOW_RULE")
+        self.assertEqual(policy_for(g, "A", "/same"), "ALLOW_RULE")
+
+    def test_robot_empty_and_unknown_are_distinct(self):
+        g = parse_groups("User-agent: *\nDisallow: /encoded%20path")
+        self.assertEqual(policy_for(g, "A", "/"), "UNKNOWN_RULE_SYNTAX")
+        self.assertEqual(robots_matrix("<html>error</html>")["status"], "UNKNOWN_NO_PARSED_GROUPS")
+        self.assertEqual(analyze("robots", b"User-agent: *", False)["policy_matrix"]["status"],
+                         "UNKNOWN_TRUNCATED")
 
     def test_sitemap_counts_and_truncation(self):
         x = b"<urlset><url><loc>https://example.invalid/a</loc></url></urlset>"
