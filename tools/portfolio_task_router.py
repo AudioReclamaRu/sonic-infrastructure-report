@@ -126,8 +126,8 @@ def validate_inventory(data):
     return rows
 
 def safe_task_route(task, route):
-    # One explicit custom-production intake, not a new professional service page.
-    if task["id"] == "custom_event_audio":
+    # Explicit non-catalogue briefs use the existing general intake, not an invented service page.
+    if task["id"] in {"custom_event_audio", "airport_announcements", "rail_announcements"}:
         return (task["route_id"] == "general_voice_order_intake"
                 and route.get("route_kind") == "general_intake"
                 and route.get("audience_class") == "general_intake"
