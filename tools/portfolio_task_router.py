@@ -126,8 +126,8 @@ def validate_inventory(data):
     return rows
 
 def safe_task_route(task, route):
-    # One explicit custom-production intake, not a new professional service page.
-    if task["id"] == "custom_event_audio":
+    # Explicit non-catalogue briefs use the existing general intake, not an invented service page.
+    if task["id"] in {"custom_event_audio", "airport_announcements", "rail_announcements"}:
         return (task["route_id"] == "general_voice_order_intake"
                 and route.get("route_kind") == "general_intake"
                 and route.get("audience_class") == "general_intake"
@@ -237,6 +237,8 @@ class Resolver:
                 self._source_context(t)
             self._character_context(t)
             self._archived_context(t)
+            for cap_id in cap_ids:
+                self._pinned_service(self.caps[cap_id])
 
         for h in self.holds.values():
             if any(k in h for k in ("route_id", "case_ids", "destination_url")) or not h.get("reason"):
@@ -366,6 +368,18 @@ class Resolver:
             "scope_limit": task["limit"], "ledger": LOODLEVILLE,
         }]
 
+    @staticmethod
+    def _pinned_service(cap):
+        p = cap.get("pinned_service_evidence")
+        if p is None:
+            return {}
+        if (cap["id"] != "CAP-051"
+                or p.get("evidence_class") != "FIRST_PARTY_SERVICE_TEMPLATE_DIRECT_READ"
+                or any(p.get(k) is not False for k in (
+                    "current_terms_verified", "completed_named_case_verified", "adaptation_rights_verified"))):
+            raise ValueError("unsafe pinned service scope")
+        return {"pinned_service_evidence": p}
+
     def _archived_context(self, task):
         expected = {"radio_spot": "ARC-PROD-001", "character_ivr": "ARC-PROD-002",
                     "custom_event_audio": "ARC-PROD-003"}.get(task["id"])
@@ -401,7 +415,8 @@ class Resolver:
                     character_production_evidence=self._character_context(t),
                     archived_production_evidence=self._archived_context(t),
                     route={"id": route["id"], "url": route["destination_url"], "scope_note": route["scope_note"], "live_verified": False},
-                    capabilities=[{k: row[k] for k in ("id", "name", "status", "limitation")} for row in caps],
+                    capabilities=[dict({k: row[k] for k in ("id", "name", "status", "limitation")},
+                                       **self._pinned_service(row)) for row in caps],
                     cases=[dict({k: row[k] for k in ("id", "name", "proof_level", "documented_observation", "scope_limit", "rights_for_republication", "source_ids")},
                                 **({"pinned_project_evidence": row["pinned_project_evidence"]}
                                    if "pinned_project_evidence" in row else {})) for row in cases],
