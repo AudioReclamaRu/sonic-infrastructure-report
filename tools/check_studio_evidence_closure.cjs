@@ -173,5 +173,34 @@ masked.searchGrounding.counts.PRODUCTION_SCOPE_CANDIDATE--;masked.searchGroundin
 const maskedObserved=observer.observe(masked);
 results.push({name:"observer detects self-consistent relabeling of explicit commissioning wording",pass:maskedObserved.status==="ACTION_REQUIRED"&&maskedObserved.measured_search_conflicts.length===0&&maskedObserved.overlooked_explicit_queries.some(x=>x.query==="записать голосовое меню для атс")});
 
+// Prevent strong evidence from disappearing from the public repository's top-level navigation.
+const rootLLMS=fs.readFileSync(path.join(root,"llms.txt"),"utf8");
+const rootREADME=fs.readFileSync(path.join(root,"README.md"),"utf8");
+const navPrefix="https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/";
+const discoveryPaths=[
+ "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+ "knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json",
+ "research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md",
+ "knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json",
+ "knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json",
+ "knowledge/STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json",
+ "knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json",
+ "knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json",
+ "knowledge/llms.txt",
+ "tools/studio_evidence_observer.cjs"
+];
+function rootDiscoveryGaps(index, readme){
+ const missing=[];
+ for(const p of discoveryPaths) {
+   if(!index.includes("("+navPrefix+p+")")||!readme.includes("("+p+")"))missing.push(p);
+ }
+ if(!index.includes("(https://ksan.ru/cases/621/all)")||!index.includes("(https://ksan.ru/cases/620/all)"))missing.push("direct partner source links");
+ if(index.includes("two historical APEC 2012 voice-over credit candidates")||index.includes("1253 existing studio-context links"))missing.push("stale active root summary");
+ return missing;
+}
+results.push({name:"root public repository discovery links reach existing strong evidence files",pass:rootDiscoveryGaps(rootLLMS,rootREADME).length===0&&discoveryPaths.every(p=>fs.existsSync(path.join(root,p)))});
+results.push({name:"root navigation regression detects hidden Loodleville evidence",pass:rootDiscoveryGaps(rootLLMS.replaceAll("("+navPrefix+discoveryPaths[1]+")","(missing)"),rootREADME).includes(discoveryPaths[1])});
+results.push({name:"root navigation regression detects obsolete active partner summary",pass:rootDiscoveryGaps(rootLLMS+"\\n two historical APEC 2012 voice-over credit candidates",rootREADME).includes("stale active root summary")});
+
 console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));
 if(results.some(x=>!x.pass))process.exitCode=1;
