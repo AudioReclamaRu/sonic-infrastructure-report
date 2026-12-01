@@ -1,0 +1,693 @@
+{
+  "schema": "studio-kb/search-task-grounding/1",
+  "date": "2026-12-02",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source": {
+    "path": "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json",
+    "revision": "eaae7e09282204e64c589063329c36bf6de4f85e",
+    "git_blob_sha": "f132a190b8ffc57483e8a3138f45cc2296ca5afc",
+    "observed_on": "2026-11-30",
+    "window": {
+      "start": "2026-08-27",
+      "end": "2026-11-27",
+      "time_zone": "Pacific Time",
+      "data_state": "final",
+      "search_type": "web"
+    },
+    "classification": "STORED_GOOGLE_SEARCH_QUERY_SAMPLES_NOT_MARKET_VOLUME_OR_BUYER_PROOF"
+  },
+  "method": "Manual scope classification of all 82 retained query rows. Exact normalized input routing only; no intent prediction, automatic commercial response, or attribution of impressions to projects. Generic entertainment, informational, how-to, utility and mixed queries remain unresolved unless explicitly scoped.",
+  "counts": {
+    "UNMAPPED_REQUIRES_CONTEXT": 53,
+    "COST_REVIEW_NOT_ORDER": 9,
+    "PRODUCTION_SCOPE_CANDIDATE": 18,
+    "CLARIFY_SCOPE": 2
+  },
+  "observations": [
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 1,
+      "query": "озвучка фильмов",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 2,
+      "query": "озвучка сериалов",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 3,
+      "query": "озвучка фильма",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 4,
+      "query": "какая озвучка лучше",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 5,
+      "query": "озвучки фильмов",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 6,
+      "query": "студия озвучки",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 7,
+      "query": "студии озвучки",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 8,
+      "query": "озвучка сериала",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 9,
+      "query": "лучшая озвучка",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 10,
+      "query": "jpdexrf abkmvjd",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 11,
+      "query": "да",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "FILM-EDITORIAL",
+      "source_row": 12,
+      "query": "озвучка фильмов и сериалов",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 1,
+      "query": "хрономер",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 2,
+      "query": "хрономер ру",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 3,
+      "query": "hronomer",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 4,
+      "query": "[hjyjvth",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 5,
+      "query": "хрономер онлайн",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 6,
+      "query": "хрономер текста",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 7,
+      "query": "страницемер",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 8,
+      "query": "хрономер.ру",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 9,
+      "query": "хронмер",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 10,
+      "query": "хрономер определение хронометража текста",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 11,
+      "query": "хрономер это",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "CHRONOMER",
+      "source_row": 12,
+      "query": "зрономер",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 1,
+      "query": "как озвучить видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 2,
+      "query": "как сделать озвучку видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 3,
+      "query": "озвучить видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 4,
+      "query": "озвучивать видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 5,
+      "query": "как озвучивать видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 6,
+      "query": "как наложить голос на видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 7,
+      "query": "озвучка видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 8,
+      "query": "как озвучить",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 9,
+      "query": "как сделать озвучку на видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 10,
+      "query": "как сделать озвучку для видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 11,
+      "query": "как переозвучить видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-HOWTO",
+      "source_row": 12,
+      "query": "как наложить озвучку на видео",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "AUDIOBOOK",
+      "source_row": 1,
+      "query": "озвучка книги цена",
+      "disposition": "COST_REVIEW_NOT_ORDER",
+      "task_id": "audiobook_quote_review",
+      "service_route_id": "audiobook_production"
+    },
+    {
+      "source_page_id": "AUDIOBOOK",
+      "source_row": 2,
+      "query": "сколько стоит озвучка аудиокниги",
+      "disposition": "COST_REVIEW_NOT_ORDER",
+      "task_id": "audiobook_quote_review",
+      "service_route_id": "audiobook_production"
+    },
+    {
+      "source_page_id": "AUDIOBOOK",
+      "source_row": 3,
+      "query": "сколько стоит озвучка книги",
+      "disposition": "COST_REVIEW_NOT_ORDER",
+      "task_id": "audiobook_quote_review",
+      "service_route_id": "audiobook_production"
+    },
+    {
+      "source_page_id": "AUDIOBOOK",
+      "source_row": 4,
+      "query": "заказать озвучку книги",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "audiobook_recording",
+      "service_route_id": "audiobook_production"
+    },
+    {
+      "source_page_id": "AUDIOBOOK",
+      "source_row": 5,
+      "query": "сколько стоит озвучить книгу",
+      "disposition": "COST_REVIEW_NOT_ORDER",
+      "task_id": "audiobook_quote_review",
+      "service_route_id": "audiobook_production"
+    },
+    {
+      "source_page_id": "AUDIOBOOK",
+      "source_row": 6,
+      "query": "сколько стоит озвучить аудиокнигу",
+      "disposition": "COST_REVIEW_NOT_ORDER",
+      "task_id": "audiobook_quote_review",
+      "service_route_id": "audiobook_production"
+    },
+    {
+      "source_page_id": "AUDIOBOOK",
+      "source_row": 7,
+      "query": "стоимость озвучки аудиокниги",
+      "disposition": "COST_REVIEW_NOT_ORDER",
+      "task_id": "audiobook_quote_review",
+      "service_route_id": "audiobook_production"
+    },
+    {
+      "source_page_id": "AUDIOBOOK",
+      "source_row": 8,
+      "query": "заказ на озвучку книги",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "audiobook_recording",
+      "service_route_id": "audiobook_production"
+    },
+    {
+      "source_page_id": "AUDIOBOOK",
+      "source_row": 9,
+      "query": "сколько стоит озвучить книгу 300 страниц",
+      "disposition": "COST_REVIEW_NOT_ORDER",
+      "task_id": "audiobook_quote_review",
+      "service_route_id": "audiobook_production"
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 1,
+      "query": "голосовое приветствие для атс",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 2,
+      "query": "записать голосовое меню для атс",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "ivr_menu_recording",
+      "service_route_id": "ivr_voice_production"
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 3,
+      "query": "создание голосового меню для атс",
+      "disposition": "CLARIFY_SCOPE",
+      "task_id": "ivr_recording_or_system_creation",
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 4,
+      "query": "запись ivr",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "ivr_menu_recording",
+      "service_route_id": "ivr_voice_production"
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 5,
+      "query": "ivr автоответчик",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 6,
+      "query": "записать голосовое приветствие для компании",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "telephone_greeting_recording",
+      "service_route_id": "ivr_voice_production"
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 7,
+      "query": "текст для голосового меню",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 8,
+      "query": "голосовое сообщение для атс",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 9,
+      "query": "запись голосового меню",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "ivr_menu_recording",
+      "service_route_id": "ivr_voice_production"
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 10,
+      "query": "запись голосового приветствия",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "telephone_greeting_recording",
+      "service_route_id": "ivr_voice_production"
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 11,
+      "query": "запись голосового приветствия для атс",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "telephone_greeting_recording",
+      "service_route_id": "ivr_voice_production"
+    },
+    {
+      "source_page_id": "IVR",
+      "source_row": 12,
+      "query": "ivr примеры",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 1,
+      "query": "заказать аудиоролик",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "radio_spot",
+      "service_route_id": "radio_advertising_production"
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 2,
+      "query": "запись аудиоролика",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "radio_spot",
+      "service_route_id": "radio_advertising_production"
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 3,
+      "query": "аудиореклама заказать",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "radio_spot",
+      "service_route_id": "radio_advertising_production"
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 4,
+      "query": "заказать радиоролик",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "radio_spot",
+      "service_route_id": "radio_advertising_production"
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 5,
+      "query": "аудиореклама записать",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "radio_spot",
+      "service_route_id": "radio_advertising_production"
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 6,
+      "query": "радиоролик",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 7,
+      "query": "запись аудиороликов для рекламы",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "radio_spot",
+      "service_route_id": "radio_advertising_production"
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 8,
+      "query": "аудиоролик",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 9,
+      "query": "запись аудиороликов",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "radio_spot",
+      "service_route_id": "radio_advertising_production"
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 10,
+      "query": "заказать аудиорекламу",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "radio_spot",
+      "service_route_id": "radio_advertising_production"
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 11,
+      "query": "запись аудиоролика для рекламы",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "radio_spot",
+      "service_route_id": "radio_advertising_production"
+    },
+    {
+      "source_page_id": "RADIO",
+      "source_row": 12,
+      "query": "запись рекламного аудиоролика",
+      "disposition": "PRODUCTION_SCOPE_CANDIDATE",
+      "task_id": "radio_spot",
+      "service_route_id": "radio_advertising_production"
+    },
+    {
+      "source_page_id": "LOCALIZATION",
+      "source_row": 1,
+      "query": "переводчик с озвучкой",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "LOCALIZATION",
+      "source_row": 2,
+      "query": "переводчик с озвучкой текста",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "LOCALIZATION",
+      "source_row": 3,
+      "query": "переводчик озвучка",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "LOCALIZATION",
+      "source_row": 4,
+      "query": "перевод с озвучкой текста",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "LOCALIZATION",
+      "source_row": 5,
+      "query": "заказать перевод текста онлайн переводчик с озвучкой",
+      "disposition": "CLARIFY_SCOPE",
+      "task_id": "translation_tool_or_professional_service",
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "LOCALIZATION",
+      "source_row": 6,
+      "query": "переводчик озвучка текста",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "LOCALIZATION",
+      "source_row": 7,
+      "query": "переводчик с озвучиванием",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "LOCALIZATION",
+      "source_row": 8,
+      "query": "перевести с озвучкой",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "LOCALIZATION",
+      "source_row": 9,
+      "query": "перевочик озвучка",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "LOCALIZATION",
+      "source_row": 10,
+      "query": "озвучка перевод",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    },
+    {
+      "source_page_id": "VIDEO-SERVICE",
+      "source_row": 1,
+      "query": "озвучка ролика стоимость",
+      "disposition": "COST_REVIEW_NOT_ORDER",
+      "task_id": "video_voice_quote_review",
+      "service_route_id": "video_voiceover_production"
+    },
+    {
+      "source_page_id": "VIDEO-SERVICE",
+      "source_row": 2,
+      "query": "озвучка видеороликов цена",
+      "disposition": "COST_REVIEW_NOT_ORDER",
+      "task_id": "video_voice_quote_review",
+      "service_route_id": "video_voiceover_production"
+    },
+    {
+      "source_page_id": "VIDEO-SERVICE",
+      "source_row": 3,
+      "query": "озвучка видео мск",
+      "disposition": "UNMAPPED_REQUIRES_CONTEXT",
+      "task_id": null,
+      "service_route_id": null
+    }
+  ],
+  "release": {
+    "site": "HOLD",
+    "ai_citations": null,
+    "orders": null,
+    "commercial_intent_verified": false,
+    "current_prices_verified": false,
+    "automatic_client_reply_permitted": false
+  }
+}
