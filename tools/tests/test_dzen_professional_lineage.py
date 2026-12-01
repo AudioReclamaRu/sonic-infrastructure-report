@@ -16,7 +16,7 @@ class DzenProfessionalLineageTests(unittest.TestCase):
             validate(*self.data)
 
     def test_baseline(self):
-        self.assertEqual(validate(*self.data), (16, 32, 55))
+        self.assertEqual(validate(*self.data), (19, 38, 58))
 
     def test_cq_retrieval(self):
         p = retrieve(*self.data, cq="CQ-063")
@@ -50,6 +50,11 @@ class DzenProfessionalLineageTests(unittest.TestCase):
         self.assertEqual({m["unit"]["id"] for m in p["matches"]}, {"EDK-027", "EDK-028"})
         self.assertTrue(all(m["unit"]["site_publication"] == "NOT_AUTHORIZED" for m in p["matches"]))
         self.assertFalse(p["policy"]["rights_for_republication_verified"])
+
+    def test_breathing_source_retains_reviewed_safety_limit(self):
+        row = next(a for a in self.data[0]["articles"] if a["post_id"] == "Wrj4XkvxYTasbZn0")
+        row["units"][0]["prohibited_transfer"] = "Не обещать гарантированный результат."
+        self.error("reviewed safety boundary changed")
 
     def test_no_match_does_not_infer(self):
         self.assertEqual(retrieve(*self.data, cq="CQ-136")["status"], "NO_LINK_IN_THIS_PACK")
