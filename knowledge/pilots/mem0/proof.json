@@ -1,0 +1,93 @@
+{
+  "upstream_commit": "94c3fe9f238f3dbf29c9ce98643bd71eb13077cd",
+  "version": "2.2.1",
+  "synthetic_records": 68,
+  "distractors": 64,
+  "identity_controls": [
+    6,
+    6
+  ],
+  "baseline": {
+    "exact_id_readback": 68,
+    "hits_at_5": 3,
+    "queries": 8,
+    "rows": [
+      {
+        "query": "Подобрать женские голоса со сходным звучанием для сборных пассажирских сообщений на одиннадцати языках",
+        "expected": "SYN-001",
+        "top5": [
+          "NOISE-02-01",
+          "NOISE-02-02",
+          "NOISE-02-03",
+          "NOISE-02-04",
+          "NOISE-02-05"
+        ],
+        "hit": false
+      },
+      {
+        "query": "Which fictional airport job used matched timbres rather than installing PA equipment?",
+        "expected": "SYN-001",
+        "top5": [],
+        "hit": false
+      },
+      {
+        "query": "Две языковые версии приветствия, перевод и музыка для Лесной Марки",
+        "expected": "SYN-002",
+        "top5": [
+          "SYN-002",
+          "NOISE-08-01",
+          "NOISE-08-02",
+          "NOISE-08-03",
+          "NOISE-08-04"
+        ],
+        "hit": true
+      },
+      {
+        "query": "Russian source adapted into English for a bilingual telephone greeting with two speakers",
+        "expected": "SYN-002",
+        "top5": [],
+        "hit": false
+      },
+      {
+        "query": "Янтарный Квартал: кто написал сценарий и кто отвечал за звук?",
+        "expected": "SYN-003",
+        "top5": [
+          "SYN-003",
+          "NOISE-05-01",
+          "NOISE-05-02",
+          "NOISE-05-03",
+          "NOISE-05-04"
+        ],
+        "hit": true
+      },
+      {
+        "query": "External script writer, studio voice casting and award not proof of revenue",
+        "expected": "SYN-003",
+        "top5": [],
+        "hit": false
+      },
+      {
+        "query": "Сцена Луна: звуковые отбивки и интервалы для интерактивного шоу",
+        "expected": "SYN-004",
+        "top5": [
+          "SYN-004",
+          "NOISE-08-01",
+          "NOISE-08-02",
+          "NOISE-08-03",
+          "NOISE-08-04"
+        ],
+        "hit": true
+      },
+      {
+        "query": "Timed audio cues and pauses for a live interactive performance, not event management",
+        "expected": "SYN-004",
+        "top5": [],
+        "hit": false
+      }
+    ]
+  },
+  "mem0": {
+    "status": "BLOCKED_DEPENDENCY_MISSING",
+    "mem0_executed": false
+  }
+}
