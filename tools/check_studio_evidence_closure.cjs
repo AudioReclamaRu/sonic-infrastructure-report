@@ -121,13 +121,14 @@ function checkTranslationScope(doc, translationCases) {
  check("ABBYY translation distinct from recording",rows[1].recorded_languages.join(",")==="ru,en,fr,de"&&rows[1].explicit_translation_targets.join(",")==="en");
  check("no new independent or rights claims",rows.every(x=>x.independent_execution_verified===false&&x.contract_or_rights_verified===false)&&doc.other_observations.new_independent_client_confirmations===0);
  check("two equal unique frozen language lists",gap.source_count===62&&gap.target_count===62&&gap.source_options.length===62&&gap.target_options.length===62&&new Set(gap.source_options).size===62&&JSON.stringify(gap.source_options)===JSON.stringify(gap.target_options));
- check("rare language and fallback evidence bounded",gap.missing_proven_case_language==="Амхарский"&&!gap.source_options.includes("Амхарский")&&!gap.target_options.includes("Амхарский")&&gap.generic_other_option_present===false&&gap.free_description_available===true&&gap.severity==="P1_CONVERSION_FRICTION_NOT_TOTAL_ORDER_BLOCK"&&gap.observed_public_extract==="CACHED_TEXT_NOT_LIVE_BROWSER");
+ check("rare language and fallback evidence bounded",gap.missing_proven_case_language==="Амхарский"&&!gap.source_options.includes("Амхарский")&&!gap.target_options.includes("Амхарский")&&gap.generic_other_option_present===false&&gap.free_description_available===true&&gap.severity==="INFORMATIONAL_CATALOG_NOT_CAPABILITY_BOUNDARY"&&gap.observed_public_extract==="CACHED_TEXT_NOT_LIVE_BROWSER");
+ check("owner-confirmed request-driven scope, no universal guarantee",doc.owner_clarification.source==="DIRECT_OWNER_STATEMENT"&&doc.owner_clarification.historical_example==="TL-C001"&&doc.owner_clarification.universal_availability_guaranteed===false&&doc.owner_clarification.site_change_requested===false);
  check("no publication",gap.site_changed===false&&doc.release==="KNOWLEDGE_ONLY_NO_SITE_PUBLICATION");
  return out;
 }
 const tsDoc=JSON.parse(fs.readFileSync(path.join(root,"knowledge/STUDIO_TRANSLATION_CASE_SCOPE_AND_FORM_GAP.v1.json"),"utf8"));
 results.push(...checkTranslationScope(tsDoc,d.translationCases));
-for(const [name,mutate] of [["independent proofreading",x=>x.case_claims[0].independent_execution_verified=true],["unproven French translation",x=>x.case_claims[1].explicit_translation_targets.push("fr")],["invented rare language option",x=>x.form_gap.source_options[8]="Амхарский"],["invented live test",x=>x.form_gap.observed_public_extract="LIVE_BROWSER"],["false production fix",x=>x.form_gap.site_changed=true]]) {
+for(const [name,mutate] of [["independent proofreading",x=>x.case_claims[0].independent_execution_verified=true],["unproven French translation",x=>x.case_claims[1].explicit_translation_targets.push("fr")],["invented rare language option",x=>x.form_gap.source_options[8]="Амхарский"],["invented live test",x=>x.form_gap.observed_public_extract="LIVE_BROWSER"],["false production fix",x=>x.form_gap.site_changed=true],["universal availability guarantee",x=>x.owner_clarification.universal_availability_guaranteed=true]]) {
  const q=JSON.parse(JSON.stringify(tsDoc));mutate(q);
  results.push({name:"reject translation scope "+name,pass:checkTranslationScope(q,d.translationCases).some(x=>!x.pass)});
 }
