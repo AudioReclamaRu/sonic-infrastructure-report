@@ -85,3 +85,5 @@
 - [«Бельтион: Свод равновесия» — CASE-022](STUDIO_COMPETENCE_CASES.v1.json) — игровая актёрская озвучка: собственное портфолио заявляет всех персонажей RPG (2009), личный вклад владельца подтверждён им самим, внешний список содержит 26 актёров. [Историческая атрибуция](../research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md): первоначальная студия, договоры и права проверяются отдельно.
 
 - [Маршрутизация персонажной озвучки](PORTFOLIO_TASK_ROUTE_MAP.v1.json) — раздельные запросы об игровой актёрской озвучке («Бельтион», CASE-022) и мультсериалах («Лудлвилль», 52 серии по подтверждению владельца); извлечение конкретных источников через `tools/portfolio_task_router.py`. Не доказательство текущих условий или разрешение на публикацию.
+
+- [Translation production scope and rare-language order-form gap](STUDIO_TRANSLATION_CASE_SCOPE_AND_FORM_GAP.v1.json) — direct pinned Braun, ABBYY and Vnukovo case stages; proofreading and language monitoring are first-party historical claims; Amharic absent from both 62-option translation selectors, free description remains available. No site change or independently verified new delivery.
