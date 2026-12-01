@@ -311,7 +311,7 @@
         "SRC-001"
       ],
       "service_route_id": "multilingual_localization",
-      "limitation": "По Braun заявлены шесть рынков; локали конкретного проекта, не универсальная готовность всех.",
+      "limitation": "Braun CoolTec: в исходнике названы шесть языков и отдельные этапы перевода, proofreading и language monitoring. Это исторический проект, не обещание универсального покрытия или текущих условий.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
@@ -720,16 +720,20 @@
       "source_ids": [
         "SRC-015",
         "SRC-016",
-        "SRC-017"
+        "SRC-017",
+        "SRC-032"
       ],
       "service_route_id": "ivr_voice_production",
-      "limitation": "Подготовка файлов не равна установке АТС/аппаратуры.",
+      "limitation": "Подготовка больших комплектов речевых файлов к загрузке: НСС, Сбербанк, Ренессанс Кредит, Внуково, РЖД. Это производство контента под принимающую систему, не установка АТС или эксплуатация инфраструктуры.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-004",
-        "CASE-008"
+        "CASE-008",
+        "CASE-007",
+        "CASE-010",
+        "CASE-014"
       ],
       "knowledge_domain_ids": [
         "KB-002",
@@ -841,8 +845,7 @@
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-007",
-        "CASE-010",
-        "CASE-014"
+        "CASE-010"
       ],
       "knowledge_domain_ids": [
         "KB-009",

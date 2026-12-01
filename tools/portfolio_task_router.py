@@ -329,7 +329,9 @@ class Resolver:
                     character_production_evidence=self._character_context(t),
                     route={"id": route["id"], "url": route["destination_url"], "scope_note": route["scope_note"], "live_verified": False},
                     capabilities=[{k: row[k] for k in ("id", "name", "status", "limitation")} for row in caps],
-                    cases=[{k: row[k] for k in ("id", "name", "proof_level", "documented_observation", "scope_limit", "rights_for_republication", "source_ids")} for row in cases],
+                    cases=[dict({k: row[k] for k in ("id", "name", "proof_level", "documented_observation", "scope_limit", "rights_for_republication", "source_ids")},
+                                **({"pinned_project_evidence": row["pinned_project_evidence"]}
+                                   if "pinned_project_evidence" in row else {})) for row in cases],
                     sources=[{k: self.sources[s].get(k) for k in ("id", "kind", "url", "locator", "limitation", "observed_on")} for s in ids])
 
 def load(root=ROOT):

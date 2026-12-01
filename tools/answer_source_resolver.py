@@ -220,6 +220,19 @@ def studio_context(cw, data):
                 "scope_limit": c["limitation"], "source_records": studio_sources(c["source_ids"]),
                 "current_terms_verified": False}
 
+    def pinned_project(c):
+        p = c.get("pinned_project_evidence")
+        if p is None:
+            return {}
+        require(p["evidence_class"] == "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ"
+                and p["source_url"].startswith("https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/"
+                                               + p["source_revision"] + "/" + p["source_path"] + "#L")
+                and all(p.get(k) is False for k in (
+                    "independent_client_acceptance_verified", "current_contract_verified",
+                    "media_playback_verified", "rights_for_republication_verified")),
+                "pinned project evidence improperly promoted")
+        return {"pinned_project_evidence": p}
+
     def case(c):
         require(c["site_publication"] == "NOT_AUTHORIZED"
                 and c["claims_current_relationship"] is False
@@ -229,7 +242,7 @@ def studio_context(cw, data):
         return {"id": c["id"], "name": c["name"], "recorded_proof_level": c["proof_level"],
                 "recorded_observation": c["documented_observation"],
                 "scope_limit": c["scope_limit"], "source_records": studio_sources(c["source_ids"]),
-                "rights_verified": False, "independent_client_confirmed": False}
+                "rights_verified": False, "independent_client_confirmed": False, **pinned_project(c)}
 
     def translation(c):
         require(c["site_release"] == "NOT_AUTHORIZED"
