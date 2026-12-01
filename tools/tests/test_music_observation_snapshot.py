@@ -73,5 +73,28 @@ class WaveformTests(unittest.TestCase):
     def test_too_short(self):
         self.assertEqual(search(self.a[:RATE],self.other)["status"],"TOO_SHORT")
 
+class FrozenComparisonTests(unittest.TestCase):
+    def setUp(self):
+        from tools import music_portfolio_context as m
+        self.m=m
+        self.snapshot=read(SNAPSHOT)
+        self.comparison=read(m.COMPARISON)
+        self.inventory=read(INVENTORY)
+
+    def test_all_six_pairs(self):
+        rows,cmp=self.m.validate(self.snapshot,self.comparison,self.inventory)
+        self.assertEqual(len(rows),16)
+        self.assertEqual(cmp["derived"]["reference_windows_tested"],183)
+
+    def test_hash_drift_rejected(self):
+        self.comparison["report"]["inputs"][0]["observed_sha256"]="0"*64
+        with self.assertRaisesRegex(ValueError,"hash binding"):
+            self.m.validate(self.snapshot,self.comparison,self.inventory)
+
+    def test_nonmatch_not_proof_of_distinct_melody(self):
+        self.comparison["derived"]["same_melody"]=False
+        with self.assertRaisesRegex(ValueError,"musical relation"):
+            self.m.validate(self.snapshot,self.comparison,self.inventory)
+
 if __name__=="__main__":
     unittest.main()
