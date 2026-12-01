@@ -52,6 +52,20 @@ function validate(d) {
 const root=path.resolve(__dirname,"..");
 const d=Object.fromEntries(Object.entries(paths).map(([k,p])=>[k,JSON.parse(fs.readFileSync(path.join(root,p),"utf8"))]));
 const results=validate(d);
+function validateLetters(j){const r=j.records;return [
+r.length===5&&new Set(r.map(x=>x.id)).size===5,
+new Set(r.map(x=>x.issuer)).size===5&&new Set(r.map(x=>x.source.content_sha256)).size===5,
+r.every(x=>/^[a-f0-9]{64}$/.test(x.source.content_sha256)&&/^[a-f0-9]{40}$/.test(x.source.blob_sha)&&x.source.size_bytes>0&&x.source.repository_image.endsWith(x.source.repository_path)&&x.source.public_image.endsWith(x.source.repository_path)&&x.source.template_url.endsWith("#L"+x.source.template_line)),
+r.filter(x=>x.document_date!==null).length===2&&r.find(x=>x.id==="LETTER-001").document_date==="2020-01-24"&&r.find(x=>x.id==="LETTER-004").document_date==="2019-08-08",
+r.every(x=>x.provenance==="CLIENT_ORGANIZATION_ATTRIBUTED_DOCUMENT_ON_STUDIO_HOST"&&x.read_status==="VISUALLY_READ_FROM_PINNED_REPOSITORY_SCAN"&&x.issuer_authentication==="NOT_INDEPENDENTLY_AUTHENTICATED"&&x.public_image_live_bytes==="NOT_RETRIEVED_DIRECTLY"),
+r.every(x=>x.quantitative_outcome_verified===false&&x.contract_acceptance_verified===false&&x.redistribution_rights==="NOT_REVALIDATED"&&x.current_relationship==="NOT_ESTABLISHED"),
+r.find(x=>x.id==="LETTER-001").case_context_ids.includes("CASE-004")&&r.find(x=>x.id==="LETTER-001").limits.includes("7 000+")&&r.every(x=>x.visual_fragments.length>0&&x.limits.length>0),
+j.totals.scans_visually_read===5&&j.totals.independently_authenticated_letters===0&&j.totals.independently_verified_numeric_outcomes===0
+]}
+const letters=JSON.parse(fs.readFileSync(path.join(root,"knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json"),"utf8")));
+validateLetters(letters).forEach((pass,i)=>results.push({name:"client letter evidence guard "+(i+1),pass}));
+const forgedLetter=JSON.parse(JSON.stringify(letters));forgedLetter.records[0].quantitative_outcome_verified=true;
+results.push({name:"reject promotion of Vnukovo quantity to verified client evidence",pass:validateLetters(forgedLetter).some(x=>!x)});
 const mutations=[["false playback proof",x=>x.portfolio.entries[0].playback_verified=true],["remove an archive article",x=>x.archive.entries.pop()],["fabricate completed translation",x=>x.translation.entries[0].client_confirmation=true],["zero unmeasured AI citation",x=>x.citation.measurement.current_ai_citation_rate=0],["wrong locator",x=>x.portfolio.entries[0].anchors[0].literal_line+=10],["double-count award",x=>x.citation.entries.find(y=>y.id==="EXT-004").origin_group="FAKE_SECOND_AWARD"]];
 for(const [name,mutate] of mutations){const q=JSON.parse(JSON.stringify(d));mutate(q);results.push({name:"reject "+name,pass:validate(q).some(y=>!y.pass)});}
 console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));
