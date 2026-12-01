@@ -1,0 +1,209 @@
+{
+  "schema": "studio-kb/wow-2018-visual-evidence/1",
+  "date": "2026-12-01",
+  "brand": "Аудио-Реклама•ru",
+  "case_id": "CASE-001",
+  "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+  "scope": "Repository image inspection, no external retrieval or new media publication.",
+  "records": [
+    {
+      "id": "WOW-VIS-01",
+      "path": "themes/classic/img/blog/wowawards 1.jpg",
+      "grade": "ORGANIZER_ATTRIBUTED_DIPLOMA_PHOTOGRAPH",
+      "observation": "На фотографии диплома и статуэтки читаются «ДИПЛОМ», «ПОБЕДИТЕЛЬ ПРЕМИИ WOW AWARDS 2018», «РАДИОРЕКЛАМА». Часть имени получателя и названия работы закрыта статуэткой.",
+      "limit": "Фотография на стороне студии; подлинность оригинала отдельно не удостоверена. Категорию и золото сверять по существующему архиву организатора EXT-003.",
+      "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/wowawards%201.jpg",
+      "blob_sha": "7c6bfcd5d6ae0d1bec0d5629dc0c6bfd25ccb24a",
+      "sha256": "2e00c8959acf64d16a13b76d90c472544c76624edfa1ff4f5e943b6d00ab92c0",
+      "size_bytes": 140653,
+      "read_status": "VISUALLY_READ_PINNED_IMAGE",
+      "live_image_revalidated": false,
+      "rights_verified": false
+    },
+    {
+      "id": "WOW-VIS-02",
+      "path": "themes/classic/img/blog/wowawards 3.jpg",
+      "grade": "CEREMONY_CONTEXT_PHOTOGRAPH",
+      "observation": "На сцене видны участники, логотип REPA и частично видимые надписи на экране, связанные с Глобус Групп.",
+      "limit": "Идентичность людей не устанавливается по изображению; не отдельная награда или источник результата.",
+      "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/wowawards%203.jpg",
+      "blob_sha": "d8a555de3ca6899150ae2dc6c984dc97bcac5f67",
+      "sha256": "8eeb692d15ba917d8440e60b4f2feb33178ff60ce581352e2a6114884f285028",
+      "size_bytes": 113369,
+      "read_status": "VISUALLY_READ_PINNED_IMAGE",
+      "live_image_revalidated": false,
+      "rights_verified": false
+    },
+    {
+      "id": "WOW-VIS-03",
+      "path": "themes/classic/img/blog/wowawards 5.jpg",
+      "grade": "TWO_DIPLOMAS_CONTEXT_PHOTOGRAPH",
+      "observation": "На фотографии два диплома WOW Awards 2018 и статуэтка; детальные надписи не полностью читаемы.",
+      "limit": "Тот же конкурсный контекст, не две независимые победы. Не устанавливать имена людей по фотографии.",
+      "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/wowawards%205.jpg",
+      "blob_sha": "a9796b6e7cac07032b2b3b586ae30200df75a5e8",
+      "sha256": "0e162e1c62d27fd672755ba963dad1eb89bf3af5e5ea5d28a10d851c69f48a9b",
+      "size_bytes": 142377,
+      "read_status": "VISUALLY_READ_PINNED_IMAGE",
+      "live_image_revalidated": false,
+      "rights_verified": false
+    },
+    {
+      "id": "WOW-VIS-04",
+      "path": "themes/classic/img/blog/wowawards 7.jpg",
+      "grade": "FIRST_PARTY_PRODUCTION_SCRIPT_AND_CREDIT_CARD",
+      "observation": "Карточка содержит текст сценария радиоролика и три подписанных дикторских кредита: Владимир Ерёмин, Денис Мусорин, Настя Арефьева.",
+      "limit": "Имена прочитаны из текстовых подписей, не распознаны по лицам. Это производственный артефакт; не независимая приёмка и не подтверждение идентичности финального файла. Текст сценария не републикуется.",
+      "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/wowawards%207.jpg",
+      "blob_sha": "a68f65ab13b788fe983294ea9737f4a24d72a542",
+      "sha256": "2f1b739b35a01c7183440f9af0560ff7f16d661402b03096407e599c7e65e064",
+      "size_bytes": 55726,
+      "read_status": "VISUALLY_READ_PINNED_IMAGE",
+      "live_image_revalidated": false,
+      "rights_verified": false
+    },
+    {
+      "id": "WOW-VIS-05",
+      "path": "themes/classic/img/blog/wowawards 8.jpg",
+      "grade": "HISTORICAL_CAMPAIGN_METRIC_CARD_ORIGIN_UNVERIFIED",
+      "observation": "Графическая карточка «ЭФФЕКТИВНОСТЬ РК» содержит показатели количества звонков, узнаваемости бренда и продаж квартир.",
+      "limit": "Надписи прочитаны, автор карточки и происхождение исходных данных не установлены; не независимые измерения, не причинная атрибуция аудиоролику.",
+      "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/wowawards%208.jpg",
+      "blob_sha": "be5f7b8875d3d10519bc6a50329e9000be30f858",
+      "sha256": "3ce5a489e1af7d9a532f4d7b995154123aeebb591ac4685f5613c38aec9e29fd",
+      "size_bytes": 34571,
+      "read_status": "VISUALLY_READ_PINNED_IMAGE",
+      "live_image_revalidated": false,
+      "rights_verified": false
+    },
+    {
+      "id": "WOW-VIS-06",
+      "path": "themes/classic/img/wow-awards-winer.jpg",
+      "grade": "STUDIO_PROMOTIONAL_GRAPHIC",
+      "observation": "Графическое оформление победы WOW Awards 2018 в радиорекламе.",
+      "limit": "Самопрезентация, не диплом и не новая победа.",
+      "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/wow-awards-winer.jpg",
+      "blob_sha": "ae3727b57be9d4eb6764fa9f95f2f90ec8c845f8",
+      "sha256": "7464140e5bf3a974e90a99a7cf9bfd7e9546dfd9b84ec7677ad369504de48cbd",
+      "size_bytes": 169777,
+      "read_status": "VISUALLY_READ_PINNED_IMAGE",
+      "live_image_revalidated": false,
+      "rights_verified": false
+    },
+    {
+      "id": "WOW-VIS-07",
+      "path": "themes/classic/img/Radio-Mercury-Awards.jpg",
+      "grade": "THIRD_PARTY_EVENT_LOGO_ONLY",
+      "observation": "Логотип Radio Mercury Awards 2018.",
+      "limit": "Никаких сведений о награде, участии или номинации студии из логотипа не выводить.",
+      "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/Radio-Mercury-Awards.jpg",
+      "blob_sha": "f9bc3c8adff33bb1c224e0407cd4952d3cb7e38d",
+      "sha256": "ce8fe2e8e24b25aec2766880affa5d6b75ffaed2cffadf081bde58f56b440791",
+      "size_bytes": 11524,
+      "read_status": "VISUALLY_READ_PINNED_IMAGE",
+      "live_image_revalidated": false,
+      "rights_verified": false
+    }
+  ],
+  "award": {
+    "origin_group": "WOW_2018_RESULTS",
+    "claim_group": "WOW_2018_RADIO_GOLD",
+    "existing_source_ids": [
+      "EXT-003",
+      "EXT-004",
+      "REP-001"
+    ],
+    "organizer_url": "https://wowfest.ru/archive/2018/",
+    "existing_organizer_record_retrieved_this_cycle": false,
+    "additional_awards": 0,
+    "visual_document_id": "WOW-VIS-01",
+    "official_grade": "GOLD_PER_EXISTING_ORGANIZER_RECORD",
+    "historical_grand_prix_wording_not_canonical": true
+  },
+  "production": {
+    "source_id": "WOW-VIS-04",
+    "related_professional_ids": [
+      "AP-004",
+      "AP-005",
+      "AP-006"
+    ],
+    "archive": {
+      "post_id": "XBno37k-FQCqKwM-",
+      "public_url": "https://dzen.ru/a/XBno37k-FQCqKwM-",
+      "blob_sha": "19ca7586284d7de340f6db23f6d6ca73ab735707",
+      "jsonl_line": 122,
+      "body_line": 18,
+      "fragment": "сценарий, который подготовили наши коллеги из Ampersand.fm"
+    },
+    "case_url": "https://www.audio-reclama.ru/project/globus-group.html",
+    "case_template_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/globus-group.php#L34",
+    "scope": "Written script credit card and existing first-party article agree on three voice credits; agency script credit is first-party archival testimony. Historical name-label linkage only, not current availability or new verified project identity."
+  },
+  "reported_campaign_metrics": {
+    "source_id": "WOW-VIS-05",
+    "classification": "HISTORICAL_GRAPHIC_REPORTED_NOT_INDEPENDENTLY_VERIFIED",
+    "claims": [
+      {
+        "id": "WOW-METRIC-01",
+        "metric": "calls",
+        "display_value": "×2",
+        "fragment": "Количество звонков в период рекламной кампании увеличилось в 2 раза",
+        "baseline": null,
+        "period": null,
+        "measurement_method": null
+      },
+      {
+        "id": "WOW-METRIC-02",
+        "metric": "brand_recognition",
+        "display_value": "×1.7",
+        "fragment": "УЗНАВАЕМОСТЬ БРЕНДА",
+        "baseline": null,
+        "period": null,
+        "measurement_method": null
+      },
+      {
+        "id": "WOW-METRIC-03",
+        "metric": "apartments_sold_per_month",
+        "display_value": "22",
+        "fragment": "общее количество продаж возросло до 22 квартир в месяц",
+        "baseline": null,
+        "period": null,
+        "measurement_method": null
+      }
+    ],
+    "raw_data_available": false,
+    "customer_source_authenticated": false,
+    "causal_attribution_verified": false,
+    "independent_numeric_outcome_verified": false,
+    "publicity_policy": "Only as attributed historical card content; never as verified client performance, causal lift, advertising ROI, current results or guaranteed future outcome.",
+    "required_evidence": [
+      "Исходная отчётность по звонкам с базовым периодом и определением звонка",
+      "Методика измерения узнаваемости, выборка и сравниваемые значения",
+      "Отчёт продаж с периодом, базой сравнения и атрибуцией кампании",
+      "Подтверждённое происхождение карточки и разрешение на использование"
+    ]
+  },
+  "search_coverage": {
+    "project_templates_read": 14,
+    "root_image_directory_entries_listed": 600,
+    "selected_image_subdirectories": [
+      "doc",
+      "files",
+      "pdf",
+      "trust",
+      "recommendation",
+      "first-page",
+      "article",
+      "blog",
+      "blog/fon",
+      "blog/foto",
+      "clients",
+      "new",
+      "photo"
+    ],
+    "blog_wow_images_visually_read": 10,
+    "other_wow_or_event_images_visually_read": 6,
+    "scope_limit": "Filename and selected-directory survey is not an exhaustive audit of the entire repository. Five recommendation letters already in PR #201; only Vnukovo project template directly references a recommendation scan. Unrelated legal templates and PDFs not read."
+  },
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+}
