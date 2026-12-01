@@ -91,7 +91,7 @@ class PortfolioTaskTests(unittest.TestCase):
             Resolver(*items)
 
     def test_file_backed(self):
-        self.assertEqual(len(load().tasks), 24)
+        self.assertEqual(len(load().tasks), 26)
 
 
     def test_five_project_backed_production_briefs(self):
@@ -274,6 +274,36 @@ class PortfolioTaskTests(unittest.TestCase):
         items = copy.deepcopy(self.items)
         next(x for x in items[0]["tasks"] if x["id"] == "documentary_soundtrack")["archive_documentary_context"] = "VOICE"
         with self.assertRaisesRegex(ValueError, "unsafe documentary task selector"):
+            Resolver(*items)
+
+    def test_partner_credit_routes_keep_accent_distinct_from_language_translation(self):
+        summit = self.r.resolve("озвучка видео для международного форума")
+        accent = self.r.resolve("озвучка на английском с региональными акцентами")
+        self.assertEqual([x["id"] for x in summit["partner_production_evidence"]], ["EXT-001", "EXT-002"])
+        self.assertEqual([x["id"] for x in accent["partner_production_evidence"]], ["EXT-001"])
+        ey, pwc = summit["partner_production_evidence"]
+        self.assertEqual(ey["reported_spoken_language"], "en")
+        self.assertEqual(len(ey["reported_accent_country_context"]), 6)
+        self.assertIsNone(pwc["reported_spoken_language"])
+        self.assertIsNone(pwc["reported_accent_country_context"])
+        self.assertIsNone(ey["verified_individual_voiceover_count"])
+        self.assertEqual(ey["origin_group"], pwc["origin_group"])
+        self.assertFalse(ey["translation_delivery_verified"])
+        self.assertFalse(pwc["client_acceptance_verified"])
+        self.assertEqual(self.r.resolve("localized_video")["partner_production_evidence"], [])
+        self.assertEqual(self.r.resolve("озвучка игр")["partner_production_evidence"], [])
+        self.assertEqual(self.r.resolve("английский с акцентами и установить атс")["partner_production_evidence"], [])
+
+    def test_partner_selector_not_cross_assigned(self):
+        items = copy.deepcopy(self.items)
+        next(x for x in items[0]["tasks"] if x["id"] == "regional_english_voiceover")["partner_credit_context"] = "APEC_BUSINESS_VIDEO"
+        with self.assertRaisesRegex(ValueError, "unsafe partner credit selector"):
+            Resolver(*items)
+
+    def test_partner_locator_count_not_verified_delivery(self):
+        items = copy.deepcopy(self.items)
+        items[12]["records"][0]["verified_individual_voiceover_count"] = 14
+        with self.assertRaisesRegex(ValueError, "partner credit scope promoted"):
             Resolver(*items)
 
     def test_named_cards_returned_separately_from_cases(self):

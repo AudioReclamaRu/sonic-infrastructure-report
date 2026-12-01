@@ -581,6 +581,46 @@
       "brief": "Направления, список объявлений, языки, терминология, условия воспроизведения, структура файлов.",
       "limit": "Кейс РЖД: Стриж и Сапсан, русский и английский; количество файлов не установлено. Не производство или монтаж бортовой системы.",
       "scope_review": "REQUIRED"
+    },
+    {
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-021"
+      ],
+      "case_ids": [],
+      "evidence_mode": "PARTNER_CREDIT_NAMED_SUPPLEMENT",
+      "scope_review": "REQUIRED",
+      "id": "international_business_video_voiceover",
+      "aliases": [
+        "озвучить видеоролики для международного делового саммита",
+        "озвучка видео для международного форума",
+        "international business summit video voiceover"
+      ],
+      "partner_credit_context": "APEC_BUSINESS_VIDEO",
+      "deliverable": "Актёрская речевая дорожка для серии деловых видеоматериалов по согласованному брифу.",
+      "brief": "Аудитория, тексты, язык и локаль, формат роликов, хронометраж, терминология, кастинг, права и финальные дорожки.",
+      "limit": "Кредиты агентства подтверждают историческую озвучку, не прямые договоры с конечным заказчиком, перевод или полный видеопродакшн."
+    },
+    {
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-021"
+      ],
+      "case_ids": [],
+      "evidence_mode": "PARTNER_CREDIT_NAMED_SUPPLEMENT",
+      "scope_review": "REQUIRED",
+      "id": "regional_english_voiceover",
+      "aliases": [
+        "озвучка на английском с региональными акцентами",
+        "записать английскую речь с разными акцентами",
+        "english voiceover with regional accents"
+      ],
+      "partner_credit_context": "APEC_EY_REGIONAL_ENGLISH",
+      "deliverable": "Англоязычные речевые версии с согласованными особенностями произношения.",
+      "brief": "Целевые аудитории, локали и акценты, цель вариативности, сценарий, фонетические референсы, пробы и права.",
+      "limit": "Шесть стран в историческом описании акцентов не означают шесть языков, гарантированную доступность носителей, проверенное число роликов или наличие исполнителей сегодня."
     }
   ],
   "holds": [
