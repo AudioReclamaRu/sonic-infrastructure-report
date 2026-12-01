@@ -14,8 +14,10 @@ from urllib.parse import urlparse
 
 try:
     from .professional_query_context import PROFESSIONAL_DATA, resolve
+    from . import dzen_professional_lineage as editorial
 except ImportError:  # direct script invocation
     from professional_query_context import PROFESSIONAL_DATA, resolve
+    import dzen_professional_lineage as editorial
 
 ROOT = Path(__file__).resolve().parents[1]
 ROUTER = "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json"
@@ -24,7 +26,8 @@ BRIDGE = "knowledge/PSYCHOACOUSTICS_BUYER_QUERY_SAFETY_BRIDGE.v1.json"
 CLAIMS = "research/psychoacoustics/data/psychoacoustics_claims.v1.json"
 CLAIM_AUDIT = "research/psychoacoustics/data/psychoacoustics_source_claim_audit.v1.json"
 PRIORITY_AUDIT = "research/psychoacoustics/data/psychoacoustics_priority_source_review.v1.json"
-DATA = (ROUTER, CROSSWALK, BRIDGE, CLAIMS, CLAIM_AUDIT, PRIORITY_AUDIT) + PROFESSIONAL_DATA
+DATA = tuple(dict.fromkeys((ROUTER, CROSSWALK, BRIDGE, CLAIMS, CLAIM_AUDIT, PRIORITY_AUDIT)
+                          + PROFESSIONAL_DATA + editorial.FILES))
 QUERY_PATTERN = re.compile(r"CQ-\d{3}\Z")
 PUBLIC_PREFIX = "https://www.audio-reclama.ru"
 FORBIDDEN_CLAIMS = {"PSY-P18", "PSY-P19", "PSY-P20", "PSY-P21", "PSY-P23"}
@@ -79,7 +82,7 @@ def _require(cond: bool, message: str):
         raise PacketError(message)
 
 
-def make_packet(query_id: str, sources: dict) -> dict:
+def make_packet(query_id: str, sources: dict, *, root: Path = ROOT) -> dict:
     if not isinstance(query_id, str) or not QUERY_PATTERN.fullmatch(query_id):
         raise PacketError("query_id must match CQ-001 ... CQ-136")
     router = sources[ROUTER]
@@ -177,7 +180,22 @@ def make_packet(query_id: str, sources: dict) -> dict:
         professional = resolve(query_id, sources, routes)
     except (ValueError, KeyError, TypeError) as exc:
         raise PacketError(f"{query_id}: invalid professional context: {exc}") from exc
+    try:
+        history = editorial.retrieve(*(sources[path] for path in editorial.FILES),
+                                     cq=query_id, root=root)
+        # Keep the public citation and immutable blob locator, not the source
+        # repository access URL. The complete archive is not an output asset.
+        for match in history["matches"]:
+            match.pop("pinned_source_url", None)
+        history["status"] = ("HISTORICAL_EDITORIAL_CONTEXT_NOT_ANSWER_PROOF"
+                             if history["matches"] else
+                             "NO_MAPPED_EDITORIAL_CONTEXT_NOT_EVIDENCE_ABSENCE")
+        history["independent_proof_of_answer"] = False
+        history["publication_allowed"] = False
+    except (ValueError, KeyError, TypeError, AttributeError, OSError) as exc:
+        raise PacketError(f"{query_id}: invalid editorial context: {exc}") from exc
     return {
+        "editorial_source_context": history,
         "professional_source_context": professional,
         "schema": SCHEMA, "brand": "Аудио-Реклама•ru",
         "canonical_website": PUBLIC_PREFIX, "query_id": query_id,
@@ -225,18 +243,27 @@ def make_packet(query_id: str, sources: dict) -> dict:
     }
 
 
-def check_graph(sources: dict) -> tuple[int, int]:
+def check_graph(sources: dict, *, root: Path = ROOT) -> tuple[int, int]:
     router = sources[ROUTER].get("routes", [])
     _exact_index(router, "query_id", 136, "router")
     all_ids = {row["query_id"] for row in router}
     _require(all_ids == {f"CQ-{i:03d}" for i in range(1, 137)},
              "query ID set must remain contiguous CQ-001..136")
     covered = 0
+    editorial_covered = editorial_edges = 0
     for qid in sorted(all_ids):
-        packet = make_packet(qid, sources)
+        packet = make_packet(qid, sources, root=root)
         _require(packet["release_gate"]["ready_to_publish"] is False,
                  f"{qid}: unsafe answer released")
         covered += packet["psychoacoustic_source_boundary"]["status"].startswith("RESEARCH_BOUNDARY_ONLY")
+        history = packet["editorial_source_context"]
+        _require(history["publication_allowed"] is False
+                 and history["independent_proof_of_answer"] is False,
+                 f"{qid}: editorial evidence promoted")
+        editorial_covered += bool(history["matches"])
+        editorial_edges += len(history["matches"])
+    _require(editorial_covered == 32 and editorial_edges == 44,
+             "editorial context must preserve 32 questions and 44 existing links")
     _require(covered == 16, "psychoacoustic bridge must join to exactly 16 source questions")
     return len(all_ids), covered
 
@@ -250,10 +277,11 @@ def main(args: list[str] | None = None, root: Path = ROOT) -> int:
     try:
         sources = load_sources(root)
         if ns.check:
-            count, psy = check_graph(sources)
-            print(f"PASS: {count} unreviewed draft routes, {psy} scoped psychoacoustics; 0 live releases")
+            count, psy = check_graph(sources, root=root)
+            print(f"PASS: {count} unreviewed draft routes, {psy} scoped psychoacoustics; "
+                  "32 editorial questions, 44 historical links; 0 live releases")
         else:
-            print(json.dumps(make_packet(ns.query_id, sources), ensure_ascii=False, sort_keys=True, indent=2))
+            print(json.dumps(make_packet(ns.query_id, sources, root=root), ensure_ascii=False, sort_keys=True, indent=2))
         return 0
     except PacketError as exc:
         print(f"FAIL: {exc}")
