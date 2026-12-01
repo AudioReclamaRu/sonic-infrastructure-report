@@ -91,5 +91,100 @@
     "Actual deployed end devices, player or route software, sound-level field testing"
   ],
   "publication": "KNOWLEDGE_ONLY_NO_SITE_OR_EXTERNAL_RELEASE",
-  "commercial_boundary": "Document existing audioguide production and multilingual owner attestation without inventing dates, number of projects, locales, deployed hardware or named client attribution."
+  "commercial_boundary": "Document existing audioguide production and multilingual owner attestation without inventing dates, number of projects, locales, deployed hardware or named client attribution.",
+  "museum_education_provenance_recheck_20261201": {
+    "proof": {
+      "id": "INT-20261201-MUSEUM-EDUCATION-PROVENANCE",
+      "baseline": "17790003d4692b3d84e58617225992f01930cc37",
+      "scope": "Existing IDs and dated source observations only; no new client or service claims",
+      "active_case_media_matches": 7,
+      "active_label_matches": 7,
+      "active_narrator_matches": 7,
+      "unique_case_media_links": 7,
+      "existing_conflicts_preserved": [
+        "P-SRC-002"
+      ],
+      "client_index_corroborated_series": 2,
+      "source_observations": 4,
+      "canonical_cases": 37,
+      "canonical_capabilities": 80,
+      "canonical_edges": 117,
+      "source_original_counts_unchanged": true,
+      "real_playback": "NOT_EXECUTED",
+      "independent_client_acceptance": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED"
+    },
+    "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json#museum_education_provenance_recheck_20261201",
+    "related_assertions": [
+      "MUS-CLAIM-001",
+      "MUS-CLAIM-002",
+      "MUS-CLAIM-003",
+      "MUS-CLAIM-004",
+      "MUS-CLAIM-005"
+    ],
+    "guide_media_links": [
+      {
+        "case_id": "CASE-015",
+        "source_media_id": "SRCMEDIA-205"
+      },
+      {
+        "case_id": "CASE-016",
+        "source_media_id": "SRCMEDIA-206"
+      },
+      {
+        "case_id": "CASE-017",
+        "source_media_id": "SRCMEDIA-207"
+      }
+    ],
+    "client_publication_observations": [
+      {
+        "id": "NGHM-CONTENT-LIST",
+        "url": "https://artmuseumnn.ru/artonline-790",
+        "source_owner": "НГХМ",
+        "kind": "CLIENT_PUBLICATION_INDEX",
+        "retrieval": "CACHED_PAGE_TEXT",
+        "reported_cache_age": "3 months",
+        "observed_titles": [
+          "Art, please",
+          "По следам Евы"
+        ],
+        "publication_date": null,
+        "verified_scope": "Both named series are listed by the museum. This corroborates series existence, not studio credit, individual episode count or contract."
+      },
+      {
+        "id": "NGHM-ARTPLEASE-EP1",
+        "url": "https://www.youtube.com/watch?v=2Z8UqqnwnXU",
+        "source_owner_label": "НГХМ художественный музей - Нижний Новгород",
+        "kind": "CLIENT_CHANNEL_VIDEO_METADATA",
+        "retrieval": "SEARCH_EXTRACT_ONLY_DIRECT_OPEN_CACHE_MISS",
+        "reported_cache_age": "4 months",
+        "source_title": "ART, PLEASE. Выпуск 1.",
+        "source_published_at": "2020-04-20",
+        "verified_scope": "Search extract attributes an episode to museum channel and gives date; no video playback, no production credits verified. Not proof of first-ever publication or date of all episodes."
+      },
+      {
+        "id": "NGHM-EVE-CYCLE",
+        "url": "https://artmuseumnn.ru/artonline-790/po-sledam-872/",
+        "source_owner": "НГХМ",
+        "kind": "CLIENT_SERIES_DESCRIPTION",
+        "retrieval": "SEARCH_EXTRACT_ONLY_DIRECT_OPEN_CACHE_MISS",
+        "reported_cache_age": "5 months",
+        "source_author_label": "Сабина Мельник",
+        "verified_scope": "Museum credits author of the cycle; not a verified studio employee or studio scriptwriter. Topic is female images in Western European art."
+      },
+      {
+        "id": "NGHM-STUDIO-MIRROR",
+        "url": "https://rutube.ru/video/8b3d7f0c85e266ab5f935c0ba46967b1/",
+        "source_owner_label": "Аудио-Реклама•ru — флагман деловой звукозаписи",
+        "kind": "STUDIO_MIRROR_METADATA",
+        "retrieval": "SEARCH_EXTRACT_ONLY",
+        "reported_cache_age": "5 months",
+        "source_title": "По следам Евы. Нижегородский государственный художественный музей",
+        "mirror_publication_date": "2025-12-18",
+        "duration_seconds": 156,
+        "verified_scope": "Mirror metadata only. Not earliest publication date, proof of identical video to client copy or complete series."
+      }
+    ],
+    "scope": "Corroboration of series existence only, not client production confirmation or new guide case. Existing owner attestation unchanged."
+  }
 }
