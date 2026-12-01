@@ -54,13 +54,14 @@
       "id": "TL-QA-003",
       "stage": "T0",
       "stage_name": "Бриф и допустимая сфера",
-      "check": "Канал, формат: письменный перевод, subtitling, voice-over, lip-sync, UI, IVR",
-      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "check": "Канал, формат: письменный перевод, subtitling, voice-over, lip-sync, UI, IVR; для аудиовизуальной задачи раздельно согласовать окно длительности, привязку к визуальным событиям и артикуляционную синхронизацию, а также режим исходной речи",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected. Before translation: owner-approved cut revision and separate requirements for duration window, visual cue alignment, articulation alignment (each required / flexible / not applicable, with rationale and applicable limits); original speech mode specified separately. Unknown required constraint blocks approval; matching total duration is not proof of cue or lip alignment. Not applicable is explicit, never inferred from missing data.",
       "severity": "MAJOR_CONDITIONAL",
       "source_ids": [
         "TL-S036",
         "TL-S037",
-        "TL-S044"
+        "TL-S044",
+        "TL-S029"
       ],
       "state": "PROPOSED_NOT_EXECUTED",
       "pass_claims_from_existing_studio_cases": false,
@@ -377,7 +378,8 @@
         "TL-S001",
         "TL-S019",
         "TL-S020",
-        "TL-S041"
+        "TL-S041",
+        "TL-S026"
       ],
       "state": "PROPOSED_NOT_EXECUTED",
       "pass_claims_from_existing_studio_cases": false,
@@ -431,7 +433,8 @@
         "TL-S001",
         "TL-S019",
         "TL-S020",
-        "TL-S041"
+        "TL-S041",
+        "TL-S026"
       ],
       "state": "PROPOSED_NOT_EXECUTED",
       "pass_claims_from_existing_studio_cases": false,
@@ -500,7 +503,8 @@
       "source_ids": [
         "TL-S019",
         "TL-S020",
-        "TL-S046"
+        "TL-S046",
+        "TL-S029"
       ],
       "state": "PROPOSED_NOT_EXECUTED",
       "pass_claims_from_existing_studio_cases": false,
@@ -517,7 +521,8 @@
       "source_ids": [
         "TL-S019",
         "TL-S020",
-        "TL-S046"
+        "TL-S046",
+        "TL-S029"
       ],
       "state": "PROPOSED_NOT_EXECUTED",
       "pass_claims_from_existing_studio_cases": false,

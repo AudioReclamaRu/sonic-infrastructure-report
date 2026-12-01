@@ -30,7 +30,8 @@
     "Article content may differ from live Dzen edit; it is an immutable 2026-11-26 snapshot",
     "Author bylines only accepted if checked in the source article, not inferred from linked themes",
     "Audio and video metadata, old voice catalog price snippets and persona reels are NOT transcripts and not current commercial tariffs",
-    "Open access to the archive does not grant right to copy audio, video, images or third-party examples into a public repository"
+    "Open access to the archive does not grant right to copy audio, video, images or third-party examples into a public repository",
+    "2026-12-01 semantic recheck of four existing article entries, recorded in semantic_recheck_20261201: original 2026-11-30 review_status and deep_read_article_ids remain historical; these four are not four newly discovered posts. No certification of the full corpus."
   ],
   "entries": [
     {
@@ -919,7 +920,30 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "TOPIC_FULL_BODY_KEYWORD_SCREENED",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "8c7bb21299aecda6eb7e09716cf916667e0381f5",
+        "existing_source_id": "TL-S025",
+        "locators": [
+          "проверка перевода носителем языка",
+          "вычитка переведенного текста диктором",
+          "проверка на аудиальное восприятие информации"
+        ],
+        "finding": "Первичный редакционный источник четырёх последовательных операций: перевод, языковая проверка, вычитка диктором, восприятие на слух. Уже покрыто T3/T6, не новый процесс.",
+        "limits": "Не распространять исторические рекомендации об обязательном носителе на все проекты и языки; исторический анекдот о Левитане и примеры известных лиц не подтверждают факты, заказ или измеренный эффект.",
+        "existing_target_ids": [
+          "TL-QA-031",
+          "TL-QA-032",
+          "TL-QA-033",
+          "TL-I004",
+          "TL-I022"
+        ],
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoK4f3fQ5n7NVsk8",
@@ -979,7 +1003,28 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "7e04fef69e2f4ec556f17e34876ece961cdac2ba",
+        "existing_source_id": null,
+        "locators": [
+          "Основные идеи вашей речи",
+          "от трех до пяти минут",
+          "Отдельно стоит сказать о звуке"
+        ],
+        "finding": "Учебная статья рекомендует сценарий, визуальные опоры, структуру материала и качественный звук. Уже соответствует CQ-105/107/109 как редакционный контекст.",
+        "limits": "Не наследовать обязательную длительность 3–5 минут, универсальные цветовые эффекты или обещание доверия. Делить по учебным действиям и проверять понимание на целевой аудитории; новых эмпирических данных нет.",
+        "existing_target_ids": [
+          "CQ-105",
+          "CQ-107",
+          "CQ-109"
+        ],
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoK6jhaKke-vlT7k",
@@ -1003,7 +1048,28 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "TOPIC_FULL_BODY_KEYWORD_SCREENED",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "ab1dd3acee2b18352ed3bafe63f7a410ff32f0ce",
+        "existing_source_id": "TL-S026",
+        "locators": [
+          "Сверяются с законодательством страны",
+          "учитывается не только текст",
+          "с жестами, которые вы используете"
+        ],
+        "finding": "Локализация включает контекст рынка, визуальные элементы и проверку ограничений рекламного сообщения; подтверждает уже существующие T1/T4.",
+        "limits": "Не выдавать анекдоты о цветах и одежде за универсальные культурные закономерности, не считать редакционную статью юридической консультацией или доказательством коммерческого результата.",
+        "existing_target_ids": [
+          "TL-QA-021",
+          "TL-QA-024",
+          "TL-I002"
+        ],
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoKh9qk29G_qADZ7",
@@ -1219,7 +1285,29 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "TOPIC_FULL_BODY_KEYWORD_SCREENED",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "c3163c83816f4da9705cdb803070afa223c77cf1",
+        "existing_source_id": "TL-S029",
+        "locators": [
+          "Строгий или не слишком хронометраж",
+          "Четкая или нет синхронизация текста и видеоряда",
+          "Необходимость попадания в речь экранного диктора"
+        ],
+        "finding": "Три независимых измерения согласования: окно длительности, совпадение с визуальными событиями и артикуляция; отдельно решается режим сохранения исходной речи. Переносится в существующие T0/T5 и TL-I014 без введения нового процесса.",
+        "limits": "Не универсализировать одинаковую длительность оригинала и перевода, утверждения что английский всегда быстрее русского или видео всегда медленнее радио, гендерные стереотипы кастинга и старые ценовые сравнения. Проверять на реальном тексте, монтаже, условиях и договорном профиле.",
+        "existing_target_ids": [
+          "TL-QA-003",
+          "TL-QA-028",
+          "TL-QA-029",
+          "TL-I014"
+        ],
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoLPU6hnMbB0bsoZ",
