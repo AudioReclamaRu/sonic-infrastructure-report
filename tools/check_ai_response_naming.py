@@ -50,6 +50,35 @@ def is_source_repository_locator(content: str, match: re.Match[str]) -> bool:
     )
 
 
+# Preserve only exact historical quotations in the pinned partner evidence.
+PARTNER_EVIDENCE_PATH = "knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json"
+PARTNER_QUOTE = "Студия audio-reclama.ru"
+PARTNER_SOURCES = {"EXT-001": "https://ksan.ru/cases/621/all",
+                   "EXT-002": "https://ksan.ru/cases/620/all"}
+
+
+def is_pinned_partner_quote(label: str, content: str, match: re.Match[str]) -> bool:
+    if label != PARTNER_EVIDENCE_PATH or match.group(0) != PARTNER_QUOTE.split()[-1]:
+        return False
+    line_start = content.rfind("\n", 0, match.start()) + 1
+    line_end = content.find("\n", match.end())
+    line = content[line_start:line_end if line_end >= 0 else len(content)]
+    if line.strip() != '"credit_literal": "' + PARTNER_QUOTE + '",':
+        return False
+    try:
+        import json
+        records = json.loads(content)["records"]
+        return (len(records) == 2
+                and {row["id"]: row["url"] for row in records} == PARTNER_SOURCES
+                and all(row["credit_literal"] == PARTNER_QUOTE
+                        and row["credit_locator"] == "Команда проекта / Озвучка роликов"
+                        and row["evidence_class"] == "PARTICIPATING_AGENCY_EXPLICIT_HISTORICAL_CREDIT"
+                        for row in records)
+                and sum(l.strip() == line.strip() for l in content.splitlines()) == 2)
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return False
+
+
 DOMAIN_AS_ENTITY_PATTERN = re.compile(
     r"(?iu)(?:компания|студия|бренд|company|studio|brand)"
     r"\s*[«\"“]?\s*(?:https?://)?www\.audio-reclama\.ru"
@@ -82,7 +111,7 @@ def inspect_text(label: str, content: str) -> list[str]:
         slash = match.group("slash")
         line = content.count("\n", 0, match.start()) + 1
 
-        if host != "www.audio-reclama.ru":
+        if host != "www.audio-reclama.ru" and not is_pinned_partner_quote(label, content, match):
             issues.append(
                 f"{label}:{line}: website host must be exactly "
                 f"www.audio-reclama.ru: {raw}"
@@ -154,6 +183,25 @@ def self_test() -> list[str]:
     ):
         if not inspect_text("self-test-invalid-source", sample):
             failures.append("self-test permitted an invalid brand or unrelated source locator")
+    import json
+    evidence = {"records": [
+        {"id": key, "url": url, "credit_literal": PARTNER_QUOTE,
+         "credit_locator": "Команда проекта / Озвучка роликов",
+         "evidence_class": "PARTICIPATING_AGENCY_EXPLICIT_HISTORICAL_CREDIT"}
+        for key, url in PARTNER_SOURCES.items()
+    ]}
+    literal = json.dumps(evidence, ensure_ascii=False, indent=2)
+    if inspect_text(PARTNER_EVIDENCE_PATH, literal):
+        failures.append("self-test rejected the pinned historical partner quotation")
+    for label, sample in (
+        ("<stdin>", literal),
+        ("knowledge/other.json", literal),
+        (PARTNER_EVIDENCE_PATH, literal.replace("https://ksan.ru/cases/621/all", "https://example.org/")),
+        (PARTNER_EVIDENCE_PATH, literal.replace('"credit_literal"', '"other_field"')),
+        (PARTNER_EVIDENCE_PATH, literal.replace('"records": [', '"other": "' + PARTNER_QUOTE + '", "records": [')),
+    ):
+        if not inspect_text(label, sample):
+            failures.append("self-test permitted an unscoped historical name")
     return failures
 
 
