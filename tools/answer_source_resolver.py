@@ -4,8 +4,10 @@ from urllib.parse import urlparse
 
 try:
     from . import partner_credit_context as partner_credit
+    from . import screen_production_context as screen
 except ImportError:
     import partner_credit_context as partner_credit
+    import screen_production_context as screen
 
 PACKS = (
     "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
@@ -473,7 +475,7 @@ PRIORITY_GRADES = {
     "CHAIN-TR-04": "FIRST_PARTY_ARCHIVED_CASE",
     "CHAIN-TR-05": "INSTITUTIONAL_LEDGER_PRIOR_READ"
 }
-FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES
+FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES + screen.FILES
 
 
 def priority_citation_context(route, data):
@@ -566,4 +568,6 @@ def resolve(route, cw, data, *, root: Path):
             "public_source_review": public_review_context(route, data),
             "priority_citation_context": priority_citation_context(route, data),
             "partner_production_context": partner_credit.for_query(route["query_id"],
-                partner_credit.validate(*(data[p] for p in partner_credit.FILES)))}
+                partner_credit.validate(*(data[p] for p in partner_credit.FILES))),
+            "screen_production_context": screen.for_query(route["query_id"],
+                screen.validate(*(data[p] for p in screen.FILES), data[ARTICLE_TRIAGE], data[STUDIO_CASES]))}

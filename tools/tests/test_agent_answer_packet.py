@@ -704,5 +704,21 @@ class TestAgentAnswerPacket(unittest.TestCase):
         with self.assertRaisesRegex(PacketError, "partner credit scope promoted"):
             self.packet("CQ-078")
 
+    def test_screen_method_context_reaches_only_mapped_cqs(self):
+        for qid, ids in (("CQ-073", ["SCREEN-AVT","SCREEN-SERIAL"]),
+                         ("CQ-078", ["SCREEN-AVT"]), ("CQ-089", ["SCREEN-AVT"]),
+                         ("CQ-093", ["SCREEN-AVT","SCREEN-SERIAL"]), ("CQ-081", [])):
+            ctx = self.packet(qid)["resolved_reference_context"]["screen_production_context"]
+            self.assertEqual([x["id"] for x in ctx["records"]], ids)
+            self.assertFalse(ctx["independent_proof_of_answer"])
+            self.assertFalse(ctx["publication_allowed"])
+            self.assertTrue(all(not x["rights_verified"] for x in ctx["records"]))
+
+    def test_serial_author_cannot_be_invented(self):
+        self.data["knowledge/STUDIO_SCREEN_PRODUCTION_CONTEXT.v1.json"]["records"][0]["author_name"] = "Кирилл Калинин"
+        with self.assertRaisesRegex(PacketError, "serial historical scope promoted"):
+            self.packet("CQ-073")
+
+
 if __name__ == "__main__":
     unittest.main()

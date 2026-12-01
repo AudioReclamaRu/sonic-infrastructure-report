@@ -12,8 +12,10 @@ from urllib.parse import urlsplit
 
 try:
     from . import partner_credit_context as partner_credit
+    from . import screen_production_context as screen
 except ImportError:
     import partner_credit_context as partner_credit
+    import screen_production_context as screen
 
 ROOT = Path(__file__).resolve().parents[1]
 MAP = "knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json"
@@ -31,7 +33,7 @@ SEARCH_ATTENTION = "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json"
 FILES = (MAP, ATLAS, CASES, SOURCES, ROUTES, INVENTORY, LOODLEVILLE, ARCHIVED_PRODUCTION, PROFESSIONAL_CREDITS,
          DZEN_TRIAGE, TRANSLATION_SCOPE, SEARCH_ATTENTION) + partner_credit.FILES
 SEARCH_GROUNDING = "knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json"
-FILES += (SEARCH_GROUNDING,)
+FILES += (SEARCH_GROUNDING,) + screen.FILES
 POLICY = {"ready_to_publish":False,"commercial_terms_verified":False,"rights_for_republication_verified":False,"automatic_client_reply_permitted":False,"actual_client_outcomes":"NOT_MEASURED","site_publication":"NOT_AUTHORIZED"}
 
 def normalize(s):
@@ -189,7 +191,7 @@ def validate_archived_production(doc, credits):
 
 class Resolver:
     def __init__(self, data, atlas, cases, sources, routes, inventory, loodleville, archived_production, professional_credits,
-                 dzen_triage, translation_scope, search_attention, partner, external, search_grounding):
+                 dzen_triage, translation_scope, search_attention, partner, external, search_grounding, screen_doc, screen_visual, screen_media):
         if (data.get("schema") != "studio-kb/portfolio-task-route-map/1"
                 or data.get("scope") != "knowledge_only" or data.get("policy") != POLICY
                 or data.get("sources") != {"atlas": ATLAS, "cases": CASES,
@@ -203,6 +205,7 @@ class Resolver:
         self.documentary_credits = self._validate_documentary_credits(dzen_triage, translation_scope)
         self.search_attention = search_attention
         self.partner_credits = partner_credit.validate(partner, external)
+        self.screen_records = screen.validate(screen_doc, screen_visual, screen_media, dzen_triage, cases)
         self.inventory = inventory
         self.observations = validate_inventory(inventory)
         self.aliases = {}
@@ -257,6 +260,7 @@ class Resolver:
             self._documentary_context(t)
             self._search_attention_context(t)
             partner_credit.for_task(t, self.partner_credits)
+            screen.for_task(t, self.screen_records)
 
         for h in self.holds.values():
             if any(k in h for k in ("route_id", "case_ids", "destination_url")) or not h.get("reason"):
@@ -541,7 +545,7 @@ class Resolver:
 
     def resolve(self, request):
         ident = self.aliases.get(normalize(request))
-        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": [], "archived_production_evidence": [], "documentary_production_evidence": [], "historical_search_attention": None, "partner_production_evidence": [], "measured_search_observations": self.measured_search.get(normalize(request), [])}
+        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": [], "archived_production_evidence": [], "documentary_production_evidence": [], "historical_search_attention": None, "partner_production_evidence": [], "screen_production_evidence": [], "measured_search_observations": self.measured_search.get(normalize(request), [])}
         if ident is None:
             return dict(result, status="HOLD_UNMAPPED_OR_MIXED", clarify="Select one explicit deliverable; clarify or split mixed tasks.")
         if ident in self.holds:
@@ -559,6 +563,7 @@ class Resolver:
                     documentary_production_evidence=self._documentary_context(t),
                     historical_search_attention=self._search_attention_context(t),
                     partner_production_evidence=partner_credit.for_task(t, self.partner_credits),
+                    screen_production_evidence=screen.for_task(t, self.screen_records),
                     route={"id": route["id"], "url": route["destination_url"], "scope_note": route["scope_note"], "live_verified": False},
                     capabilities=[dict({k: row[k] for k in ("id", "name", "status", "limitation")},
                                        **self._pinned_service(row)) for row in caps],
