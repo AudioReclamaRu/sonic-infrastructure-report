@@ -15,6 +15,7 @@ from tools.agent_answer_packet import (
 
 from tools.professional_query_context import CONTEXT, PROFESSIONAL, ARCHIVE
 from tools.dzen_professional_lineage import LEDGER as EDITORIAL_LEDGER
+from tools.answer_source_resolver import PACKS, STUDIO_SOURCES, STUDIO_CASES, ATLAS, MUSEUM
 
 
 class TestAgentAnswerPacket(unittest.TestCase):
@@ -421,6 +422,95 @@ class TestAgentAnswerPacket(unittest.TestCase):
         self.data[EDITORIAL_LEDGER]["articles"][0]["units"][0]["prohibited_transfer"] = ""
         with self.assertRaisesRegex(PacketError, "missing observation, check or limitation"):
             self.packet("CQ-017")
+
+    def test_resolved_direct_references_match_original_answers(self):
+        for row in self.data[ROUTER]["routes"]:
+            ctx = self.packet(row["query_id"])["resolved_reference_context"]["answer_sources"]
+            self.assertEqual(ctx["original_answer_id"], row["answer_id"])
+            self.assertEqual([r["reference_id"] for r in ctx["direct_references"]], row["evidence_refs"])
+            self.assertFalse(ctx["publication_allowed"])
+            self.assertFalse(ctx["independent_proof_of_answer"])
+            self.assertTrue(all(not r["live_rechecked"] for r in ctx["direct_references"]))
+
+    def test_loudness_standard_is_resolved_without_delivery_claim(self):
+        ctx = self.packet("CQ-101")["resolved_reference_context"]["answer_sources"]
+        by_id = {r["reference_id"]: r for r in ctx["direct_references"]}
+        self.assertIn("P-BS1770", by_id)
+        self.assertEqual(by_id["P-BS1770"]["source_url"], "https://www.itu.int/rec/R-REC-BS.1770/en")
+        self.assertFalse(by_id["P-BS1770"]["independent_outcome_proof"])
+
+    def test_ivr_pack_background_not_automatically_answer_evidence(self):
+        ctx = self.packet("CQ-067")["resolved_reference_context"]["answer_sources"]
+        self.assertTrue(ctx["direct_references"])
+        self.assertTrue(ctx["pack_background_not_answer_proof"])
+        self.assertTrue(all(r["relationship"] == "PACK_LEVEL_NOT_ASSIGNED_TO_INDIVIDUAL_ANSWER"
+                            for r in ctx["pack_background_not_answer_proof"]))
+        self.assertEqual(ctx["explicit_external_references"], [])
+
+    def test_museum_samples_and_owner_attestation_not_merged(self):
+        ctx = self.packet("CQ-115")["resolved_reference_context"]
+        museum = ctx["answer_sources"]["museum_evidence_context"]
+        claims = {r["id"]: r for r in museum["assertions"]}
+        src = {r["id"]: r for r in museum["sources"]}
+        self.assertEqual(claims["MUS-CLAIM-004"]["status"], "NOT_ESTABLISHED_DO_NOT_INFER")
+        self.assertEqual(claims["MUS-CLAIM-005"]["evidence"], [])
+        self.assertIsNone(src["MUS-SRC-003"]["url"])
+        self.assertFalse(src["MUS-SRC-003"]["public_citation_candidate"])
+        cases = {r["id"]: r for r in ctx["studio_sources"]["illustrative_translation_cases"]}
+        self.assertEqual(cases["TL-C010"]["recorded_target_locales"], [])
+        self.assertEqual(cases["TL-C011"]["recorded_target_locales"], [])
+        self.assertNotEqual(cases["TL-C010"]["recorded_translation_proof"],
+                            cases["TL-C011"]["recorded_translation_proof"])
+        self.assertTrue(all(not r["independent_client_confirmed"] for r in cases.values()))
+
+    def test_external_reference_exact_rfc_alias(self):
+        ctx = self.packet("CQ-127")["resolved_reference_context"]["answer_sources"]
+        self.assertEqual(len(ctx["explicit_external_references"]), 1)
+        ref = ctx["explicit_external_references"][0]
+        self.assertEqual(ref["source_url"], "https://www.rfc-editor.org/rfc/rfc5646")
+        self.assertEqual(ref["registered_url"], "https://www.rfc-editor.org/rfc/rfc5646.html")
+        self.assertFalse(ref["live_rechecked"])
+
+    def test_original_answer_drift_blocks(self):
+        self.data[PACKS[0]]["answers"][0]["answer"] += " Изменение без синхронизации."
+        with self.assertRaisesRegex(PacketError, "original answer or source reference drift"):
+            self.packet(self.data[PACKS[0]]["answers"][0]["query_id"])
+
+    def test_missing_direct_source_blocks(self):
+        self.data[PACKS[0]]["sources"] = [s for s in self.data[PACKS[0]]["sources"]
+                                           if s["id"] != "S-PRODUCTION"]
+        with self.assertRaisesRegex(PacketError, "unresolved source or context reference"):
+            self.packet("CQ-001")
+
+    def test_source_asset_path_traversal_blocks(self):
+        row = next(s for s in self.data[PACKS[0]]["sources"] if s["id"] == "S-PRODUCTION")
+        row["local_paths"] = ["knowledge/../../private.md"]
+        with self.assertRaisesRegex(PacketError, "unsafe local source"):
+            self.packet("CQ-001")
+
+    def test_case_rights_promotion_blocks(self):
+        c = next(r for r in self.data[STUDIO_CASES]["projects"] if r["id"] == "CASE-015")
+        c["rights_for_republication"] = "VERIFIED"
+        with self.assertRaisesRegex(PacketError, "case verification promoted"):
+            self.packet("CQ-115")
+
+    def test_unresolved_crosswalk_reference_blocks(self):
+        row = next(r for r in self.data[CROSSWALK]["links"] if r["query_id"] == "CQ-115")
+        row["source_ids"].append("SRC-999")
+        with self.assertRaisesRegex(PacketError, "unresolved source or context reference"):
+            self.packet("CQ-115")
+
+    def test_owner_attestation_not_given_public_url(self):
+        s = next(r for r in self.data[STUDIO_SOURCES]["sources"] if r["id"] == "SRC-028")
+        s["url"] = "https://example.invalid"
+        with self.assertRaisesRegex(PacketError, "owner attestation falsely made public"):
+            self.packet("CQ-115")
+
+    def test_unsupported_museum_claim_promotion_blocks(self):
+        row = next(r for r in self.data[MUSEUM]["assertions"] if r["id"] == "MUS-CLAIM-004")
+        row["status"] = "FIRST_PARTY_PUBLIC_DOCUMENTED"
+        with self.assertRaisesRegex(PacketError, "museum unsupported claim promoted"):
+            self.packet("CQ-115")
 
     def test_no_web_or_live_site_release_in_packets(self):
         for row in self.data[ROUTER]["routes"]:
