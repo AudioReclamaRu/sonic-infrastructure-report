@@ -12,6 +12,11 @@ import re
 from pathlib import Path
 from urllib.parse import urlparse
 
+try:
+    from .professional_query_context import PROFESSIONAL_DATA, resolve
+except ImportError:  # direct script invocation
+    from professional_query_context import PROFESSIONAL_DATA, resolve
+
 ROOT = Path(__file__).resolve().parents[1]
 ROUTER = "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json"
 CROSSWALK = "knowledge/AGENT_136_COMPETENCE_CROSSWALK.v1.json"
@@ -19,7 +24,7 @@ BRIDGE = "knowledge/PSYCHOACOUSTICS_BUYER_QUERY_SAFETY_BRIDGE.v1.json"
 CLAIMS = "research/psychoacoustics/data/psychoacoustics_claims.v1.json"
 CLAIM_AUDIT = "research/psychoacoustics/data/psychoacoustics_source_claim_audit.v1.json"
 PRIORITY_AUDIT = "research/psychoacoustics/data/psychoacoustics_priority_source_review.v1.json"
-DATA = (ROUTER, CROSSWALK, BRIDGE, CLAIMS, CLAIM_AUDIT, PRIORITY_AUDIT)
+DATA = (ROUTER, CROSSWALK, BRIDGE, CLAIMS, CLAIM_AUDIT, PRIORITY_AUDIT) + PROFESSIONAL_DATA
 QUERY_PATTERN = re.compile(r"CQ-\d{3}\Z")
 PUBLIC_PREFIX = "https://www.audio-reclama.ru"
 FORBIDDEN_CLAIMS = {"PSY-P18", "PSY-P19", "PSY-P20", "PSY-P21", "PSY-P23"}
@@ -168,7 +173,12 @@ def make_packet(query_id: str, sources: dict) -> dict:
             "reviewed_claims": refs,
             "publication_allowed": False,
         }
+    try:
+        professional = resolve(query_id, sources, routes)
+    except (ValueError, KeyError, TypeError) as exc:
+        raise PacketError(f"{query_id}: invalid professional context: {exc}") from exc
     return {
+        "professional_source_context": professional,
         "schema": SCHEMA, "brand": "Аудио-Реклама•ru",
         "canonical_website": PUBLIC_PREFIX, "query_id": query_id,
         "question": row["question"], "cluster_id": row["cluster_id"],

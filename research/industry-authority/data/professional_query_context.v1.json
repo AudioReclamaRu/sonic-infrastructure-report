@@ -1,0 +1,282 @@
+{
+  "schema": "studio-kb/professional-query-context/1",
+  "date": "2026-12-01",
+  "brand": "Аудио-Реклама•ru",
+  "source_revision": "6f21887643aa846862c5962e9b43b0dd178aaa2c",
+  "policy": {
+    "role": "HISTORICAL_CONTEXT_ONLY",
+    "site_publication": "NOT_AUTHORIZED",
+    "current_availability_verified": false,
+    "rights_verified": false,
+    "independent_client_outcome_verified": false,
+    "automatic_client_reply_permitted": false
+  },
+  "routes": [
+    {
+      "query_id": "CQ-018",
+      "answer_id": "CVA-CQ-018",
+      "context": "Исторические именные кредиты нескольких рекламных работ — контекст вопроса о выборе исполнителя.",
+      "limits": "Не оценивать известность, эффективность, стоимость, доступность или право на использование голоса по имени.",
+      "refs": [
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-012",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        },
+        {
+          "registry": "AUTH-009",
+          "post_id": "XBno37k-FQCqKwM-",
+          "person_id": "AP-007",
+          "work": "NORSKIE_REZIDENTSII",
+          "role": "VOICE",
+          "evidence": "EXPLICIT"
+        },
+        {
+          "registry": "AUTH-009",
+          "post_id": "XBno37k-FQCqKwM-",
+          "person_id": "AP-008",
+          "work": "NORSKIE_REZIDENTSII",
+          "role": "VOICE",
+          "evidence": "EXPLICIT"
+        }
+      ]
+    },
+    {
+      "query_id": "CQ-019",
+      "answer_id": "CVA-CQ-019",
+      "context": "Именные кредиты рекламы, интерактивного шоу и документальных материалов показывают разные контексты исполнения.",
+      "limits": "Не выводить процедуру кастинга, тип голоса, результат пробы, жанровую пригодность или будущую доступность из кредита.",
+      "refs": [
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-012",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-016",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        },
+        {
+          "registry": "AUTH-009",
+          "post_id": "XBno37k-FQCqKwM-",
+          "person_id": "AP-004",
+          "work": "GLOBUS_GROUP_WOW_2018",
+          "role": "VOICE",
+          "evidence": "EXPLICIT"
+        },
+        {
+          "registry": "AUTH-009",
+          "post_id": "XBno37k-FQCqKwM-",
+          "person_id": "AP-005",
+          "work": "GLOBUS_GROUP_WOW_2018",
+          "role": "VOICE",
+          "evidence": "EXPLICIT"
+        },
+        {
+          "registry": "AUTH-009",
+          "post_id": "XBno37k-FQCqKwM-",
+          "person_id": "AP-006",
+          "work": "GLOBUS_GROUP_WOW_2018",
+          "role": "VOICE",
+          "evidence": "EXPLICIT"
+        },
+        {
+          "registry": "AUTH-009",
+          "post_id": "XG5vrk-AdQCutExk",
+          "person_id": "AP-001",
+          "work": "DOCUMENTARY",
+          "role": "VOICE",
+          "evidence": "EXPLICIT"
+        },
+        {
+          "registry": "AUTH-009",
+          "post_id": "XG5vrk-AdQCutExk",
+          "person_id": "AP-002",
+          "work": "DOCUMENTARY",
+          "role": "VOICE",
+          "evidence": "EXPLICIT"
+        },
+        {
+          "registry": "AUTH-009",
+          "post_id": "Xlyylwf6LApmNJLM",
+          "person_id": "AP-003",
+          "work": "DOCUMENTARY",
+          "role": "VOICE",
+          "evidence": "EXPLICIT"
+        }
+      ]
+    },
+    {
+      "query_id": "CQ-057",
+      "answer_id": "IVR-CQ-057",
+      "context": "Два архивных материала документируют голоса и разные роли производства телефонных приветствий.",
+      "limits": "Не называть приветствие сложным IVR, не утверждать работоспособность АТС или конкретную структуру меню.",
+      "refs": [
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-010",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-011",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-013",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-014",
+          "role": "RECORDING_ENGINEER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-015",
+          "role": "PROJECT_MANAGER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        }
+      ]
+    },
+    {
+      "query_id": "CQ-061",
+      "answer_id": "IVR-CQ-061",
+      "context": "Историческое двуязычное приветствие: отдельные кредиты русского и английского исполнения.",
+      "limits": "Не выводить родной язык, квалификацию переводчика, текущие цены, готовность исполнителей или приёмку.",
+      "refs": [
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-010",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-011",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        }
+      ]
+    },
+    {
+      "query_id": "CQ-063",
+      "answer_id": "IVR-CQ-063",
+      "context": "Историческое приветствие с отдельными кредитами диктора, звукорежиссёра и менеджера.",
+      "limits": "Кредит не подтверждает технический формат АТС, инженерную интеграцию или право воспроизводить образ персонажа.",
+      "refs": [
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-013",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-014",
+          "role": "RECORDING_ENGINEER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-015",
+          "role": "PROJECT_MANAGER",
+          "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT"
+        }
+      ]
+    },
+    {
+      "query_id": "CQ-076",
+      "answer_id": "LPA-CQ-076",
+      "context": "Подписанные статьи по аудиовизуальному переводу дают авторский контекст работы с таймкодом, синтаксисом и произносимостью.",
+      "limits": "Не выдавать авторство за проверенный алгоритм, тест синхронизации, научную рецензию или одобрение современного ответа.",
+      "refs": [
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-001",
+          "role": "AUTHOR",
+          "evidence": "EXPLICIT_ARCHIVED_BYLINE"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-002",
+          "role": "AUTHOR",
+          "evidence": "EXPLICIT_ARCHIVED_BYLINE"
+        }
+      ]
+    },
+    {
+      "query_id": "CQ-077",
+      "answer_id": "LPA-CQ-077",
+      "context": "Авторские материалы о контексте и смысле плюс университетское сообщение об учебной практике озвучивания рекламного ролика.",
+      "limits": "Не объявлять мастер-класс независимой валидацией методики; доступ к новости был по индексу, не прямому чтению.",
+      "refs": [
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-001",
+          "role": "AUTHOR",
+          "evidence": "EXPLICIT_ARCHIVED_BYLINE"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-003",
+          "role": "AUTHOR",
+          "evidence": "EXPLICIT_ARCHIVED_BYLINE"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-007",
+          "role": "WORKSHOP_INSTRUCTOR",
+          "evidence": "UNIVERSITY_INDEXED_TEXT"
+        }
+      ]
+    },
+    {
+      "query_id": "CQ-078",
+      "answer_id": "LPA-CQ-078",
+      "context": "Исторические описания двух видеоматериалов отделяют роли звукорежиссёра, диктора и субтитров.",
+      "limits": "Описание не доказывает состав исходников, письменный перевод, медиапроверку, договор с клиентом или полную локализацию.",
+      "refs": [
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-019",
+          "role": "RECORDING_ENGINEER",
+          "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-020",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-021",
+          "role": "SUBTITLE_CREDIT",
+          "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-022",
+          "role": "VOICE_PERFORMER",
+          "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT"
+        },
+        {
+          "registry": "AUTH-008",
+          "credit_id": "PCC-023",
+          "role": "RECORDING_ENGINEER",
+          "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT"
+        }
+      ]
+    }
+  ]
+}

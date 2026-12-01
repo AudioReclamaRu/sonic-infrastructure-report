@@ -13,6 +13,9 @@ from tools.agent_answer_packet import (
 )
 
 
+from tools.professional_query_context import CONTEXT, PROFESSIONAL, ARCHIVE
+
+
 class TestAgentAnswerPacket(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -188,6 +191,67 @@ class TestAgentAnswerPacket(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()):
             status = main(["--query-id", "CQ-000"])
         self.assertEqual(status, 1)
+
+    def test_professional_context_all_routes(self):
+        mapped = []
+        for row in self.data[ROUTER]["routes"]:
+            ctx = self.packet(row["query_id"])["professional_source_context"]
+            if ctx["credits"]:
+                mapped.append(row["query_id"])
+            self.assertFalse(ctx["automatic_client_reply_permitted"])
+            self.assertFalse(ctx["rights_verified"])
+        self.assertEqual(mapped, ["CQ-018", "CQ-019", "CQ-057", "CQ-061",
+                                  "CQ-063", "CQ-076", "CQ-077", "CQ-078"])
+
+    def test_professional_context_keeps_author_and_project_roles_distinct(self):
+        author = self.packet("CQ-076")["professional_source_context"]
+        self.assertEqual({x["role"] for x in author["credits"]}, {"AUTHOR"})
+        self.assertEqual(len(author["credits"]), 2)
+        self.assertTrue(all(x["source_blob_sha"] for x in author["credits"]))
+        bilingual = self.packet("CQ-061")["professional_source_context"]
+        self.assertEqual({x["role"] for x in bilingual["credits"]}, {"VOICE_PERFORMER"})
+        self.assertEqual(len(bilingual["credits"]), 2)
+        self.assertEqual(len({x["source_url"] for x in bilingual["credits"]}), 1)
+
+    def test_professional_context_university_access_not_promoted(self):
+        ctx = self.packet("CQ-077")["professional_source_context"]
+        academic = next(x for x in ctx["credits"] if x["role"] == "WORKSHOP_INSTRUCTOR")
+        self.assertEqual(academic["source_access"], "INDEXED_PAGE_TEXT_DIRECT_CACHE_MISS")
+        self.assertTrue(academic["not_proof_of_answer_claims"])
+
+    def test_professional_missing_context_is_not_absence(self):
+        ctx = self.packet("CQ-136")["professional_source_context"]
+        self.assertEqual(ctx["status"], "NO_MAPPED_PROFESSIONAL_CONTEXT_NOT_EVIDENCE_ABSENCE")
+        self.assertEqual(ctx["credits"], [])
+
+    def test_professional_role_drift_blocks(self):
+        self.data[CONTEXT]["routes"][0]["refs"][0]["role"] = "AUTHOR"
+        with self.assertRaisesRegex(PacketError, "role or evidence drift"):
+            self.packet("CQ-018")
+
+    def test_professional_candidate_not_promoted(self):
+        route = next(x for x in self.data[CONTEXT]["routes"] if x["query_id"] == "CQ-019")
+        route["refs"].append({"registry": "AUTH-009", "post_id": "XkmXwLtKbTaLjYMR",
+                              "person_id": "AP-001", "work": "DOCUMENTARY",
+                              "role": "UNSPECIFIED_CREDIT", "evidence": "CANDIDATE"})
+        with self.assertRaisesRegex(PacketError, "ambiguous archive credit"):
+            self.packet("CQ-019")
+
+    def test_professional_orphan_query_blocks(self):
+        self.data[CONTEXT]["routes"][0]["query_id"] = "CQ-999"
+        with self.assertRaisesRegex(PacketError, "orphan professional query"):
+            self.packet("CQ-001")
+
+    def test_professional_duplicate_reference_blocks(self):
+        r = self.data[CONTEXT]["routes"][0]
+        r["refs"].append(copy.deepcopy(r["refs"][0]))
+        with self.assertRaisesRegex(PacketError, "duplicate professional route credit"):
+            self.packet("CQ-018")
+
+    def test_professional_policy_promotion_blocks(self):
+        self.data[CONTEXT]["policy"]["rights_verified"] = True
+        with self.assertRaisesRegex(PacketError, "professional context policy changed"):
+            self.packet("CQ-018")
 
     def test_no_web_or_live_site_release_in_packets(self):
         for row in self.data[ROUTER]["routes"]:
