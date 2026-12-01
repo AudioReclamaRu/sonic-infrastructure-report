@@ -93,6 +93,21 @@ class TestStudioCompetenceAtlas(unittest.TestCase):
         c["production_evidence_followup"]["owner_attestation"]["role_count"] = 20
         self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
 
+    def test_pinned_project_quantities_not_invented(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-014")
+        c["pinned_project_evidence"]["quantity"]["relation"] = "exact_reported"
+        self.assertTrue(any("pinned project scope" in s for s in self.issues()))
+
+    def test_pinned_source_does_not_prove_customer_acceptance(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-010")
+        c["pinned_project_evidence"]["independent_client_acceptance_verified"] = True
+        self.assertTrue(any("pinned project scope" in s for s in self.issues()))
+
+    def test_braun_translation_stage_not_silently_removed(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-003")
+        c["pinned_project_evidence"]["production_stages"].remove("translation")
+        self.assertTrue(any("Braun language production scope" in s for s in self.issues()))
+
     def test_historical_scope_cannot_be_dropped(self):
         c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
         c["scope_limit"] = "Example"

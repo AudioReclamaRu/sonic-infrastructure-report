@@ -92,6 +92,24 @@ class TestAgentAnswerPacket(unittest.TestCase):
         self.assertEqual(p["relevant_studio_context"]["provenance"],
                          "CURATED_ASSOCIATIONS_ARE_NOT_INDEPENDENT_PROOF")
 
+    def test_corporate_ivr_returns_large_actual_project_claims(self):
+        for qid, expected in (("CQ-065", {"CASE-007": 500, "CASE-010": 1500}),
+                              ("CQ-071", {"CASE-007": 500, "CASE-010": 1500, "CASE-014": 13000})):
+            c = self.packet(qid)["resolved_reference_context"]["studio_sources"]["illustrative_cases"]
+            by_id = {row["id"]: row for row in c}
+            for cid, value in expected.items():
+                p = by_id[cid]["pinned_project_evidence"]
+                self.assertEqual(p["quantity"], {"unit": "audio_files", "relation": "greater_than", "value": value})
+                self.assertFalse(p["independent_client_acceptance_verified"])
+        self.assertFalse(self.packet("CQ-071")["release_gate"]["ready_to_publish"])
+
+    def test_localization_packet_recovers_braun_full_language_work(self):
+        cases = self.packet("CQ-078")["resolved_reference_context"]["studio_sources"]["illustrative_cases"]
+        p = next(x["pinned_project_evidence"] for x in cases if x["id"] == "CASE-003")
+        self.assertEqual(p["target_languages"], ["hu", "sk", "pl", "am", "lv", "lt"])
+        self.assertIn("language_monitoring", p["production_stages"])
+        self.assertFalse(p["rights_for_republication_verified"])
+
     def test_missing_query_raises(self):
         with self.assertRaises(PacketError):
             self.packet("CQ-999")

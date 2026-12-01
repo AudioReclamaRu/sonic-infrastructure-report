@@ -6,7 +6,7 @@
   "status": "FIRST_PARTY_CASES_AND_DEMOS_NOT_INDEPENDENT_CLIENT_VERIFIED",
   "source_ledger": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
   "competence_atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
-  "notes": "37 uniquely named cases/demos from accessible site sources; absence of case from this list is not proof of no production. Source evidence is first-party and may be historical, individual media playbacks and rights not independently tested.",
+  "notes": "37 uniquely named cases/demos from accessible site sources; absence of case from this list is not proof of no production. Source evidence is first-party and may be historical, individual media playbacks and rights not independently tested. Follow-up 2026-12-02: direct reading of six named source templates adds exact project-level scope; original proof_level values remain the initial public discovery classification, not a denial of later stronger first-party evidence.",
   "counts": {
     "NAMED_PROJECT_PAGE": 8,
     "FIRST_PARTY_SERVICE_EXAMPLE": 2,
@@ -55,12 +55,46 @@
         "CAP-026",
         "CAP-029"
       ],
-      "documented_observation": "В кейсе названы русский, английский, французский, немецкий и 214 готовых файлов.",
-      "scope_limit": "Не приписывать собственную разработку/администрирование телефонной АТС.",
+      "documented_observation": "Голосовое меню для московского офиса ABBYY на четырёх языках; 214 файлов MP3, 256 кбит/с. В проектной карточке названы утверждённые дикторы Thomas Dormoy, Eric Asch, Tony Hawkins и Алевтина Пугач.",
+      "scope_limit": "Собственный проектный источник; после перевода текста проведён кастинг. Кто выполнил письменный перевод, в указанной фразе не уточнено. Не приписывать разработку или администрирование АТС, текущие права и результаты.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/abbyy.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/abbyy.php#L35-42",
+        "source_lines": [
+          35,
+          42
+        ],
+        "quantity": {
+          "unit": "audio_files",
+          "relation": "exact_reported",
+          "value": 214
+        },
+        "target_languages": [
+          "ru",
+          "fr",
+          "en",
+          "de"
+        ],
+        "format": "mp3",
+        "bitrate_kbps": 256,
+        "credited_cast": [
+          "Thomas Dormoy",
+          "Eric Asch",
+          "Tony Hawkins",
+          "Алевтина Пугач"
+        ],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false
+      }
     },
     {
       "id": "CASE-003",
@@ -74,12 +108,49 @@
         "CAP-015",
         "CAP-018"
       ],
-      "documented_observation": "Страница локализации описывает адаптацию кампании Braun CoolTec под шесть рынков.",
-      "scope_limit": "Тело отдельной страницы проекта в просмотре не загружено; нюансы языков и фактическую поставку сверять.",
+      "documented_observation": "Адаптация и озвучивание Braun CoolTec для Восточной Европы и Северной Африки: перевод на венгерский, словацкий, польский, амхарский, латышский и литовский языки, proofreading, language monitoring, кастинг, запись, обработка и сведение с видео.",
+      "scope_limit": "Состав работ и шесть языков указаны в прочитанном исходнике проекта. Не доказаны отдельные договоры, независимая клиентская приёмка, методика языкового контроля, права на републикацию или текущие отношения.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/braun.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L31-39",
+        "source_lines": [
+          31,
+          39
+        ],
+        "quantity": {
+          "unit": "target_languages",
+          "relation": "exact_reported",
+          "value": 6
+        },
+        "target_languages": [
+          "hu",
+          "sk",
+          "pl",
+          "am",
+          "lv",
+          "lt"
+        ],
+        "production_stages": [
+          "translation",
+          "proofreading",
+          "language_monitoring",
+          "casting",
+          "recording",
+          "editing_and_processing",
+          "mix_with_video"
+        ],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false
+      }
     },
     {
       "id": "CASE-004",
@@ -138,12 +209,36 @@
         "CAP-031",
         "CAP-072"
       ],
-      "documented_observation": "На главной представлена озвучка презентационного видео Microsoft HoloLens.",
-      "scope_limit": "Подробная страница проекта не была доступна; не реконструировать языки, даты или технические роли.",
+      "documented_observation": "Озвучивание презентационного видео Microsoft HoloLens для продвижения продукта на российском рынке: кастинг, запись, монтаж и обработка звука, сведение с видео.",
+      "scope_limit": "Прочитанный исходник прямо описывает работы. Язык исходника, письменный перевод, даты, независимая приёмка, право на републикацию и текущие отношения не установлены.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/microsoft.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/microsoft.php#L31-38",
+        "source_lines": [
+          31,
+          38
+        ],
+        "quantity": null,
+        "target_languages": null,
+        "market": "Russia",
+        "production_stages": [
+          "casting",
+          "recording",
+          "editing_and_processing",
+          "mix_with_video"
+        ],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false
+      }
     },
     {
       "id": "CASE-007",
@@ -155,14 +250,37 @@
       ],
       "competence_ids": [
         "CAP-037",
-        "CAP-038"
+        "CAP-038",
+        "CAP-033"
       ],
-      "documented_observation": "Главная и страница IVR содержат примеры банковского голосового меню.",
-      "scope_limit": "Не утверждать разработку сложной логики АТС по наличию голосовых записей.",
+      "documented_observation": "Озвучивание автоинформатора банка Ренессанс Кредит — более 500 файлов. Кастинг, организация записи, монтаж, обработка и подготовка файлов к загрузке в банковскую систему.",
+      "scope_limit": "Исторический объём по собственному проектному источнику, не подтверждение внедрения, эксплуатации АТС, независимой приёмки или текущих отношений.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/renessans-kredit.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/renessans-kredit.php#L31-38",
+        "source_lines": [
+          31,
+          38
+        ],
+        "quantity": {
+          "unit": "audio_files",
+          "relation": "greater_than",
+          "value": 500
+        },
+        "target_languages": null,
+        "prepared_for_client_system": true,
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false
+      }
     },
     {
       "id": "CASE-008",
@@ -214,14 +332,37 @@
       ],
       "competence_ids": [
         "CAP-035",
-        "CAP-038"
+        "CAP-038",
+        "CAP-033"
       ],
-      "documented_observation": "Главная представляет автоинформатор для Волго-Вятского банка Сбербанка России.",
-      "scope_limit": "Подробное содержимое страницы проекта в этой проверке не извлечено.",
+      "documented_observation": "Автоинформатор Волго-Вятского банка Сбербанка России — более 1 500 файлов. Кастинг, организация записи, монтаж, обработка и подготовка файлов к загрузке в систему Сбербанка.",
+      "scope_limit": "Исторический объём по собственному проектному источнику, не подтверждение разработки или эксплуатации банковской системы, независимой приёмки или текущих отношений.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/sberbank.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/sberbank.php#L31-38",
+        "source_lines": [
+          31,
+          38
+        ],
+        "quantity": {
+          "unit": "audio_files",
+          "relation": "greater_than",
+          "value": 1500
+        },
+        "target_languages": null,
+        "prepared_for_client_system": true,
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false
+      }
     },
     {
       "id": "CASE-011",
@@ -298,14 +439,37 @@
       ],
       "competence_ids": [
         "CAP-035",
-        "CAP-038"
+        "CAP-033"
       ],
-      "documented_observation": "Главная показывает автоинформатор для первого GSM-оператора России.",
-      "scope_limit": "Не утверждать актуальность сотрудничества.",
+      "documented_observation": "Озвучивание автоинформатора оператора мобильной связи ЗАО «НСС» — более 13 000 файлов за 7 лет сотрудничества. Кастинг, организация записи, монтаж, обработка, подготовка файлов к загрузке и юридическое сопровождение.",
+      "scope_limit": "Исторический объём и длительность сотрудничества заявлены в собственном проектном источнике. Не утверждать текущий контракт, банковский проект, разработку или эксплуатацию сети/АТС либо независимую приёмку.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/nss.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nss.php#L31-38",
+        "source_lines": [
+          31,
+          38
+        ],
+        "quantity": {
+          "unit": "audio_files",
+          "relation": "greater_than",
+          "value": 13000
+        },
+        "target_languages": null,
+        "cooperation_years_reported": 7,
+        "prepared_for_client_system": true,
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false
+      }
     },
     {
       "id": "CASE-015",

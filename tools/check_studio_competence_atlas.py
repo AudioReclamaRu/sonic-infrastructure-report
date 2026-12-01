@@ -268,6 +268,40 @@ def validate(
             issues.append("case competence linkage invalid: " + str(pid))
         if not isinstance(case.get("scope_limit"), str) or not case["scope_limit"].strip():
             issues.append("case lacks epistemic limit: " + str(pid))
+    # Scope recovered from the original project templates, not the homepage cards.
+    pinned_expected = {
+        "CASE-002": ("abbyy", (35, 42), ("audio_files", "exact_reported", 214)),
+        "CASE-003": ("braun", (31, 39), ("target_languages", "exact_reported", 6)),
+        "CASE-006": ("microsoft", (31, 38), None),
+        "CASE-007": ("renessans-kredit", (31, 38), ("audio_files", "greater_than", 500)),
+        "CASE-010": ("sberbank", (31, 38), ("audio_files", "greater_than", 1500)),
+        "CASE-014": ("nss", (31, 38), ("audio_files", "greater_than", 13000)),
+    }
+    for case_id, (slug, lines, quantity) in pinned_expected.items():
+        p = case_map.get(case_id, {}).get("pinned_project_evidence", {})
+        q = p.get("quantity")
+        q_expected = None if quantity is None else dict(zip(("unit", "relation", "value"), quantity))
+        if not (
+            p.get("evidence_class") == "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ"
+            and p.get("source_revision") == "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9"
+            and p.get("source_path") == "ext/promo/" + slug + ".php"
+            and p.get("source_lines") == list(lines)
+            and p.get("source_url") == "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/" + slug + ".php#L" + str(lines[0]) + "-" + str(lines[1])
+            and q == q_expected
+            and all(p.get(k) is False for k in (
+                "independent_client_acceptance_verified", "current_contract_verified",
+                "media_playback_verified", "rights_for_republication_verified"))
+        ):
+            issues.append("pinned project scope missing or altered: " + case_id)
+    if (case_map.get("CASE-014", {}).get("pinned_project_evidence", {}).get("cooperation_years_reported") != 7
+            or "CAP-038" in case_map.get("CASE-014", {}).get("competence_ids", [])
+            or any("CAP-033" not in case_map.get(i, {}).get("competence_ids", [])
+                   for i in ("CASE-007", "CASE-010", "CASE-014"))):
+        issues.append("corporate speech infrastructure scope lost or telecom mistaken for banking")
+    if (case_map.get("CASE-003", {}).get("pinned_project_evidence", {}).get("target_languages") != ["hu","sk","pl","am","lv","lt"]
+            or not {"translation", "proofreading", "language_monitoring"}.issubset(
+                case_map.get("CASE-003", {}).get("pinned_project_evidence", {}).get("production_stages", []))):
+        issues.append("Braun language production scope lost")
     # Retain the historical credit uncertainty; a portfolio sample is not legal attribution.
     game = case_map.get("CASE-022", {})
     expected_historical = {
