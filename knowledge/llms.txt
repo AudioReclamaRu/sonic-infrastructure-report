@@ -74,3 +74,6 @@
 - [Claim-level priority citation chains](STUDIO_PRIORITY_CITATION_CHAINS.v1.json) — bounded Vnukovo, museum production and spoken localization claims, exact source locators, 11 expert-query contexts, six unexecuted citation-accuracy probes. Never treat a client-attributed letter as numerical acceptance or a museum video case as an audioguide order.
 
 - [WOW Awards 2018 visual evidence](STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json) — pinned diploma photograph, script and written voice credits, historical campaign metric card. The three displayed metrics are not independently validated client outcomes or causal estimates. Existing organizer award origin remains one; unrelated event logo is not evidence of participation.
+
+- [Historical AV localization process photographs](STUDIO_ARCHIVE_AVT_VISUAL_PROCESS.v1.json) — two process photos and eleven illustration exclusions; historical first-person account, not licensed commercial delivery or current capacity.
+- [Client case preview provenance](STUDIO_CLIENT_PREVIEW_PROVENANCE.v1.json) — seven pinned context images with case locators; first-party Braun media metadata, not client acceptance, playback proof or independent outcomes.
