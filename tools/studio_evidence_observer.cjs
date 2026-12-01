@@ -10,7 +10,9 @@ const FILES={
  series:"knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json",
  translation:"knowledge/STUDIO_TRANSLATION_CASE_SCOPE_AND_FORM_GAP.v1.json",
  tasks:"knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json",
- attention:"research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json"
+ attention:"research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json",
+ searchGrounding:"knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json",
+ routes:"ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json"
 };
 const CLASS="FIRST_PARTY_PROJECT_OR_MEDIA_CREDIT";
 function load(root=path.resolve(__dirname,"..")) {
@@ -42,33 +44,48 @@ function observe(d) {
  const animation=task.get("animation_character_voice");
  const attention_connection=animation?.historical_attention_context==="CARTOON-EXPERT"&&animation?.character_production_context==="LOODLEVILLE_OWNER_ATTESTED"&&metric&&metric.observed_url==="https://www.audio-reclama.ru/blog/osobennosti-ozvuchki-muljtfiljmov.html"?
  {task_id:animation.id,metric_class:"HISTORICAL_ORGANIC_SEARCH_NOT_AI_CITATIONS",observed_url:metric.observed_url,window:d.attention.window,impressions:metric.impressions,clicks:metric.clicks,related_evidence:animation.character_production_context,orders:null,ai_citations:null,causal_effect_measured:false}:null;
- const queryRules=[
-  ["IVR","corporate_ivr_recording","RECORDING_REQUEST",/^(?:записать |запись )/],
-  ["RADIO","radio_spot","RECORDING_REQUEST",/^(?:заказать |запись |аудиореклама (?:заказать|записать)$)/],
-  ["AUDIOBOOK","audiobook_recording","RECORDING_REQUEST",/^(?:заказать |заказ на )/],
-  ["AUDIOBOOK","audiobook_quote","PRICE_INFORMATION_REQUEST",/^(?:сколько стоит |стоимость )| цена$/]
- ];
- const queryOwners=new Map();
- for(const t of d.tasks.tasks)for(const alias of t.aliases){
-  const key=alias.normalize("NFKC").toLowerCase().replace(/ё/g,"е").trim().replace(/\s+/g," ").replace(/[?! .]+$/,"").trim();
-  if(queryOwners.has(key))throw Error("duplicate query alias");queryOwners.set(key,t.id);
+ const aliases=new Map(),routeById=new Map(d.routes.routes.map(r=>[r.id,r]));
+ const normalize=s=>s.normalize("NFKC").toLowerCase().replace(/ё/g,"е").trim().replace(/\s+/g," ").replace(/[?! .]+$/,"").trim();
+ for(const [kind,rows] of [["task",d.tasks.tasks],["hold",d.tasks.holds]])for(const t of rows)for(const a of [t.id,...t.aliases]){
+  const key=normalize(a);if(aliases.has(key))throw Error("duplicate observed query alias");
+  aliases.set(key,{kind,id:t.id,route:t.route_id??null});
  }
- const measured_buyer_query_routes=[],unmapped_measured_buyer_queries=[];
- for(const [page_id,task_id,intent,rule] of queryRules){
-  const p=d.attention.page_metrics.find(x=>x.route_id===page_id),t=task.get(task_id);
-  if(!p)throw Error("missing measured buyer page");
-  const rows=p.query_sample.rows.filter(r=>rule.test(r.query));
-  for(const r of rows){
-   const aliasOwner=queryOwners.get(r.query);
-   if(aliasOwner!==task_id||t?.measured_buyer_search?.page_id!==page_id||t?.measured_buyer_search?.intent!==intent)
-    unmapped_measured_buyer_queries.push({query:r.query,expected_task_id:task_id,observed_alias_owner:aliasOwner??null,intent,impressions:r.impressions,clicks:r.clicks});
-   else measured_buyer_query_routes.push({query:r.query,task_id,intent,page:p.observed_url,impressions:r.impressions,clicks:r.clicks,orders:null,ai_citations:null,current_price:null});
-  }
+ const sg=d.searchGrounding,flat=d.attention.page_metrics.flatMap(p=>(p.query_sample?.rows??[]).map((q,i)=>({p,q,i:i+1})));
+ if(sg.source.path!==FILES.attention||sg.source.git_blob_sha!=="f132a190b8ffc57483e8a3138f45cc2296ca5afc"||
+    JSON.stringify(sg.source.window)!==JSON.stringify(d.attention.window)||sg.source.observed_on!==d.attention.observed_on||
+    sg.release.site!=="HOLD"||sg.release.orders!==null||sg.release.ai_citations!==null||sg.release.commercial_intent_verified!==false||
+    sg.release.current_prices_verified!==false||sg.release.automatic_client_reply_permitted!==false||
+    sg.observations.length!==flat.length)throw Error("unsafe measured search source or coverage");
+ const measured_search_routes=[],measured_search_conflicts=[],counts={};
+ for(let j=0;j<flat.length;j++){
+  const {p,q,i}=flat[j],r=sg.observations[j],a=aliases.get(normalize(q.query)),key=r.disposition;
+  if(r.source_page_id!==p.route_id||r.source_row!==i||r.query!==q.query)throw Error("measured search row identity drift");
+  counts[key]=(counts[key]??0)+1;
+  let ok=false;
+  if(key==="UNMAPPED_REQUIRES_CONTEXT")ok=!a&&r.task_id===null&&r.service_route_id===null;
+  else if(key==="CLARIFY_SCOPE")ok=a?.kind==="hold"&&a.id===r.task_id&&r.service_route_id===null;
+  else if(["PRODUCTION_SCOPE_CANDIDATE","COST_REVIEW_NOT_ORDER"].includes(key))ok=a?.kind==="task"&&a.id===r.task_id&&a.route===r.service_route_id&&routeById.get(a.route)?.destination_url===p.observed_url&&a.id.endsWith("_quote_review")===(key==="COST_REVIEW_NOT_ORDER");
+  if(!ok)measured_search_conflicts.push({query:q.query,expected_task_id:r.task_id,actual_task_id:a?.id??null,disposition:key});
+  else measured_search_routes.push({query:q.query,disposition:key,task_id:r.task_id,source_page_id:p.route_id,impressions:q.impressions,clicks:q.clicks,orders:null,ai_citations:null,current_price:null});
+ }
+ if(Object.keys(counts).length!==Object.keys(sg.counts).length||Object.entries(counts).some(([k,v])=>sg.counts[k]!==v))throw Error("measured search classification count drift");
+ // Independently detect clearly scoped commissioning and price wording, even if the old classification is changed.
+ const explicitRules=[
+  ["IVR",/^(?:записать |запись )/,"PRODUCTION_SCOPE_CANDIDATE"],
+  ["RADIO",/^(?:заказать |запись |аудиореклама (?:заказать|записать)$)/,"PRODUCTION_SCOPE_CANDIDATE"],
+  ["AUDIOBOOK",/^(?:заказать |заказ на )/,"PRODUCTION_SCOPE_CANDIDATE"],
+  ["AUDIOBOOK",/^(?:сколько стоит |стоимость )| цена$/,"COST_REVIEW_NOT_ORDER"],
+  ["VIDEO-SERVICE",/стоимость$| цена$/,"COST_REVIEW_NOT_ORDER"]
+ ];
+ const overlooked_explicit_queries=[];
+ for(let j=0;j<flat.length;j++){
+  const {p,q}=flat[j],rule=explicitRules.find(([id,rx])=>id===p.route_id&&rx.test(q.query));
+  if(rule&&sg.observations[j].disposition!==rule[2])overlooked_explicit_queries.push({query:q.query,expected_disposition:rule[2],actual_disposition:sg.observations[j].disposition});
  }
  return {articles_observed:a.entries.length,known_explicit_credit_articles:explicit.length,classification_conflicts,review_candidates,unexposed_direct_credits,
-         measured_buyer_query_routes,unmapped_measured_buyer_queries,
+         measured_search_routes,measured_search_conflicts,overlooked_explicit_queries,
          voice_credit_contexts:exposures.size,translation_credit_contexts:[...exposures.values()].filter(Boolean).length,attention_connection,
-         status:classification_conflicts.length||unexposed_direct_credits.length||!attention_connection||unmapped_measured_buyer_queries.length?"ACTION_REQUIRED":"KNOWN_CROSS_SOURCE_JOINS_CLOSED",
+         status:classification_conflicts.length||unexposed_direct_credits.length||!attention_connection||measured_search_conflicts.length||overlooked_explicit_queries.length?"ACTION_REQUIRED":"KNOWN_CROSS_SOURCE_JOINS_CLOSED",
          live_media_verified:false,full_editorial_review:false,website_release:"HOLD"};
 }
 if(require.main===module){

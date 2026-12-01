@@ -30,6 +30,8 @@ TRANSLATION_SCOPE = "knowledge/STUDIO_TRANSLATION_CASE_SCOPE_AND_FORM_GAP.v1.jso
 SEARCH_ATTENTION = "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json"
 FILES = (MAP, ATLAS, CASES, SOURCES, ROUTES, INVENTORY, LOODLEVILLE, ARCHIVED_PRODUCTION, PROFESSIONAL_CREDITS,
          DZEN_TRIAGE, TRANSLATION_SCOPE, SEARCH_ATTENTION) + partner_credit.FILES
+SEARCH_GROUNDING = "knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json"
+FILES += (SEARCH_GROUNDING,)
 POLICY = {"ready_to_publish":False,"commercial_terms_verified":False,"rights_for_republication_verified":False,"automatic_client_reply_permitted":False,"actual_client_outcomes":"NOT_MEASURED","site_publication":"NOT_AUTHORIZED"}
 
 def normalize(s):
@@ -187,7 +189,7 @@ def validate_archived_production(doc, credits):
 
 class Resolver:
     def __init__(self, data, atlas, cases, sources, routes, inventory, loodleville, archived_production, professional_credits,
-                 dzen_triage, translation_scope, search_attention, partner, external):
+                 dzen_triage, translation_scope, search_attention, partner, external, search_grounding):
         if (data.get("schema") != "studio-kb/portfolio-task-route-map/1"
                 or data.get("scope") != "knowledge_only" or data.get("policy") != POLICY
                 or data.get("sources") != {"atlas": ATLAS, "cases": CASES,
@@ -256,10 +258,10 @@ class Resolver:
             self._search_attention_context(t)
             partner_credit.for_task(t, self.partner_credits)
 
-        self.measured_buyer_queries = self._measured_buyer_queries()
         for h in self.holds.values():
             if any(k in h for k in ("route_id", "case_ids", "destination_url")) or not h.get("reason"):
                 raise ValueError("unsafe hold")
+        self.measured_search = self._validate_search_grounding(search_grounding)
 
 
     def _source_context(self, task):
@@ -486,57 +488,60 @@ class Resolver:
             "orders": None, "ai_citations": None, "causal_project_effect_measured": False, "live_rechecked": False,
         }
 
-    def _measured_buyer_queries(self):
-        # Re-observe explicit commissioning/price wording in the stored query-page rows,
-        # independent of the existing task labels. Never infer payment or exact current price.
-        rules = (
-            ("IVR", "corporate_ivr_recording", "RECORDING_REQUEST", r"^(?:записать |запись )"),
-            ("RADIO", "radio_spot", "RECORDING_REQUEST", r"^(?:заказать |запись |аудиореклама (?:заказать|записать)$)"),
-            ("AUDIOBOOK", "audiobook_recording", "RECORDING_REQUEST", r"^(?:заказать |заказ на )"),
-            ("AUDIOBOOK", "audiobook_quote", "PRICE_INFORMATION_REQUEST", r"^(?:сколько стоит |стоимость )| цена$"),
-        )
+    def _validate_search_grounding(self, ledger):
         source = self.search_attention
-        if (source["source_system"] != "Google Search Console via connected OpenSEO; free read only"
-                or source["property"] != "https://www.audio-reclama.ru/"
-                or source["window"] != {"start": "2026-08-27", "end": "2026-11-27", "time_zone": "Pacific Time",
-                                        "data_state": "final", "search_type": "web"}):
-            raise ValueError("unsafe measured buyer source")
-        output = {}
-        for page_id, task_id, intent, pattern in rules:
-            task = self.tasks.get(task_id, {})
-            matches = [r for r in source["page_metrics"] if r["route_id"] == page_id]
-            if (len(matches) != 1 or task.get("measured_buyer_search") != {"page_id": page_id, "intent": intent}
-                    or self.routes[task["route_id"]]["destination_url"] != matches[0]["observed_url"]):
-                raise ValueError("measured buyer query route gap")
-            page = matches[0]
-            rows = []
-            for row in page["query_sample"]["rows"]:
-                query = row["query"]
-                if not re.search(pattern, query):
-                    continue
-                if (self.aliases.get(normalize(query)) != task_id
-                        or any(type(row[k]) is not int or row[k] < 0 for k in ("impressions", "clicks"))
-                        or row["clicks"] > row["impressions"]
-                        or not isinstance(row["average_position"], (int, float))
-                        or row["average_position"] < 1):
-                    raise ValueError("measured buyer query missing or wrongly routed: " + query)
-                rows.append({**{k: row[k] for k in ("query", "impressions", "clicks", "average_position")},
-                             "intent": intent, "observed_url": page["observed_url"]})
-            if not rows or len({r["query"] for r in rows}) != len(rows):
-                raise ValueError("empty or duplicated measured buyer query rows")
-            output[task_id] = {"source": SEARCH_ATTENTION, "source_system": source["source_system"],
-                               "window": source["window"], "rows": rows,
-                               "metric_class": "HISTORICAL_ORGANIC_QUERY_PAGE_NOT_ORDERS",
-                               "current_price": None, "orders": None, "ai_citations": None,
-                               "live_rechecked": False, "market_volume_inferred": False,
-                               "buyer_conversion_measured": False, "site_publication": "NOT_AUTHORIZED"}
-        if {tid for tid, t in self.tasks.items() if "measured_buyer_search" in t} != set(output):
-            raise ValueError("unexpected measured buyer query selector")
-        return output
+        release = {"site": "HOLD", "ai_citations": None, "orders": None,
+                   "commercial_intent_verified": False, "current_prices_verified": False,
+                   "automatic_client_reply_permitted": False}
+        if (ledger["release"] != release or ledger["source"]["path"] != SEARCH_ATTENTION
+                or ledger["source"]["git_blob_sha"] != "f132a190b8ffc57483e8a3138f45cc2296ca5afc"
+                or ledger["source"]["window"] != source["window"]
+                or ledger["source"]["observed_on"] != source["observed_on"]
+                or source["source_system"] != "Google Search Console via connected OpenSEO; free read only"
+                or source["property"] != "https://www.audio-reclama.ru/"):
+            raise ValueError("unsafe measured search source or release")
+        expected = [(p, i, q) for p in source["page_metrics"]
+                    for i, q in enumerate((p.get("query_sample") or {}).get("rows", []), 1)]
+        rows = ledger["observations"]
+        if len(rows) != len(expected):
+            raise ValueError("measured search row coverage drift")
+        output = defaultdict(list)
+        counts = Counter()
+        for row, (p, i, q) in zip(rows, expected):
+            if (row["source_page_id"], row["source_row"], row["query"]) != (p["route_id"], i, q["query"]):
+                raise ValueError("measured search row identity drift")
+            key = row["disposition"]
+            counts[key] += 1
+            owner = self.aliases.get(normalize(q["query"]))
+            if key == "UNMAPPED_REQUIRES_CONTEXT":
+                valid = owner is None and row["task_id"] is None and row["service_route_id"] is None
+            elif key == "CLARIFY_SCOPE":
+                valid = owner == row["task_id"] and owner in self.holds and row["service_route_id"] is None
+            elif key in {"PRODUCTION_SCOPE_CANDIDATE", "COST_REVIEW_NOT_ORDER"}:
+                t = self.tasks.get(owner, {})
+                valid = (owner == row["task_id"] and t.get("route_id") == row["service_route_id"]
+                         and self.routes[t["route_id"]]["destination_url"] == p["observed_url"]
+                         and (key == "COST_REVIEW_NOT_ORDER") == owner.endswith("_quote_review"))
+            else:
+                valid = False
+            if (not valid or any(type(q[k]) is not int or q[k] < 0 for k in ("impressions", "clicks"))
+                    or q["clicks"] > q["impressions"]):
+                raise ValueError("measured search route or disposition drift: " + q["query"])
+            output[normalize(q["query"])].append({
+                "query": q["query"], "source_page_id": p["route_id"], "source_row": i,
+                "observed_url": p["observed_url"], "impressions": q["impressions"], "clicks": q["clicks"],
+                "average_position": q["average_position"], "disposition": key,
+                "source": SEARCH_ATTENTION, "window": source["window"], "orders": None, "ai_citations": None,
+                "current_price": None, "commercial_intent_verified": False,
+                "metric_class": "HISTORICAL_ORGANIC_QUERY_PAGE_NOT_ORDERS", "live_rechecked": False,
+            })
+        if dict(counts) != ledger["counts"]:
+            raise ValueError("measured search classification count drift")
+        return dict(output)
 
     def resolve(self, request):
         ident = self.aliases.get(normalize(request))
-        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": [], "archived_production_evidence": [], "documentary_production_evidence": [], "historical_search_attention": None, "partner_production_evidence": [], "measured_buyer_search_context": None}
+        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": [], "archived_production_evidence": [], "documentary_production_evidence": [], "historical_search_attention": None, "partner_production_evidence": [], "measured_search_observations": self.measured_search.get(normalize(request), [])}
         if ident is None:
             return dict(result, status="HOLD_UNMAPPED_OR_MIXED", clarify="Select one explicit deliverable; clarify or split mixed tasks.")
         if ident in self.holds:
@@ -554,7 +559,6 @@ class Resolver:
                     documentary_production_evidence=self._documentary_context(t),
                     historical_search_attention=self._search_attention_context(t),
                     partner_production_evidence=partner_credit.for_task(t, self.partner_credits),
-                    measured_buyer_search_context=self.measured_buyer_queries.get(ident),
                     route={"id": route["id"], "url": route["destination_url"], "scope_note": route["scope_note"], "live_verified": False},
                     capabilities=[dict({k: row[k] for k in ("id", "name", "status", "limitation")},
                                        **self._pinned_service(row)) for row in caps],

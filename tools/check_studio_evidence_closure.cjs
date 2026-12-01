@@ -160,11 +160,18 @@ for(const [name,mutate] of [
 }
 results.push({name:"observer high topical signal does not create case evidence",pass:observed.review_candidates.some(x=>x.post_id==="asdghi2itH9nXdTE")&&observed.review_candidates.every(x=>x.signal==="HIGH_TOPIC_HITS_NOT_PROJECT_PROOF")});
 
-results.push({name:"observer covers stored explicit buyer and price query rows",pass:observed.measured_buyer_query_routes.length===25&&observed.unmapped_measured_buyer_queries.length===0&&observed.measured_buyer_query_routes.every(x=>x.orders===null&&x.ai_citations===null&&x.current_price===null)});
+results.push({name:"observer checks all retained search rows and preserves uncertainty",pass:observed.measured_search_routes.length===82&&observed.measured_search_conflicts.length===0&&observed.overlooked_explicit_queries.length===0&&observed.measured_search_routes.every(x=>x.orders===null&&x.ai_citations===null&&x.current_price===null)});
 const lostBuyer=JSON.parse(JSON.stringify(observerInputs));
-lostBuyer.tasks.tasks.find(x=>x.id==="corporate_ivr_recording").aliases=lostBuyer.tasks.tasks.find(x=>x.id==="corporate_ivr_recording").aliases.filter(x=>x!=="записать голосовое меню для атс");
+const ivrTask=lostBuyer.tasks.tasks.find(x=>x.id==="ivr_menu_recording");
+ivrTask.aliases=ivrTask.aliases.filter(x=>x!=="записать голосовое меню для атс");
 const lostObserved=observer.observe(lostBuyer);
-results.push({name:"observer detects disappearance of real recorded buyer wording",pass:lostObserved.status==="ACTION_REQUIRED"&&lostObserved.unmapped_measured_buyer_queries.some(x=>x.query==="записать голосовое меню для атс")});
+results.push({name:"observer detects disappearance of real recorded buyer wording",pass:lostObserved.status==="ACTION_REQUIRED"&&lostObserved.measured_search_conflicts.some(x=>x.query==="записать голосовое меню для атс")});
+const masked=JSON.parse(JSON.stringify(lostBuyer));
+const hidden=masked.searchGrounding.observations.find(x=>x.query==="записать голосовое меню для атс");
+hidden.disposition="UNMAPPED_REQUIRES_CONTEXT";hidden.task_id=null;hidden.service_route_id=null;
+masked.searchGrounding.counts.PRODUCTION_SCOPE_CANDIDATE--;masked.searchGrounding.counts.UNMAPPED_REQUIRES_CONTEXT++;
+const maskedObserved=observer.observe(masked);
+results.push({name:"observer detects self-consistent relabeling of explicit commissioning wording",pass:maskedObserved.status==="ACTION_REQUIRED"&&maskedObserved.measured_search_conflicts.length===0&&maskedObserved.overlooked_explicit_queries.some(x=>x.query==="записать голосовое меню для атс")});
 
 console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));
 if(results.some(x=>!x.pass))process.exitCode=1;

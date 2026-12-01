@@ -91,7 +91,7 @@ class PortfolioTaskTests(unittest.TestCase):
             Resolver(*items)
 
     def test_file_backed(self):
-        self.assertEqual(len(load().tasks), 29)
+        self.assertEqual(len(load().tasks), 31)
 
 
     def test_five_project_backed_production_briefs(self):
@@ -306,52 +306,6 @@ class PortfolioTaskTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "partner credit scope promoted"):
             Resolver(*items)
 
-    def test_measured_buyer_queries_preserve_actual_examples_and_distinct_intents(self):
-        scenarios = (("записать голосовое меню для атс", "corporate_ivr_recording", 6, 71, 0),
-                     ("заказать аудиоролик", "radio_spot", 10, 129, 0),
-                     ("заказать озвучку книги", "audiobook_recording", 2, 128, 4),
-                     ("озвучка книги цена", "audiobook_quote", 7, 142, 5))
-        for phrase, task, count, impressions, clicks in scenarios:
-            with self.subTest(phrase=phrase):
-                p = self.r.resolve(phrase)
-                self.assertEqual(p["task_id"], task)
-                context = p["measured_buyer_search_context"]
-                self.assertEqual(len(context["rows"]), count)
-                row = next(r for r in context["rows"] if r["query"] == phrase)
-                self.assertEqual((row["impressions"], row["clicks"]), (impressions, clicks))
-                self.assertEqual(row["observed_url"], p["route"]["url"])
-                self.assertIsNone(context["orders"])
-                self.assertIsNone(context["current_price"])
-                self.assertIsNone(context["ai_citations"])
-                self.assertFalse(context["market_volume_inferred"])
-                self.assertFalse(p["policy"]["ready_to_publish"])
-
-    def test_corporate_ivr_not_limited_to_multilingual_or_character_project(self):
-        p = self.r.resolve("нужны фразы для голосового меню")
-        self.assertEqual(p["task_id"], "corporate_ivr_recording")
-        self.assertEqual([x["id"] for x in p["cases"]], ["CASE-014", "CASE-010", "CASE-007", "CASE-002"])
-        for row, quantity in zip(p["cases"], (13000, 1500, 500, 214)):
-            self.assertEqual(row["pinned_project_evidence"]["quantity"]["value"], quantity)
-            self.assertFalse(row["pinned_project_evidence"]["independent_client_acceptance_verified"])
-        self.assertEqual([x["id"] for x in self.r.resolve("multilingual_ivr")["cases"]], ["CASE-002"])
-        self.assertIsNone(self.r.resolve("настроить атс")["route"])
-
-    def test_measured_query_deleted_or_moved_detected(self):
-        for move in (False, True):
-            items = copy.deepcopy(self.items)
-            task = next(x for x in items[0]["tasks"] if x["id"] == "audiobook_quote")
-            task["aliases"].remove("озвучка книги цена")
-            if move:
-                next(x for x in items[0]["tasks"] if x["id"] == "audiobook_recording")["aliases"].append("озвучка книги цена")
-            with self.assertRaisesRegex(ValueError, "measured buyer query missing or wrongly routed"):
-                Resolver(*items)
-
-    def test_unknown_or_ambiguous_search_not_assigned_to_commission(self):
-        for phrase in ("хрономер", "озвучка фильмов", "создание голосового меню для атс", "радиоролик", "аудиоролик"):
-            p = self.r.resolve(phrase)
-            self.assertIsNone(p["measured_buyer_search_context"])
-            self.assertIsNone(p["route"])
-
     def test_named_cards_returned_separately_from_cases(self):
         result = self.r.resolve("corporate_song")
         self.assertEqual(result["cases"], [])
@@ -440,6 +394,104 @@ class PortfolioTaskTests(unittest.TestCase):
     def test_hold_never_returns_source_cards(self):
         for value in ("купить пакет аудио+", "неизвестная задача"):
             self.assertEqual(self.r.resolve(value)["source_observations"], [])
+    def test_exact_observed_search_metrics_and_production_boundaries(self):
+        for phrase, impressions, clicks in (("записать голосовое меню для атс", 71, 0),
+                                            ("заказать аудиоролик", 129, 0),
+                                            ("заказать озвучку книги", 128, 4),
+                                            ("озвучка книги цена", 142, 5),
+                                            ("озвучка ролика стоимость", 103, 2)):
+            p = self.r.resolve(phrase)
+            r = p["measured_search_observations"][0]
+            self.assertEqual((r["impressions"], r["clicks"]), (impressions, clicks))
+            self.assertEqual(r["observed_url"], p["route"]["url"])
+            self.assertIsNone(r["orders"])
+            self.assertIsNone(r["current_price"])
+            self.assertIsNone(r["ai_citations"])
+            self.assertFalse(r["commercial_intent_verified"])
+        self.assertEqual(self.r.resolve("озвучка фильмов")["measured_search_observations"][0]["disposition"],
+                         "UNMAPPED_REQUIRES_CONTEXT")
+        self.assertIsNone(self.r.resolve("озвучка фильмов")["route"])
+        self.assertEqual(self.r.resolve("неизвестный запрос")["measured_search_observations"], [])
+
+    def test_large_ivr_evidence_without_multilingual_promotion(self):
+        p = self.r.resolve("записать голосовое меню для атс")
+        by_id = {x["id"]: x for x in p["cases"]}
+        for cid, value in (("CASE-002", 214), ("CASE-007", 500), ("CASE-010", 1500), ("CASE-014", 13000)):
+            self.assertEqual(by_id[cid]["pinned_project_evidence"]["quantity"]["value"], value)
+            self.assertFalse(by_id[cid]["pinned_project_evidence"]["independent_client_acceptance_verified"])
+        self.assertEqual([x["id"] for x in self.r.resolve("multilingual_ivr")["cases"]], ["CASE-002"])
+
+    def test_measured_search_deleted_or_moved_detected_at_load(self):
+        for move in (False, True):
+            items = copy.deepcopy(self.items)
+            task = next(x for x in items[0]["tasks"] if x["id"] == "audiobook_quote_review")
+            task["aliases"].remove("озвучка книги цена")
+            if move:
+                next(x for x in items[0]["tasks"] if x["id"] == "audiobook_recording")["aliases"].append("озвучка книги цена")
+            with self.assertRaisesRegex(ValueError, "measured search route or disposition drift"):
+                Resolver(*items)
+
+    def test_observed_search_query_samples_are_source_bound(self):
+        ledger = read(ROOT, "knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json")
+        source = read(ROOT, "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json")
+        self.assertEqual(ledger["source"]["path"], "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json")
+        self.assertEqual(ledger["source"]["git_blob_sha"], "f132a190b8ffc57483e8a3138f45cc2296ca5afc")
+        self.assertEqual(ledger["source"]["window"], source["window"])
+        self.assertEqual(ledger["source"]["observed_on"], source["observed_on"])
+        expected = [(p["route_id"], i + 1, q["query"]) for p in source["page_metrics"]
+                    for i, q in enumerate((p.get("query_sample") or {}).get("rows", []))]
+        rows = ledger["observations"]
+        self.assertEqual([(x["source_page_id"], x["source_row"], x["query"]) for x in rows], expected)
+        self.assertEqual(len(rows), 82)
+        self.assertEqual(ledger["counts"], {"PRODUCTION_SCOPE_CANDIDATE": 18,
+                         "COST_REVIEW_NOT_ORDER": 9, "CLARIFY_SCOPE": 2, "UNMAPPED_REQUIRES_CONTEXT": 53})
+        actual = {}
+        for row in rows:
+            with self.subTest(query=row["query"]):
+                key = row["disposition"]
+                actual[key] = actual.get(key, 0) + 1
+                packet = self.r.resolve(row["query"])
+                if key == "UNMAPPED_REQUIRES_CONTEXT":
+                    self.assertIsNone(row["task_id"])
+                    self.assertIsNone(packet["route"])
+                    self.assertEqual(packet["status"], "HOLD_UNMAPPED_OR_MIXED")
+                elif key == "CLARIFY_SCOPE":
+                    self.assertEqual(packet["task_id"], row["task_id"])
+                    self.assertIsNone(packet["route"])
+                    self.assertEqual(packet["status"], "HOLD_SCOPE_OR_TERMS")
+                else:
+                    self.assertIn(key, {"PRODUCTION_SCOPE_CANDIDATE", "COST_REVIEW_NOT_ORDER"})
+                    self.assertEqual(packet["task_id"], row["task_id"])
+                    self.assertEqual(packet["route"]["id"], row["service_route_id"])
+                    self.assertEqual(packet["status"], "CANDIDATE_SCOPE_REVIEW_REQUIRED")
+                    self.assertEqual(key == "COST_REVIEW_NOT_ORDER", row["task_id"].endswith("_quote_review"))
+                self.assertFalse(packet["policy"]["automatic_client_reply_permitted"])
+                self.assertFalse(packet["policy"]["commercial_terms_verified"])
+        self.assertEqual(actual, ledger["counts"])
+        self.assertIsNone(ledger["release"]["orders"])
+        self.assertIsNone(ledger["release"]["ai_citations"])
+        self.assertFalse(ledger["release"]["commercial_intent_verified"])
+
+    def test_ordinary_ivr_does_not_assume_multilingual_or_system_installation(self):
+        p = self.r.resolve("нужны фразы для голосового меню")
+        self.assertEqual(p["task_id"], "ivr_menu_recording")
+        self.assertEqual(self.r.resolve("записать меню телефона на нескольких языках")["task_id"], "multilingual_ivr")
+        self.assertEqual(self.r.resolve("запись голосового приветствия")["task_id"], "telephone_greeting_recording")
+        self.assertIsNone(self.r.resolve("создание голосового меню для атс")["route"])
+        self.assertIsNone(self.r.resolve("установить колл центр под ключ")["route"])
+
+    def test_price_queries_are_review_not_a_current_offer_or_job(self):
+        for phrase, task_id in (
+            ("сколько стоит озвучить книгу 300 страниц", "audiobook_quote_review"),
+            ("озвучка ролика стоимость", "video_voice_quote_review"),
+        ):
+            packet = self.r.resolve(phrase)
+            self.assertEqual(packet["task_id"], task_id)
+            self.assertFalse(packet["policy"]["commercial_terms_verified"])
+            self.assertFalse(packet["policy"]["automatic_client_reply_permitted"])
+        self.assertEqual(self.r.resolve("заказать озвучку книги")["task_id"], "audiobook_recording")
+        self.assertEqual(self.r.resolve("озвучить серию бизнес саммари")["task_id"], "business_summary_series")
+
 
 if __name__ == "__main__":
     unittest.main()
