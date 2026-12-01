@@ -219,5 +219,27 @@ class TestStudioCompetenceAtlas(unittest.TestCase):
         self.assertTrue(any("reader-facing report lost key evidence" in s for s in self.issues()))
 
 
+    def test_pinned_engineering_stage_relations_complete(self):
+        from tools import engineering_stage_context as eng
+        groups = eng.validate(self.a, self.c)
+        self.assertEqual({k: len(v) for k, v in groups.items()},
+                         {"RECORDING": 12, "EDITING": 12, "PROCESSING": 11,
+                          "RECIPIENT_FILES": 6, "LICENSED_MUSIC": 2})
+        self.assertIn("CASE-012", [x["case_id"] for x in groups["EDITING"]])
+        self.assertNotIn("CASE-012", [x["case_id"] for x in groups["PROCESSING"]])
+
+    def test_engineering_bidirectional_deletion_is_detected(self):
+        a = next(x for x in self.a["competencies"] if x["id"] == "CAP-027")
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-003")
+        a["related_case_ids"].remove(c["id"])
+        c["competence_ids"].remove(a["id"])
+        self.assertTrue(any("engineering capability relation drift" in x for x in self.issues()))
+
+    def test_engineering_processing_literal_cannot_be_promoted(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-012")
+        anchor = c["pinned_project_evidence"]["stage_anchors"][-1]
+        anchor["stages"] = ["editing_and_processing"]
+        self.assertTrue(any("engineering processing literal drift" in x for x in self.issues()))
+
 if __name__ == "__main__":
     unittest.main()

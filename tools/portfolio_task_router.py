@@ -13,9 +13,11 @@ from urllib.parse import urlsplit
 try:
     from . import partner_credit_context as partner_credit
     from . import screen_production_context as screen
+    from . import engineering_stage_context as engineering
 except ImportError:
     import partner_credit_context as partner_credit
     import screen_production_context as screen
+    import engineering_stage_context as engineering
 
 ROOT = Path(__file__).resolve().parents[1]
 MAP = "knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json"
@@ -206,6 +208,7 @@ class Resolver:
         self.search_attention = search_attention
         self.partner_credits = partner_credit.validate(partner, external)
         self.screen_records = screen.validate(screen_doc, screen_visual, screen_media, dzen_triage, cases)
+        self.engineering_records = engineering.validate(atlas, cases)
         self.inventory = inventory
         self.observations = validate_inventory(inventory)
         self.aliases = {}
@@ -545,7 +548,7 @@ class Resolver:
 
     def resolve(self, request):
         ident = self.aliases.get(normalize(request))
-        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": [], "archived_production_evidence": [], "documentary_production_evidence": [], "historical_search_attention": None, "partner_production_evidence": [], "screen_production_evidence": [], "measured_search_observations": self.measured_search.get(normalize(request), [])}
+        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": [], "archived_production_evidence": [], "documentary_production_evidence": [], "historical_search_attention": None, "partner_production_evidence": [], "screen_production_evidence": [], "engineering_production_context": engineering.for_cases((), self.engineering_records), "measured_search_observations": self.measured_search.get(normalize(request), [])}
         if ident is None:
             return dict(result, status="HOLD_UNMAPPED_OR_MIXED", clarify="Select one explicit deliverable; clarify or split mixed tasks.")
         if ident in self.holds:
@@ -564,6 +567,7 @@ class Resolver:
                     historical_search_attention=self._search_attention_context(t),
                     partner_production_evidence=partner_credit.for_task(t, self.partner_credits),
                     screen_production_evidence=screen.for_task(t, self.screen_records),
+                    engineering_production_context=engineering.for_cases(t["case_ids"], self.engineering_records),
                     route={"id": route["id"], "url": route["destination_url"], "scope_note": route["scope_note"], "live_verified": False},
                     capabilities=[dict({k: row[k] for k in ("id", "name", "status", "limitation")},
                                        **self._pinned_service(row)) for row in caps],

@@ -13,6 +13,11 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
+try:
+    from . import engineering_stage_context as engineering
+except ImportError:
+    import engineering_stage_context as engineering
+
 ROOT = Path(__file__).resolve().parents[1]
 ATLAS = "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
 SOURCES = "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json"
@@ -268,6 +273,10 @@ def validate(
             issues.append("case competence linkage invalid: " + str(pid))
         if not isinstance(case.get("scope_limit"), str) or not case["scope_limit"].strip():
             issues.append("case lacks epistemic limit: " + str(pid))
+    try:
+        engineering.validate(a, c)
+    except (ValueError, KeyError, TypeError, AttributeError) as exc:
+        issues.append("engineering evidence boundary: " + str(exc))
     # Scope recovered from the original project templates, not the homepage cards.
     pinned_expected = {
         "CASE-001": ("globus-group", (34, 42), None),
