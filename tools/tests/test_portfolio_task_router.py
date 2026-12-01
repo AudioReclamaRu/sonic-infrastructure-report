@@ -202,6 +202,41 @@ class PortfolioTaskTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unsafe animation production evidence"):
             Resolver(*items)
 
+    def test_documentary_credit_scope_and_task_split(self):
+        voice = self.r.resolve("озвучить документальный фильм")["documentary_production_evidence"]
+        tr = self.r.resolve("перевести и озвучить документальный фильм")["documentary_production_evidence"]
+        self.assertEqual(len(voice), 5)
+        self.assertEqual(len(tr), 3)
+        self.assertTrue(all(x["translation_reported"] for x in tr))
+        self.assertTrue(all(x["voiceover_reported"] and not x["paid_client_order_verified"] for x in voice))
+        self.assertTrue(all(x["source_language"] is None and x["target_language"] is None for x in voice))
+        self.assertEqual(self.r.resolve("documentary_soundtrack")["documentary_production_evidence"], [])
+        self.assertEqual(self.r.resolve("озвучка игр")["documentary_production_evidence"], [])
+
+    def test_voice_only_credit_not_promoted_to_translation(self):
+        items = copy.deepcopy(self.items)
+        items[9]["observer_voice_only_credits"][0]["translation_reported"] = True
+        with self.assertRaisesRegex(ValueError, "voice credit promoted"):
+            Resolver(*items)
+
+    def test_animation_attention_keeps_organic_metrics_separate(self):
+        p = self.r.resolve("озвучка мультфильмов")
+        metric = p["historical_search_attention"]
+        self.assertEqual(metric["impressions"], 12592)
+        self.assertEqual(metric["clicks"], 302)
+        self.assertEqual(metric["related_named_evidence"], "LOODLEVILLE_OWNER_ATTESTED")
+        self.assertEqual(p["character_production_evidence"][0]["owner_confirmed_episode_count"], 52)
+        self.assertIsNone(metric["orders"])
+        self.assertIsNone(metric["ai_citations"])
+        self.assertFalse(metric["causal_project_effect_measured"])
+        self.assertIsNone(self.r.resolve("озвучка игр")["historical_search_attention"])
+
+    def test_documentary_selector_not_repurposed(self):
+        items = copy.deepcopy(self.items)
+        next(x for x in items[0]["tasks"] if x["id"] == "documentary_soundtrack")["archive_documentary_context"] = "VOICE"
+        with self.assertRaisesRegex(ValueError, "unsafe documentary task selector"):
+            Resolver(*items)
+
     def test_named_cards_returned_separately_from_cases(self):
         result = self.r.resolve("corporate_song")
         self.assertEqual(result["cases"], [])

@@ -20,11 +20,11 @@
     "credit_anchors": 30,
     "production_self_credit_anchors": 5,
     "buckets": {
-      "EDITORIAL_POSITION_OR_AI_SELF_DESCRIPTION": 22,
+      "EDITORIAL_POSITION_OR_AI_SELF_DESCRIPTION": 21,
       "PROFESSIONAL_METHOD_CANDIDATE": 75,
       "DATED_MARKET_NEWS": 29,
       "HISTORICAL_COMMERCIAL_REVALIDATE": 5,
-      "FIRST_PARTY_PROJECT_OR_MEDIA_CREDIT": 10,
+      "FIRST_PARTY_PROJECT_OR_MEDIA_CREDIT": 11,
       "GENERAL_CULTURE_OR_THIRD_PARTY_MEDIA": 12
     },
     "independent_expert_reviews": 0,
@@ -474,7 +474,7 @@
       "jsonl_line": 12,
       "body_characters": 14974,
       "body_lines": 272,
-      "classification": "EDITORIAL_POSITION_OR_AI_SELF_DESCRIPTION",
+      "classification": "FIRST_PARTY_PROJECT_OR_MEDIA_CREDIT",
       "topic_candidates": [
         {
           "topic": "VOICE_CASTING",
@@ -503,10 +503,34 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_PROJECT_SCOPE_AND_METHOD_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "previous_classification": "EDITORIAL_POSITION_OR_AI_SELF_DESCRIPTION",
+      "secondary_classifications": [
+        "PROFESSIONAL_METHOD_CANDIDATE"
+      ],
+      "observer_followup": {
+        "date": "2026-12-02",
+        "source_read": "DIRECT_PINNED_MARKDOWN_READ",
+        "source_blob": "0d97746842d97363c2401715fda6e8a470b03d64",
+        "source_lines": [
+          124,
+          125,
+          162,
+          186,
+          189,
+          214,
+          230,
+          231,
+          232,
+          278
+        ],
+        "production_evidence_ref": "knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json",
+        "finding": "Производственный кейс и методика в одной статье; прежний редакционный класс скрывал реальный проект.",
+        "independent_client_acceptance_verified": false
+      }
     },
     {
       "post_id": "aMajflt5JBk27TN2",
@@ -4634,7 +4658,30 @@
       "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "secondary_classifications": [
+        "FIRST_PARTY_PROJECT_OR_MEDIA_CREDIT"
+      ],
+      "observer_followup": {
+        "date": "2026-12-02",
+        "source_read": "DIRECT_PINNED_MARKDOWN_READ",
+        "source_blob": "ce64ae56dbfad33866ad4e9c7b3cb9db483d4307",
+        "source_lines": [
+          49,
+          63,
+          64,
+          65,
+          67,
+          68
+        ],
+        "production_evidence_ref": "research/industry-authority/data/professional_contribution_evidence.v1.json",
+        "existing_credit_ids": [
+          "PCC-026",
+          "PCC-027"
+        ],
+        "finding": "Профессиональная инструкция содержит собственные исторические примеры; не терять проектный контекст из-за основного методического класса.",
+        "independent_client_acceptance_verified": false
+      }
     },
     {
       "post_id": "Xjlc9mnyuEEb1vlk",
@@ -5841,5 +5888,75 @@
       "scope": "STUDIO_SELF_CREDIT_NOT_COMMISSION_OR_RIGHTS",
       "translation": true
     }
-  ]
+  ],
+  "observer_voice_only_credits": [
+    {
+      "post_id": "XG5vrk-AdQCutExk",
+      "archive_markdown_blob": "309220325315b0d4cf33f89b08b76a217715ff2d",
+      "title": "Документальный фильм о теории возникновения",
+      "public_url": "https://dzen.ru/a/XG5vrk-AdQCutExk",
+      "source_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XG5vrk-AdQCutExk.md#L41",
+      "credit_line": 41,
+      "role_lines": [
+        42,
+        43
+      ],
+      "people": [
+        {
+          "name": "Наталия Беленькая",
+          "role": "VOICE_PERFORMER"
+        },
+        {
+          "name": "Александр Хонин",
+          "role": "VOICE_PERFORMER"
+        }
+      ],
+      "evidence": "ARCHIVED_FIRST_PARTY_EXPLICIT_VOICE_CREDIT",
+      "translation_reported": false,
+      "source_language": null,
+      "target_language": null,
+      "paid_client_order_verified": false,
+      "rights_verified": false,
+      "playback_verified": false
+    },
+    {
+      "post_id": "XaAryT0AiACxGdyQ",
+      "archive_markdown_blob": "198dbf3ae7f852a5ee0b78cb643ff6f873a8ce2b",
+      "title": "Миссия на Марс — Алисса Карсон",
+      "public_url": "https://dzen.ru/a/XaAryT0AiACxGdyQ",
+      "source_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XaAryT0AiACxGdyQ.md#L37",
+      "credit_line": 37,
+      "role_lines": [
+        39,
+        43
+      ],
+      "people": [
+        {
+          "name": "Наталия Беленькая",
+          "role": "VOICE_PERFORMER"
+        },
+        {
+          "name": "Рустам Хусаинов",
+          "role": "VOICE_PERFORMER"
+        }
+      ],
+      "evidence": "ARCHIVED_FIRST_PARTY_EXPLICIT_VOICE_CREDIT",
+      "translation_reported": false,
+      "source_language": null,
+      "target_language": null,
+      "paid_client_order_verified": false,
+      "rights_verified": false,
+      "playback_verified": false
+    }
+  ],
+  "observer_cycle": {
+    "date": "2026-12-02",
+    "method": "Cross-check explicit credits and named production evidence against primary and secondary article classifications; join existing source-backed examples to task outputs. Strong keyword signals are only review candidates.",
+    "changed_primary_classifications": 1,
+    "added_secondary_project_classifications": 1,
+    "voice_only_source_records": 2,
+    "translation_credit_evidence_ref": "knowledge/STUDIO_TRANSLATION_CASE_SCOPE_AND_FORM_GAP.v1.json",
+    "source_text_republication": false,
+    "site_publication": "NOT_AUTHORIZED"
+  }
 }
