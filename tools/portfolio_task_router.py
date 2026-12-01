@@ -17,7 +17,8 @@ CASES = "knowledge/STUDIO_COMPETENCE_CASES.v1.json"
 SOURCES = "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json"
 ROUTES = "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json"
 INVENTORY = "knowledge/STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json"
-FILES = (MAP, ATLAS, CASES, SOURCES, ROUTES, INVENTORY)
+LOODLEVILLE = "knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json"
+FILES = (MAP, ATLAS, CASES, SOURCES, ROUTES, INVENTORY, LOODLEVILLE)
 POLICY = {"ready_to_publish":False,"commercial_terms_verified":False,"rights_for_republication_verified":False,"automatic_client_reply_permitted":False,"actual_client_outcomes":"NOT_MEASURED","site_publication":"NOT_AUTHORIZED"}
 
 def normalize(s):
@@ -123,7 +124,7 @@ def validate_inventory(data):
     return rows
 
 class Resolver:
-    def __init__(self, data, atlas, cases, sources, routes, inventory):
+    def __init__(self, data, atlas, cases, sources, routes, inventory, loodleville):
         if (data.get("schema") != "studio-kb/portfolio-task-route-map/1"
                 or data.get("scope") != "knowledge_only" or data.get("policy") != POLICY
                 or data.get("sources") != {"atlas": ATLAS, "cases": CASES,
@@ -132,6 +133,7 @@ class Resolver:
         self.tasks, self.holds = index(data["tasks"]), index(data["holds"])
         self.caps, self.cases = index(atlas["competencies"]), index(cases["projects"])
         self.sources, self.routes = index(sources["sources"]), index(routes["routes"])
+        self.loodleville = loodleville
         self.inventory = inventory
         self.observations = validate_inventory(inventory)
         self.aliases = {}
@@ -156,7 +158,7 @@ class Resolver:
                     self.caps[c]["service_route_id"] == t["route_id"] for c in cap_ids):
                 raise ValueError("route lacks competence")
             mode = t["evidence_mode"]
-            if mode not in {"FIRST_PARTY_CONTEXT", "NO_NAMED_CASE", "OWNER_ATTESTATION_NO_NAMED_CASE"} or bool(case_ids) != (mode == "FIRST_PARTY_CONTEXT"):
+            if mode not in {"FIRST_PARTY_CONTEXT", "NO_NAMED_CASE", "OWNER_ATTESTATION_NO_NAMED_CASE", "OWNER_ATTESTED_NAMED_SUPPLEMENT"} or bool(case_ids) != (mode == "FIRST_PARTY_CONTEXT"):
                 raise ValueError("case status mismatch")
             for cid in case_ids:
                 case = self.cases.get(cid, {})
@@ -179,6 +181,7 @@ class Resolver:
                 raise ValueError("missing task boundary")
             if "source_inventory_ref" in t:
                 self._source_context(t)
+            self._character_context(t)
 
         for h in self.holds.values():
             if any(k in h for k in ("route_id", "case_ids", "destination_url")) or not h.get("reason"):
@@ -210,9 +213,107 @@ class Resolver:
             live_verified=False, rights_verified=False, client_confirmed=False,
         ) for row in selected]
 
+    def _character_context(self, task):
+        """Return attributed project evidence, not independent outcome or publication proof."""
+        ident = task["id"]
+        selector = task.get("character_production_context")
+        expected = {"game_character_voice": "BELTION_CASE_022",
+                    "animation_character_voice": "LOODLEVILLE_OWNER_ATTESTED"}.get(ident)
+        if selector != expected or ((task["evidence_mode"] == "OWNER_ATTESTED_NAMED_SUPPLEMENT")
+                                    != (ident == "animation_character_voice")):
+            raise ValueError("unsafe character project selector")
+        if expected is None:
+            return []
+        if task["route_id"] != "video_voiceover_production":
+            raise ValueError("unsafe character voice route")
+        if ident == "game_character_voice":
+            if task["case_ids"] != ["CASE-022"] or set(task["capability_ids"]) != {"CAP-022", "CAP-069"}:
+                raise ValueError("unsafe game voice relation")
+            case = self.cases["CASE-022"]
+            ev = case["production_evidence_followup"]
+            limits = ev["limits"]
+            owner = ev["owner_attestation"]
+            loc = ev["original_credit_retrieval"]
+            src = index(ev["sources"])
+            if (ev["scope"] != "ALL_CHARACTER_VOICEOVER_FIRST_PARTY_PORTFOLIO"
+                    or ev["evidence_class"] != "OWNER_PERSONAL_ATTESTATION_AND_PUBLIC_PORTFOLIO_WITH_SECONDARY_CAST_CONTEXT"
+                    or owner["origin"] != "FIRST_PARTY_DIRECT_OWNER_STATEMENT"
+                    or owner["role_count"] is not None
+                    or limits["actor_count_reported"] != 26
+                    or limits["verified_character_count"] is not None
+                    or any(limits.get(k) is not False for k in (
+                        "all_character_scope_independently_verified", "original_credits_verified",
+                        "legal_successor_verified", "rights_verified", "client_acceptance_verified",
+                        "full_game_development", "full_game_localization", "full_sound_production"))
+                    or src["BEL-S05"]["origin"] != "UNOFFICIAL_COMMUNITY_CREDIT"
+                    or src["BEL-S05"]["actor_count_reported"] != 26
+                    or loc["status"] != "LOCATOR_FOUND_ORIGINAL_BYTES_NOT_RETRIEVED"
+                    or loc["filename_evidence_class"] != "COMMUNITY_REPORTED_CONFIGURATION_NOT_DEPOT_BYTES"
+                    or loc["reported_credit_filenames"] != ["credits.ogg", "credits_eng.ogg"]
+                    or loc["original_credit_bytes_retrieved"] is not False
+                    or loc["primary_credit_verified"] is not False
+                    or any(loc.get(k) is not None for k in (
+                        "original_credit_sha256", "original_credit_timestamp_seconds", "original_credit_transcript"))
+                    or ev["release"] != "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"):
+                raise ValueError("unsafe game production evidence")
+            return [{
+                "id": "CASE-022", "title": ev["project"]["title"],
+                "kind": ev["evidence_class"], "scope": ev["scope"],
+                "recorded_claim": ev["scope_canonical_ru"], "owner_attestation": owner,
+                "actor_count_reported_by_secondary_source": 26, "verified_character_count": None,
+                "source_records": [{"url": src[s]["url"], "origin": src[s]["origin"],
+                                    "claim": src[s]["claim"]} for s in ("BEL-S01", "BEL-S03", "BEL-S04", "BEL-S05")],
+                "original_credit_locator": {
+                    "source_url": loc["reported_config_source"],
+                    "reported_filenames": loc["reported_credit_filenames"],
+                    "evidence_class": loc["filename_evidence_class"],
+                    "primary_credit_verified": False},
+                "scope_limit": case["scope_limit"], "rights_verified": False,
+                "independent_client_confirmed": False, "ready_to_publish": False,
+            }]
+        d = self.loodleville
+        p = d["project"]["owner_confirmed_production"]
+        lim, frame = d["limits"], d["credit_frame"]
+        src = index(d["public_sources"])
+        if (task["case_ids"] or set(task["capability_ids"]) != {"CAP-022", "CAP-031"}
+                or d["project"]["title"] != "Лудлвилль"
+                or p["evidence_class"] != "OWNER_EXPLICIT_FIRST_PARTY_PRODUCTION_CONFIRMATION"
+                or p["scope"] != "ALL_CHARACTER_VOICE_RECORDING_FOR_SERIES"
+                or p["episode_count"] != 52 or p["episode_range"] != [1, 52]
+                or p["producer_compilation_ids"] != ["LUD-S03", "LUD-S04"]
+                or p["independently_verified_per_episode"] is not False
+                or lim["owner_confirmed_episode_count"] != 52
+                or lim["all_episode_recording_claim"] is not True
+                or lim["verified_studio_episode_count"] is not None
+                or any(lim.get(k) is not False for k in (
+                    "producer_credit_frame_verified", "client_acceptance_verified",
+                    "full_sound_production_claim", "rights_verified", "cultural_outcome_measured",
+                    "other_role_credit_promoted"))
+                or frame["source_frame_match_verified"] is not False
+                or frame["raw_frame_republished"] is not False
+                or frame["visible_credits"][1]["role"] != "Запись звука"
+                or any(src[s]["origin_group"] != "SOYUZMULTFILM_OFFICIAL" for s in ("LUD-S03", "LUD-S04"))
+                or d["release"] != "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"):
+            raise ValueError("unsafe animation production evidence")
+        return [{
+            "id": "LOODLEVILLE_OWNER_ATTESTED", "title": d["project"]["title"],
+            "kind": p["evidence_class"], "scope": p["scope"],
+            "recorded_claim": p["canonical_claim_ru"], "owner_confirmed_episode_count": 52,
+            "verified_studio_episode_count": None,
+            "source_records": [
+                {"url": d["editorial"]["dzen_url"], "origin": d["editorial"]["origin_group"],
+                 "claim": "Собственная производственная методология студии"},
+                *[{"url": src[s]["url"], "origin": src[s]["origin_group"], "claim": src[s]["claim"]}
+                  for s in ("LUD-S03", "LUD-S04")]],
+            "credit_frame_status": frame["evidence_class"],
+            "independently_verified_per_episode": False, "rights_verified": False,
+            "independent_client_confirmed": False, "ready_to_publish": False,
+            "scope_limit": task["limit"], "ledger": LOODLEVILLE,
+        }]
+
     def resolve(self, request):
         ident = self.aliases.get(normalize(request))
-        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": []}
+        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": []}
         if ident is None:
             return dict(result, status="HOLD_UNMAPPED_OR_MIXED", clarify="Select one explicit deliverable; clarify or split mixed tasks.")
         if ident in self.holds:
@@ -225,6 +326,7 @@ class Resolver:
         return dict(result, status="CANDIDATE_SCOPE_REVIEW_REQUIRED", task_id=ident,
                     evidence_mode=t["evidence_mode"], deliverable=t["deliverable"], brief=t["brief"], limit=t["limit"],
                     source_observations=self._source_context(t),
+                    character_production_evidence=self._character_context(t),
                     route={"id": route["id"], "url": route["destination_url"], "scope_note": route["scope_note"], "live_verified": False},
                     capabilities=[{k: row[k] for k in ("id", "name", "status", "limitation")} for row in caps],
                     cases=[{k: row[k] for k in ("id", "name", "proof_level", "documented_observation", "scope_limit", "rights_for_republication", "source_ids")} for row in cases],

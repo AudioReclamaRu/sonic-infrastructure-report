@@ -91,8 +91,61 @@ class PortfolioTaskTests(unittest.TestCase):
             Resolver(*items)
 
     def test_file_backed(self):
-        self.assertEqual(len(load().tasks), 16)
+        self.assertEqual(len(load().tasks), 17)
 
+
+    def test_character_voice_requests_distinguish_game_and_animation(self):
+        for phrase in ("озвучка игр", "заказать озвучку игры", "game voice acting"):
+            p = self.r.resolve(phrase)
+            self.assertEqual(p["task_id"], "game_character_voice")
+            self.assertEqual([x["id"] for x in p["cases"]], ["CASE-022"])
+            e = p["character_production_evidence"][0]
+            self.assertEqual(e["scope"], "ALL_CHARACTER_VOICEOVER_FIRST_PARTY_PORTFOLIO")
+            self.assertEqual(e["actor_count_reported_by_secondary_source"], 26)
+            self.assertIsNone(e["verified_character_count"])
+            self.assertFalse(e["original_credit_locator"]["primary_credit_verified"])
+            self.assertFalse(e["ready_to_publish"])
+        for phrase in ("озвучка мультфильмов", "озвучка мультсериала", "animation voice acting"):
+            p = self.r.resolve(phrase)
+            self.assertEqual(p["task_id"], "animation_character_voice")
+            self.assertEqual(p["cases"], [])
+            e = p["character_production_evidence"][0]
+            self.assertEqual(e["title"], "Лудлвилль")
+            self.assertEqual(e["owner_confirmed_episode_count"], 52)
+            self.assertIsNone(e["verified_studio_episode_count"])
+            self.assertFalse(e["independently_verified_per_episode"])
+            self.assertFalse(e["ready_to_publish"])
+
+    def test_character_scope_not_returned_for_unrelated_or_mixed_request(self):
+        for phrase in ("игры", "мультфильм", "озвучка игр и мультфильмов",
+                       "разработать игру целиком", "озвучить уже снятое видео"):
+            self.assertEqual(self.r.resolve(phrase)["character_production_evidence"], [])
+
+    def test_character_selector_cannot_cross_projects(self):
+        items = copy.deepcopy(self.items)
+        t = next(x for x in items[0]["tasks"] if x["id"] == "game_character_voice")
+        t["character_production_context"] = "LOODLEVILLE_OWNER_ATTESTED"
+        with self.assertRaisesRegex(ValueError, "unsafe character project selector"):
+            Resolver(*items)
+
+    def test_character_animation_owner_scope_cannot_be_forged(self):
+        items = copy.deepcopy(self.items)
+        items[6]["project"]["owner_confirmed_production"]["episode_count"] = 53
+        with self.assertRaisesRegex(ValueError, "unsafe animation production evidence"):
+            Resolver(*items)
+
+    def test_character_game_locator_cannot_be_promoted_to_original_credit(self):
+        items = copy.deepcopy(self.items)
+        case = next(x for x in items[2]["projects"] if x["id"] == "CASE-022")
+        case["production_evidence_followup"]["original_credit_retrieval"]["primary_credit_verified"] = True
+        with self.assertRaisesRegex(ValueError, "unsafe game production evidence"):
+            Resolver(*items)
+
+    def test_character_animation_independent_scope_not_inferred(self):
+        items = copy.deepcopy(self.items)
+        items[6]["limits"]["verified_studio_episode_count"] = 52
+        with self.assertRaisesRegex(ValueError, "unsafe animation production evidence"):
+            Resolver(*items)
 
     def test_named_cards_returned_separately_from_cases(self):
         result = self.r.resolve("corporate_song")
