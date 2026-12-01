@@ -21,9 +21,9 @@
     "archive_articles": 153,
     "archive_videos_without_transcripts": 172,
     "archive_shorts_without_transcripts": 30,
-    "articles_reviewed_in_this_pack": 19,
-    "knowledge_units": 38,
-    "distinct_cq_ids": 58
+    "articles_reviewed_in_this_pack": 31,
+    "knowledge_units": 62,
+    "distinct_cq_ids": 85
   },
   "articles": [
     {
@@ -1080,6 +1080,715 @@
           ],
           "method_asset": "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
           "prohibited_transfer": "Блокировать перенос медицинских обещаний, представлений о влиянии отдельных звуков на органы, профилактике инфекций и опасных упражнений. Не назначать задержку дыхания, максимальную громкость, принудительное удлинение фразы или физическое воздействие. Исторический источник не является медицинским протоколом.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "aeVAVdnrCGJ4MFTE",
+      "topic": "Звуковая инфраструктура предприятия",
+      "title": "Почему крупные компании выбирают не “диктора”, а звуковую инфраструктуру",
+      "source_url": "https://dzen.ru/a/aeVAVdnrCGJ4MFTE",
+      "source_date": "2026-04-19T20:53:16.518Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/aeVAVdnrCGJ4MFTE.md",
+      "archived_blob_sha": "5a0ef04eda438be4f64a31819e5730d94bc333ad",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-039",
+          "source_locator": "Строки 34–56, 76–86",
+          "editorial_observation": "Редакционная концепция рассматривает корпоративную речь как компонент продукта: единый характер голоса, разборчивость и языковая точность в различных каналах.",
+          "proposed_production_check": "Для каждого канала отдельно зафиксировать роль сообщения, целевую локаль, среду прослушивания, утверждённые референсы и критерии приёмки. Не подменять проверку реального канала впечатлением от студийного файла.",
+          "cq_ids": [
+            "CQ-024",
+            "CQ-082",
+            "CQ-121",
+            "CQ-126"
+          ],
+          "domain_ids": [
+            "KB-004",
+            "KB-011",
+            "KB-016",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не выдавать указанные в статье уровни фонового шума за измерения всех объектов. Не обещать нулевую ошибку, гарантированную разборчивость или подтверждённое внедрение PA, IoT и приложений.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-040",
+          "source_locator": "Строки 57–75",
+          "editorial_observation": "В статье сформулирован инфраструктурный подход к хранению, QA, версионированию и обновлению звуковых компонентов; это описание принципов, а не отчёт о развёртывании.",
+          "proposed_production_check": "Для пакета сообщений согласовать стабильные идентификаторы, версии текста и аудио, перечень изменений, целевую систему и ответственность за проверку обновления и возврат предыдущей версии.",
+          "cq_ids": [
+            "CQ-071",
+            "CQ-083",
+            "CQ-086",
+            "CQ-111"
+          ],
+          "domain_ids": [
+            "KB-009",
+            "KB-011",
+            "KB-015",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не заявлять существующий CI/CD, эксплуатацию чужой системы, гарантированный откат или масштабируемость без журналов испытаний и договора. Концепция не является доказательством производственного внедрения.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoK5DahnMWD3x4i2",
+      "topic": "Связь переводчика, редактора, диктора и производственной команды",
+      "title": "Почему создавать рекламный продукт в одном месте выгоднее, чем частями в разных местах.",
+      "source_url": "https://dzen.ru/a/WoK5DahnMWD3x4i2",
+      "source_date": "2025-10-22T18:39:04.451Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoK5DahnMWD3x4i2.md",
+      "archived_blob_sha": "141d5d8c3c192cf28fed9d1429c7b35f961e5008",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-041",
+          "source_locator": "Строки 44–52",
+          "editorial_observation": "Архив описывает потери при раздельной подготовке сценария, перевода, речевой редакции и записи, если участники не согласуют решения.",
+          "proposed_production_check": "Согласовать общий бриф, версии исходного текста, каналы обратной связи между переводчиком, редактором и диктором, а также ответственного за финальное утверждение.",
+          "cq_ids": [
+            "CQ-016",
+            "CQ-076",
+            "CQ-078"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-012",
+            "KB-020"
+          ],
+          "method_asset": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+          "prohibited_transfer": "Не обещать гарантированный успех комплексной студии и не объявлять распределённую команду заведомо непрофессиональной. Наличие ролей не доказывает участие каждого специалиста в конкретном проекте.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-042",
+          "source_locator": "Строки 54–62",
+          "editorial_observation": "Материал выделяет погружение команды в задачу заказчика и единую точку согласования сроков и ответственности.",
+          "proposed_production_check": "Составить перечень результатов по этапам, критерии сдачи и владельцев согласования, отдельно оценить стоимость переделок и последствия изменения брифа.",
+          "cq_ids": [
+            "CQ-012",
+            "CQ-091",
+            "CQ-100"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-013",
+            "KB-014",
+            "KB-020",
+            "KB-025"
+          ],
+          "method_asset": "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+          "prohibited_transfer": "Не считать одного подрядчика всегда быстрее, дешевле или качественнее нескольких. Не переносить исторические заявления о сроках, гарантиях и рыночной истории в действующее предложение.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoK3kFeQakVsJYVg",
+      "topic": "Перевод специально для последующего произнесения",
+      "title": "Особенности перевода текста для озвучки.",
+      "source_url": "https://dzen.ru/a/WoK3kFeQakVsJYVg",
+      "source_date": "2025-10-22T18:33:50.334Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoK3kFeQakVsJYVg.md",
+      "archived_blob_sha": "8c7bb21299aecda6eb7e09716cf916667e0381f5",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-043",
+          "source_locator": "Строки 52–60",
+          "editorial_observation": "Статья описывает последовательность перевода, проверки текста носителем, вычитки диктором и контроля аудиального восприятия.",
+          "proposed_production_check": "Разделить исходную и целевую редакции, независимую смысловую проверку, чтение вслух и регистрацию исправлений; сравнить итоговую речь с утверждённым смыслом.",
+          "cq_ids": [
+            "CQ-075",
+            "CQ-076",
+            "CQ-077"
+          ],
+          "domain_ids": [
+            "KB-006",
+            "KB-012",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md",
+          "prohibited_transfer": "Не считать сам факт участия носителя гарантией правильности перевода и не утверждать, что описанные этапы исполнены в каждом проекте. Не выдавать исторический анекдот за верифицированный факт.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-044",
+          "source_locator": "Строки 45–51, 61–63",
+          "editorial_observation": "Архив подчёркивает зависимость выбора исполнителя и речевого регистра от назначения объявления и аудитории.",
+          "proposed_production_check": "Для пассажирской информации и рекламы отдельно согласовать смысл, термины, допустимый регистр и языковую локаль, затем проверить произнесённую фразу.",
+          "cq_ids": [
+            "CQ-074",
+            "CQ-087",
+            "CQ-088"
+          ],
+          "domain_ids": [
+            "KB-005",
+            "KB-011",
+            "KB-012"
+          ],
+          "method_asset": "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не предписывать исполнителя по происхождению или известности, не приписывать конкретным голосам гарантированный коммерческий эффект и не заменять правила безопасности стилистическим выбором.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoK7NHmdnYmSCV9I",
+      "topic": "Мультимедийная локализация: текст, изображение, контекст",
+      "title": "Что такое локализация мультимедийной продукции.",
+      "source_url": "https://dzen.ru/a/WoK7NHmdnYmSCV9I",
+      "source_date": "2025-10-22T18:44:41.286Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoK7NHmdnYmSCV9I.md",
+      "archived_blob_sha": "ab1dd3acee2b18352ed3bafe63f7a410ff32f0ce",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-045",
+          "source_locator": "Строки 39–46",
+          "editorial_observation": "Локализация описана как адаптация смысла и речевого материала к целевой аудитории с проверкой и корректировкой перед записью.",
+          "proposed_production_check": "До записи определить аудиторию и локаль, выделить обязательные смысловые элементы, спорные фразы и термины; зафиксировать решение редактора и проверку произносимости.",
+          "cq_ids": [
+            "CQ-075",
+            "CQ-077",
+            "CQ-078"
+          ],
+          "domain_ids": [
+            "KB-012",
+            "KB-013",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md",
+          "prohibited_transfer": "Не считать культурную адаптацию разрешением менять существенные условия или смысл сообщения. Не обещать, что перевод автоматически повысит продажи.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-046",
+          "source_locator": "Строки 46–52",
+          "editorial_observation": "Историческая статья обращает внимание на невербальные элементы мультимедиа, включая визуальные символы и жесты, а также разные отрасли использования локализации.",
+          "proposed_production_check": "Проверить целевой видеофрагмент вместе с речью, титрами и изображением; спорные культурные, правовые и визуальные вопросы передать владельцу материала и профильному редактору.",
+          "cq_ids": [
+            "CQ-078",
+            "CQ-080",
+            "CQ-090"
+          ],
+          "domain_ids": [
+            "KB-012",
+            "KB-013",
+            "KB-018"
+          ],
+          "method_asset": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+          "prohibited_transfer": "Не обобщать значения цветов и жестов на целые страны или народы; исторические примеры и правовые требования не проверены. Не заявлять, что права на исходник или все необходимые разрешения получены.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoK2m4MJBYw7EupE",
+      "topic": "Лингвистический контроль: многозначность и имена собственные",
+      "title": "Топ-5 самых распространенных ошибок переводчиков.",
+      "source_url": "https://dzen.ru/a/WoK2m4MJBYw7EupE",
+      "source_date": "2025-10-22T18:25:45.235Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoK2m4MJBYw7EupE.md",
+      "archived_blob_sha": "d24f5989d184703eb0c6f265e4af861008516b63",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-047",
+          "source_locator": "Строки 44–62",
+          "editorial_observation": "Материал перечисляет риски дословного перевода, фразеологизмов, многозначности и ложных друзей переводчика.",
+          "proposed_production_check": "Сверить спорные фразы с контекстом, терминами и назначением сообщения; записать выбранное значение и причину, затем провести смысловую проверку независимым читателем.",
+          "cq_ids": [
+            "CQ-077",
+            "CQ-088",
+            "CQ-108"
+          ],
+          "domain_ids": [
+            "KB-006",
+            "KB-012",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md",
+          "prohibited_transfer": "Не превращать приведённые исторические языковые примеры в универсальные переводы. Не считать отдельно взятую языковую компетенцию достаточной для всех отраслей.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-048",
+          "source_locator": "Строки 64–68",
+          "editorial_observation": "Архив выделяет ошибки распознавания имён собственных и необходимость справочной проверки; также описывает адаптацию исходного материала под иной формат.",
+          "proposed_production_check": "Согласовать словарь имён, названий, терминов и допустимых вариантов по первичным справочным материалам проекта, проверить произношение перед записью.",
+          "cq_ids": [
+            "CQ-079",
+            "CQ-085",
+            "CQ-098",
+            "CQ-116"
+          ],
+          "domain_ids": [
+            "KB-006",
+            "KB-011",
+            "KB-012",
+            "KB-014",
+            "KB-015"
+          ],
+          "method_asset": "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md",
+          "prohibited_transfer": "Не утверждать, что имена собственные никогда не переводятся. Не переносить неподтверждённые сведения о конкретных проектах, праве сокращать произведение или компетенции переводчика на иной заказ.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoKqnKgV8XRckSIA",
+      "topic": "Выбор исполнителя локализации и ответственность за результат",
+      "title": "Бюро переводов или переводчик?",
+      "source_url": "https://dzen.ru/a/WoKqnKgV8XRckSIA",
+      "source_date": "2025-10-22T18:28:12.870Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoKqnKgV8XRckSIA.md",
+      "archived_blob_sha": "a0e54c87e7e07b13a09c371e6e814466f438e892",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-049",
+          "source_locator": "Строки 35–39",
+          "editorial_observation": "Материал обсуждает выбор между бюро и индивидуальным переводчиком, взаимодействие с исполнителем и проверку компетенции при отсутствии собственной языковой экспертизы.",
+          "proposed_production_check": "До заказа определить предмет договора, кто проверяет перевод и кто утверждает исправления; оценить пробный фрагмент на требуемом языке и в нужном жанре.",
+          "cq_ids": [
+            "CQ-074",
+            "CQ-075",
+            "CQ-078"
+          ],
+          "domain_ids": [
+            "KB-012",
+            "KB-020",
+            "KB-025"
+          ],
+          "method_asset": "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md",
+          "prohibited_transfer": "Не утверждать, что юридическая форма, штат или фриланс автоматически гарантируют компетенцию, сроки или качество. Не переносить старые ценовые оценки.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-050",
+          "source_locator": "Строки 37–41",
+          "editorial_observation": "Архив выделяет доступность общения с исполнителем, гибкость редакции и комплексную локализацию с последующей озвучкой.",
+          "proposed_production_check": "Заранее согласовать порядок замечаний, версии текста, границы включённых исправлений, условия перехода к записи и приёмку результата.",
+          "cq_ids": [
+            "CQ-016",
+            "CQ-076"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-012",
+            "KB-020"
+          ],
+          "method_asset": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+          "prohibited_transfer": "Не обещать безусловную бесплатность исправлений или гарантию результата от выбранной организационной модели. Не объявлять архивную рекламную ссылку актуальным коммерческим условием.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoKw0hqoDEhZTABn",
+      "topic": "Профессиональный диктор: актёрская задача и обратная связь",
+      "title": "7 составляющих успеха профессионального диктора",
+      "source_url": "https://dzen.ru/a/WoKw0hqoDEhZTABn",
+      "source_date": "2025-10-22T18:28:58.001Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoKw0hqoDEhZTABn.md",
+      "archived_blob_sha": "1b4ead31e9ceabe9e408579840105fe425134d41",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-051",
+          "source_locator": "Строки 35–42, 45–46",
+          "editorial_observation": "Исторические советы связывают актёрскую выразительность, демонстрационные записи и обратную связь с развитием исполнительского мастерства.",
+          "proposed_production_check": "В брифе задать роль, ситуацию, адресата и смысл; сравнить согласованные пробы и замечания к конкретным репликам. Отделить оценку исполнения от оценки качества записи.",
+          "cq_ids": [
+            "CQ-019",
+            "CQ-020",
+            "CQ-023",
+            "CQ-030"
+          ],
+          "domain_ids": [
+            "KB-005",
+            "KB-006",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+          "prohibited_transfer": "Не считать любую подготовку, демо или мнение слушателя доказательством профессиональной квалификации и не выводить актуальную доступность исполнителя.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-052",
+          "source_locator": "Строки 43–56",
+          "editorial_observation": "Архив рассматривает условия записи, аппаратуру, рабочую организацию и замечания к записям как отдельные элементы профессиональной работы.",
+          "proposed_production_check": "Проверять исходную дорожку в реально доступных условиях записи, документировать технические замечания и версии исправлений; при голосовом дискомфорте пересматривать нагрузку.",
+          "cq_ids": [
+            "CQ-025",
+            "CQ-031",
+            "CQ-032"
+          ],
+          "domain_ids": [
+            "KB-002",
+            "KB-005",
+            "KB-020"
+          ],
+          "method_asset": "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+          "prohibited_transfer": "Не переносить старые модели оборудования и программ в актуальные рекомендации; не считать домашнее или студийное помещение автоматически пригодным. Не воспроизводить идеал непрерывной работы вопреки здоровью.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLM3EvxYeZjHgj8",
+      "topic": "Озвучивание видео: проверка текста и исходников",
+      "title": "Нюансы озвучивания видеороликов.",
+      "source_url": "https://dzen.ru/a/WoLM3EvxYeZjHgj8",
+      "source_date": "2025-10-22T18:56:20.066Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLM3EvxYeZjHgj8.md",
+      "archived_blob_sha": "e133088458ef2a48c2a9507beb80611b3df1034b",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-053",
+          "source_locator": "Строки 39–44",
+          "editorial_observation": "Архив различает общий хронометраж, соответствие отдельных фраз видеоряду и произносимость сценария; числа и сложные слова изменяют длительность чтения.",
+          "proposed_production_check": "Проверить утверждённую версию сценария по сегментам и контрольным событиям, записать пробное чтение с числами и смысловыми паузами; выявить места для согласованной адаптации.",
+          "cq_ids": [
+            "CQ-010",
+            "CQ-076",
+            "CQ-089"
+          ],
+          "domain_ids": [
+            "KB-006",
+            "KB-007",
+            "KB-013"
+          ],
+          "method_asset": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+          "prohibited_transfer": "Не считать формулу два слова в секунду универсальным нормативом. Не обещать, что звук всегда вторичен относительно изображения или что любая правка автоматически улучшит восприятие.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-054",
+          "source_locator": "Строки 45–57",
+          "editorial_observation": "Статья описывает риски неполного брифа, отсутствия оригинального звука и расхождения сценария с фактическими репликами на видео.",
+          "proposed_production_check": "Проверить версию изображения, оригинальную дорожку, текст, комментарии, режим синхронизации и список отсутствующих исходников; согласовать границы допустимой адаптации.",
+          "cq_ids": [
+            "CQ-078",
+            "CQ-091",
+            "CQ-093"
+          ],
+          "domain_ids": [
+            "KB-012",
+            "KB-013",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+          "prohibited_transfer": "Не обещать восстановление реплик по губам, точную синхронизацию из любых исходников или решение всех технологических проблем. Историческая статья не устанавливает стоимость исправлений.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLUy_Axc_DnPTsE",
+      "topic": "Производство голосового меню: функции и идентификаторы файлов",
+      "title": "Кто разговаривает с вами через голосовое меню IVR и как оно создается?",
+      "source_url": "https://dzen.ru/a/WoLUy_Axc_DnPTsE",
+      "source_date": "2025-10-22T19:12:33.199Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLUy_Axc_DnPTsE.md",
+      "archived_blob_sha": "63e6f9e2eba4f806d5ff88e4de610e50614178be",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-055",
+          "source_locator": "Строки 54–70",
+          "editorial_observation": "Материал отмечает, что сценарий зависит от функций меню, маршрутизации и исходного задания технической стороны клиента, а выбор голоса относится к производству.",
+          "proposed_production_check": "Перед записью получить согласованный сценарий функций, состояний и фраз; отдельно отметить владельца маршрута, целевую локаль, условия соединения и действия при ошибках.",
+          "cq_ids": [
+            "CQ-057",
+            "CQ-058",
+            "CQ-065",
+            "CQ-070"
+          ],
+          "domain_ids": [
+            "KB-009",
+            "KB-010",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/IVR_REFERENCE_PACK_2026-11-30.md",
+          "prohibited_transfer": "Не переносить заявление об отсутствии технических требований на реальные АТС. Не считать одного диктора обязательным, не применять гендерные стереотипы и не обещать работающий маршрут только по записи.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-056",
+          "source_locator": "Строки 72–78",
+          "editorial_observation": "Архив прямо описывает передачу набора отдельных файлов, имена которых соотнесены с функциями программируемого меню.",
+          "proposed_production_check": "Согласовать таблицу идентификатор функции — текст — локаль — версия — имя файла; проверить полноту, форматы и совпадение с заданием перед передачей, а фактическое воспроизведение — в целевой системе.",
+          "cq_ids": [
+            "CQ-063",
+            "CQ-071",
+            "CQ-072"
+          ],
+          "domain_ids": [
+            "KB-009",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/IVR_LOCALIZATION_AUDIO_PACKAGE_QC_2026-11-30.md",
+          "prohibited_transfer": "Не выдавать правильно названные файлы за успешное развёртывание IVR. Не обещать формат, конфигурацию, отсутствие ошибок или интеграцию без проверки на конкретной системе.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoKvk2EEkytXKsf2",
+      "topic": "Форматы рекламного звука и вокальное производство",
+      "title": "Виды аудиорекламы: информационные, игровые аудиоролики, джинглы.",
+      "source_url": "https://dzen.ru/a/WoKvk2EEkytXKsf2",
+      "source_date": "2025-10-22T18:28:40.822Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoKvk2EEkytXKsf2.md",
+      "archived_blob_sha": "8634dcb74e3d569d0cd6417d9335bdd3b95311fe",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-057",
+          "source_locator": "Строки 35–45",
+          "editorial_observation": "Архив различает информационный ролик и игровой постановочный формат по задаче, сценарию, исполнителям и необходимости согласованного диалога.",
+          "proposed_production_check": "Выбрать формат по содержанию и каналу, согласовать обязательное сообщение, роли, диалог и критерии приёмки до записи.",
+          "cq_ids": [
+            "CQ-004",
+            "CQ-012",
+            "CQ-019"
+          ],
+          "domain_ids": [
+            "KB-005",
+            "KB-007",
+            "KB-008"
+          ],
+          "method_asset": "guides/audio-advertising-production.md",
+          "prohibited_transfer": "Не превращать жанр в фиксированное число дикторов, срок или стоимость. Не считать игровую форму автоматически привлекающей больше внимания.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-058",
+          "source_locator": "Строки 46–54",
+          "editorial_observation": "В статье выделены короткие музыкальные идентификаторы и песенные ролики, для которых могут потребоваться текст, музыкальная композиция и вокал.",
+          "proposed_production_check": "Уточнить, нужен ли звуковой идентификатор, самостоятельный песенный ролик или иной музыкальный элемент; отдельно согласовать текст, вокальную задачу, версии и права.",
+          "cq_ids": [
+            "CQ-003",
+            "CQ-043",
+            "CQ-050",
+            "CQ-053"
+          ],
+          "domain_ids": [
+            "KB-008",
+            "KB-016",
+            "KB-018"
+          ],
+          "method_asset": "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не считать джингл и звуковой логотип всегда синонимами. Не выводить из жанра гарантированную запоминаемость, право на известный мотив или срок производства.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLOOZtAPJWC3bp1",
+      "topic": "Эфирное оформление: идентификаторы, переходы и вариации",
+      "title": "Одежда для эфира: разновидности и особенности джинглов.",
+      "source_url": "https://dzen.ru/a/WoLOOZtAPJWC3bp1",
+      "source_date": "2025-10-22T18:57:46.774Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLOOZtAPJWC3bp1.md",
+      "archived_blob_sha": "602909ec4b07ae31663524f2f6268cfb0f96ccea",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-059",
+          "source_locator": "Строки 39–56",
+          "editorial_observation": "Материал различает идентификационные, информационные и переходные элементы эфирного пакета, отмечая вариативность профессиональной терминологии.",
+          "proposed_production_check": "Составить перечень функций элементов, обязательных названий и длительностей, определить главный мотив и его варианты; проверять идентификацию и пригодность переходов отдельно.",
+          "cq_ids": [
+            "CQ-041",
+            "CQ-043",
+            "CQ-046"
+          ],
+          "domain_ids": [
+            "KB-008",
+            "KB-016",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не объявлять исторические длительности и названия обязательной международной классификацией; не считать переходы буквально очищающими память. Не переносить эфирные решения на приложения без адаптации.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-060",
+          "source_locator": "Строки 58–77",
+          "editorial_observation": "Архив описывает композицию, аранжировку, вокальную запись, монтаж, мастеринг и вариативность как составляющие производства джинглового пакета.",
+          "proposed_production_check": "Утвердить музыкальную тему, сохраняемые признаки мотива, исполнителей, права, перечень вариантов и требования мастера; сравнить версии по структуре и прослушиванию.",
+          "cq_ids": [
+            "CQ-042",
+            "CQ-050",
+            "CQ-053",
+            "CQ-054"
+          ],
+          "domain_ids": [
+            "KB-016",
+            "KB-018",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+          "prohibited_transfer": "Не обещать не менее десяти основных джинглов, ежегодное обновление, универсальную запоминаемость или исключительные права. Исторические заявления о стаже и именитых заказчиках не подтверждают конкретную поставку.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLWP3mdnUGOzLT5",
+      "topic": "Indoor-аудио: контекст использования и акустика помещения",
+      "title": "Indoor-реклама: что это такое и как с ней работать?",
+      "source_url": "https://dzen.ru/a/WoLWP3mdnUGOzLT5",
+      "source_date": "2025-10-22T19:21:06.584Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLWP3mdnUGOzLT5.md",
+      "archived_blob_sha": "c8ad1b24df3e1a74fb8d2bb383d3d667b161077e",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-061",
+          "source_locator": "Строки 54–71",
+          "editorial_observation": "Архив связывает выбор indoor-рекламы с местом, временем, аудиторией и назначением сообщения в конкретной точке контакта.",
+          "proposed_production_check": "Определить цель объявления, зону воспроизведения, контекст слушателя, частоту повторов и доступность обязательной информации; проверить понимание в предполагаемой среде.",
+          "cq_ids": [
+            "CQ-122",
+            "CQ-123",
+            "CQ-128"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-008",
+            "KB-017",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не переносить старые проценты роста продаж и оценки охвата как подтверждённые эффекты. Не считать невозможность выключить сообщение преимуществом, а развлечения гарантией отсутствия раздражения.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-062",
+          "source_locator": "Строки 72–75",
+          "editorial_observation": "Статья отмечает, что отражения в помещениях и эффекты дополнительного эха могут мешать восприятию речи.",
+          "proposed_production_check": "Сравнить исходную речь, микс и воспроизведение в конкретной зоне; отдельно оценить шум, отражения, разборчивость критической информации и согласованные уровни.",
+          "cq_ids": [
+            "CQ-121",
+            "CQ-124",
+            "CQ-126"
+          ],
+          "domain_ids": [
+            "KB-001",
+            "KB-004",
+            "KB-017",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не устанавливать универсальный запрет на эффекты, единый уровень звука или гарантированный результат без обследования помещения. Историческая публикация не содержит измерений конкретного объекта.",
           "source_kind": "HISTORICAL_EDITORIAL",
           "method_status": "PROPOSED_NOT_EXECUTED",
           "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",

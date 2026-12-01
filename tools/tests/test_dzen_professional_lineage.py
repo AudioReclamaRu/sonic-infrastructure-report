@@ -16,12 +16,12 @@ class DzenProfessionalLineageTests(unittest.TestCase):
             validate(*self.data)
 
     def test_baseline(self):
-        self.assertEqual(validate(*self.data), (19, 38, 58))
+        self.assertEqual(validate(*self.data), (31, 62, 85))
 
     def test_cq_retrieval(self):
         p = retrieve(*self.data, cq="CQ-063")
         self.assertEqual(p["status"], "EDITORIAL_CONTEXT_ONLY")
-        self.assertEqual({x["post_id"] for x in p["matches"]}, {"WoLLiKhnMWD3x4nn", "WoK6jhaKke-vlT7k"})
+        self.assertEqual({x["post_id"] for x in p["matches"]}, {"WoLLiKhnMWD3x4nn", "WoK6jhaKke-vlT7k", "WoLUy_Axc_DnPTsE"})
         self.assertFalse(p["policy"]["automatic_client_reply_permitted"])
 
     def test_article_retrieval_pinned_not_live(self):
@@ -55,6 +55,16 @@ class DzenProfessionalLineageTests(unittest.TestCase):
         row = next(a for a in self.data[0]["articles"] if a["post_id"] == "Wrj4XkvxYTasbZn0")
         row["units"][0]["prohibited_transfer"] = "Не обещать гарантированный результат."
         self.error("reviewed safety boundary changed")
+
+    def test_infrastructure_and_indoor_safety_limits_cannot_be_weakened(self):
+        for unit_id in ("EDK-039", "EDK-040", "EDK-046", "EDK-053",
+                        "EDK-055", "EDK-056", "EDK-061", "EDK-062"):
+            with self.subTest(unit_id=unit_id):
+                data = copy.deepcopy(self.data)
+                unit = next(u for a in data[0]["articles"] for u in a["units"] if u["id"] == unit_id)
+                unit["prohibited_transfer"] = "Ограничение снято без проверки."
+                with self.assertRaisesRegex(ValueError, "reviewed safety boundary changed"):
+                    validate(*data)
 
     def test_no_match_does_not_infer(self):
         self.assertEqual(retrieve(*self.data, cq="CQ-136")["status"], "NO_LINK_IN_THIS_PACK")
