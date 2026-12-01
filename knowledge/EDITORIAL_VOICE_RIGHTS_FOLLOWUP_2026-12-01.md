@@ -1,6 +1,14 @@
+---
+type: doc
+date: 2026-12-01
+lang: en
+status: research_only
+---
+
 # Editorial research note — UK digital replica rights
 Observed: 2026-12-01 UTC. Source publication: 2026-11-30.
-Status: RESEARCH_ONLY; independent editorial review and duplicate check against full live publication ledger pending.
+Status: RESEARCH_ONLY
+Independent editorial review and duplicate check against full live publication ledger pending.
 
 ## Verified source
 - Equity, [open letter and proposal](https://www.equity.org.uk/news/2026/celebrities-back-protections-against-ai-abuses), 30 November 2026.
