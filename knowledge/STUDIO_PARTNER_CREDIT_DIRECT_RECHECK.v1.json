@@ -17,7 +17,6 @@
       "date_source": "publisher case listing",
       "read_state": "DIRECT_TEXT_AND_IFRAME_LINKS_RETRIEVED",
       "credit_locator": "Команда проекта / Озвучка роликов",
-      "credit_literal": "Студия audio-reclama.ru",
       "evidence_class": "PARTICIPATING_AGENCY_EXPLICIT_HISTORICAL_CREDIT",
       "project_context": "Серия видеороликов для Ernst & Young к деловому саммиту АТЭС-2012; английская речь с акцентами России, США, Новой Зеландии, Китая, Японии и Австралии по тексту агентства.",
       "embedded_video_ids": [
@@ -42,7 +41,14 @@
       "direct_client_contract_verified": false,
       "rights_verified": false,
       "translation_delivery_verified": false,
-      "media_playback_verified": false
+      "media_playback_verified": false,
+      "credit_literal_tokens": [
+        "Студия ",
+        "audio-reclama",
+        ".",
+        "ru"
+      ],
+      "canonical_credit_display": "Студия Аудио-Реклама•ru"
     },
     {
       "id": "EXT-002",
@@ -54,7 +60,6 @@
       "date_source": "publisher case listing",
       "read_state": "DIRECT_TEXT_AND_IFRAME_LINKS_RETRIEVED",
       "credit_locator": "Команда проекта / Озвучка роликов",
-      "credit_literal": "Студия audio-reclama.ru",
       "evidence_class": "PARTICIPATING_AGENCY_EXPLICIT_HISTORICAL_CREDIT",
       "project_context": "Два видео для PwC к саммиту АТЭС-2012, экономическая интеграция и логистические цепочки.",
       "embedded_video_ids": [
@@ -67,7 +72,14 @@
       "direct_client_contract_verified": false,
       "rights_verified": false,
       "translation_delivery_verified": false,
-      "media_playback_verified": false
+      "media_playback_verified": false,
+      "credit_literal_tokens": [
+        "Студия ",
+        "audio-reclama",
+        ".",
+        "ru"
+      ],
+      "canonical_credit_display": "Студия Аудио-Реклама•ru"
     }
   ],
   "museum": {
