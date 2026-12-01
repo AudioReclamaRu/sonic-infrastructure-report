@@ -25,15 +25,15 @@
         "SRC-018"
       ],
       "competence_ids": [
-        "CAP-001",
         "CAP-025",
         "CAP-027",
-        "CAP-076",
         "CAP-026",
-        "CAP-075"
+        "CAP-075",
+        "CAP-021",
+        "CAP-028"
       ],
       "documented_observation": "Страница проекта описывает создание радиоролика Halloween, кастинг, монтаж, обработку, правовое сопровождение и указывает WOW Awards 2018.",
-      "scope_limit": "Организатор: «Квартиры от Глобус Групп», Золото, Радиореклама, WOW Awards 2018; название кампании Halloween подтверждено первой стороной. Сверка и ссылки: knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md, §10. Тождество аудиофайлов, права, эффект и клиентская приёмка не проверены.",
+      "scope_limit": "Организатор: «Квартиры от Глобус Групп», Золото, Радиореклама, WOW Awards 2018; название кампании Halloween подтверждено первой стороной. Сверка и ссылки: knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md, §10. Тождество аудиофайлов, права, эффект и клиентская приёмка не проверены. Сценарий — Ampersand.fm, согласно собственной статье студии. Юридическое сопровождение не доказывает конкретный факт передачи исключительных прав. Подтверждены кастинг и звуковое оформление; старые связи CAP-001/CAP-076 заменены на CAP-021/CAP-028.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
@@ -3292,7 +3292,15 @@
         "independent_client_confirmation": "NOT_EXECUTED",
         "rights_for_republication": "NOT_CHECKED",
         "site_publication": "NOT_AUTHORIZED",
-        "dedup_scope": "37 CASE, 8 GEO cases, 26 prior observations, 34 radio groups and 242 source media rows; matched existing archive ID, no name-alias hits in compared ledgers; not global semantic dedup."
+        "dedup_scope": "37 CASE, 8 GEO cases, 26 prior observations, 34 radio groups and 242 source media rows; matched existing archive ID, no name-alias hits in compared ledgers; not global semantic dedup.",
+        "entity_identity": {
+          "status": "EXISTING_ENTITY_ALIAS",
+          "canonical_case_id": "TL-C005",
+          "canonical_source_id": "TL-S022",
+          "canonical_registry": "knowledge/TRANSLATION_LOCALIZATION_CASE_ATLAS.v2.json",
+          "source_post_id": "W2APupb5uQCo8mD6",
+          "count_as_new_project": false
+        }
       },
       {
         "id": "DZEN-CASE-W3FKm9F3SwCp9HR4",
@@ -3429,5 +3437,172 @@
       }
     ],
     "normalization_policy": "Retain original CASE and CAP counts; add archived named observations with stable post IDs for later versioned schema admission. No new source index, no full article copies. Each source reference is a reuse of SRC-029."
+  },
+  "dzen_cross_registry_role_reconciliation_20261201": {
+    "proof": {
+      "id": "INT-20261201-DZEN-CROSS-REGISTRY-ROLE-RECONCILIATION",
+      "baseline": "9187a15a85ddafc48627dc50adc9db6343737f9f",
+      "archive_re_reads": 4,
+      "archive_blob_matches": 4,
+      "locators": 10,
+      "prior_observations_rechecked": 4,
+      "exact_existing_project_source_matches": 1,
+      "remaining_observations_without_match_in_compared_translation_registry": 3,
+      "unique_new_projects_promoted": 0,
+      "canonical_case_count": 37,
+      "capability_count": 80,
+      "canonical_edge_count": 115,
+      "removed_unsupported_role_edges": 2,
+      "added_documented_role_edges": 2,
+      "retained_prior_edges": 113,
+      "query_count": 136,
+      "script_case_contexts_removed": 7,
+      "radio_case_contexts_qualified": 8,
+      "duplicate_edges": 0,
+      "prior_source_and_observation_ids_preserved": true,
+      "full_archive_review": "Prior inventory documents 153 machine keyword-screened bodies; 4 core detailed reads in prior inventory; this cycle re-read 4 bodies; do not sum overlapping reading counts.",
+      "global_semantic_dedup": "NOT_ESTABLISHED",
+      "independent_review": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED"
+    },
+    "identity_resolution": [
+      {
+        "observation_id": "DZEN-CASE-W2APupb5uQCo8mD6",
+        "post_id": "W2APupb5uQCo8mD6",
+        "matching_translation_case_ids": [
+          "TL-C005"
+        ]
+      },
+      {
+        "observation_id": "DZEN-CASE-W3FKm9F3SwCp9HR4",
+        "post_id": "W3FKm9F3SwCp9HR4",
+        "matching_translation_case_ids": []
+      },
+      {
+        "observation_id": "DZEN-CASE-W3FOG48p9gCphKjt",
+        "post_id": "W3FOG48p9gCphKjt",
+        "matching_translation_case_ids": []
+      },
+      {
+        "observation_id": "DZEN-CASE-W3Laa_Q6CQCp8R5p",
+        "post_id": "W3Laa_Q6CQCp8R5p",
+        "matching_translation_case_ids": []
+      }
+    ],
+    "role_correction": {
+      "case_id": "CASE-001",
+      "removed_capability_ids": [
+        "CAP-001",
+        "CAP-076"
+      ],
+      "added_capability_ids": [
+        "CAP-021",
+        "CAP-028"
+      ],
+      "script_author": "Ampersand.fm",
+      "script_author_evidence_post": "XBno37k-FQCqKwM-",
+      "rights_transfer": "NOT_ESTABLISHED_BY_LEGAL_SUPPORT",
+      "prior_state_commit": "9187a15a85ddafc48627dc50adc9db6343737f9f"
+    },
+    "source_registry": "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
+    "alias_policy": "Exact post ID + existing source-to-case link establishes same entity; retain observation ID as alias and do not count as separate project. Other compared names/IDs are not proof of global novelty.",
+    "source_observations": [
+      {
+        "post_id": "XBno37k-FQCqKwM-",
+        "source_url": "https://dzen.ru/a/XBno37k-FQCqKwM-",
+        "source_published_at": "2025-10-22T19:44:46.368Z",
+        "archive_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+        "archive_blob_sha": "654659810ed81f3c798b603f9fee6d3e153dd015",
+        "archive_path": "research/dzen-content-archive-20261126-v2/posts/XBno37k-FQCqKwM-.md",
+        "archive_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XBno37k-FQCqKwM-.md",
+        "locators": [
+          "сценарий, который подготовили наши коллеги из Ampersand.fm",
+          "Норские резиденции",
+          "Наши звукорежиссеры потратили много часов"
+        ],
+        "classification": "EXISTING_CASE_ROLE_CORRECTION",
+        "prior_review": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
+        "source_type": "FIRST_PARTY_ARCHIVED_TEXT",
+        "live_version_match": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "target": "CASE-001",
+        "observation": "Сценарий подготовлен Ampersand.fm. Студия описывает собственный кастинг, запись, звуковое оформление и подготовку конкурсной работы. Норские Резиденции: исторически названы две актёрские работы; существующая группа портфолио, не новый CASE.",
+        "corroborating_first_party_urls": [
+          "https://www.audio-reclama.ru/blog/luchshaya-radioreklama-2018-goda-po-versii-wow-awards.html",
+          "https://www.audio-reclama.ru/project/globus-group.html"
+        ],
+        "limit": "Награда сохраняется по официальной записи в knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md, §10; исторические утверждения о звонках и гран-при не выдавать за измеренный эффект или официальную категорию. Права и исходные кредиты отдельно."
+      },
+      {
+        "post_id": "XMKysxXfYACzwfEb",
+        "source_url": "https://dzen.ru/a/XMKysxXfYACzwfEb",
+        "source_published_at": "2025-10-22T20:05:10.539Z",
+        "archive_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+        "archive_blob_sha": "872628cc658a1ad6d018764734083c1f3f045094",
+        "archive_path": "research/dzen-content-archive-20261126-v2/posts/XMKysxXfYACzwfEb.md",
+        "archive_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XMKysxXfYACzwfEb.md",
+        "locators": [
+          "Нужно, чтобы голоса были записаны в одинаковых условиях",
+          "Заменяешь слова, ищешь синонимы",
+          "В комнате №9"
+        ],
+        "classification": "HISTORICAL_NARRATIVE_NOT_CLIENT_CASE",
+        "prior_review": "TOPIC_FULL_BODY_KEYWORD_SCREENED",
+        "source_type": "FIRST_PARTY_ARCHIVED_TEXT",
+        "live_version_match": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "target": "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "observation": "Авторский исторический рассказ разделяет первоначальную некоммерческую практику и последующий анонимный заказ. Описаны графики участников, одинаковый тракт записи, адаптация субтитров при произнесении, исполнение и режиссура раздельных реплик.",
+        "limit": "Не подтверждает юридическое участие нынешней студии, официальные титры, право на материалы, актуальный сервис или универсальное соотношение числа слогов. Не публиковать как клиентский кейс. Исторический рассказ об условиях кабины не является доказательством текущих условий или замером состава воздуха.",
+        "method_proposal": "При разрешённом материале согласовать версии реплик и сцен, единый акустический профиль и контрольный прогон диалога; проверять безопасные условия сессии. Проверка не проведена."
+      },
+      {
+        "post_id": "W8mjbAqmMQCutQQm",
+        "source_url": "https://dzen.ru/a/W8mjbAqmMQCutQQm",
+        "source_published_at": "2025-10-22T19:38:57.063Z",
+        "archive_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+        "archive_blob_sha": "507d4dd3e5a0ee7739dcac082df4831114b44a7a",
+        "archive_path": "research/dzen-content-archive-20261126-v2/posts/W8mjbAqmMQCutQQm.md",
+        "archive_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W8mjbAqmMQCutQQm.md",
+        "locators": [
+          "Недостаточно просто найти носителя нужного вам языка",
+          "как именно нужно произносить название вашей компании"
+        ],
+        "classification": "EXISTING_TRANSLATION_SOURCE_REVIEW",
+        "prior_review": "TOPIC_FULL_BODY_KEYWORD_SCREENED",
+        "source_type": "FIRST_PARTY_ARCHIVED_TEXT",
+        "live_version_match": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "target": "TL-S024",
+        "observation": "Уже учтённый источник: кроме языка, нужны произношение бренда, тембр, роль, адаптация и проверка целевой аудитории.",
+        "limit": "Носительство не доказывает профессиональную квалификацию; утверждение об автоматическом росте доверия не подтверждено."
+      },
+      {
+        "post_id": "WoLLiKhnMWD3x4nn",
+        "source_url": "https://dzen.ru/a/WoLLiKhnMWD3x4nn",
+        "source_published_at": "2025-10-22T18:49:17.556Z",
+        "archive_commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+        "archive_blob_sha": "df0dc3a2b7d05b9f36c684f6f3ed4a6879a72506",
+        "archive_path": "research/dzen-content-archive-20261126-v2/posts/WoLLiKhnMWD3x4nn.md",
+        "archive_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLLiKhnMWD3x4nn.md",
+        "locators": [
+          "Работать сразу с двумя версиями исходного аудиофайла",
+          "сужается полоса звучания"
+        ],
+        "classification": "EXISTING_IVR_METHOD_CONTEXT",
+        "prior_review": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
+        "source_type": "FIRST_PARTY_ARCHIVED_TEXT",
+        "live_version_match": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "target": "IVR-CQ-063",
+        "observation": "Архивная редакционная рекомендация о раздельном исходном и телефонном вариантах записи; проверка тракта доставки.",
+        "limit": "Не все телефонные системы используют одинаковую полосу. Хранить неизменный мастер и согласованный целевой экспорт, не универсализировать предварительную фильтрацию всех исходников. Живая АТС не проверена."
+      }
+    ],
+    "prior_archive_read_scope": "Archive 153 article bodies were accessed and machine keyword-screened, selected article bodies were closely inspected, all other archived article bodies not certified semantically reviewed. Video/short sources have ONLY public title/description and no transcript."
   }
 }

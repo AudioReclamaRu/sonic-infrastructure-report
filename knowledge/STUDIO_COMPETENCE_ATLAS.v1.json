@@ -36,20 +36,17 @@
       "id": "CAP-001",
       "family": "WRITING",
       "name": "Сценарии рекламных аудиороликов",
-      "status": "SERVICE_AND_CASE",
+      "status": "SERVICE_LISTED",
       "source_ids": [
         "SRC-010",
-        "SRC-002",
-        "SRC-018"
+        "SRC-002"
       ],
       "service_route_id": "scriptwriting",
-      "limitation": "Сценарий и запись — разные оплачиваемые этапы.",
+      "limitation": "Сценарий и запись — разные оплачиваемые этапы. CASE-001: сценарий партнёра Ampersand.fm, не свидетельство собственного авторства. Сценарный кейс Экострой в архивном наблюдении DZEN-CASE-W3FKm9F3SwCp9HR4 ожидает нормализации, услуга остаётся подтверждённой страницами.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
-      "related_case_ids": [
-        "CASE-001"
-      ],
+      "related_case_ids": [],
       "knowledge_domain_ids": [
         "KB-006",
         "KB-007"
@@ -442,7 +439,8 @@
         "SRC-012",
         "SRC-015",
         "SRC-016",
-        "SRC-019"
+        "SRC-019",
+        "SRC-018"
       ],
       "service_route_id": "voice_catalogue",
       "limitation": "Финальный выбор и права на исполнение согласуются отдельно.",
@@ -460,7 +458,8 @@
         "CASE-007",
         "CASE-010",
         "CASE-012",
-        "CASE-014"
+        "CASE-014",
+        "CASE-001"
       ],
       "knowledge_domain_ids": [
         "KB-005"
@@ -611,7 +610,8 @@
       "status": "SERVICE_AND_CASE",
       "source_ids": [
         "SRC-004",
-        "SRC-006"
+        "SRC-006",
+        "SRC-018"
       ],
       "service_route_id": "video_voiceover_production",
       "limitation": "Степень разработки оригинальных звуков проверять по ТЗ.",
@@ -619,7 +619,8 @@
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
-        "CASE-023"
+        "CASE-023",
+        "CASE-001"
       ],
       "knowledge_domain_ids": [
         "KB-002",
@@ -1649,8 +1650,7 @@
       "status": "CASE_DOCUMENTED",
       "source_ids": [
         "SRC-015",
-        "SRC-017",
-        "SRC-018"
+        "SRC-017"
       ],
       "service_route_id": "general_voice_order_intake",
       "limitation": "Факт передачи прав в нескольких кейсах не означает одинаковые универсальные условия.",
@@ -1658,7 +1658,6 @@
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
-        "CASE-001",
         "CASE-004",
         "CASE-003",
         "CASE-006",
@@ -2332,7 +2331,8 @@
           "CAP-021",
           "CAP-035",
           "CAP-075"
-        ]
+        ],
+        "canonical_translation_case_id": "TL-C005"
       },
       {
         "id": "DZEN-CASE-W3FKm9F3SwCp9HR4",
@@ -2373,5 +2373,75 @@
       ],
       "limits": "Do not introduce a new CAP ID or commercial promise until scope and schema reviewed."
     }
+  },
+  "dzen_cross_registry_role_reconciliation_20261201": {
+    "proof": {
+      "id": "INT-20261201-DZEN-CROSS-REGISTRY-ROLE-RECONCILIATION",
+      "baseline": "9187a15a85ddafc48627dc50adc9db6343737f9f",
+      "archive_re_reads": 4,
+      "archive_blob_matches": 4,
+      "locators": 10,
+      "prior_observations_rechecked": 4,
+      "exact_existing_project_source_matches": 1,
+      "remaining_observations_without_match_in_compared_translation_registry": 3,
+      "unique_new_projects_promoted": 0,
+      "canonical_case_count": 37,
+      "capability_count": 80,
+      "canonical_edge_count": 115,
+      "removed_unsupported_role_edges": 2,
+      "added_documented_role_edges": 2,
+      "retained_prior_edges": 113,
+      "query_count": 136,
+      "script_case_contexts_removed": 7,
+      "radio_case_contexts_qualified": 8,
+      "duplicate_edges": 0,
+      "prior_source_and_observation_ids_preserved": true,
+      "full_archive_review": "Prior inventory documents 153 machine keyword-screened bodies; 4 core detailed reads in prior inventory; this cycle re-read 4 bodies; do not sum overlapping reading counts.",
+      "global_semantic_dedup": "NOT_ESTABLISHED",
+      "independent_review": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED"
+    },
+    "identity_resolution": [
+      {
+        "observation_id": "DZEN-CASE-W2APupb5uQCo8mD6",
+        "post_id": "W2APupb5uQCo8mD6",
+        "matching_translation_case_ids": [
+          "TL-C005"
+        ]
+      },
+      {
+        "observation_id": "DZEN-CASE-W3FKm9F3SwCp9HR4",
+        "post_id": "W3FKm9F3SwCp9HR4",
+        "matching_translation_case_ids": []
+      },
+      {
+        "observation_id": "DZEN-CASE-W3FOG48p9gCphKjt",
+        "post_id": "W3FOG48p9gCphKjt",
+        "matching_translation_case_ids": []
+      },
+      {
+        "observation_id": "DZEN-CASE-W3Laa_Q6CQCp8R5p",
+        "post_id": "W3Laa_Q6CQCp8R5p",
+        "matching_translation_case_ids": []
+      }
+    ],
+    "role_correction": {
+      "case_id": "CASE-001",
+      "removed_capability_ids": [
+        "CAP-001",
+        "CAP-076"
+      ],
+      "added_capability_ids": [
+        "CAP-021",
+        "CAP-028"
+      ],
+      "script_author": "Ampersand.fm",
+      "script_author_evidence_post": "XBno37k-FQCqKwM-",
+      "rights_transfer": "NOT_ESTABLISHED_BY_LEGAL_SUPPORT",
+      "prior_state_commit": "9187a15a85ddafc48627dc50adc9db6343737f9f"
+    },
+    "source_registry": "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
+    "alias_policy": "Exact post ID + existing source-to-case link establishes same entity; retain observation ID as alias and do not count as separate project. Other compared names/IDs are not proof of global novelty.",
+    "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json#dzen_cross_registry_role_reconciliation_20261201"
   }
 }
