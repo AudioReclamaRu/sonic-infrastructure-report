@@ -31,7 +31,8 @@
     "Author bylines only accepted if checked in the source article, not inferred from linked themes",
     "Audio and video metadata, old voice catalog price snippets and persona reels are NOT transcripts and not current commercial tariffs",
     "Open access to the archive does not grant right to copy audio, video, images or third-party examples into a public repository",
-    "2026-12-01 semantic recheck of four existing article entries, recorded in semantic_recheck_20261201: original 2026-11-30 review_status and deep_read_article_ids remain historical; these four are not four newly discovered posts. No certification of the full corpus."
+    "2026-12-01 semantic recheck of four existing article entries, recorded in semantic_recheck_20261201: original 2026-11-30 review_status and deep_read_article_ids remain historical; these four are not four newly discovered posts. No certification of the full corpus.",
+    "2026-12-01: additional semantic rechecks of five existing voice/casting archive entries; two already in the nine-article professional method pack. No new posts, clients or scientific experiments. Related timbre articles are not independent scientific support; the explicit historical byline is recorded only on its own source. Fixed 9/18 professional method pack and historical screening statuses retained."
   ],
   "entries": [
     {
@@ -260,7 +261,40 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "97558d22eb7df9168fbacbce9a1f4d3d7c394098",
+        "source_published_at": "2025-10-22T20:19:55.551Z",
+        "locators": [
+          "Автор статьи: Ольга Дадишкилиани.",
+          "Продюсер ключевых проектов",
+          "иметь ссылочку на референс"
+        ],
+        "finding": "Явная подпись Ольги Дадишкилиани, продюсера ключевых проектов студии на момент публикации. Практический акцент: заранее уточнять образ, подачу, референс и возможности исполнителя записать варианты.",
+        "limits": "Подпись не подтверждает текущую должность, диплом, профессиональную лицензию, возраст или доступность исполнителей. Не переносить гендерные обобщения, обещания превосходства человека/ИИ, юридические выводы и частотные предположения без независимой проверки. Референс не является разрешением на имитацию или клонирование.",
+        "relation_to_existing_method": "EXISTING_EDITORIAL_RECORD_RECHECK_AND_BYLINE",
+        "existing_target_ids": [
+          "EDK-001",
+          "EDK-003",
+          "CQ-017",
+          "CQ-019",
+          "CQ-023",
+          "CQ-090",
+          "DZK-034"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED",
+        "source_byline": {
+          "name": "Ольга Дадишкилиани",
+          "role_at_publication": "Продюсер ключевых проектов",
+          "status": "EXPLICIT_ARCHIVED_ARTICLE_BYLINE",
+          "current_role": "NOT_VERIFIED"
+        }
+      }
     },
     {
       "post_id": "apPJlcnPKxt-VPh7",
@@ -800,7 +834,31 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "92fa822db93e70ce21e081ff4027e7ef5e7b7ddf",
+        "source_published_at": "2018-08-16T10:44:18.723Z",
+        "locators": [
+          "расхождение его посыла с голосом диктора",
+          "приятный мужской баритон далеко не универсален"
+        ],
+        "finding": "Ранее учтённое редакционное наблюдение: согласовывать голос с задачей, содержанием и аудиторией.",
+        "limits": "Не считать низкую высоту гарантией доверия или продаж; не переносить возрастные и отраслевые стереотипы на конкретного слушателя.",
+        "relation_to_existing_method": "EXISTING_METHOD_RECHECK",
+        "existing_target_ids": [
+          "EDK-001",
+          "EDK-002",
+          "CQ-017",
+          "CQ-019",
+          "CQ-040"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "W8mjbAqmMQCutQQm",
@@ -908,7 +966,31 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "b6cdc3e272009f4b8fbac15a134e72b227492715",
+        "source_published_at": "2025-10-22T18:31:40.246Z",
+        "locators": [
+          "умение выделять главные мысли интонацией",
+          "вступать в диссонанс со словами"
+        ],
+        "finding": "Тематически близкое редакционное описание высоты, тембра и рекламной задачи, с акцентом на артикуляцию, смысловые акценты и паузы.",
+        "limits": "Сходство не означает независимое научное подтверждение, буквальный дубль или причинную зависимость. Певческая классификация и метафоры не заменяют описание речевого исполнения. Не наследовать универсальные утверждения о привлекательности, доверии или воздействии на подсознание.",
+        "relation_to_existing_method": "OVERLAPPING_EDITORIAL_THEME_NOT_INDEPENDENT_EVIDENCE",
+        "existing_target_ids": [
+          "EDK-001",
+          "EDK-002",
+          "CQ-017",
+          "CQ-019",
+          "CQ-040"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoK3kFeQakVsJYVg",
@@ -1165,7 +1247,32 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "1b4ead31e9ceabe9e408579840105fe425134d41",
+        "source_published_at": "2025-10-22T18:28:58.001Z",
+        "locators": [
+          "Сохраняйте заметки о своих ошибках",
+          "как именно",
+          "Описанные советы основаны на нашем личном опыте"
+        ],
+        "finding": "Автор рекомендует актёрскую практику, демо, внешнюю критику, исправления и запись наблюдений о прогрессе.",
+        "limits": "Не подтверждает квалификацию конкретного диктора, количественную эффективность тренировок или безопасность интенсивных нагрузок. Никаких обещаний трудоустройства, медицинских рекомендаций либо автоматического допуска по рейтингу.",
+        "relation_to_existing_method": "ADDITIONAL_EDITORIAL_CONTEXT_FOR_EXISTING_METHOD",
+        "existing_target_ids": [
+          "EDK-003",
+          "EDK-004",
+          "CQ-019",
+          "CQ-020",
+          "CQ-024"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoKxfiVtXMflp4Vm",
@@ -1177,7 +1284,33 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "0a4cf449ad97314a34d7ef26604b90d8fb226869",
+        "source_published_at": "2025-10-22T18:29:16.802Z",
+        "locators": [
+          "рекомендуем запросить черновой звук под Вашу задачу",
+          "Запись длинных текстов - особый навык",
+          "дождитесь подтверждения"
+        ],
+        "finding": "Уже учтены проектная проба, опыт длинной записи и согласование до запуска.",
+        "limits": "Не выдавать длительность демо, возрастные и географические стереотипы за квалификацию, обещание удовлетворённости или фактический результат.",
+        "relation_to_existing_method": "EXISTING_METHOD_RECHECK",
+        "existing_target_ids": [
+          "EDK-003",
+          "EDK-004",
+          "CQ-019",
+          "CQ-020",
+          "CQ-023",
+          "CQ-024"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoKzXBQQw2sTPgBk",
