@@ -15,7 +15,7 @@ from tools.agent_answer_packet import (
 
 from tools.professional_query_context import CONTEXT, PROFESSIONAL, ARCHIVE
 from tools.dzen_professional_lineage import LEDGER as EDITORIAL_LEDGER
-from tools.answer_source_resolver import PACKS, STUDIO_SOURCES, STUDIO_CASES, ATLAS, MUSEUM
+from tools.answer_source_resolver import PACKS, STUDIO_SOURCES, STUDIO_CASES, ATLAS, MUSEUM, PUBLIC_REVIEW
 
 
 class TestAgentAnswerPacket(unittest.TestCase):
@@ -511,6 +511,74 @@ class TestAgentAnswerPacket(unittest.TestCase):
         row["status"] = "FIRST_PARTY_PUBLIC_DOCUMENTED"
         with self.assertRaisesRegex(PacketError, "museum unsupported claim promoted"):
             self.packet("CQ-115")
+
+    def test_public_review_coverage_and_no_release(self):
+        contexts = [self.packet(row["query_id"])["resolved_reference_context"]["public_source_review"]
+                    for row in self.data[ROUTER]["routes"]]
+        self.assertEqual(sum(bool(c["sources"]) for c in contexts), 30)
+        self.assertEqual(sum(len(c["sources"]) for c in contexts), 51)
+        self.assertEqual(len({s["id"] for c in contexts for s in c["sources"]}), 17)
+        self.assertTrue(all(not c["publication_allowed"] and not c["independent_proof_of_answer"]
+                            and not c["live_http_revalidated"] for c in contexts))
+
+    def test_historical_platform_guidance_not_current_delivery_standard(self):
+        c = self.packet("CQ-101")["resolved_reference_context"]["public_source_review"]
+        s = next(s for s in c["sources"] if s["id"] == "PSR-003")
+        self.assertEqual(s["kind"], "HISTORICAL_PLATFORM_GUIDANCE")
+        self.assertEqual(s["edition"], "2015-10-22")
+        self.assertIn("не универсальная цель", c["limits"])
+
+    def test_public_museum_example_not_studio_work(self):
+        c = self.packet("CQ-113")["resolved_reference_context"]["public_source_review"]
+        s = next(s for s in c["sources"] if s["id"] == "PSR-009")
+        self.assertEqual(s["kind"], "INSTITUTIONAL_PUBLIC_EXAMPLE")
+        self.assertIn("не работа студии", s["limit"])
+        self.assertIn("Не присваивать внешний тур студии", c["limits"])
+
+    def test_publisher_abstract_not_full_standard(self):
+        c = self.packet("CQ-117")["resolved_reference_context"]["public_source_review"]
+        s = next(s for s in c["sources"] if s["id"] == "PSR-016")
+        self.assertEqual(s["kind"], "PUBLISHER_ABSTRACT")
+        self.assertIn("не платный полный стандарт", s["limit"])
+        self.assertIn("Нет измерений зала", c["limits"])
+
+    def test_voice_provenance_not_legal_clearance(self):
+        c = self.packet("CQ-132")["resolved_reference_context"]["public_source_review"]
+        self.assertEqual(c["current_legal_review"], "NOT_EXECUTED")
+        self.assertFalse(c["rights_verified"])
+        self.assertIn("не является актуальным законом", c["limits"])
+        self.assertTrue(all(s["kind"] != "TREATY_TEXT_SELECTED_ARTICLES" for s in c["sources"]))
+
+    def test_public_review_no_mapping_not_absence(self):
+        c = self.packet("CQ-002")["resolved_reference_context"]["public_source_review"]
+        self.assertEqual(c["status"], "NO_MAPPED_PUBLIC_REVIEW_NOT_EVIDENCE_ABSENCE")
+        self.assertEqual(c["sources"], [])
+
+    def test_public_source_identity_swap_blocks(self):
+        self.data[PUBLIC_REVIEW]["sources"][0]["url"] = "https://example.invalid"
+        with self.assertRaisesRegex(PacketError, "public reviewed source identity drift"):
+            self.packet("CQ-006")
+
+    def test_public_abstract_access_promotion_blocks(self):
+        self.data[PUBLIC_REVIEW]["sources"][0]["access"] = "FULL_TEXT_VERIFIED"
+        with self.assertRaisesRegex(PacketError, "public source access or evidence promoted"):
+            self.packet("CQ-006")
+
+    def test_public_review_rights_promotion_blocks(self):
+        self.data[PUBLIC_REVIEW]["policy"]["rights_verified"] = True
+        with self.assertRaisesRegex(PacketError, "public source review policy changed"):
+            self.packet("CQ-132")
+
+    def test_public_review_wrong_answer_or_unknown_source_blocks(self):
+        for key, value, message in (
+                ("answer_id", "UNKNOWN", "public review answer identity drift"),
+                ("source_ids", ["PSR-999"], "unresolved source or context reference"),
+                ("limit", "", "public review application or boundary missing")):
+            with self.subTest(key=key):
+                data = copy.deepcopy(self.data)
+                data[PUBLIC_REVIEW]["routes"][0][key] = value
+                with self.assertRaisesRegex(PacketError, message):
+                    make_packet("CQ-006", data)
 
     def test_no_web_or_live_site_release_in_packets(self):
         for row in self.data[ROUTER]["routes"]:

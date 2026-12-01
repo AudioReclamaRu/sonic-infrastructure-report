@@ -17,8 +17,15 @@ ATLAS = "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
 TRANSLATION_CASES = "knowledge/TRANSLATION_LOCALIZATION_CASE_ATLAS.v2.json"
 TRANSLATION_SOURCES = "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json"
 MUSEUM = "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json"
+PUBLIC_REVIEW = "knowledge/PUBLIC_SOURCE_QUERY_REVIEW.v1.json"
+PUBLIC_REVIEW_POLICY = {
+    "status": "PUBLIC_SOURCE_CONTEXT_ONLY", "site_publication": "NOT_AUTHORIZED",
+    "independent_answer_proof": False, "live_http_revalidated": False,
+    "current_legal_review": "NOT_EXECUTED", "commercial_terms_verified": False,
+    "rights_verified": False, "client_outcomes": "NOT_MEASURED",
+}
 FILES = PACKS + (STUDIO_SOURCES, STUDIO_CASES, ATLAS, TRANSLATION_CASES,
-                 TRANSLATION_SOURCES, MUSEUM)
+                 TRANSLATION_SOURCES, MUSEUM, PUBLIC_REVIEW)
 
 
 def require(ok, message):
@@ -251,6 +258,96 @@ def studio_context(cw, data):
     }
 
 
+# A reviewed public source is not independent proof of a commercial claim.
+PUBLIC_SOURCE_IDENTITIES = {
+    "PSR-001": ("https://tech.ebu.ch/publications/r128s1", "PUBLISHER_ABSTRACT"),
+    "PSR-002": ("https://tech.ebu.ch/publications/r128", "PUBLISHER_ABSTRACT"),
+    "PSR-003": ("https://www.acx.com/mp/blog/mastering-audiobooks-with-alex-the-audio-scientist", "HISTORICAL_PLATFORM_GUIDANCE"),
+    "PSR-004": ("https://www.w3.org/TR/audiobooks/", "PRIMARY_STANDARD_SELECTED_SECTIONS"),
+    "PSR-005": ("https://www.w3.org/TR/voicexml20/", "PRIMARY_STANDARD_SELECTED_SECTIONS"),
+    "PSR-006": ("https://www.rfc-editor.org/rfc/rfc5646.html", "PRIMARY_STANDARD_SELECTED_SECTIONS"),
+    "PSR-007": ("https://www.audio-reclama.ru/project/vnukovo.html", "FIRST_PARTY_PROJECT_SNAPSHOT"),
+    "PSR-008": ("https://www.audio-reclama.ru/audio/sozdanie-audioknig.html", "FIRST_PARTY_PORTFOLIO_SNAPSHOT"),
+    "PSR-009": ("https://naturalhistory.si.edu/visit/accessibility/audio-and-visual-description/insect-zoo-audio-description-tour", "INSTITUTIONAL_PUBLIC_EXAMPLE"),
+    "PSR-010": ("https://www.nps.gov/features/hfc/guidelines/", "HISTORICAL_INSTITUTIONAL_GUIDANCE"),
+    "PSR-011": ("https://docs.moodle.org/502/en/Audio", "VERSIONED_PLATFORM_DOCUMENTATION"),
+    "PSR-012": ("https://www.w3.org/WAI/WCAG22/Understanding/audio-only-and-video-only-prerecorded", "PRIMARY_GUIDANCE_SELECTED_SECTIONS"),
+    "PSR-013": ("https://www.wipo.int/edocs/mdocs/diplconf/en/crnr_dc/crnr_dc_95.html", "TREATY_TEXT_SELECTED_ARTICLES"),
+    "PSR-014": ("https://www.wipo.int/en/web/treaties/ip/berne/summary_berne", "OFFICIAL_TREATY_SUMMARY"),
+    "PSR-015": ("https://www.copyright.gov/newsnet/2024/1048.html?loclr=eanco", "HISTORICAL_POLICY_ANNOUNCEMENT"),
+    "PSR-016": ("https://webstore.iec.ch/en/publication/26771", "PUBLISHER_ABSTRACT"),
+    "PSR-017": ("https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html", "VERSIONED_TECHNICAL_EXPLAINER"),
+}
+PUBLIC_REVIEW_IDS = {
+    "CQ-006", "CQ-007", "CQ-021", "CQ-066", "CQ-067", "CQ-068", "CQ-069",
+    "CQ-081", "CQ-097", "CQ-099", "CQ-101", "CQ-102", "CQ-103", "CQ-104",
+    "CQ-112", "CQ-113", "CQ-114", "CQ-115", "CQ-117", "CQ-118", "CQ-119",
+    "CQ-120", "CQ-127", "CQ-129", "CQ-130", "CQ-132", "CQ-133", "CQ-134",
+    "CQ-135", "CQ-136",
+}
+PUBLIC_RELATIONSHIPS = {
+    "TECHNICAL_REFERENCE", "RIGHTS_FRAMEWORK", "PROJECT_AND_TECHNICAL_CONTEXT",
+    "TECHNICAL_AND_HISTORICAL_CONTEXT", "HISTORICAL_PRACTICE",
+    "PROJECT_AND_INSTITUTIONAL_CONTEXT", "INSTITUTIONAL_EXAMPLE",
+    "TECHNICAL_AND_INSTITUTIONAL_CONTEXT", "HISTORICAL_POLICY_AND_PROVENANCE",
+}
+
+
+def public_review_context(route, data):
+    review = data[PUBLIC_REVIEW]
+    require(review["schema"] == "studio-kb/public-source-query-review/1"
+            and review["brand"] == "Аудио-Реклама•ru"
+            and review["policy"] == PUBLIC_REVIEW_POLICY,
+            "public source review policy changed")
+    records = index(review["sources"], "id")
+    routes = index(review["routes"], "query_id")
+    require(set(records) == set(PUBLIC_SOURCE_IDENTITIES)
+            and set(routes) == PUBLIC_REVIEW_IDS, "public source review identity drift")
+    for ident, record in records.items():
+        require((url(record["url"]), record["kind"]) == PUBLIC_SOURCE_IDENTITIES[ident],
+                "public reviewed source identity drift")
+        require(record["access"] == "SELECTED_PUBLIC_HTML_EXTRACT"
+                and record["retrieved_on"] == "2026-12-01"
+                and record["live_http_revalidated"] is False
+                and record["independent_client_outcome_verified"] is False,
+                "public source access or evidence promoted")
+        require(all(isinstance(record[k], str) and record[k].strip()
+                    for k in ("title", "edition", "locator", "observation", "limit")),
+                "public source observation or boundary missing")
+    canonical = index(data["knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json"]["routes"], "query_id")
+    used = set()
+    edges = 0
+    for qid, row in routes.items():
+        require(qid in canonical and row["answer_id"] == canonical[qid]["answer_id"],
+                "public review answer identity drift")
+        require(row["relationship"] in PUBLIC_RELATIONSHIPS
+                and all(isinstance(row[k], str) and row[k].strip()
+                        for k in ("application", "limit")),
+                "public review application or boundary missing")
+        mapped = refs(row["source_ids"], records)
+        require(bool(mapped), "public review source missing")
+        used.update(row["source_ids"])
+        edges += len(mapped)
+    require(used == set(records) and review["counts"] ==
+            {"source_records": 17, "reviewed_query_contexts": 30, "source_links": 51}
+            and edges == 51, "public review coverage drift")
+    result = {
+        "status": "NO_MAPPED_PUBLIC_REVIEW_NOT_EVIDENCE_ABSENCE",
+        "sources": [], "publication_allowed": False,
+        "independent_proof_of_answer": False,
+        "current_legal_review": "NOT_EXECUTED", "rights_verified": False,
+        "live_http_revalidated": False,
+    }
+    row = routes.get(route["query_id"])
+    if row:
+        result.update(status="SCOPED_PUBLIC_SOURCE_CONTEXT_NOT_ANSWER_PROOF",
+                      relationship=row["relationship"], application=row["application"],
+                      limits=row["limit"],
+                      sources=refs(row["source_ids"], records))
+    return result
+
+
 def resolve(route, cw, data, *, root: Path):
     return {"answer_sources": answer_context(route, data, root),
-            "studio_sources": studio_context(cw, data)}
+            "studio_sources": studio_context(cw, data),
+            "public_source_review": public_review_context(route, data)}
