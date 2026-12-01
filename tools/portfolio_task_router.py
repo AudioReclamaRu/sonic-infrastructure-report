@@ -18,7 +18,9 @@ SOURCES = "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json"
 ROUTES = "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json"
 INVENTORY = "knowledge/STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json"
 LOODLEVILLE = "knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json"
-FILES = (MAP, ATLAS, CASES, SOURCES, ROUTES, INVENTORY, LOODLEVILLE)
+ARCHIVED_PRODUCTION = "knowledge/STUDIO_ARCHIVED_CUSTOM_PRODUCTION.v1.json"
+PROFESSIONAL_CREDITS = "research/industry-authority/data/professional_contribution_evidence.v1.json"
+FILES = (MAP, ATLAS, CASES, SOURCES, ROUTES, INVENTORY, LOODLEVILLE, ARCHIVED_PRODUCTION, PROFESSIONAL_CREDITS)
 POLICY = {"ready_to_publish":False,"commercial_terms_verified":False,"rights_for_republication_verified":False,"automatic_client_reply_permitted":False,"actual_client_outcomes":"NOT_MEASURED","site_publication":"NOT_AUTHORIZED"}
 
 def normalize(s):
@@ -123,8 +125,59 @@ def validate_inventory(data):
         raise ValueError("inventory aggregate drift")
     return rows
 
+def safe_task_route(task, route):
+    # One explicit custom-production intake, not a new professional service page.
+    if task["id"] == "custom_event_audio":
+        return (task["route_id"] == "general_voice_order_intake"
+                and route.get("route_kind") == "general_intake"
+                and route.get("audience_class") == "general_intake"
+                and route.get("destination_url") == "https://www.audio-reclama.ru/online-zakaz.html")
+    return safe_route(route)
+
+
+def validate_archived_production(doc, credits):
+    policy = {"new_canonical_case_ids": 0, "independent_client_acceptance_verified": False,
+              "current_contract_verified": False, "rights_verified": False,
+              "media_playback_verified": False, "site_publication": "NOT_AUTHORIZED",
+              "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"}
+    expected = {
+        "ARC-PROD-001": ("radio_spot", "radio_advertising_production", "W3FKm9F3SwCp9HR4", "PCS-008", [35, 44, 45, 46], ["PCC-012"], [47]),
+        "ARC-PROD-002": ("character_ivr", "ivr_voice_production", "W3FOG48p9gCphKjt", "PCS-009", [41, 46, 53, 54, 55], ["PCC-013", "PCC-014", "PCC-015"], [53, 54, 55]),
+        "ARC-PROD-003": ("custom_event_audio", "general_voice_order_intake", "W3Laa_Q6CQCp8R5p", "PCS-010", [40, 66, 70, 71, 72], ["PCC-016", "PCC-017", "PCC-018"], [70, 71, 72]),
+    }
+    revision = "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8"
+    base = "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/" + revision + "/research/dzen-content-archive-20261126-v2/posts/"
+    if (doc.get("schema") != "studio-kb/archived-custom-production-context/1"
+            or doc.get("scope") != "knowledge_only" or doc.get("policy") != policy
+            or doc.get("source_revision") != revision or doc.get("prior_credit_registry") != PROFESSIONAL_CREDITS):
+        raise ValueError("unsafe archived production contract")
+    rows = index(doc["records"])
+    src, cr, people = index(credits["sources"]), index(credits["credits"]), index(credits["persons"])
+    if set(rows) != set(expected):
+        raise ValueError("archived production record drift")
+    for ident, (task, route, post, source, lines, cids, role_lines) in expected.items():
+        row = rows[ident]
+        url = base + post + ".md"
+        if (row["task_id"] != task or row["route_id"] != route or row["post_id"] != post
+                or row["source_id"] != source or row["source_url"] != url
+                or row["public_url"] != src[source]["url"] or row["source_blob"] != src[source]["blob_sha"]
+                or row["evidence_class"] != "FIRST_PARTY_ARCHIVED_PROJECT_NARRATIVE"
+                or [x["line"] for x in row["claim_anchors"]] != lines
+                or any(not x["claim"] or x["url"] != url + "#L" + str(x["line"]) for x in row["claim_anchors"])
+                or row["credit_ids"] != cids or [x["line"] for x in row["production_roles"]] != role_lines
+                or not row["scope_limit"] or not row["model"] or not row["title"]):
+            raise ValueError("unsafe archived production source")
+        for role, cid in zip(row["production_roles"], cids):
+            credit = cr[cid]
+            if (credit["source_id"] != source or credit["role"] != role["role"]
+                    or people[credit["person_id"]]["name"] != role["name"]
+                    or role["url"] != url + "#L" + str(role["line"])):
+                raise ValueError("archived production credit mismatch")
+    return rows
+
+
 class Resolver:
-    def __init__(self, data, atlas, cases, sources, routes, inventory, loodleville):
+    def __init__(self, data, atlas, cases, sources, routes, inventory, loodleville, archived_production, professional_credits):
         if (data.get("schema") != "studio-kb/portfolio-task-route-map/1"
                 or data.get("scope") != "knowledge_only" or data.get("policy") != POLICY
                 or data.get("sources") != {"atlas": ATLAS, "cases": CASES,
@@ -134,6 +187,7 @@ class Resolver:
         self.caps, self.cases = index(atlas["competencies"]), index(cases["projects"])
         self.sources, self.routes = index(sources["sources"]), index(routes["routes"])
         self.loodleville = loodleville
+        self.archived_production = validate_archived_production(archived_production, professional_credits)
         self.inventory = inventory
         self.observations = validate_inventory(inventory)
         self.aliases = {}
@@ -150,7 +204,7 @@ class Resolver:
             cap_ids, case_ids = t["capability_ids"], t["case_ids"]
             if not cap_ids or len(set(cap_ids)) != len(cap_ids) or len(set(case_ids)) != len(case_ids):
                 raise ValueError("invalid relations")
-            if not safe_route(self.routes.get(t["route_id"], {})):
+            if not safe_task_route(t, self.routes.get(t["route_id"], {})):
                 raise ValueError("unsafe service route")
             if t.get("scope_review") != "REQUIRED":
                 raise ValueError("unapproved scope")
@@ -158,7 +212,7 @@ class Resolver:
                     self.caps[c]["service_route_id"] == t["route_id"] for c in cap_ids):
                 raise ValueError("route lacks competence")
             mode = t["evidence_mode"]
-            if mode not in {"FIRST_PARTY_CONTEXT", "NO_NAMED_CASE", "OWNER_ATTESTATION_NO_NAMED_CASE", "OWNER_ATTESTED_NAMED_SUPPLEMENT"} or bool(case_ids) != (mode == "FIRST_PARTY_CONTEXT"):
+            if mode not in {"FIRST_PARTY_CONTEXT", "NO_NAMED_CASE", "OWNER_ATTESTATION_NO_NAMED_CASE", "OWNER_ATTESTED_NAMED_SUPPLEMENT", "ARCHIVED_FIRST_PARTY_NAMED_SUPPLEMENT"} or bool(case_ids) != (mode == "FIRST_PARTY_CONTEXT"):
                 raise ValueError("case status mismatch")
             for cid in case_ids:
                 case = self.cases.get(cid, {})
@@ -182,6 +236,7 @@ class Resolver:
             if "source_inventory_ref" in t:
                 self._source_context(t)
             self._character_context(t)
+            self._archived_context(t)
 
         for h in self.holds.values():
             if any(k in h for k in ("route_id", "case_ids", "destination_url")) or not h.get("reason"):
@@ -311,9 +366,26 @@ class Resolver:
             "scope_limit": task["limit"], "ledger": LOODLEVILLE,
         }]
 
+    def _archived_context(self, task):
+        expected = {"radio_spot": "ARC-PROD-001", "character_ivr": "ARC-PROD-002",
+                    "custom_event_audio": "ARC-PROD-003"}.get(task["id"])
+        selector = task.get("archived_production_context")
+        if (selector != expected or ((task["evidence_mode"] == "ARCHIVED_FIRST_PARTY_NAMED_SUPPLEMENT")
+                                    != (task["id"] in {"character_ivr", "custom_event_audio"}))):
+            raise ValueError("unsafe archived production selector")
+        if expected is None:
+            return []
+        row = self.archived_production[selector]
+        if (row["task_id"] != task["id"] or row["route_id"] != task["route_id"]
+                or (task["id"] != "radio_spot" and task["case_ids"])):
+            raise ValueError("unsafe archived production relation")
+        return [dict(row, rights_verified=False, independent_client_confirmed=False,
+                     current_contract_verified=False, media_playback_verified=False,
+                     ready_to_publish=False, ledger=ARCHIVED_PRODUCTION)]
+
     def resolve(self, request):
         ident = self.aliases.get(normalize(request))
-        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": []}
+        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": [], "archived_production_evidence": []}
         if ident is None:
             return dict(result, status="HOLD_UNMAPPED_OR_MIXED", clarify="Select one explicit deliverable; clarify or split mixed tasks.")
         if ident in self.holds:
@@ -327,6 +399,7 @@ class Resolver:
                     evidence_mode=t["evidence_mode"], deliverable=t["deliverable"], brief=t["brief"], limit=t["limit"],
                     source_observations=self._source_context(t),
                     character_production_evidence=self._character_context(t),
+                    archived_production_evidence=self._archived_context(t),
                     route={"id": route["id"], "url": route["destination_url"], "scope_note": route["scope_note"], "live_verified": False},
                     capabilities=[{k: row[k] for k in ("id", "name", "status", "limitation")} for row in caps],
                     cases=[dict({k: row[k] for k in ("id", "name", "proof_level", "documented_observation", "scope_limit", "rights_for_republication", "source_ids")},
