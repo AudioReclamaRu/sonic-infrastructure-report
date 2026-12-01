@@ -394,6 +394,43 @@ class PortfolioTaskTests(unittest.TestCase):
     def test_hold_never_returns_source_cards(self):
         for value in ("купить пакет аудио+", "неизвестная задача"):
             self.assertEqual(self.r.resolve(value)["source_observations"], [])
+    def test_exact_observed_search_metrics_and_production_boundaries(self):
+        for phrase, impressions, clicks in (("записать голосовое меню для атс", 71, 0),
+                                            ("заказать аудиоролик", 129, 0),
+                                            ("заказать озвучку книги", 128, 4),
+                                            ("озвучка книги цена", 142, 5),
+                                            ("озвучка ролика стоимость", 103, 2)):
+            p = self.r.resolve(phrase)
+            r = p["measured_search_observations"][0]
+            self.assertEqual((r["impressions"], r["clicks"]), (impressions, clicks))
+            self.assertEqual(r["observed_url"], p["route"]["url"])
+            self.assertIsNone(r["orders"])
+            self.assertIsNone(r["current_price"])
+            self.assertIsNone(r["ai_citations"])
+            self.assertFalse(r["commercial_intent_verified"])
+        self.assertEqual(self.r.resolve("озвучка фильмов")["measured_search_observations"][0]["disposition"],
+                         "UNMAPPED_REQUIRES_CONTEXT")
+        self.assertIsNone(self.r.resolve("озвучка фильмов")["route"])
+        self.assertEqual(self.r.resolve("неизвестный запрос")["measured_search_observations"], [])
+
+    def test_large_ivr_evidence_without_multilingual_promotion(self):
+        p = self.r.resolve("записать голосовое меню для атс")
+        by_id = {x["id"]: x for x in p["cases"]}
+        for cid, value in (("CASE-002", 214), ("CASE-007", 500), ("CASE-010", 1500), ("CASE-014", 13000)):
+            self.assertEqual(by_id[cid]["pinned_project_evidence"]["quantity"]["value"], value)
+            self.assertFalse(by_id[cid]["pinned_project_evidence"]["independent_client_acceptance_verified"])
+        self.assertEqual([x["id"] for x in self.r.resolve("multilingual_ivr")["cases"]], ["CASE-002"])
+
+    def test_measured_search_deleted_or_moved_detected_at_load(self):
+        for move in (False, True):
+            items = copy.deepcopy(self.items)
+            task = next(x for x in items[0]["tasks"] if x["id"] == "audiobook_quote_review")
+            task["aliases"].remove("озвучка книги цена")
+            if move:
+                next(x for x in items[0]["tasks"] if x["id"] == "audiobook_recording")["aliases"].append("озвучка книги цена")
+            with self.assertRaisesRegex(ValueError, "measured search route or disposition drift"):
+                Resolver(*items)
+
     def test_observed_search_query_samples_are_source_bound(self):
         ledger = read(ROOT, "knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json")
         source = read(ROOT, "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json")
@@ -455,7 +492,6 @@ class PortfolioTaskTests(unittest.TestCase):
         self.assertEqual(self.r.resolve("заказать озвучку книги")["task_id"], "audiobook_recording")
         self.assertEqual(self.r.resolve("озвучить серию бизнес саммари")["task_id"], "business_summary_series")
 
-
     def test_screen_production_task_boundaries(self):
         for phrase, task, expected, cases in (
             ("озвучить персонажей сериала", "serial_dialogue_recording",
@@ -492,19 +528,19 @@ class PortfolioTaskTests(unittest.TestCase):
 
     def test_serial_historical_count_cannot_be_invented(self):
         items = copy.deepcopy(self.items)
-        items[14]["records"][0]["projects"][0]["episode_count"] = 13
+        items[15]["records"][0]["projects"][0]["episode_count"] = 13
         with self.assertRaisesRegex(ValueError, "serial project or payment scope promoted"):
             Resolver(*items)
 
     def test_soundtrack_does_not_prove_original_music(self):
         items = copy.deepcopy(self.items)
-        items[14]["records"][2]["original_music_composition_verified"] = True
+        items[15]["records"][2]["original_music_composition_verified"] = True
         with self.assertRaisesRegex(ValueError, "film soundtrack scope promoted"):
             Resolver(*items)
 
     def test_sample_cannot_be_promoted_to_full_film(self):
         items = copy.deepcopy(self.items)
-        items[14]["records"][3]["full_work_scope_verified"] = True
+        items[15]["records"][3]["full_work_scope_verified"] = True
         with self.assertRaisesRegex(ValueError, "screen sample promoted to full production"):
             Resolver(*items)
 
