@@ -1,0 +1,224 @@
+{
+  "schema": "studio-kb/evidence-origin-and-citation-audit/1",
+  "date": "2026-12-01",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "GITHUB_EXISTING_RECORDS_ONLY_NO_EXTERNAL_RECHECK",
+  "inputs": [
+    {
+      "path": "research/industry-authority/data/external_production_credits.v1.json",
+      "blob": "0c0fcb4eda1f4e03fb4752a9f66d2fbdf37235ba"
+    },
+    {
+      "path": "research/authority/reputation_evidence_2026-11-30.json",
+      "blob": "32ecc5a035d9aebfcb95cae35a659a7d67536674"
+    },
+    {
+      "path": "ops/ai-discoverability/GSC_CQ_ROUTE_BASELINE_2026-11-26.v1.json",
+      "blob": "c1efc3c2e90bfd7d5abfb312c8e3888daf2af510"
+    },
+    {
+      "path": "ops/ai-discoverability/WORK_QUEUE.json",
+      "blob": "a16b5e0f72d648ac82e28795b33c1230b359f247"
+    }
+  ],
+  "totals": {
+    "external_records": 10,
+    "distinct_origin_groups": 8,
+    "distinct_claim_groups": 9,
+    "primary_award_records": 1,
+    "award_origin_groups": 1,
+    "production_credit_candidates": 2,
+    "production_credit_candidate_origins": 1,
+    "new_independent_client_confirmations": 0,
+    "new_external_checks": 0,
+    "new_ai_answer_observations": 0
+  },
+  "entries": [
+    {
+      "id": "EXT-001",
+      "source_url": "https://ksan.ru/cases/621/all",
+      "origin_group": "KSAN_APEC_2012",
+      "claim_group": "APEC_EY_VOICEOVER",
+      "previous_read_state": "SEARCH_PAGE_TEXT_DIRECT_CACHE_MISS",
+      "evidence_class": "PARTICIPATING_AGENCY_CREDIT_CANDIDATE",
+      "disposition": "P0_DIRECT_READ",
+      "limit": "Not independent client acceptance; exact agency credit still needs direct source.",
+      "refetched_external": false,
+      "ai_citation_observed": false
+    },
+    {
+      "id": "EXT-002",
+      "source_url": "https://ksan.ru/cases/620/all",
+      "origin_group": "KSAN_APEC_2012",
+      "claim_group": "APEC_PWC_VOICEOVER",
+      "previous_read_state": "SEARCH_PAGE_TEXT_DIRECT_CACHE_MISS",
+      "evidence_class": "PARTICIPATING_AGENCY_CREDIT_CANDIDATE",
+      "disposition": "P0_DIRECT_READ",
+      "limit": "Separate project, same participating agency and event origin.",
+      "refetched_external": false,
+      "ai_citation_observed": false
+    },
+    {
+      "id": "EXT-003",
+      "source_url": "https://wowfest.ru/archive/2018/",
+      "origin_group": "WOW_2018_RESULTS",
+      "claim_group": "WOW_2018_RADIO_GOLD",
+      "previous_read_state": "READER_PAGE_TEXT",
+      "evidence_class": "PRIMARY_AWARD_RECORD",
+      "disposition": "RETAIN_BOUNDED",
+      "limit": "One award result, not production quality across all services.",
+      "refetched_external": false,
+      "ai_citation_observed": false
+    },
+    {
+      "id": "EXT-004",
+      "source_url": "https://www.sostav.ru/publication/luchshaya-reklama-rynka-nedvizhimosti-za-2017-2018-33300.html",
+      "origin_group": "WOW_2018_RESULTS",
+      "claim_group": "WOW_2018_RADIO_GOLD",
+      "previous_read_state": "READER_PAGE_TEXT",
+      "evidence_class": "SECONDARY_AWARD_REPORT_SAME_ORIGIN",
+      "disposition": "RETAIN_BOUNDED",
+      "limit": "Same event/result as EXT-003; not a second award or independent test.",
+      "refetched_external": false,
+      "ai_citation_observed": false
+    },
+    {
+      "id": "EXT-005",
+      "source_url": "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/",
+      "origin_group": "OWNER_INTERVIEW_2016",
+      "claim_group": "BRAUN_HISTORICAL_LOCALIZATION",
+      "previous_read_state": "SEARCH_PAGE_TEXT",
+      "evidence_class": "OWNER_INTERVIEW_EXTERNAL_HOST",
+      "disposition": "CONTEXT_ONLY",
+      "limit": "External publication but interviewee is source of project claim.",
+      "refetched_external": false,
+      "ai_citation_observed": false
+    },
+    {
+      "id": "EXT-006",
+      "source_url": "https://texterra.ru/clients/audio%2Dreklama%2Dru.html",
+      "origin_group": "TEXTERRA_HISTORICAL_CLIENT_CARD",
+      "claim_group": "TEXTERRA_HISTORICAL_RELATIONSHIP",
+      "previous_read_state": "SEARCH_PAGE_TEXT_DIRECT_CACHE_MISS",
+      "evidence_class": "SUPPLIER_RELATIONSHIP_CANDIDATE",
+      "disposition": "P1_DIRECT_READ",
+      "limit": "Historical supplier relationship, not client audio-delivery evidence.",
+      "refetched_external": false,
+      "ai_citation_observed": false
+    },
+    {
+      "id": "EXT-007",
+      "source_url": "https://www.openbusiness.ru/biz/business/32-sposoba-zarabotka-v-audionishe/",
+      "origin_group": "OPENBUSINESS_AUDIO_GUIDE",
+      "claim_group": "VOICE_BANK_EDITORIAL_MENTION",
+      "previous_read_state": "SEARCH_PAGE_TEXT_DIRECT_READ_ERROR",
+      "evidence_class": "EDITORIAL_DISCOVERY_CANDIDATE",
+      "disposition": "P1_DIRECT_READ",
+      "limit": "Category example; not recommendation based on audited delivery.",
+      "refetched_external": false,
+      "ai_citation_observed": false
+    },
+    {
+      "id": "EXT-008",
+      "source_url": "https://ruward.ru/catalog/audio%2Dreclama%2Dru/",
+      "origin_group": "RUWARD_SELF_DESCRIPTION",
+      "claim_group": "AGENCY_CATALOG_PROJECT_DESCRIPTIONS",
+      "previous_read_state": "SEARCH_PAGE_TEXT",
+      "evidence_class": "HOSTED_SELF_DESCRIPTION",
+      "disposition": "CONTEXT_ONLY",
+      "limit": "Third-party domain does not establish independent claim origin.",
+      "refetched_external": false,
+      "ai_citation_observed": false
+    },
+    {
+      "id": "EXT-009",
+      "source_url": "https://www.cinematch.pro/companies/audio%2Dreclama%2Dru",
+      "origin_group": "CINEMATCH_PROFILE",
+      "claim_group": "PRODUCTION_CATEGORY_PROFILE",
+      "previous_read_state": "SEARCH_PAGE_TEXT",
+      "evidence_class": "PLATFORM_PROFILE_CONTEXT",
+      "disposition": "CONTEXT_ONLY",
+      "limit": "Profile categories/verification badge not audited work.",
+      "refetched_external": false,
+      "ai_citation_observed": false
+    },
+    {
+      "id": "EXT-010",
+      "source_url": "https://www.alladvertising.ru/info/audio_reclama_ru.html",
+      "origin_group": "ALLADVERTISING_PROFILE",
+      "claim_group": "AUDIO_PRODUCTION_CATEGORY_LISTING",
+      "previous_read_state": "SEARCH_PAGE_TEXT",
+      "evidence_class": "CATALOG_RANKING_CONTEXT",
+      "disposition": "CONTEXT_ONLY",
+      "limit": "Paid-entry ranking caveat; not proof of quality or rank across entire market.",
+      "refetched_external": false,
+      "ai_citation_observed": false
+    }
+  ],
+  "related_reputation": [
+    {
+      "id": "REP-001",
+      "grade": "ORGANIZER_ARCHIVE_AND_FIRST_PARTY_CASE",
+      "relation": "SAME_AWARD_ORIGIN_AS_EXT_003_004"
+    },
+    {
+      "id": "REP-002",
+      "grade": "FIRST_PARTY_SITE_OBSERVED",
+      "relation": "FIRST_PARTY_CONTEXT_NOT_NEW_INDEPENDENT_ORIGIN"
+    },
+    {
+      "id": "REP-003",
+      "grade": "FIRST_PARTY_PORTFOLIO_OBSERVED",
+      "relation": "FIRST_PARTY_CONTEXT_NOT_NEW_INDEPENDENT_ORIGIN"
+    },
+    {
+      "id": "REP-004",
+      "grade": "THIRD_PARTY_PROFILE",
+      "relation": "SAME_PROFILE_AS_EXT_009"
+    },
+    {
+      "id": "REP-005",
+      "grade": "THIRD_PARTY_PAID_ENTRY_RANKING_NOT_INDEPENDENT_QUALITY_PROOF",
+      "relation": "SAME_CATALOG_AS_EXT_010"
+    },
+    {
+      "id": "REP-006",
+      "grade": "FIRST_PARTY_CASE_DESCRIPTION",
+      "relation": "FIRST_PARTY_CONTEXT_NOT_NEW_INDEPENDENT_ORIGIN"
+    }
+  ],
+  "measurement": {
+    "search_console": {
+      "window_from": "2026-11-01",
+      "window_to": "2026-11-26",
+      "selected_pages": 10,
+      "clicks": 46,
+      "impressions": 1221,
+      "kind": "ORGANIC_SEARCH_NOT_AI_CITATION"
+    },
+    "previous_tracker_observation": {
+      "observed_on": "2026-11-30",
+      "collected_status": "NOT_COLLECTED",
+      "neutral_answers_collected": 0,
+      "own_domain_citation_rate": null,
+      "scope": "HISTORICAL_SPECIFIC_TRACKER_NOT_ALL_AI_SURFACES"
+    },
+    "current_ai_citation_rate": null,
+    "current_bing_citations": null,
+    "blockers": [
+      {
+        "id": "AI-DISC-2026-002",
+        "status": "blocked_until_region_attestation_available",
+        "blocker": "No independently attested RU consumer-UI execution environment is currently available in this workflow.",
+        "unblock_condition": "Megabrain has an authorized environment that passes the existing RU region and operator attestation protocol."
+      },
+      {
+        "id": "AI-DISC-2026-003",
+        "status": "blocked_until_authorized_machine_access",
+        "blocker": "No authorized machine-readable Bing Webmaster Tools session or export is available in the current workflow.",
+        "unblock_condition": "An approved Megabrain connector or authenticated local browser session is available without new paid spend."
+      }
+    ]
+  },
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+}
