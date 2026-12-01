@@ -259,6 +259,8 @@ def check_graph(sources: dict, *, root: Path = ROOT) -> tuple[int, int]:
     covered = 0
     editorial_covered = editorial_edges = 0
     direct_refs = external_refs = context_edges = 0
+    public_covered = public_edges = 0
+    specialized = set()
     for qid in sorted(all_ids):
         packet = make_packet(qid, sources, root=root)
         _require(packet["release_gate"]["ready_to_publish"] is False,
@@ -273,12 +275,22 @@ def check_graph(sources: dict, *, root: Path = ROOT) -> tuple[int, int]:
         resolved = packet["resolved_reference_context"]
         answer = resolved["answer_sources"]
         studio = resolved["studio_sources"]
+        public = resolved["public_source_review"]
+        _require(not public["publication_allowed"] and not public["independent_proof_of_answer"],
+                 f"{qid}: public review promoted")
+        public_covered += bool(public["sources"])
+        public_edges += len(public["sources"])
+        if (public["sources"] or history["matches"] or packet["professional_source_context"]["credits"]
+                or packet["psychoacoustic_source_boundary"]["reviewed_claims"]):
+            specialized.add(qid)
         _require(not answer["publication_allowed"] and not studio["publication_allowed"],
                  f"{qid}: resolved evidence promoted")
         direct_refs += len(answer["direct_references"])
         external_refs += len(answer["explicit_external_references"])
         context_edges += sum(len(studio[k]) for k in ("direct_studio_source_records",
                              "capabilities", "illustrative_cases", "illustrative_translation_cases"))
+    _require((public_covered, public_edges, len(specialized)) == (30, 51, 124),
+             "public review or specialized context coverage drift")
     _require((direct_refs, external_refs, context_edges) == (263, 4, 1253),
              "resolved reference coverage drift")
     _require(editorial_covered == 85 and editorial_edges == 175,
@@ -299,7 +311,8 @@ def main(args: list[str] | None = None, root: Path = ROOT) -> int:
             count, psy = check_graph(sources, root=root)
             print(f"PASS: {count} unreviewed draft routes, {psy} scoped psychoacoustics; "
                   "85 editorial questions, 175 historical links; "
-                  "263 answer refs, 4 explicit external refs, 1253 studio context refs; 0 live releases")
+                  "263 answer refs, 4 explicit external refs, 1253 studio context refs; "
+                  "30 public reviews, 51 public source links, 124 specialized contexts; 0 live releases")
         else:
             print(json.dumps(make_packet(ns.query_id, sources, root=root), ensure_ascii=False, sort_keys=True, indent=2))
         return 0
