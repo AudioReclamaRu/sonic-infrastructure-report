@@ -381,6 +381,26 @@ def validate(
             or not {"translation", "proofreading", "language_monitoring"}.issubset(
                 case_map.get("CASE-003", {}).get("pinned_project_evidence", {}).get("production_stages", []))):
         issues.append("Braun language production scope lost")
+    # Service-page production options are scope evidence, not completed projects or prices.
+    music = cap_map.get("CAP-051", {}).get("pinned_service_evidence", {})
+    music_base = "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php"
+    options = music.get("options", [])
+    if (music.get("evidence_class") != "FIRST_PARTY_SERVICE_TEMPLATE_DIRECT_READ"
+            or music.get("source_revision") != "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9"
+            or music.get("source_path") != "ext/gimn-new-2.php"
+            or music.get("source_url") != music_base + "#L230-237"
+            or [(x.get("id"), x.get("line")) for x in options] != [
+                ("original_anthem_full", 230), ("existing_song_lyric_adaptation", 231),
+                ("standalone_lyrics", 232), ("anthem_customer_lyrics", 236),
+                ("performance_customer_lyrics_and_music", 237)]
+            or any(not x.get("literal") or x.get("url") != music_base + "#L" + str(x.get("line"))
+                   or "₽" in x.get("literal", "") for x in options)
+            or any(music.get(k) is not False for k in (
+                "current_terms_verified", "completed_named_case_verified", "adaptation_rights_verified"))):
+        issues.append("pinned music production scope or terms promoted")
+    if (cap_map.get("CAP-078", {}).get("name") != "Разработка фирменного стиля серии аудиокниг"
+            or cap_map.get("CAP-078", {}).get("service_route_id") != "audiobook_production"):
+        issues.append("audio-series identity medium improperly inferred")
     # Retain the historical credit uncertainty; a portfolio sample is not legal attribution.
     game = case_map.get("CASE-022", {})
     expected_historical = {
