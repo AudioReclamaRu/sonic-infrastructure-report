@@ -13,7 +13,8 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 from xml.etree import ElementTree
 
 STUDIO = "https://www.audio-reclama.ru"
-PAGES = "https://audioreclamaru.github.io/sonic-infrastructure-report"
+PAGES_ORIGIN = "https://audioreclamaru.github.io"
+PAGES = PAGES_ORIGIN + "/sonic-infrastructure-report"
 TARGETS = (
     ("studio_home", STUDIO, "html"),
     ("studio_robots", STUDIO + "/robots.txt", "robots"),
@@ -23,8 +24,19 @@ TARGETS = (
     ("studio_translation", STUDIO + "/perevodchiki/", "html"),
     ("studio_ivr", STUDIO + "/audio/golosovoe-privetstvie-menu-ivr.html", "html"),
     ("studio_feedback", STUDIO + "/feedbacks.html", "html"),
+    # Targeted public follow-up: two historical reader 404s, observed empty
+    # combinations, and Russian alias/positive controls from the release ledger.
+    ("studio_old_profile_1", STUDIO + "/diktoryi/inostrannye-diktor-golosa/polish-diktor-renata-wojciechowska.html", "html"),
+    ("studio_old_profile_2", STUDIO + "/diktoryi/muzhskie-diktor-golosa/russian-diktor-aleksey-lyapunov.html", "html"),
+    ("studio_empty_child_en", STUDIO + "/diktoryi/filter/language-english/detskie-golosa.html", "html"),
+    ("studio_empty_character_en", STUDIO + "/diktoryi/filter/language-english/characters.html", "html"),
+    ("studio_alias_child_ru", STUDIO + "/diktoryi/filter/language-russian/detskie-golosa.html", "html"),
+    ("studio_child_ru", STUDIO + "/diktoryi/filter/detskie-golosa.html", "html"),
+    ("studio_alias_character_ru", STUDIO + "/diktoryi/filter/language-russian/characters.html", "html"),
+    ("studio_character_ru", STUDIO + "/diktoryi/filter/characters.html", "html"),
     ("pages_home", PAGES + "/", "html"),
-    ("pages_robots", PAGES + "/robots.txt", "robots"),
+    ("pages_robots", PAGES + "/robots.txt", "project_robots"),
+    ("pages_origin_robots", PAGES_ORIGIN + "/robots.txt", "pages_origin_robots"),
     ("pages_llms", PAGES + "/llms.txt", "text"),
     ("pages_sitemap", PAGES + "/geo/sitemap.xml", "xml"),
 )
@@ -44,7 +56,8 @@ def allowed(url, source):
             and not a.username and not a.password and not a.query
             and not a.fragment
             and (b.netloc != urlsplit(PAGES).netloc
-                 or a.path.startswith(urlsplit(PAGES).path + "/")))
+                 or (a.path == "/robots.txt" if b.path == "/robots.txt"
+                     else a.path.startswith(urlsplit(PAGES).path + "/"))))
 
 
 class PageHead(HTMLParser):
@@ -137,19 +150,19 @@ def policy_for(groups, token, path):
     return "ALLOW_RULE" if max(matches)[1] else "DISALLOW_RULE"
 
 
-def robots_matrix(text):
+def robots_matrix(text, *, public_paths=PUBLIC_PATHS, synthetic_paths=SYNTHETIC_PATHS):
     groups = parse_groups(text)
     if not groups:
         return {"status": "UNKNOWN_NO_PARSED_GROUPS"}
     return {"status": "SCOPED_ASCII_RULE_MODEL_NOT_CRAWLER_ACCESS",
             "model": "exact token groups merged; wildcard fallback; longest rule; allow tie",
             "search_tokens": list(SEARCH_TOKENS),
-            "public_paths": list(PUBLIC_PATHS),
-            "synthetic_paths_not_requested": list(SYNTHETIC_PATHS),
+            "public_paths": list(public_paths),
+            "synthetic_paths_not_requested": list(synthetic_paths),
             "tokens": {token: {"group": "EXACT" if any(token.lower() in a for a, _ in groups)
                                else "WILDCARD_OR_NONE",
-                               "public": [policy_for(groups, token, p) for p in PUBLIC_PATHS],
-                               "synthetic": [policy_for(groups, token, p) for p in SYNTHETIC_PATHS]}
+                               "public": [policy_for(groups, token, p) for p in public_paths],
+                               "synthetic": [policy_for(groups, token, p) for p in synthetic_paths]}
                        for token in POLICY_TOKENS}}
 
 
@@ -163,12 +176,22 @@ def analyze(kind, data, complete):
                 "title_tag_observed": p.title,
                 "faq_heading_literal_observed": "часто задаваемые вопросы" in text.lower(),
                 "brand_literal_observed": "Аудио-Реклама•ru" in text}
-    if kind == "robots":
+    if kind in {"robots", "project_robots", "pages_origin_robots"}:
+        if kind == "project_robots":
+            policy = {"status": "PROJECT_SUBPATH_FILE_NOT_ORIGIN_ROBOTS"}
+        elif not complete:
+            policy = {"status": "UNKNOWN_TRUNCATED"}
+        elif kind == "pages_origin_robots":
+            prefix = urlsplit(PAGES).path
+            paths = tuple(prefix + p for p in ("/", "/llms.txt", "/geo/sitemap.xml", "/robots.txt"))
+            policy = robots_matrix(text, public_paths=paths + ("/robots.txt",),
+                                   synthetic_paths=())
+        else:
+            policy = robots_matrix(text)
         return {"user_agent_lines": len(re.findall(r"(?im)^\s*user-agent\s*:", text)),
                 "sitemap_lines": [line.strip()[:512] for line in text.splitlines()
                                   if re.match(r"(?i)^\s*sitemap\s*:", line)][:16],
-                "policy_matrix": robots_matrix(text) if complete else
-                {"status": "UNKNOWN_TRUNCATED"}}
+                "policy_matrix": policy}
     if kind == "text":
         return {"brand_literal_observed": "Аудио-Реклама•ru" in text,
                 "repository_public_review_locator_observed":

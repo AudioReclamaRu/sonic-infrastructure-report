@@ -64,6 +64,25 @@ class PublicSurfaceTest(unittest.TestCase):
         self.assertTrue(allowed(PAGES + "/geo/", PAGES + "/"))
         self.assertFalse(allowed("https://audioreclamaru.github.io/other/", PAGES + "/"))
 
+    def test_pages_project_robots_not_host_policy(self):
+        r = analyze("project_robots", b"User-agent: *\nAllow: /", True)
+        self.assertEqual(r["policy_matrix"]["status"],
+                         "PROJECT_SUBPATH_FILE_NOT_ORIGIN_ROBOTS")
+        self.assertNotIn("tokens", r["policy_matrix"])
+
+    def test_pages_origin_policy_evaluates_real_project_paths(self):
+        r = analyze("pages_origin_robots",
+                    b"User-agent: *\nDisallow: /sonic-infrastructure-report/", True)
+        p = r["policy_matrix"]
+        self.assertEqual(p["public_paths"][0], "/sonic-infrastructure-report/")
+        self.assertEqual(p["tokens"]["OAI-SearchBot"]["public"][0], "DISALLOW_RULE")
+        self.assertEqual(p["tokens"]["OAI-SearchBot"]["public"][-1], "ALLOW_IMPLICIT_ROBOTS")
+        self.assertEqual(p["synthetic_paths_not_requested"], [])
+        self.assertTrue(allowed("https://audioreclamaru.github.io/robots.txt",
+                                "https://audioreclamaru.github.io/robots.txt"))
+        self.assertFalse(allowed(PAGES + "/robots.txt",
+                                 "https://audioreclamaru.github.io/robots.txt"))
+
     def test_exact_sitemap_identity_hashes(self):
         from hashlib import sha256
         data = b"<urlset><url><loc> https://example.invalid/a?x=1&amp;y=2 </loc></url><url><loc>https://example.invalid/a?x=1&amp;y=2</loc></url></urlset>"
