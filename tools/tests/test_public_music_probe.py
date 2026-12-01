@@ -2,6 +2,9 @@ import io
 import json
 from pathlib import Path
 import subprocess
+import shutil
+from unittest.mock import patch
+from http.client import IncompleteRead
 from tempfile import TemporaryDirectory
 import unittest
 from urllib.error import URLError
@@ -76,6 +79,20 @@ class MusicProbeTest(unittest.TestCase):
         self.assertEqual(r["body_status"], "COMPLETE_READ")
         self.assertEqual(r["sha256"], sha256(b"abc").hexdigest())
 
+    def test_incomplete_chunked_read_never_becomes_complete(self):
+        class Broken(Response):
+            def read(self, *args):
+                raise IncompleteRead(b"abc", 9)
+        r, _ = self.get(Broken(200))
+        self.assertEqual(r["transport"], "HTTP_RESPONSE_READ_FAILED")
+        self.assertIsNone(r["sha256"])
+
+    def test_missing_tool_is_not_corrupt_audio(self):
+        with patch("tools.public_music_probe.shutil.which", return_value=None):
+            self.assertEqual(measure(Path("sample.mp3"))["decode_status"],
+                             "MEDIA_TOOLS_UNAVAILABLE")
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "media tools unavailable")
     def test_actual_synthetic_mp3_decode(self):
         with TemporaryDirectory() as d:
             path = Path(d)/"synthetic.mp3"
@@ -92,6 +109,7 @@ class MusicProbeTest(unittest.TestCase):
             self.assertEqual(len(r["signal"]["decoded_pcm_s16le_sha256"]),64)
             self.assertFalse(path.with_suffix(".s16le").exists())
 
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "media tools unavailable")
     def test_fake_mp3_not_promoted(self):
         with TemporaryDirectory() as d:
             path=Path(d)/"not.mp3"

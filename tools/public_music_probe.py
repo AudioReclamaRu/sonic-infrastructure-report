@@ -8,11 +8,13 @@ FFmpeg estimate; no listening, genre, motif, authorship, rights or QC conclusion
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from hashlib import sha256, file_digest
+from http.client import HTTPException
 import json
 import math
 import os
 from pathlib import Path
 import subprocess
+import shutil
 from tempfile import TemporaryDirectory
 import time
 from urllib.error import HTTPError, URLError
@@ -130,7 +132,7 @@ def download(path, destination, *, opener=None, max_bytes=MAX_BYTES):
                 r["body_status"] = "CONTENT_LENGTH_MISMATCH"
                 return r
             r.update(body_status="COMPLETE_READ", bytes=count, sha256=digest.hexdigest())
-    except (OSError, URLError, TimeoutError, ValueError):
+    except (OSError, URLError, TimeoutError, ValueError, HTTPException):
         r["transport"] = ("NO_HTTP_RESPONSE" if r["http_status"] is None
                           else "HTTP_RESPONSE_READ_FAILED")
         r["body_status"] = "READ_FAILED"
@@ -150,8 +152,11 @@ def run_command(args, timeout):
 def measure(path):
     result = {"decode_status": "NOT_DECODED", "signal": None,
               "loudness_status": "NOT_MEASURED"}
+    if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
+        result["decode_status"] = "MEDIA_TOOLS_UNAVAILABLE"
+        return result
     try:
-        info = json.loads(run_command(["ffprobe", "-v", "error", "-f", "mp3",
+        info = json.loads(run_command(["ffprobe", "-v", "error", "-protocol_whitelist", "file,pipe", "-f", "mp3",
             "-select_streams", "a:0", "-show_entries",
             "stream=codec_name,sample_rate,channels,bit_rate:format=duration,bit_rate",
             "-of", "json", str(path)], 15).stdout)
@@ -241,7 +246,9 @@ def duplicate_groups(rows):
 def main():
     source = json.loads((ROOT / INVENTORY).read_text(encoding="utf-8"))
     targets = source_targets(source)
-    version = run_command(["ffmpeg", "-version"], 10).stdout.decode("utf-8", "replace").splitlines()[0]
+    available = bool(shutil.which("ffmpeg") and shutil.which("ffprobe"))
+    version = (run_command(["ffmpeg", "-version"], 10).stdout.decode("utf-8", "replace").splitlines()[0]
+               if available else None)
     with ThreadPoolExecutor(max_workers=2) as executor:
         rows = list(executor.map(observe, targets))
     for row in rows:
@@ -252,7 +259,7 @@ def main():
         "checkout_sha": run_command(["git", "rev-parse", "HEAD"], 5).stdout.decode().strip(),
         "workflow_run_id": os.environ.get("GITHUB_RUN_ID"),
         "source_revision": REVISION, "inventory": INVENTORY, "ffmpeg_version": version,
-        "targets": len(targets),
+        "targets": len(targets), "media_tools_available": available,
         "http_200": sum(x["http_status"] == 200 for x in rows),
         "complete_reads": sum(x["body_status"] == "COMPLETE_READ" for x in rows),
         "full_decodes": sum(x["decode_status"] == "FULL_DECODE_COMPLETED" for x in rows),
