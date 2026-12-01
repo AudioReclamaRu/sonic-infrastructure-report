@@ -270,11 +270,19 @@ def validate(
             issues.append("case lacks epistemic limit: " + str(pid))
     # Scope recovered from the original project templates, not the homepage cards.
     pinned_expected = {
-        "CASE-002": ("abbyy", (35, 42), ("audio_files", "exact_reported", 214)),
+        "CASE-001": ("globus-group", (34, 42), None),
+        "CASE-002": ("abbyy", (35, 52), ("audio_files", "exact_reported", 214)),
         "CASE-003": ("braun", (31, 39), ("target_languages", "exact_reported", 6)),
+        "CASE-004": ("vnukovo", (32, 39), ("audio_tracks", "greater_than", 7000)),
+        "CASE-005": ("pegperego", (25, 31), None),
         "CASE-006": ("microsoft", (31, 38), None),
         "CASE-007": ("renessans-kredit", (31, 38), ("audio_files", "greater_than", 500)),
+        "CASE-008": ("rzhd", (31, 38), None),
+        "CASE-009": ("mercedes", (31, 37), None),
         "CASE-010": ("sberbank", (31, 38), ("audio_files", "greater_than", 1500)),
+        "CASE-011": ("nghm", (31, 41), ("episodes", "exact_reported", 29)),
+        "CASE-012": ("nizhniy-800", (31, 36), None),
+        "CASE-013": ("mbs", (31, 38), ("summary_audiobooks", "exact_reported", 48)),
         "CASE-014": ("nss", (31, 38), ("audio_files", "greater_than", 13000)),
     }
     for case_id, (slug, lines, quantity) in pinned_expected.items():
@@ -293,6 +301,77 @@ def validate(
                 "media_playback_verified", "rights_for_republication_verified"))
         ):
             issues.append("pinned project scope missing or altered: " + case_id)
+    # Visible project-stage evidence is distinct from hidden template placeholders.
+    stage_expected = {
+        "CASE-001": [[37,["casting"]],[38,["recording"]],[39,["editing"]],[40,["processing"]],[41,["legal_support"]]],
+        "CASE-002": [[47,["casting"]],[48,["translation_en"]],[49,["recording"]],[50,["editing_and_processing"]],[51,["recipient_format"]],[52,["licensed_music"]]],
+        "CASE-003": [[34,["translation","proofreading","language_monitoring"]],[35,["casting"]],[36,["recording"]],[37,["editing_and_processing"]],[38,["mix_with_video"]],[39,["rights_transfer"]]],
+        "CASE-004": [[35,["casting"]],[36,["recording"]],[37,["editing_and_processing"]],[38,["recipient_system_file_preparation"]],[39,["rights_transfer"]]],
+        "CASE-005": [[28,["scriptwriting"]],[29,["actor_casting"]],[30,["video_shooting"]],[31,["licensed_music"]]],
+        "CASE-006": [[34,["casting"]],[35,["recording"]],[36,["editing_and_processing"]],[37,["mix_with_video"]],[38,["rights_transfer"]]],
+        "CASE-007": [[34,["casting"]],[35,["recording"]],[36,["editing_and_processing"]],[37,["recipient_system_file_preparation"]],[38,["rights_transfer"]]],
+        "CASE-008": [[34,["casting"]],[35,["recording"]],[36,["editing_and_processing"]],[37,["recipient_system_file_preparation"]],[38,["rights_transfer"]]],
+        "CASE-009": [[34,["casting"]],[35,["external_studio_recording"]],[36,["editing_and_processing"]],[37,["rights_transfer"]]],
+        "CASE-010": [[34,["casting"]],[35,["recording"]],[36,["editing_and_processing"]],[37,["recipient_system_file_preparation"]],[38,["rights_transfer"]]],
+        "CASE-011": [[34,["artist_and_musician_casting"]],[35,["shooting_coordination"]],[36,["lighting"]],[37,["video_shooting"]],[38,["video_editing"]],[39,["graphics"]],[40,["production_and_postproduction"]],[41,["social_video_preparation"]]],
+        "CASE-012": [[34,["casting"]],[35,["recording"]],[36,["editing"]]],
+        "CASE-013": [[34,["identity_design_unspecified_medium"]],[35,["casting"]],[36,["recording"]],[37,["editing_and_processing"]],[38,["rights_transfer"]]],
+        "CASE-014": [[34,["casting"]],[35,["recording"]],[36,["editing_and_processing"]],[37,["recipient_system_file_preparation"]],[38,["legal_support"]]],
+    }
+    excluded_expected = {
+        "CASE-006": [["broadcast_regions",18,"Европа, Африка"]],
+        "CASE-008": [["audio_files",18,"> 1500"]],
+        "CASE-009": [["audio_files",18,"> 7 000"]],
+        "CASE-011": [["broadcast_regions",18,"Европа, Африка"]],
+        "CASE-012": [["audio_files",18,"> 1500"]],
+    }
+    quantity_expected = {
+        "CASE-002": [42],
+        "CASE-003": [14,34],
+        "CASE-004": [18,19],
+        "CASE-007": [31],
+        "CASE-010": [31],
+        "CASE-011": [14,15],
+        "CASE-013": [31],
+        "CASE-014": [31],
+    }
+    if {cid for cid, c in case_map.items() if c.get("pinned_project_evidence")} != set(pinned_expected):
+        issues.append("pinned project template coverage drift")
+    for cid, expected in stage_expected.items():
+        p = case_map.get(cid, {}).get("pinned_project_evidence", {})
+        anchors = p.get("stage_anchors", [])
+        blocked = p.get("excluded_template_literals", [])
+        quantities = p.get("quantity_anchors", [])
+        source_url = p.get("source_url", "").split("#L")[0]
+        if ([[a.get("line"), a.get("stages")] for a in anchors] != expected
+                or p.get("production_stages") != [stage for _, stages in expected for stage in stages]
+                or any(not a.get("literal") or a.get("url") != source_url + "#L" + str(a.get("line"))
+                       for a in anchors)):
+            issues.append("pinned project stage anchors drift: " + cid)
+        if ([[a.get("field"), a.get("line"), a.get("literal")] for a in blocked] != excluded_expected.get(cid, [])
+                or any(a.get("classification") != "COMMENTED_OUT_TEMPLATE_NOT_PROJECT_EVIDENCE"
+                       or a.get("url") != source_url + "#L" + str(a.get("line")) for a in blocked)):
+            issues.append("commented project placeholders promoted: " + cid)
+        if ([a.get("line") for a in quantities] != quantity_expected.get(cid, [])
+                or any(a.get("url") != source_url + "#L" + str(a.get("line")) for a in quantities)):
+            issues.append("pinned quantity anchors drift: " + cid)
+    p2 = case_map.get("CASE-002", {}).get("pinned_project_evidence", {})
+    p4 = case_map.get("CASE-004", {}).get("pinned_project_evidence", {})
+    p8 = case_map.get("CASE-008", {}).get("pinned_project_evidence", {})
+    p9 = case_map.get("CASE-009", {}).get("pinned_project_evidence", {})
+    p11 = case_map.get("CASE-011", {}).get("pinned_project_evidence", {})
+    p13 = case_map.get("CASE-013", {}).get("pinned_project_evidence", {})
+    if (p2.get("explicit_translation_targets") != ["en"]
+            or p4.get("recorded_languages") != ["ru","en","de","es","el","tr","az","mo","uz","tg","kk"]
+            or p4.get("client_letter_quantity_verified") is not False
+            or p8.get("recorded_languages") != ["ru","en"]
+            or p8.get("prepared_for_client_system") is not True
+            or p9.get("recording_location_as_published") != "BBC London"
+            or p9.get("commissioning_agency") != "BBDO Moscow"
+            or p9.get("own_branch_verified") is not False
+            or p11.get("audioguide_for_same_client_verified") is not False
+            or "identity_design_medium" not in p13 or p13["identity_design_medium"] is not None):
+        issues.append("pinned production source boundary altered")
     if (case_map.get("CASE-014", {}).get("pinned_project_evidence", {}).get("cooperation_years_reported") != 7
             or "CAP-038" in case_map.get("CASE-014", {}).get("competence_ids", [])
             or any("CAP-033" not in case_map.get(i, {}).get("competence_ids", [])
