@@ -277,6 +277,16 @@ PUBLIC_SOURCE_IDENTITIES = {
     "PSR-015": ("https://www.copyright.gov/newsnet/2024/1048.html?loclr=eanco", "HISTORICAL_POLICY_ANNOUNCEMENT"),
     "PSR-016": ("https://webstore.iec.ch/en/publication/26771", "PUBLISHER_ABSTRACT"),
     "PSR-017": ("https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html", "VERSIONED_TECHNICAL_EXPLAINER"),
+    "PSR-018": ("https://ads.spotify.com/en-US/ad-specs/audio-ad-specs/", "PLATFORM_REQUIREMENTS_HTML"),
+    "PSR-019": ("https://ads.spotify.com/en-GB/best-practices-guide/creative-audio-ads/", "PLATFORM_CREATIVE_GUIDANCE"),
+    "PSR-020": ("https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/xhtml/CFR-2025-title16-vol1-part255.html", "HISTORICAL_JURISDICTION_SPECIFIC_GUIDANCE"),
+    "PSR-021": ("https://www.w3.org/TR/speech-synthesis/", "PRIMARY_STANDARD_SELECTED_SECTIONS"),
+    "PSR-022": ("https://www.shure.com/en-US/docs/education/microphone-techniques-for-recording", "MANUFACTURER_TECHNICAL_GUIDANCE"),
+    "PSR-023": ("https://partnerhelp.netflixstudios.com/hc/en-us/articles/38234663714835-BWAV-ADM-Creation-Guidelines-for-Dubbing", "PLATFORM_TECHNICAL_GUIDANCE"),
+    "PSR-024": ("https://schema.org/OpeningHoursSpecification", "STRUCTURED_DATA_VOCABULARY"),
+    "PSR-025": ("https://globals.ieice.org/en_transactions/information/10.1093/ietisy/e88-d.11.2565/_p", "RESEARCH_ABSTRACT_ONLY"),
+    "PSR-026": ("https://tech.ebu.ch/publications/r037", "PUBLISHER_ABSTRACT"),
+    "PSR-027": ("https://docs.moodle.org/502/en/Turn_editing_on", "VERSIONED_PLATFORM_DOCUMENTATION"),
 }
 PUBLIC_REVIEW_IDS = {
     "CQ-006", "CQ-007", "CQ-021", "CQ-066", "CQ-067", "CQ-068", "CQ-069",
@@ -284,12 +294,34 @@ PUBLIC_REVIEW_IDS = {
     "CQ-112", "CQ-113", "CQ-114", "CQ-115", "CQ-117", "CQ-118", "CQ-119",
     "CQ-120", "CQ-127", "CQ-129", "CQ-130", "CQ-132", "CQ-133", "CQ-134",
     "CQ-135", "CQ-136",
+    "CQ-002", "CQ-005", "CQ-011", "CQ-013", "CQ-028", "CQ-051",
+    "CQ-055", "CQ-059", "CQ-084", "CQ-092", "CQ-110", "CQ-125",
 }
 PUBLIC_RELATIONSHIPS = {
     "TECHNICAL_REFERENCE", "RIGHTS_FRAMEWORK", "PROJECT_AND_TECHNICAL_CONTEXT",
     "TECHNICAL_AND_HISTORICAL_CONTEXT", "HISTORICAL_PRACTICE",
     "PROJECT_AND_INSTITUTIONAL_CONTEXT", "INSTITUTIONAL_EXAMPLE",
     "TECHNICAL_AND_INSTITUTIONAL_CONTEXT", "HISTORICAL_POLICY_AND_PROVENANCE",
+    "PLATFORM_SPECIFIC_CONTEXT", "HISTORICAL_LEGAL_AND_PLATFORM_CONTEXT",
+    "TECHNICAL_ANALOGY_AND_CREATIVE_CONTEXT", "MANUFACTURER_TECHNICAL_CONTEXT",
+    "RESEARCH_ANALOGY_AND_PROJECT_CONTEXT", "TECHNICAL_AND_RIGHTS_CONTEXT",
+}
+
+# The closing review's specific source/relationship combinations must not drift
+# to unrelated evidence or silently turn technical analogies into proof.
+PUBLIC_REVIEW_CLOSING_ROUTES = {
+    "CQ-002": (("PSR-018", "PSR-019"), "PLATFORM_SPECIFIC_CONTEXT"),
+    "CQ-005": (("PSR-019",), "PLATFORM_SPECIFIC_CONTEXT"),
+    "CQ-011": (("PSR-020", "PSR-018"), "HISTORICAL_LEGAL_AND_PLATFORM_CONTEXT"),
+    "CQ-013": (("PSR-021", "PSR-019"), "TECHNICAL_ANALOGY_AND_CREATIVE_CONTEXT"),
+    "CQ-028": (("PSR-022",), "MANUFACTURER_TECHNICAL_CONTEXT"),
+    "CQ-051": (("PSR-019", "PSR-021"), "TECHNICAL_ANALOGY_AND_CREATIVE_CONTEXT"),
+    "CQ-055": (("PSR-023",), "PLATFORM_SPECIFIC_CONTEXT"),
+    "CQ-059": (("PSR-024", "PSR-005"), "TECHNICAL_REFERENCE"),
+    "CQ-084": (("PSR-025", "PSR-021", "PSR-007"), "RESEARCH_ANALOGY_AND_PROJECT_CONTEXT"),
+    "CQ-092": (("PSR-026",), "TECHNICAL_REFERENCE"),
+    "CQ-110": (("PSR-027",), "PLATFORM_SPECIFIC_CONTEXT"),
+    "CQ-125": (("PSR-016", "PSR-019", "PSR-013"), "TECHNICAL_AND_RIGHTS_CONTEXT"),
 }
 
 
@@ -326,11 +358,15 @@ def public_review_context(route, data):
                 "public review application or boundary missing")
         mapped = refs(row["source_ids"], records)
         require(bool(mapped), "public review source missing")
+        if qid in PUBLIC_REVIEW_CLOSING_ROUTES:
+            require((tuple(row["source_ids"]), row["relationship"]) ==
+                    PUBLIC_REVIEW_CLOSING_ROUTES[qid],
+                    "closing public review relationship drift")
         used.update(row["source_ids"])
         edges += len(mapped)
     require(used == set(records) and review["counts"] ==
-            {"source_records": 17, "reviewed_query_contexts": 30, "source_links": 51}
-            and edges == 51, "public review coverage drift")
+            {"source_records": 27, "reviewed_query_contexts": 42, "source_links": 72}
+            and edges == 72, "public review coverage drift")
     result = {
         "status": "NO_MAPPED_PUBLIC_REVIEW_NOT_EVIDENCE_ABSENCE",
         "sources": [], "publication_allowed": False,

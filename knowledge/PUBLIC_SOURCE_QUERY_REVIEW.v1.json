@@ -251,6 +251,146 @@
       "access": "SELECTED_PUBLIC_HTML_EXTRACT",
       "live_http_revalidated": false,
       "independent_client_outcome_verified": false
+    },
+    {
+      "id": "PSR-018",
+      "title": "Spotify Ads — Audio ad specs & requirements",
+      "url": "https://ads.spotify.com/en-US/ad-specs/audio-ad-specs/",
+      "kind": "PLATFORM_REQUIREMENTS_HTML",
+      "edition": "NOT_SPECIFIED",
+      "locator": "Audio length; Script word count",
+      "observation": "Публичная спецификация различает стандартные объявления и отдельные длинные форматы, зависящие от рынка и способа размещения; длительность и рекомендованный объём текста указаны раздельно.",
+      "limit": "Требования конкретной рекламной платформы, не норматив всех станций, языков и носителей. Не обещать доступность Spotify в регионе или приёмку файла.",
+      "retrieved_on": "2026-12-01",
+      "access": "SELECTED_PUBLIC_HTML_EXTRACT",
+      "live_http_revalidated": false,
+      "independent_client_outcome_verified": false
+    },
+    {
+      "id": "PSR-019",
+      "title": "Spotify Advertising — Creative audio ads on Spotify",
+      "url": "https://ads.spotify.com/en-GB/best-practices-guide/creative-audio-ads/",
+      "kind": "PLATFORM_CREATIVE_GUIDANCE",
+      "edition": "NOT_SPECIFIED",
+      "locator": "Sections 1, 4–6, 8–10",
+      "observation": "Редакционные рекомендации платформы разделяют основное сообщение, обозначение бренда, завершение с действием, естественную подачу и недопущение конкуренции фона с голосом.",
+      "limit": "Рекомендации платформы, не универсальная психоакустическая норма. Статистика эффекта и исходные исследования здесь не проверялись; оптимальный BPM и эффективность для торговой сети не установлены.",
+      "retrieved_on": "2026-12-01",
+      "access": "SELECTED_PUBLIC_HTML_EXTRACT",
+      "live_http_revalidated": false,
+      "independent_client_outcome_verified": false
+    },
+    {
+      "id": "PSR-020",
+      "title": "16 CFR Part 255 (2025 edition) — Guides Concerning the Use of Endorsements and Testimonials in Advertising",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/xhtml/CFR-2025-title16-vol1-part255.html",
+      "kind": "HISTORICAL_JURISDICTION_SPECIFIC_GUIDANCE",
+      "edition": "2025",
+      "locator": "§255.0(f), clear and conspicuous",
+      "observation": "В американском руководстве об endorsement-рекламе слышимость и понятность оговорки рассматриваются через громкость, скорость и ритм подачи.",
+      "limit": "Историческая редакция 2025 года для отдельной области регулирования США. Не российская правовая норма, не проверка действующего закона, не разрешение сокращать обязательную оговорку.",
+      "retrieved_on": "2026-12-01",
+      "access": "SELECTED_PUBLIC_HTML_EXTRACT",
+      "live_http_revalidated": false,
+      "independent_client_outcome_verified": false
+    },
+    {
+      "id": "PSR-021",
+      "title": "W3C Speech Synthesis Markup Language (SSML) 1.1",
+      "url": "https://www.w3.org/TR/speech-synthesis/",
+      "kind": "PRIMARY_STANDARD_SELECTED_SECTIONS",
+      "edition": "2010-09-07",
+      "locator": "Prosody analysis; §3.2.2–3.2.4",
+      "observation": "Спецификация синтеза различает смысловые акценты, паузы, высоту и темп; реализация акцента зависит от языка и голоса.",
+      "limit": "Стандарт синтеза речи, не протокол режиссуры человеческого голоса и не измерение эмоций, доверия или продаж. Не подтверждает наличие синтеза или клонирования у студии.",
+      "retrieved_on": "2026-12-01",
+      "access": "SELECTED_PUBLIC_HTML_EXTRACT",
+      "live_http_revalidated": false,
+      "independent_client_outcome_verified": false
+    },
+    {
+      "id": "PSR-022",
+      "title": "Shure — Microphone Techniques for Recording",
+      "url": "https://www.shure.com/en-US/docs/education/microphone-techniques-for-recording",
+      "kind": "MANUFACTURER_TECHNICAL_GUIDANCE",
+      "edition": "NOT_SPECIFIED",
+      "locator": "Vocals / Microphone Positioning",
+      "observation": "Руководство производителя обсуждает воздушные удары от согласных и предлагает выбирать положение микрофона вне прямой оси или применять поп-фильтр.",
+      "limit": "Не независимый сравнительный эксперимент. Оптимальная геометрия зависит от капсюля, исполнителя, задачи и комнаты; не гарантирует устранение всех дефектов.",
+      "retrieved_on": "2026-12-01",
+      "access": "SELECTED_PUBLIC_HTML_EXTRACT",
+      "live_http_revalidated": false,
+      "independent_client_outcome_verified": false
+    },
+    {
+      "id": "PSR-023",
+      "title": "Netflix — BWAV ADM Creation Guidelines for Dubbing",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/38234663714835-BWAV-ADM-Creation-Guidelines-for-Dubbing",
+      "kind": "PLATFORM_TECHNICAL_GUIDANCE",
+      "edition": "2025-08-06",
+      "locator": "Introduction; Getting Started With ADM Rendering",
+      "observation": "Документ описывает разделение диалога и M&E для определённого формата сдачи и рекомендует экспорт компонентов из сессии с контролем полноты итогового сведения.",
+      "limit": "Пример конкретного процесса Netflix, не универсальная комплектация заказа, не доказательство наличия оригинальных stems у клиента или возможности точного разделения готового микса.",
+      "retrieved_on": "2026-12-01",
+      "access": "SELECTED_PUBLIC_HTML_EXTRACT",
+      "live_http_revalidated": false,
+      "independent_client_outcome_verified": false
+    },
+    {
+      "id": "PSR-024",
+      "title": "Schema.org — OpeningHoursSpecification",
+      "url": "https://schema.org/OpeningHoursSpecification",
+      "kind": "STRUCTURED_DATA_VOCABULARY",
+      "edition": "NOT_SPECIFIED",
+      "locator": "opens; closes; dayOfWeek; validFrom; validThrough; specialOpeningHoursSpecification",
+      "observation": "Словарь структурированных данных отделяет расписание от периода его действия и допускает специальные часы, переопределяющие обычные.",
+      "limit": "Схема представления информации, не источник реальных часов работы и не стандарт АТС. Праздники, часовой пояс, фактическое исполнение и обновления требуют проверки владельцем.",
+      "retrieved_on": "2026-12-01",
+      "access": "SELECTED_PUBLIC_HTML_EXTRACT",
+      "live_http_revalidated": false,
+      "independent_client_outcome_verified": false
+    },
+    {
+      "id": "PSR-025",
+      "title": "Mizutani & Kagoshima — Concatenative Speech Synthesis Based on the Plural Unit Selection and Fusion Method",
+      "url": "https://globals.ieice.org/en_transactions/information/10.1093/ietisy/e88-d.11.2565/_p",
+      "kind": "RESEARCH_ABSTRACT_ONLY",
+      "edition": "2005-11-01",
+      "locator": "Abstract; DOI 10.1093/ietisy/e88-d.11.2565",
+      "observation": "Абстракт исследования описывает разрывы звучания при неудачном подборе записанных речевых сегментов и зависимость качества от согласованности записей.",
+      "limit": "Прочитан абстракт, не полный текст и не воспроизведённый эксперимент. Конкатенативный синтез — аналогия к монтажу объявлений; не доказательство дефекта конкретной PA-системы или обязательности данного алгоритма.",
+      "retrieved_on": "2026-12-01",
+      "access": "SELECTED_PUBLIC_HTML_EXTRACT",
+      "live_http_revalidated": false,
+      "independent_client_outcome_verified": false
+    },
+    {
+      "id": "PSR-026",
+      "title": "EBU R 037 — Relative timing of sound and vision components of a tv signal",
+      "url": "https://tech.ebu.ch/publications/r037",
+      "kind": "PUBLISHER_ABSTRACT",
+      "edition": "2007-02-27",
+      "locator": "Description of recommendation",
+      "observation": "Карточка EBU выделяет контроль относительного времени аудио и изображения по этапам телевизионного производственного тракта и на выходе для вещания.",
+      "limit": "Прочитана HTML-карточка, не полный PDF. Не переносить допуски на произвольное видео, не устанавливать причину рассинхронизации без исходников и не обещать исправление пресетом.",
+      "retrieved_on": "2026-12-01",
+      "access": "SELECTED_PUBLIC_HTML_EXTRACT",
+      "live_http_revalidated": false,
+      "independent_client_outcome_verified": false
+    },
+    {
+      "id": "PSR-027",
+      "title": "MoodleDocs 5.2 — Course homepage",
+      "url": "https://docs.moodle.org/502/en/Turn_editing_on",
+      "kind": "VERSIONED_PLATFORM_DOCUMENTATION",
+      "edition": "VERSION_5.2",
+      "locator": "Activities and resources; Add activities and resources; Change availability",
+      "observation": "Документация описывает отдельные ресурсы курса, их добавление, изменение доступности и операции с разделами; обновление контента связано с действиями в самой LMS.",
+      "limit": "Описание версии Moodle, не подтверждение обновления конкретного курса, не универсальный API, не требование к составу manifest или версиям студийного файла.",
+      "retrieved_on": "2026-12-01",
+      "access": "SELECTED_PUBLIC_HTML_EXTRACT",
+      "live_http_revalidated": false,
+      "independent_client_outcome_verified": false
     }
   ],
   "routes": [
@@ -574,12 +714,141 @@
       "relationship": "RIGHTS_FRAMEWORK",
       "application": "Включить в чек-лист разрешения на публикацию и отдельный контроль происхождения файла.",
       "limit": "Не считать права на текст, музыку или фонограмму разрешением упоминать клиента; метки происхождения не доказывают правовую чистоту."
+    },
+    {
+      "query_id": "CQ-002",
+      "answer_id": "BRS-CQ-002",
+      "source_ids": [
+        "PSR-018",
+        "PSR-019"
+      ],
+      "relationship": "PLATFORM_SPECIFIC_CONTEXT",
+      "application": "Уточнить профиль размещения и допустимую длительность; измерять итоговый ролик с реальными паузами и фоном, а не только число слов.",
+      "limit": "Платформенная рекомендация не является универсальным нормативом длительности или скорости чтения."
+    },
+    {
+      "query_id": "CQ-005",
+      "answer_id": "BRS-CQ-005",
+      "source_ids": [
+        "PSR-019"
+      ],
+      "relationship": "PLATFORM_SPECIFIC_CONTEXT",
+      "application": "Проверить, остаются ли бренд, предложение и предусмотренное действие различимыми после финального микса; рекомендации Spotify дают контекст структуры рекламного сообщения.",
+      "limit": "Не выводить гарантированный recall или необходимость конкретной музыкальной концовки; пэкшот как отдельная часть здесь не исследовался."
+    },
+    {
+      "query_id": "CQ-011",
+      "answer_id": "BRS-CQ-011",
+      "source_ids": [
+        "PSR-020",
+        "PSR-018"
+      ],
+      "relationship": "HISTORICAL_LEGAL_AND_PLATFORM_CONTEXT",
+      "application": "Использовать слышимость и понятность как контроль записи согласованной оговорки; при конфликте с хронометражем вернуть сценарий ответственному за содержание и правовую проверку.",
+      "limit": "Не считать руководство США 2025 года действующим российским законом. Площадка не определяет, какая формулировка обязательна; юридический допуск отсутствует."
+    },
+    {
+      "query_id": "CQ-013",
+      "answer_id": "BRS-CQ-013",
+      "source_ids": [
+        "PSR-021",
+        "PSR-019"
+      ],
+      "relationship": "TECHNICAL_ANALOGY_AND_CREATIVE_CONTEXT",
+      "application": "При сравнении человеческих дублей раздельно фиксировать акценты, высоту, паузы, темп и режиссёрскую задачу.",
+      "limit": "SSML относится к синтезу, Spotify — к своей рекламе. Никакой результат человеческого кастинга, эмоция или коммерческий эффект не доказаны."
+    },
+    {
+      "query_id": "CQ-028",
+      "answer_id": "VMK-CQ-028",
+      "source_ids": [
+        "PSR-022"
+      ],
+      "relationship": "MANUFACTURER_TECHNICAL_CONTEXT",
+      "application": "Сопоставить тестовые записи с поп-фильтром и изменением оси микрофона, прослушать проблемные согласные до обработки.",
+      "limit": "Не назначать универсальную дистанцию или гарантированное устранение взрывных согласных."
+    },
+    {
+      "query_id": "CQ-051",
+      "answer_id": "SMR-CQ-051",
+      "source_ids": [
+        "PSR-019",
+        "PSR-021"
+      ],
+      "relationship": "TECHNICAL_ANALOGY_AND_CREATIVE_CONTEXT",
+      "application": "Сопоставить музыкальные акценты со смысловыми ударениями и паузами речи; прослушать несколько вариантов с одним текстом и сопоставимым уровнем.",
+      "limit": "Источники не содержат проверки оптимального BPM для рекламы. Не выдавать предложенный контроль за эксперимент о музыкальном темпе."
+    },
+    {
+      "query_id": "CQ-055",
+      "answer_id": "SMR-CQ-055",
+      "source_ids": [
+        "PSR-023"
+      ],
+      "relationship": "PLATFORM_SPECIFIC_CONTEXT",
+      "application": "На примере разделения компонентов в локализации согласовать перечень требуемых дорожек и проверить их совместное звучание с мастером.",
+      "limit": "Не путать M&E со всеми stems проекта; не считать исходные дорожки восстановимыми из любого стереомикса."
+    },
+    {
+      "query_id": "CQ-059",
+      "answer_id": "IVR-CQ-059",
+      "source_ids": [
+        "PSR-024",
+        "PSR-005"
+      ],
+      "relationship": "TECHNICAL_REFERENCE",
+      "application": "Согласовать текст часов работы, период действия, исключения и ответственного за обновление; отдельно определить состояние IVR.",
+      "limit": "Schema.org не задаёт реальные часы, VoiceXML не доказывает интеграцию. Не обещать автоматическую актуализацию."
+    },
+    {
+      "query_id": "CQ-084",
+      "answer_id": "LPA-CQ-084",
+      "source_ids": [
+        "PSR-025",
+        "PSR-021",
+        "PSR-007"
+      ],
+      "relationship": "RESEARCH_ANALOGY_AND_PROJECT_CONTEXT",
+      "application": "Использовать риск несовпадения речевых сегментов как основание прослушать собранные цепочки и сравнить с цельными репликами; исторический кейс даёт контекст масштаба производства.",
+      "limit": "Работа о синтезе не является испытанием пассажирского информирования; число треков не подтверждает качество стыков или инженерную приёмку."
+    },
+    {
+      "query_id": "CQ-092",
+      "answer_id": "CVA-CQ-092",
+      "source_ids": [
+        "PSR-026"
+      ],
+      "relationship": "TECHNICAL_REFERENCE",
+      "application": "Измерять относительное время звука и изображения на исходном материале, монтажной шкале и экспортированном файле.",
+      "limit": "Карточка вещательной рекомендации не определяет причину сбоя. Полный текст и допуски не исследованы; необходимы конкретные файлы."
+    },
+    {
+      "query_id": "CQ-110",
+      "answer_id": "EMR-CQ-110",
+      "source_ids": [
+        "PSR-027"
+      ],
+      "relationship": "PLATFORM_SPECIFIC_CONTEXT",
+      "application": "Разделить версионирование сценария и файлов студии от замены ресурса и проверки доступности в LMS.",
+      "limit": "Платформенная документация не подтверждает автоматическую интеграцию, сохранение прогресса учащихся или успешное обновление конкретного курса."
+    },
+    {
+      "query_id": "CQ-125",
+      "answer_id": "EMR-CQ-125",
+      "source_ids": [
+        "PSR-016",
+        "PSR-019",
+        "PSR-013"
+      ],
+      "relationship": "TECHNICAL_AND_RIGHTS_CONTEXT",
+      "application": "Отдельно оценить разборчивость на месте, соответствие утверждённому стилю бренда и документированные условия использования записей и обновлений.",
+      "limit": "IEC — открытый абстракт, Spotify — рекомендация для рекламы, WPPT — международная рамка. Нет полевых измерений, доказанной эффективности тембра или правовой проверки конкретного договора."
     }
   ],
   "counts": {
-    "source_records": 17,
-    "reviewed_query_contexts": 30,
-    "source_links": 51
+    "source_records": 27,
+    "reviewed_query_contexts": 42,
+    "source_links": 72
   },
   "selection": "Remaining CQ gaps in previous editorial, professional and psychoacoustic layers; contextual review, not independent proof of all answers."
 }
