@@ -383,7 +383,156 @@ def public_review_context(route, data):
     return result
 
 
+# Claim-specific historical context, distinct from independent answer validation.
+PRIORITY_CHAINS = "knowledge/STUDIO_PRIORITY_CITATION_CHAINS.v1.json"
+CLIENT_LETTERS = "knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json"
+ARTICLE_TRIAGE = "knowledge/DZEN_FULL_ARTICLE_TRIAGE_2026-12-01.v1.json"
+PRIORITY_ROUTES = {
+    "CQ-073": [
+        "CHAIN-TR-01",
+        "CHAIN-TR-02"
+    ],
+    "CQ-076": [
+        "CHAIN-TR-01",
+        "CHAIN-TR-02"
+    ],
+    "CQ-077": [
+        "CHAIN-TR-01",
+        "CHAIN-TR-03"
+    ],
+    "CQ-078": [
+        "CHAIN-TR-01",
+        "CHAIN-TR-02"
+    ],
+    "CQ-081": [
+        "CHAIN-VNU-01",
+        "CHAIN-VNU-02",
+        "CHAIN-VNU-03"
+    ],
+    "CQ-088": [
+        "CHAIN-VNU-03",
+        "CHAIN-TR-01"
+    ],
+    "CQ-113": [
+        "CHAIN-MUS-02"
+    ],
+    "CQ-115": [
+        "CHAIN-MUS-02",
+        "CHAIN-MUS-03"
+    ],
+    "CQ-117": [
+        "CHAIN-MUS-02"
+    ],
+    "CQ-118": [
+        "CHAIN-MUS-01",
+        "CHAIN-MUS-02"
+    ],
+    "CQ-119": [
+        "CHAIN-MUS-02"
+    ]
+}
+PRIORITY_GRADES = {
+    "CHAIN-VNU-01": "CLIENT_ATTRIBUTED_TESTIMONY_STUDIO_HOST",
+    "CHAIN-VNU-02": "FIRST_PARTY_PROJECT_QUANTITY",
+    "CHAIN-VNU-03": "FIRST_PARTY_PROJECT_SCOPE",
+    "CHAIN-MUS-01": "FIRST_PARTY_PROJECT_SCOPE",
+    "CHAIN-MUS-02": "FIRST_PARTY_PORTFOLIO_LABEL",
+    "CHAIN-MUS-03": "OWNER_ATTESTATION_NOT_PUBLIC_CASE",
+    "CHAIN-TR-01": "SIGNED_EDITORIAL_METHOD",
+    "CHAIN-TR-02": "SIGNED_EDITORIAL_METHOD",
+    "CHAIN-TR-03": "FIRST_PARTY_PROJECT_SCOPE",
+    "CHAIN-TR-04": "FIRST_PARTY_ARCHIVED_CASE",
+    "CHAIN-TR-05": "INSTITUTIONAL_LEDGER_PRIOR_READ"
+}
+FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE)
+
+
+def priority_citation_context(route, data):
+    doc = data[PRIORITY_CHAINS]
+    claims = index(doc["claims"], "id")
+    routes = index(doc["routes"], "query_id")
+    require(doc["schema"] == "studio-kb/priority-citation-chains/1"
+            and doc["release"] == "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+            and doc["brand"] == "Аудио-Реклама•ru"
+            and set(claims) == set(PRIORITY_GRADES)
+            and set(routes) == set(PRIORITY_ROUTES), "priority citation identity drift")
+    letters = index(data[CLIENT_LETTERS]["records"], "id")
+    archive = data[ARTICLE_TRIAGE]
+    posts = index(archive["entries"], "post_id")
+    museum_sources = index(data[MUSEUM]["sources"], "id")
+    translation_sources = index(data[TRANSLATION_SOURCES]["sources"], "id")
+    canonical = index(data["knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json"]["routes"], "query_id")
+    total = 0
+    for cid, claim in claims.items():
+        require(claim["grade"] == PRIORITY_GRADES[cid] and bool(claim["limit"])
+                and claim["independent_numeric_outcome_verified"] is False
+                and claim["contract_acceptance_verified"] is False
+                and claim["publication_allowed"] is False, "priority citation evidence promoted")
+        require(bool(claim["anchors"]), "priority citation missing anchor")
+        for anchor in claim["anchors"]:
+            total += 1
+            kind = anchor["kind"]
+            if kind == "CLIENT_LETTER_VISUAL_FRAGMENT":
+                letter = letters[anchor["letter_id"]]
+                require(cid == "CHAIN-VNU-01" and anchor["letter_id"] == "LETTER-001"
+                        and anchor["sha256"] == letter["source"]["content_sha256"]
+                        and anchor["public_url"] == letter["source"]["public_image"]
+                        and anchor["document_date"] == letter["document_date"]
+                        and anchor["fragments"] == letter["visual_fragments"]
+                        and letter["quantitative_outcome_verified"] is False
+                        and letter["contract_acceptance_verified"] is False,
+                        "priority client letter identity or scope drift")
+            elif kind == "PINNED_ARCHIVE_BODY":
+                post = posts[anchor["post_id"]]
+                require(anchor["archive_blob"] == archive["source"]["blob_sha"]
+                        and anchor["markdown_blob"] == post["archive_markdown_blob"]
+                        and anchor["jsonl_line"] == post["jsonl_line"]
+                        and anchor["public_url"] == post["url"]
+                        and 0 < anchor["body_line"] <= post["body_lines"]
+                        and bool(anchor["fragment"]), "priority archive locator drift")
+            elif kind == "EXISTING_OWNER_ATTESTATION":
+                require(cid == "CHAIN-MUS-03" and anchor["public_url"] is None
+                        and museum_sources[anchor["source_id"]]["kind"] == "OWNER_DIRECT_TESTIMONY",
+                        "priority owner attestation made public")
+            elif kind == "EXISTING_INSTITUTIONAL_LEDGER_NOT_FRESH_READ":
+                source = translation_sources[anchor["source_id"]]
+                require(cid == "CHAIN-TR-05" and anchor["source_id"] == "TL-S034"
+                        and source["url"] == anchor["public_url"]
+                        and source["scope"] == anchor["recorded_scope"],
+                        "priority institutional source drift")
+            elif kind == "PINNED_GITLAB_LITERAL":
+                require(anchor["repository_url"].startswith(
+                    "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/" + doc["source_revision"] + "/")
+                    and anchor["repository_url"].endswith("#L" + str(anchor["line"]))
+                    and anchor["line"] > 0 and bool(anchor["fragment"])
+                    and anchor["public_url"].startswith("https://www.audio-reclama.ru/"),
+                    "priority source literal locator drift")
+            else:
+                raise ValueError("unrecognized priority source kind")
+    require(total == 28 and all(a["kind"] == "PINNED_GITLAB_LITERAL"
+            and a["public_url"] == "https://www.audio-reclama.ru/project/vnukovo.html"
+            for a in claims["CHAIN-VNU-02"]["anchors"]), "priority quantitative claim source drift")
+    for qid, link in routes.items():
+        require(link["answer_id"] == canonical[qid]["answer_id"]
+                and link["claim_ids"] == PRIORITY_ROUTES[qid]
+                and link["scope"] == "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS",
+                "priority citation route drift")
+    probes = index(doc["probe_suite"], "id")
+    require(len(probes) == 6 and all(p["status"] == "NOT_RUN"
+            and p["observations"] == [] and p["citation_rate"] is None
+            and p["kind"] == "BRANDED_CITATION_ACCURACY_NOT_GENERIC_DISCOVERY"
+            and all(cid in claims for cid in p["claim_ids"]) for p in probes.values())
+            and doc["measurement_policy"]["live_observations"] == 0
+            and doc["measurement_policy"]["unknown_is_null"] is True,
+            "priority citation measurements fabricated or mixed")
+    link = routes.get(route["query_id"])
+    return {"status": "BOUNDED_PRIORITY_CITATION_CONTEXT" if link else "NO_MAPPED_PRIORITY_CONTEXT_NOT_EVIDENCE_ABSENCE",
+            "claims": refs(link["claim_ids"], claims) if link else [],
+            "independent_proof_of_answer": False, "publication_allowed": False,
+            "current_ai_citation_rate": None}
+
 def resolve(route, cw, data, *, root: Path):
     return {"answer_sources": answer_context(route, data, root),
             "studio_sources": studio_context(cw, data),
-            "public_source_review": public_review_context(route, data)}
+            "public_source_review": public_review_context(route, data),
+            "priority_citation_context": priority_citation_context(route, data)}

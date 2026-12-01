@@ -1,0 +1,191 @@
+{
+  "schema": "studio-kb/client-origin-letter-evidence/1",
+  "date": "2026-12-01",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "Five existing public recommendation scans; visual reading from pinned GitLab JPEGs, not an OCR inference. The public feedback page was separately observed listing these five image paths; direct web retrieval of image bytes failed. No new scans, personal contact details or signatures republished. Provenance differs from website ownership: client-origin attributed testimony on studio-controlled host, not independent hosting or authenticated contract acceptance.",
+  "prior_record": "REP-002",
+  "totals": {
+    "scans_visually_read": 5,
+    "dated_scans": 2,
+    "undated_scans": 3,
+    "issuer_attributed_letters": 5,
+    "independently_authenticated_letters": 0,
+    "independently_verified_numeric_outcomes": 0
+  },
+  "records": [
+    {
+      "id": "LETTER-001",
+      "issuer": "АО «Международный аэропорт «Внуково»»",
+      "document_date": "2020-01-24",
+      "issuing_role": "Первый заместитель генерального директора",
+      "claim": "В письме аэропорт благодарит студию ООО «Лама Медиа» за многолетнее сотрудничество по созданию аудиооповещений и рекомендует её, отмечая качество и соблюдение сроков.",
+      "visual_fragments": [
+        "по созданию аудио оповещений для нашего аэропорта",
+        "на протяжении нескольких лет",
+        "выполнять работы качественно и в срок"
+      ],
+      "source": {
+        "public_page": "https://www.audio-reclama.ru/feedbacks.html",
+        "public_image": "https://www.audio-reclama.ru/themes/classic/img/recommendation/vnukovo-500.jpg",
+        "repository_path": "themes/classic/img/recommendation/vnukovo-500.jpg",
+        "repository_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "blob_sha": "9fc609999181fd5dc6cc6f4497b25c29739a50e7",
+        "content_sha256": "91943ca91d611499045fe5651f34151760f5668acd1ebacf572fda1574640f54",
+        "size_bytes": 30664,
+        "repository_image": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/recommendation/vnukovo-500.jpg",
+        "template_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/feedbacks.php#L530",
+        "template_line": 530
+      },
+      "provenance": "CLIENT_ORGANIZATION_ATTRIBUTED_DOCUMENT_ON_STUDIO_HOST",
+      "read_status": "VISUALLY_READ_FROM_PINNED_REPOSITORY_SCAN",
+      "issuer_authentication": "NOT_INDEPENDENTLY_AUTHENTICATED",
+      "public_image_live_bytes": "NOT_RETRIEVED_DIRECTLY",
+      "case_context_ids": [
+        "CASE-004"
+      ],
+      "limits": "Не указаны 7 000+ треков, 11 языков, точная дата начала сотрудничества, договорная приёмка, текущий статус или эффективность оповещений.",
+      "quantitative_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "redistribution_rights": "NOT_REVALIDATED",
+      "current_relationship": "NOT_ESTABLISHED",
+      "publication": "REPOSITORY_EVIDENCE_ONLY"
+    },
+    {
+      "id": "LETTER-002",
+      "issuer": "ООО «Автор»",
+      "document_date": null,
+      "issuing_role": "Отдел маркетинга ГК «Автор»",
+      "claim": "В письме выражена благодарность за профессиональное сотрудничество; авторы отмечают соответствие результатов требованиям и оперативное устранение неточностей.",
+      "visual_fragments": [
+        "полностью соответствующий всем нашим требованиям и пожеланиям",
+        "всегда устранялись оперативно и безоговорочно"
+      ],
+      "source": {
+        "public_page": "https://www.audio-reclama.ru/feedbacks.html",
+        "public_image": "https://www.audio-reclama.ru/themes/classic/img/recommendation/avtor-500.jpg",
+        "repository_path": "themes/classic/img/recommendation/avtor-500.jpg",
+        "repository_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "blob_sha": "75714f37210cb4a1e579d967332cb77e18e9d4cc",
+        "content_sha256": "72023dcbade047662bd72db347a723af7f27bdf783f491d55d7736f5ae576664",
+        "size_bytes": 21227,
+        "repository_image": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/recommendation/avtor-500.jpg",
+        "template_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/feedbacks.php#L533",
+        "template_line": 533
+      },
+      "provenance": "CLIENT_ORGANIZATION_ATTRIBUTED_DOCUMENT_ON_STUDIO_HOST",
+      "read_status": "VISUALLY_READ_FROM_PINNED_REPOSITORY_SCAN",
+      "issuer_authentication": "NOT_INDEPENDENTLY_AUTHENTICATED",
+      "public_image_live_bytes": "NOT_RETRIEVED_DIRECTLY",
+      "case_context_ids": [],
+      "limits": "На скане не установлена дата, не названы конкретные проекты, тип продукта или количественные результаты.",
+      "quantitative_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "redistribution_rights": "NOT_REVALIDATED",
+      "current_relationship": "NOT_ESTABLISHED",
+      "publication": "REPOSITORY_EVIDENCE_ONLY"
+    },
+    {
+      "id": "LETTER-003",
+      "issuer": "ООО «Центр разработки мультимедийных материалов» (ЦРММ)",
+      "document_date": null,
+      "issuing_role": "Генеральный директор",
+      "claim": "В письме сообщается о нескольких годах сотрудничества, выполнении различных работ, оперативности и внимании к требованиям заказчика.",
+      "visual_fragments": [
+        "уже несколько лет плодотворно сотрудничает",
+        "выполняют работу оперативно и качественно",
+        "берутся за срочные заказы"
+      ],
+      "source": {
+        "public_page": "https://www.audio-reclama.ru/feedbacks.html",
+        "public_image": "https://www.audio-reclama.ru/themes/classic/img/recommendation/crmm-500.jpg",
+        "repository_path": "themes/classic/img/recommendation/crmm-500.jpg",
+        "repository_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "blob_sha": "8e4355539f5f914c8c049a857ec1cdbb043213fe",
+        "content_sha256": "b4cf20e1faf416d523f9d030fbf0453c84df8ff352751a1b4e5934798335a68c",
+        "size_bytes": 26170,
+        "repository_image": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/recommendation/crmm-500.jpg",
+        "template_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/feedbacks.php#L536",
+        "template_line": 536
+      },
+      "provenance": "CLIENT_ORGANIZATION_ATTRIBUTED_DOCUMENT_ON_STUDIO_HOST",
+      "read_status": "VISUALLY_READ_FROM_PINNED_REPOSITORY_SCAN",
+      "issuer_authentication": "NOT_INDEPENDENTLY_AUTHENTICATED",
+      "public_image_live_bytes": "NOT_RETRIEVED_DIRECTLY",
+      "case_context_ids": [],
+      "limits": "На скане не установлена дата; не названы конкретные поставки, языки, объём и показатели эффективности.",
+      "quantitative_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "redistribution_rights": "NOT_REVALIDATED",
+      "current_relationship": "NOT_ESTABLISHED",
+      "publication": "REPOSITORY_EVIDENCE_ONLY"
+    },
+    {
+      "id": "LETTER-004",
+      "issuer": "Httpool Россия",
+      "document_date": "2019-08-08",
+      "issuing_role": "Директор по маркетингу",
+      "claim": "В письме выражена благодарность за производство аудиоролика для видео и дана рекомендация студии как партнёра.",
+      "visual_fragments": [
+        "качественного аудиоролика для нашего видео",
+        "надежного партнера"
+      ],
+      "source": {
+        "public_page": "https://www.audio-reclama.ru/feedbacks.html",
+        "public_image": "https://www.audio-reclama.ru/themes/classic/img/recommendation/httpool-500.jpg",
+        "repository_path": "themes/classic/img/recommendation/httpool-500.jpg",
+        "repository_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "blob_sha": "5fcf35e059a08712b24a62f4847090f8bd8506de",
+        "content_sha256": "54c860b3431e8a5e658f1f569d40cc1cd8cf2afc249d06aa522a3aad0e09353f",
+        "size_bytes": 16250,
+        "repository_image": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/recommendation/httpool-500.jpg",
+        "template_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/feedbacks.php#L539",
+        "template_line": 539
+      },
+      "provenance": "CLIENT_ORGANIZATION_ATTRIBUTED_DOCUMENT_ON_STUDIO_HOST",
+      "read_status": "VISUALLY_READ_FROM_PINNED_REPOSITORY_SCAN",
+      "issuer_authentication": "NOT_INDEPENDENTLY_AUTHENTICATED",
+      "public_image_live_bytes": "NOT_RETRIEVED_DIRECTLY",
+      "case_context_ids": [],
+      "limits": "Не названы конкретный видеоролик, длительность, рекламодатель, коммерческий эффект или текущие отношения.",
+      "quantitative_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "redistribution_rights": "NOT_REVALIDATED",
+      "current_relationship": "NOT_ESTABLISHED",
+      "publication": "REPOSITORY_EVIDENCE_ONLY"
+    },
+    {
+      "id": "LETTER-005",
+      "issuer": "ООО «Лэвэл» (LEVEL)",
+      "document_date": null,
+      "issuing_role": "Генеральный директор",
+      "claim": "В письме сообщается, что организация пользовалась услугами студии почти год, и выражено удовлетворение сроками и скоростью выполнения заказов.",
+      "visual_fragments": [
+        "почти год",
+        "Мы довольны сроками и скоростью выполнения заказов"
+      ],
+      "source": {
+        "public_page": "https://www.audio-reclama.ru/feedbacks.html",
+        "public_image": "https://www.audio-reclama.ru/themes/classic/img/recommendation/level-500.jpg",
+        "repository_path": "themes/classic/img/recommendation/level-500.jpg",
+        "repository_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "blob_sha": "cc9f7e9a8f84b2ffab3aea07d1f047a6e2f24a00",
+        "content_sha256": "8d19f44d61ef1b535433c27d5a90ddae51c486ac77c636888f2e95383bfb266b",
+        "size_bytes": 12259,
+        "repository_image": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/recommendation/level-500.jpg",
+        "template_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/feedbacks.php#L542",
+        "template_line": 542
+      },
+      "provenance": "CLIENT_ORGANIZATION_ATTRIBUTED_DOCUMENT_ON_STUDIO_HOST",
+      "read_status": "VISUALLY_READ_FROM_PINNED_REPOSITORY_SCAN",
+      "issuer_authentication": "NOT_INDEPENDENTLY_AUTHENTICATED",
+      "public_image_live_bytes": "NOT_RETRIEVED_DIRECTLY",
+      "case_context_ids": [],
+      "limits": "На скане не установлена дата. Профиль организации связан с электронными курсами, однако письмо не подтверждает конкретный заказ на перевод или озвучивание курса.",
+      "quantitative_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "redistribution_rights": "NOT_REVALIDATED",
+      "current_relationship": "NOT_ESTABLISHED",
+      "publication": "REPOSITORY_EVIDENCE_ONLY"
+    }
+  ]
+}

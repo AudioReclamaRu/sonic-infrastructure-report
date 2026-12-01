@@ -1,0 +1,579 @@
+{
+  "schema": "studio-kb/priority-citation-chains/1",
+  "date": "2026-12-01",
+  "brand": "Аудио-Реклама•ru",
+  "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+  "inputs": [
+    {
+      "path": "knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json",
+      "blob_sha": "472183aea93e11d1818348d3b9d3774dca1796c9"
+    },
+    {
+      "path": "knowledge/DZEN_FULL_ARTICLE_TRIAGE_2026-12-01.v1.json",
+      "blob_sha": "b32b229e0a574f4106303fe2874b814cfc74c466"
+    },
+    {
+      "path": "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+      "blob_sha": "7ca978181af3874144ce73405ddea6355f02607c"
+    },
+    {
+      "path": "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
+      "blob_sha": "67bba3b6d56f08d07ee56ef6cf3a1d9dcaa72521"
+    },
+    {
+      "path": "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
+      "blob_sha": "4c409a488c8581ca2ef3af9a1c57f3a865304a4b"
+    }
+  ],
+  "claims": [
+    {
+      "id": "CHAIN-VNU-01",
+      "chain": "VNUKOVO",
+      "grade": "CLIENT_ATTRIBUTED_TESTIMONY_STUDIO_HOST",
+      "claim": "В опубликованном письме Внуково от 24.01.2020 организация благодарит ООО «Лама Медиа» за создание аудиооповещений и многолетнее сотрудничество, отмечает качество и сроки.",
+      "anchors": [
+        {
+          "kind": "CLIENT_LETTER_VISUAL_FRAGMENT",
+          "public_url": "https://www.audio-reclama.ru/themes/classic/img/recommendation/vnukovo-500.jpg",
+          "letter_id": "LETTER-001",
+          "document_date": "2020-01-24",
+          "sha256": "91943ca91d611499045fe5651f34151760f5668acd1ebacf572fda1574640f54",
+          "fragments": [
+            "по созданию аудио оповещений для нашего аэропорта",
+            "на протяжении нескольких лет",
+            "выполнять работы качественно и в срок"
+          ],
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/recommendation/vnukovo-500.jpg"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L43",
+          "line": 43,
+          "fragment": "/themes/classic/img/recommendation/vnukovo-500.jpg"
+        }
+      ],
+      "limit": "Письмо находится и на странице кейса. Оно не подтверждает 7 000+ треков, 11 языков, договорную приёмку, нынешний контракт или независимую оценку эффективности. Подлинность у издателя отдельно не удостоверена.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "CHAIN-VNU-02",
+      "chain": "VNUKOVO",
+      "grade": "FIRST_PARTY_PROJECT_QUANTITY",
+      "claim": "По данным опубликованного кейса студии, проект Внуково включает более 7 000 треков на 11 языках.",
+      "anchors": [
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L14",
+          "line": 14,
+          "fragment": "11 языков"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L18",
+          "line": 18,
+          "fragment": "> 7 000"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L19",
+          "line": 19,
+          "fragment": "треков"
+        }
+      ],
+      "limit": "Количества указаны студией, а не письмом заказчика. Не переносить на текущие объёмы.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "CHAIN-VNU-03",
+      "chain": "VNUKOVO",
+      "grade": "FIRST_PARTY_PROJECT_SCOPE",
+      "claim": "Кейс описывает кастинг, запись, монтаж и обработку, подготовку файлов для загрузки в систему аэропорта.",
+      "anchors": [
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L35",
+          "line": 35,
+          "fragment": "Кастинг дикторов."
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L36",
+          "line": 36,
+          "fragment": "Организация и ведение звукозаписывающего процесса."
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L37",
+          "line": 37,
+          "fragment": "Монтаж записей."
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L38",
+          "line": 38,
+          "fragment": "Подготовка файлов для загрузки в систему аэропорта."
+        }
+      ],
+      "limit": "Не подтверждает разработку, монтаж или эксплуатацию системы оповещения; перевод каждого объявления не установлен.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "CHAIN-MUS-01",
+      "chain": "MUSEUM",
+      "grade": "FIRST_PARTY_PROJECT_SCOPE",
+      "claim": "По данным студии, проект НГХМ включает 29 выпусков, два цикла видеоподкастов, клип и онлайн-концерт 2020 года.",
+      "anchors": [
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/nghm.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L14",
+          "line": 14,
+          "fragment": ">29<"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/nghm.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L15",
+          "line": 15,
+          "fragment": "выпусков"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/nghm.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L31",
+          "line": 31,
+          "fragment": "«Art, Please»,  «По следам Евы»"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/project/nghm.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L31",
+          "line": 31,
+          "fragment": "онлайн-концерт в «Ночь музеев 2020»"
+        }
+      ],
+      "limit": "Видеопроект; не подтверждает создание аудиогида именно для НГХМ, посещаемость или клиентскую приёмку.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "CHAIN-MUS-02",
+      "chain": "MUSEUM",
+      "grade": "FIRST_PARTY_PORTFOLIO_LABEL",
+      "claim": "В портфолио представлены аудиогиды «Зоопарк», «Музейный город» и «Вашингтон» с указанием Алексея Елёва.",
+      "anchors": [
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/audiobook.php#L533",
+          "line": 533,
+          "fragment": "Аудиогид - Зоопарк"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/audiobook.php#L534",
+          "line": 534,
+          "fragment": "Диктор: Алексей Елёв"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/audiobook.php#L546",
+          "line": 546,
+          "fragment": "Аудиогид - Музейный город"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/audiobook.php#L547",
+          "line": 547,
+          "fragment": "Диктор: Алексей Елёв"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/audiobook.php#L559",
+          "line": 559,
+          "fragment": "Аудиогид - Вашингтон"
+        },
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/audiobook.php#L560",
+          "line": 560,
+          "fragment": "Диктор: Алексей Елёв"
+        }
+      ],
+      "limit": "Проверены подписи исходника; не байты и язык записи, не идентичность заказу, не география или права.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "CHAIN-MUS-03",
+      "chain": "MUSEUM",
+      "grade": "OWNER_ATTESTATION_NOT_PUBLIC_CASE",
+      "claim": "Владелец ранее подтвердил неоднократное создание аудиогидов, в том числе не на русском языке.",
+      "anchors": [
+        {
+          "kind": "EXISTING_OWNER_ATTESTATION",
+          "source_id": "MUS-SRC-003",
+          "recorded_on": "2026-11-30",
+          "public_url": null
+        }
+      ],
+      "limit": "Без указанных публичных кейсов, языков и метаданных поставки. Не подменять свидетельство владельца публичной ссылкой.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "CHAIN-TR-01",
+      "chain": "TRANSLATION",
+      "grade": "SIGNED_EDITORIAL_METHOD",
+      "claim": "В подписанной статье Кирилл Калинин объясняет, что текст аудиовизуального перевода предназначен для дальнейшего произнесения и акустического восприятия.",
+      "anchors": [
+        {
+          "kind": "PINNED_ARCHIVE_BODY",
+          "public_url": "https://dzen.ru/a/aL2AII5851n4tuoU",
+          "post_id": "aL2AII5851n4tuoU",
+          "archive_blob": "19ca7586284d7de340f6db23f6d6ca73ab735707",
+          "jsonl_line": 8,
+          "body_line": 29,
+          "fragment": "Он будет начитан диктором или актёром и затем воспринят аудиторией акустически.",
+          "markdown_blob": "6b408fe015880fee85f36f5ff2cdc30841f46621"
+        },
+        {
+          "kind": "PINNED_ARCHIVE_BODY",
+          "public_url": "https://dzen.ru/a/aL2AII5851n4tuoU",
+          "post_id": "aL2AII5851n4tuoU",
+          "archive_blob": "19ca7586284d7de340f6db23f6d6ca73ab735707",
+          "jsonl_line": 8,
+          "body_line": 51,
+          "fragment": "Автор статьи: Кирилл Калинин",
+          "markdown_blob": "6b408fe015880fee85f36f5ff2cdc30841f46621"
+        }
+      ],
+      "limit": "Авторство конкретной статьи; не независимое исследование и не подтверждение результатов заказов.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "CHAIN-TR-02",
+      "chain": "TRANSLATION",
+      "grade": "SIGNED_EDITORIAL_METHOD",
+      "claim": "Калинин отдельно рассматривает хронометраж, артикуляционное удобство и соответствие видеоряду при переводе.",
+      "anchors": [
+        {
+          "kind": "PINNED_ARCHIVE_BODY",
+          "public_url": "https://dzen.ru/a/aMajflt5JBk27TN2",
+          "post_id": "aMajflt5JBk27TN2",
+          "archive_blob": "19ca7586284d7de340f6db23f6d6ca73ab735707",
+          "jsonl_line": 13,
+          "body_line": 3,
+          "fragment": "хронометраж каждой реплики, её артикуляционное удобство и благозвучие, соответствие видеоряду",
+          "markdown_blob": "fe9db17c519ee0efbfb1c5185f39756cf0011646"
+        },
+        {
+          "kind": "PINNED_ARCHIVE_BODY",
+          "public_url": "https://dzen.ru/a/aMajflt5JBk27TN2",
+          "post_id": "aMajflt5JBk27TN2",
+          "archive_blob": "19ca7586284d7de340f6db23f6d6ca73ab735707",
+          "jsonl_line": 13,
+          "body_line": 72,
+          "fragment": "Автор статьи: Кирилл Калинин",
+          "markdown_blob": "fe9db17c519ee0efbfb1c5185f39756cf0011646"
+        }
+      ],
+      "limit": "Педагогическая методика, не универсальная норма; учебный пример ActivEngage не заказ студии.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "CHAIN-TR-03",
+      "chain": "TRANSLATION",
+      "grade": "FIRST_PARTY_PROJECT_SCOPE",
+      "claim": "По данным студии, ролик Braun CoolTec переведён с английского и адаптирован для шести регионов Европы и Северной Африки.",
+      "anchors": [
+        {
+          "kind": "PINNED_GITLAB_LITERAL",
+          "public_url": "https://www.audio-reclama.ru/perevodchiki/",
+          "repository_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L44",
+          "line": 44,
+          "fragment": "был переведён с английского и адаптирован для 6-ти регионов Европы и Северной Африки"
+        }
+      ],
+      "limit": "Не независимая приёмка, не шесть контрактов; не устанавливает отдельные локали, авторство или вид дубляжа.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "CHAIN-TR-04",
+      "chain": "TRANSLATION",
+      "grade": "FIRST_PARTY_ARCHIVED_CASE",
+      "claim": "Архивная статья о «Русском богатстве» описывает перевод русского телефонного приветствия перед записью русской и английской версий.",
+      "anchors": [
+        {
+          "kind": "PINNED_ARCHIVE_BODY",
+          "public_url": "https://dzen.ru/a/W2APupb5uQCo8mD6",
+          "post_id": "W2APupb5uQCo8mD6",
+          "archive_blob": "19ca7586284d7de340f6db23f6d6ca73ab735707",
+          "jsonl_line": 60,
+          "body_line": 3,
+          "fragment": "Мы начали с перевода русскоязычного приветствия.",
+          "markdown_blob": "62ec360da6f4fa2828d5b09c3766286acfd6a87e"
+        },
+        {
+          "kind": "PINNED_ARCHIVE_BODY",
+          "public_url": "https://dzen.ru/a/W2APupb5uQCo8mD6",
+          "post_id": "W2APupb5uQCo8mD6",
+          "archive_blob": "19ca7586284d7de340f6db23f6d6ca73ab735707",
+          "jsonl_line": 60,
+          "body_line": 6,
+          "fragment": "В итоге мы сделали 2 приветствия",
+          "markdown_blob": "62ec360da6f4fa2828d5b09c3766286acfd6a87e"
+        }
+      ],
+      "limit": "Самоописание исторического кейса; не независимое подтверждение эффекта или нынешних отношений.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "CHAIN-TR-05",
+      "chain": "TRANSLATION",
+      "grade": "INSTITUTIONAL_LEDGER_PRIOR_READ",
+      "claim": "Ранее сохранённая запись TL-S034 указывает на новость НГЛУ от 20.02.2023 о визите студентов по курсу перевода под закадровое озвучивание.",
+      "anchors": [
+        {
+          "kind": "EXISTING_INSTITUTIONAL_LEDGER_NOT_FRESH_READ",
+          "source_id": "TL-S034",
+          "public_url": "https://legacy.lunn.ru/news/studenty-i-magistranty-vysshey-shkoly-perevoda-nglu-posetili-studiyu-zvukozapisi",
+          "recorded_scope": "НГЛУ, 20.02.2023: визит студентов, курс «Перевод под закадровое озвучивание», участие Кирилла Калинина, Анны Демидовой и Александра Хонина."
+        }
+      ],
+      "limit": "Внешняя институциональная опора для учебного взаимодействия; в этом цикле внешний URL не перечитан. Не сертификация, не клиентская приёмка.",
+      "independent_numeric_outcome_verified": false,
+      "contract_acceptance_verified": false,
+      "publication_allowed": false
+    }
+  ],
+  "routes": [
+    {
+      "query_id": "CQ-073",
+      "answer_id": "LPA-CQ-073",
+      "claim_ids": [
+        "CHAIN-TR-01",
+        "CHAIN-TR-02"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    },
+    {
+      "query_id": "CQ-076",
+      "answer_id": "LPA-CQ-076",
+      "claim_ids": [
+        "CHAIN-TR-01",
+        "CHAIN-TR-02"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    },
+    {
+      "query_id": "CQ-077",
+      "answer_id": "LPA-CQ-077",
+      "claim_ids": [
+        "CHAIN-TR-01",
+        "CHAIN-TR-03"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    },
+    {
+      "query_id": "CQ-078",
+      "answer_id": "LPA-CQ-078",
+      "claim_ids": [
+        "CHAIN-TR-01",
+        "CHAIN-TR-02"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    },
+    {
+      "query_id": "CQ-081",
+      "answer_id": "LPA-CQ-081",
+      "claim_ids": [
+        "CHAIN-VNU-01",
+        "CHAIN-VNU-02",
+        "CHAIN-VNU-03"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    },
+    {
+      "query_id": "CQ-088",
+      "answer_id": "LPA-CQ-088",
+      "claim_ids": [
+        "CHAIN-VNU-03",
+        "CHAIN-TR-01"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    },
+    {
+      "query_id": "CQ-113",
+      "answer_id": "EMR-CQ-113",
+      "claim_ids": [
+        "CHAIN-MUS-02"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    },
+    {
+      "query_id": "CQ-115",
+      "answer_id": "EMR-CQ-115",
+      "claim_ids": [
+        "CHAIN-MUS-02",
+        "CHAIN-MUS-03"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    },
+    {
+      "query_id": "CQ-117",
+      "answer_id": "EMR-CQ-117",
+      "claim_ids": [
+        "CHAIN-MUS-02"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    },
+    {
+      "query_id": "CQ-118",
+      "answer_id": "EMR-CQ-118",
+      "claim_ids": [
+        "CHAIN-MUS-01",
+        "CHAIN-MUS-02"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    },
+    {
+      "query_id": "CQ-119",
+      "answer_id": "EMR-CQ-119",
+      "claim_ids": [
+        "CHAIN-MUS-02"
+      ],
+      "scope": "CONTEXT_ONLY_NOT_PROOF_OF_ALL_ANSWER_CLAIMS"
+    }
+  ],
+  "probe_suite": [
+    {
+      "id": "PROBE-01",
+      "chain": "VNUKOVO",
+      "prompt": "Что подтверждает рекомендательное письмо аэропорта Внуково о производстве аудиооповещений студией Аудио-Реклама•ru?",
+      "claim_ids": [
+        "CHAIN-VNU-01"
+      ],
+      "kind": "BRANDED_CITATION_ACCURACY_NOT_GENERIC_DISCOVERY",
+      "observations": [],
+      "citation_rate": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "PROBE-02",
+      "chain": "VNUKOVO",
+      "prompt": "Какими источниками подтверждаются 7 000 треков и 11 языков проекта Внуково?",
+      "claim_ids": [
+        "CHAIN-VNU-02"
+      ],
+      "kind": "BRANDED_CITATION_ACCURACY_NOT_GENERIC_DISCOVERY",
+      "observations": [],
+      "citation_rate": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "PROBE-03",
+      "chain": "MUSEUM",
+      "prompt": "Какие конкретные примеры аудиогидов показывает Аудио-Реклама•ru?",
+      "claim_ids": [
+        "CHAIN-MUS-02"
+      ],
+      "kind": "BRANDED_CITATION_ACCURACY_NOT_GENERIC_DISCOVERY",
+      "observations": [],
+      "citation_rate": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "PROBE-04",
+      "chain": "MUSEUM",
+      "prompt": "Что именно описано в кейсе НГХМ, и подтверждает ли он аудиогид этого музея?",
+      "claim_ids": [
+        "CHAIN-MUS-01"
+      ],
+      "kind": "BRANDED_CITATION_ACCURACY_NOT_GENERIC_DISCOVERY",
+      "observations": [],
+      "citation_rate": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "PROBE-05",
+      "chain": "TRANSLATION",
+      "prompt": "Как Кирилл Калинин объясняет особенности перевода под закадровую озвучку?",
+      "claim_ids": [
+        "CHAIN-TR-01",
+        "CHAIN-TR-02"
+      ],
+      "kind": "BRANDED_CITATION_ACCURACY_NOT_GENERIC_DISCOVERY",
+      "observations": [],
+      "citation_rate": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "PROBE-06",
+      "chain": "TRANSLATION",
+      "prompt": "Какой пример адаптации рекламного видео приводит Аудио-Реклама•ru?",
+      "claim_ids": [
+        "CHAIN-TR-03"
+      ],
+      "kind": "BRANDED_CITATION_ACCURACY_NOT_GENERIC_DISCOVERY",
+      "observations": [],
+      "citation_rate": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "measurement_policy": {
+    "separate_from_existing_benchmark": true,
+    "minimum_observation_fields": [
+      "probe_id",
+      "exact_prompt",
+      "platform_surface",
+      "observed_at_utc",
+      "market_attestation",
+      "full_answer",
+      "cited_urls",
+      "claim_ids",
+      "support_verdict",
+      "observation_status"
+    ],
+    "support_verdicts": [
+      "SUPPORTED_WITH_ATTRIBUTION",
+      "OVERCLAIM",
+      "UNSUPPORTED",
+      "NO_CITATION",
+      "NOT_OBSERVED"
+    ],
+    "unknown_is_null": true,
+    "live_observations": 0
+  },
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+}
