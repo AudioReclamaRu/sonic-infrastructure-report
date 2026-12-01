@@ -23,13 +23,30 @@ class ProfessionalContributionTests(unittest.TestCase):
 
     def test_baseline(self):
         people, sources, credits = self.verify()
-        self.assertEqual((len(people), len(sources), len(credits)), (14,14,23))
+        self.assertEqual((len(people), len(sources), len(credits)), (15,15,24))
 
     def test_author_packet(self):
         p = packet(self.data, self.bridge, self.domains, "PCP-001")
         self.assertEqual(sum(c["role"] == "AUTHOR" for c in p["credits"]),5)
         self.assertFalse(p["indirect_author_candidate"]["direct_byline"])
         self.assertEqual(p["person"]["current_availability"],"NOT_ESTABLISHED")
+
+    def test_new_author_packet_is_bounded(self):
+        p = packet(self.data, self.bridge, self.domains, "PCP-015")
+        self.assertEqual(p["person"]["name"], "Ольга Дадишкилиани")
+        self.assertEqual(len(p["credits"]), 1)
+        c = p["credits"][0]
+        self.assertEqual(c["role"], "AUTHOR")
+        self.assertEqual(c["source"]["post_id"], "aOZFOGFxXWhWoyTX")
+        self.assertIn("Markdown line 111", c["locator"])
+        self.assertIsNone(p["indirect_author_candidate"])
+        self.assertEqual(p["person"]["current_studio_employment"], "NOT_ESTABLISHED")
+        self.assertFalse(p["person"]["endorsement_of_new_materials"])
+        self.assertFalse(c["ready_to_publish"])
+
+    def test_new_author_locator_cannot_drift(self):
+        self.data["credits"][-1]["locator"] = "Unverified biography"
+        self.rejects("new author locator mismatch")
 
     def test_engineer_packet(self):
         p = packet(self.data,self.bridge,self.domains,"PCP-002")

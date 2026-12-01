@@ -201,7 +201,7 @@ class TestAgentAnswerPacket(unittest.TestCase):
                 mapped.append(row["query_id"])
             self.assertFalse(ctx["automatic_client_reply_permitted"])
             self.assertFalse(ctx["rights_verified"])
-        self.assertEqual(mapped, ["CQ-018", "CQ-019", "CQ-057", "CQ-061",
+        self.assertEqual(mapped, ["CQ-017", "CQ-018", "CQ-019", "CQ-023", "CQ-057", "CQ-061",
                                   "CQ-063", "CQ-076", "CQ-077", "CQ-078"])
 
     def test_professional_context_keeps_author_and_project_roles_distinct(self):
@@ -213,6 +213,24 @@ class TestAgentAnswerPacket(unittest.TestCase):
         self.assertEqual({x["role"] for x in bilingual["credits"]}, {"VOICE_PERFORMER"})
         self.assertEqual(len(bilingual["credits"]), 2)
         self.assertEqual(len({x["source_url"] for x in bilingual["credits"]}), 1)
+
+    def test_timbre_author_context_does_not_validate_science(self):
+        p = self.packet("CQ-017")
+        h = p["professional_source_context"]
+        self.assertEqual(len(h["credits"]), 1)
+        c = h["credits"][0]
+        self.assertEqual(c["reference"], "PCC-024")
+        self.assertEqual(c["role"], "AUTHOR")
+        self.assertEqual(c["professional_name_label"], "Ольга Дадишкилиани")
+        self.assertTrue(c["not_proof_of_answer_claims"])
+        self.assertIn("не обещать эффект рекламы", h["limits"])
+        self.assertFalse(p["release_gate"]["ready_to_publish"])
+
+    def test_timbre_byline_does_not_replace_casting_credits(self):
+        h = self.packet("CQ-019")["professional_source_context"]
+        self.assertEqual(len(h["credits"]), 9)
+        self.assertEqual(sum(c["role"] == "AUTHOR" for c in h["credits"]), 1)
+        self.assertTrue(any(c["registry"] == "AUTH-009" for c in h["credits"]))
 
     def test_professional_context_university_access_not_promoted(self):
         ctx = self.packet("CQ-077")["professional_source_context"]
