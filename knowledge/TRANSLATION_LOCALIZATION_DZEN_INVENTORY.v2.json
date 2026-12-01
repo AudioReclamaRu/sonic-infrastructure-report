@@ -33,7 +33,8 @@
     "Open access to the archive does not grant right to copy audio, video, images or third-party examples into a public repository",
     "2026-12-01 semantic recheck of four existing article entries, recorded in semantic_recheck_20261201: original 2026-11-30 review_status and deep_read_article_ids remain historical; these four are not four newly discovered posts. No certification of the full corpus.",
     "2026-12-01: additional semantic rechecks of five existing voice/casting archive entries; two already in the nine-article professional method pack. No new posts, clients or scientific experiments. Related timbre articles are not independent scientific support; the explicit historical byline is recorded only on its own source. Fixed 9/18 professional method pack and historical screening statuses retained.",
-    "2026-12-01: four further full-body advertising article rechecks in existing entries. One already in fixed EDK pack. Archive count unchanged. Preserve source-specific conflicting creative and terminology recommendations; no new scientific, commercial or client claims."
+    "2026-12-01: four further full-body advertising article rechecks in existing entries. One already in fixed EDK pack. Archive count unchanged. Preserve source-specific conflicting creative and terminology recommendations; no new scientific, commercial or client claims.",
+    "2026-12-01: four further full-body music/brand-voice/rights article rechecks in existing entries. Historical broadcast imaging package scope linked to existing CAP/CQ IDs; no new canonical case or capability. Distinguish commissioned composition from license terms. Archive count unchanged. No current legal conclusions, listening experiments or client outcomes."
   ],
   "entries": [
     {
@@ -1050,7 +1051,35 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "f4dac89db639f6bfc219b676c76dfb27eb914c4c",
+        "source_published_at": "2025-10-22T18:36:34.786Z",
+        "locators": [
+          "Все права на использования композиции принадлежат исключительно заказчику рекламы",
+          "Лицензия может иметь ограничения",
+          "исключает возникновение каких-либо судебных споров"
+        ],
+        "finding": "Историческая статья сравнивает создание новой композиции и выбор музыки из лицензированной библиотеки; выделяет объём работ, регион, срок и иные ограничения лицензии. Ошибочно представляет заказное произведение и лицензию как взаимоисключающие категории и обещает автоматическое исключительное право и отсутствие споров.",
+        "limits": "Развести происхождение произведения и договорный режим; не наследовать автоматическую передачу всех прав, отсутствие споров, цену, сроки, правовой режим Happy Birthday или исторические упрощённые сроки охраны. WIPO отдельно описывает синхронизационные лицензии и заказную музыку с договорными разрешениями. Конкретное применимое право/договор не проверялись.",
+        "relation_to_existing_method": "ARCHIVE_RIGHTS_CLAIM_GUARD_EXISTING_WIPO_SOURCE",
+        "existing_target_ids": [
+          "CAP-029",
+          "CAP-030",
+          "CAP-076",
+          "CQ-045",
+          "CQ-049",
+          "CQ-050",
+          "CQ-052",
+          "CQ-053"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoK5DahnMWD3x4i2",
@@ -1420,7 +1449,37 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "602909ec4b07ae31663524f2f6268cfb0f96ccea",
+        "source_published_at": "2025-10-22T18:57:46.774Z",
+        "locators": [
+          "единой терминологии в отношении джинглов не существует",
+          "Создание главной музыкальной темы",
+          "Компания Audio-Reclama.ru предлагает свои услуги по созданию и обновлению джингловых пакетов"
+        ],
+        "finding": "Историческая публикация описывает полный эфирный пакет: тема, аранжировки, вокальные и речевые версии, информационные и служебные элементы, переходы, монтаж и мастеринг. Прямо заявлено историческое предложение создания/обновления пакетов. Это уточнение сферы CAP-049/050, а не новый подтверждённый договорный проект; CAP-055 связан по контексту, не эквивалентен эфирному пакету.",
+        "limits": "Не универсализировать названия, длительность ramp/shotgun/ID, минимум десять элементов, ежегодное обновление, психологическое «очищение памяти» и старые годы опыта. Текущая страница /audio/zvuk-media.html подтверждает отдельные виды джинглов и именные примеры, но не полный реализованный пакет. Текущие сроки, цены, доступность полного комплекта, права и слушательские результаты не проверены.",
+        "relation_to_existing_method": "HISTORICAL_SERVICE_SCOPE_REFINEMENT_NOT_NEW_CASE",
+        "existing_target_ids": [
+          "CAP-049",
+          "CAP-050",
+          "CAP-055",
+          "CQ-041",
+          "CQ-042",
+          "CQ-043",
+          "CQ-046",
+          "CQ-050",
+          "CQ-053",
+          "CQ-055"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoLOsOhqnrVPGeA-",
@@ -1432,7 +1491,35 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "7a20d636b5c66ade728906a220a0017bc4c237a0",
+        "source_published_at": "2025-10-22T18:58:48.187Z",
+        "locators": [
+          "Помните, что универсальных рецептов не существует",
+          "фокус-группе, собранной из представителей вашей целевой аудитории",
+          "даже самый качественный ролик – это еще не сама рекламная кампания"
+        ],
+        "finding": "Редакционная рекомендация отделять предпочтение заказчика от восприятия аудитории и производство ролика от размещения. Контекст существующей методики выбора голоса и фирменной идентичности.",
+        "limits": "Не принимать фокус-группу за репрезентативный причинный эксперимент; число кандидатов и процент соответствия — примеры, не порог. Исторический рассказ о Левитане, расписание аудитории, гендерные стереотипы, утверждение о 35% покупок и обещания гарантированного результата не проверены. Не заявлять, что студия осуществляет медиабаинг.",
+        "relation_to_existing_method": "EXISTING_BRAND_VOICE_AND_CAMPAIGN_BOUNDARY",
+        "existing_target_ids": [
+          "CAP-021",
+          "CAP-050",
+          "CAP-052",
+          "CQ-017",
+          "CQ-019",
+          "CQ-024",
+          "CQ-041",
+          "CQ-048"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoLPE51cswAs1c5P",
@@ -1757,7 +1844,33 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "9eafb6e7849f2c6fe410f882b86126382da8d22f",
+        "source_published_at": "2025-10-22T19:32:17.661Z",
+        "locators": [
+          "Регион использования",
+          "Способ распространения",
+          "многие из таких треков нельзя использовать для коммерческих проектов"
+        ],
+        "finding": "Историческая редакционная позиция о добросовестном использовании музыки: территория, способы распространения и срок. Отмечены ограничения отдельных Creative Commons лицензий.",
+        "limits": "Не переносить исторические суммы компенсаций, утверждение об обязательном платном разрешении в каждом случае, автоматической административной ответственности и уникальности купленного трека. Не считать все открытые лицензии запрещающими коммерческое использование. Раздельно проверить произведение, фонограмму, исполнения, переработку и конкретный режим использования по применимому праву; не юридическое заключение.",
+        "relation_to_existing_method": "EXISTING_RIGHTS_SCOPE_WITH_HISTORICAL_LEGAL_CLAIM_GUARD",
+        "existing_target_ids": [
+          "CAP-029",
+          "CAP-076",
+          "CQ-045",
+          "CQ-049",
+          "CQ-052",
+          "CQ-053"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "XaAqLPc9nXn4_pwk",
