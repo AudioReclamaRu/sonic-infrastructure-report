@@ -10,7 +10,7 @@
     "bridge": "knowledge/DZEN_20261126_V2_SOURCE_BRIDGE.v1.json",
     "bridge_blob": "5225ddfef68f7eb3d69481698db2a6a256ec18cf"
   },
-  "method": "Full body_text fields scanned for every archived article; curated title buckets plus literal full-body line counts, narrow explicit credit selectors. Topic counts are retrieval cues, not substantive claim validation. JSONL line is physical record number; body_line is 1-based line within decoded body_text, not Markdown line. No archive metrics or entire texts republished.",
+  "method": "Full body_text fields scanned for every archived article; curated title buckets plus literal full-body line counts, narrow explicit credit selectors. Topic counts are retrieval cues, not substantive claim validation. JSONL line is physical record number; body_line is 1-based line within decoded body_text, not Markdown line. No archive metrics or entire texts republished. Fourteen initial unclassified articles received editorial topic categories from titles and selected body excerpts; this is triage, not complete fact-checking.",
   "totals": {
     "archive_records": 355,
     "articles_scanned": 153,
@@ -21,14 +21,14 @@
     "production_self_credit_anchors": 5,
     "buckets": {
       "EDITORIAL_POSITION_OR_AI_SELF_DESCRIPTION": 22,
-      "PROFESSIONAL_METHOD_CANDIDATE": 61,
+      "PROFESSIONAL_METHOD_CANDIDATE": 75,
       "DATED_MARKET_NEWS": 29,
       "HISTORICAL_COMMERCIAL_REVALIDATE": 5,
       "FIRST_PARTY_PROJECT_OR_MEDIA_CREDIT": 10,
-      "UNCLASSIFIED_REQUIRES_EDITOR": 14,
       "GENERAL_CULTURE_OR_THIRD_PARTY_MEDIA": 12
     },
-    "independent_expert_reviews": 0
+    "independent_expert_reviews": 0,
+    "manual_category_refinements": 14
   },
   "prior_registries": [
     "knowledge/DZEN_PROFESSIONAL_METHOD_LINEAGE.v1.json",
@@ -2173,7 +2173,7 @@
       "jsonl_line": 66,
       "body_characters": 6655,
       "body_lines": 49,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "IVR_TELEPHONY",
@@ -2212,10 +2212,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "AUDIO_ADVERTISING",
+      "triage_note": "Историческая аргументация бюджета; не доказательство окупаемости.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoF9j60PIhQDoBIb",
@@ -2227,7 +2230,7 @@
       "jsonl_line": 67,
       "body_characters": 4366,
       "body_lines": 20,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "VOICE_CASTING",
@@ -2246,10 +2249,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "PERCEPTION",
+      "triage_note": "Практика слушания; психофизиологические утверждения требуют проверки.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoGIDhqoDEhZS_Qi",
@@ -2261,7 +2267,7 @@
       "jsonl_line": 68,
       "body_characters": 3680,
       "body_lines": 20,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "IVR_TELEPHONY",
@@ -2285,10 +2291,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "VOICE_CASTING",
+      "triage_note": "Советы по речи; исключить необоснованные культурные и медицинские обобщения.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoGRpP2WsWpW3puX",
@@ -2300,7 +2309,7 @@
       "jsonl_line": 69,
       "body_characters": 2764,
       "body_lines": 15,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "VOICE_CASTING",
@@ -2329,10 +2338,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "AUDIO_ADVERTISING",
+      "triage_note": "Свойства радио; исторические цифры не переносить в настоящее.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoK1oBqoDEhZTACl",
@@ -2344,7 +2356,7 @@
       "jsonl_line": 70,
       "body_characters": 4051,
       "body_lines": 28,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "AUDIO_ADVERTISING",
@@ -2353,10 +2365,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "AUDIO_ADVERTISING",
+      "triage_note": "Роли участников и согласование материалов; правовые обязательства проверить отдельно.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoK2e8iQEPsP4jb_",
@@ -2607,7 +2622,7 @@
       "jsonl_line": 77,
       "body_characters": 4468,
       "body_lines": 24,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "TRANSLATION_LOCALIZATION",
@@ -2641,10 +2656,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "TRANSLATION_LOCALIZATION",
+      "triage_note": "Координация перевода, сценария и озвучивания; экономия не доказана измерениями.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoK5gf2WsWpW3qgz",
@@ -3158,7 +3176,7 @@
       "jsonl_line": 91,
       "body_characters": 3836,
       "body_lines": 26,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "AUDIO_ADVERTISING",
@@ -3177,10 +3195,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "AUDIO_ADVERTISING",
+      "triage_note": "Редакционные принципы рекламы, не эмпирический закон.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoLKJvAxc7cOUurF",
@@ -3275,7 +3296,7 @@
       "jsonl_line": 94,
       "body_characters": 4604,
       "body_lines": 28,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "TRANSLATION_LOCALIZATION",
@@ -3309,10 +3330,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "VIDEO_EDUCATION",
+      "triage_note": "Озвучивание презентаций; кандидаты на прикладную методику.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoLLiKhnMWD3x4nn",
@@ -3490,7 +3514,7 @@
       "jsonl_line": 99,
       "body_characters": 5187,
       "body_lines": 38,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "TRANSLATION_LOCALIZATION",
@@ -3524,10 +3548,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "TRANSLATION_LOCALIZATION",
+      "triage_note": "Закадровая речь и хронометраж; не универсальная норма.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoLPU6hnMbB0bsoZ",
@@ -3729,7 +3756,7 @@
       "jsonl_line": 105,
       "body_characters": 5305,
       "body_lines": 29,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "TRANSLATION_LOCALIZATION",
@@ -3763,10 +3790,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "TRANSLATION_LOCALIZATION",
+      "triage_note": "Исторический рассказ о многоязычном производстве; абсолютное языковое покрытие и цены не выводить.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoLUaMiQEOoYHlVu",
@@ -4036,7 +4066,7 @@
       "jsonl_line": 113,
       "body_characters": 3659,
       "body_lines": 27,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "TRANSLATION_LOCALIZATION",
@@ -4060,10 +4090,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "AUDIO_ADVERTISING",
+      "triage_note": "Indoor-форматы; эффективность требует отдельного измерения.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WoLXFZ1cswAs1c71",
@@ -4182,7 +4215,7 @@
       "jsonl_line": 117,
       "body_characters": 4160,
       "body_lines": 38,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "VOICE_CASTING",
@@ -4196,10 +4229,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "AUDIO_ADVERTISING",
+      "triage_note": "Бюджет и качество; не доказательство роста прибыли.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "WwQej60PIi3SmdDm",
@@ -4610,7 +4646,7 @@
       "jsonl_line": 128,
       "body_characters": 8974,
       "body_lines": 81,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "IVR_TELEPHONY",
@@ -4649,10 +4685,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "AUDIO_TECH_RADIO_PODCAST",
+      "triage_note": "Перенос письменного текста в аудиоформат.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     },
     {
       "post_id": "XjlW4i0vUwEKgNAW",
@@ -5421,7 +5460,7 @@
       "jsonl_line": 153,
       "body_characters": 5247,
       "body_lines": 55,
-      "classification": "UNCLASSIFIED_REQUIRES_EDITOR",
+      "classification": "PROFESSIONAL_METHOD_CANDIDATE",
       "topic_candidates": [
         {
           "topic": "VOICE_CASTING",
@@ -5450,10 +5489,13 @@
         }
       ],
       "credit_anchor_ids": [],
-      "disposition": "RETAIN_AS_CONTEXT_NOT_TECHNICAL_PROOF",
+      "disposition": "REVIEW_METHOD_AND_CLAIMS",
       "full_body_machine_scanned": true,
       "editorial_signoff": false,
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "manual_topic_hint": "AUDIO_ADVERTISING",
+      "triage_note": "Шестисекундные форматы; исторические платформенные условия перепроверять.",
+      "classification_basis": "EDITORIAL_TOPIC_AND_SELECTED_BODY_EXCERPTS_NOT_FULL_SUBSTANTIVE_REVIEW"
     }
   ],
   "credit_anchors": [
