@@ -68,3 +68,5 @@
 - [Nine translation capability gaps](TRANSLATION_NINE_CAPABILITY_EVIDENCE.v1.json) — exact service-scope evidence, not proof of completed standalone translation or localization deliveries.
 - [Evidence origin and citation audit](STUDIO_EVIDENCE_ORIGIN_CITATION_AUDIT.v1.json) — distinct claim origins versus external hosts; fresh AI citation rates unknown.
 - [Structural validator](../tools/check_studio_evidence_closure.cjs) — no network calls; does not establish substantive expert approval or rights.
+
+- [Client-origin recommendation letters](STUDIO_CLIENT_LETTER_EVIDENCE.v1.json) — five visually read public scans with pinned source and bounded testimony. Vnukovo 2020 confirms airport announcement production in the letter's wording, not track count or language count. Issuer authenticity and current relationships not independently established.
