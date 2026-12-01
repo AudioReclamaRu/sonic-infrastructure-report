@@ -682,5 +682,27 @@ class TestAgentAnswerPacket(unittest.TestCase):
             self.packet("CQ-081")
 
 
+    def test_direct_partner_credit_context_reaches_original_query_associations(self):
+        for qid, ids in (("CQ-019", ["EXT-001"]), ("CQ-078", ["EXT-001"]),
+                         ("CQ-090", ["EXT-001", "EXT-002"]), ("CQ-091", ["EXT-001", "EXT-002"])):
+            c = self.packet(qid)["resolved_reference_context"]["partner_production_context"]
+            self.assertEqual([r["id"] for r in c["records"]], ids)
+            self.assertEqual(c["distinct_origin_groups"], 1)
+            self.assertFalse(c["independent_proof_of_answer"])
+            self.assertFalse(c["publication_allowed"])
+            self.assertTrue(all(not r["translation_delivery_verified"] and
+                                r["verified_individual_voiceover_count"] is None for r in c["records"]))
+        self.assertEqual(self.packet("CQ-081")["resolved_reference_context"]["partner_production_context"]["records"], [])
+
+    def test_partner_credit_does_not_become_two_independent_origins(self):
+        self.data["knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json"]["records"][1]["origin_group"] = "SECOND_ORIGIN"
+        with self.assertRaisesRegex(PacketError, "partner credit identity or origin drift"):
+            self.packet("CQ-090")
+
+    def test_partner_credit_does_not_verify_translation(self):
+        self.data["knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json"]["records"][0]["translation_delivery_verified"] = True
+        with self.assertRaisesRegex(PacketError, "partner credit scope promoted"):
+            self.packet("CQ-078")
+
 if __name__ == "__main__":
     unittest.main()

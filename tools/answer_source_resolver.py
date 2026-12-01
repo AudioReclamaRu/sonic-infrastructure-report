@@ -2,6 +2,11 @@
 from pathlib import Path, PurePosixPath
 from urllib.parse import urlparse
 
+try:
+    from . import partner_credit_context as partner_credit
+except ImportError:
+    import partner_credit_context as partner_credit
+
 PACKS = (
     "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
     "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
@@ -468,7 +473,7 @@ PRIORITY_GRADES = {
     "CHAIN-TR-04": "FIRST_PARTY_ARCHIVED_CASE",
     "CHAIN-TR-05": "INSTITUTIONAL_LEDGER_PRIOR_READ"
 }
-FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE)
+FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES
 
 
 def priority_citation_context(route, data):
@@ -559,4 +564,6 @@ def resolve(route, cw, data, *, root: Path):
     return {"answer_sources": answer_context(route, data, root),
             "studio_sources": studio_context(cw, data),
             "public_source_review": public_review_context(route, data),
-            "priority_citation_context": priority_citation_context(route, data)}
+            "priority_citation_context": priority_citation_context(route, data),
+            "partner_production_context": partner_credit.for_query(route["query_id"],
+                partner_credit.validate(*(data[p] for p in partner_credit.FILES)))}
