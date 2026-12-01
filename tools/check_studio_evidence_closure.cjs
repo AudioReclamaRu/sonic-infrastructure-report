@@ -62,7 +62,7 @@ r.every(x=>x.quantitative_outcome_verified===false&&x.contract_acceptance_verifi
 r.find(x=>x.id==="LETTER-001").case_context_ids.includes("CASE-004")&&r.find(x=>x.id==="LETTER-001").limits.includes("7 000+")&&r.every(x=>x.visual_fragments.length>0&&x.limits.length>0),
 j.totals.scans_visually_read===5&&j.totals.independently_authenticated_letters===0&&j.totals.independently_verified_numeric_outcomes===0
 ]}
-const letters=JSON.parse(fs.readFileSync(path.join(root,"knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json"),"utf8")));
+const letters=JSON.parse(fs.readFileSync(path.join(root,"knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json"),"utf8"));
 validateLetters(letters).forEach((pass,i)=>results.push({name:"client letter evidence guard "+(i+1),pass}));
 const forgedLetter=JSON.parse(JSON.stringify(letters));forgedLetter.records[0].quantitative_outcome_verified=true;
 results.push({name:"reject promotion of Vnukovo quantity to verified client evidence",pass:validateLetters(forgedLetter).some(x=>!x)});
