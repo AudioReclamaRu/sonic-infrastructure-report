@@ -12,10 +12,10 @@
   "historical_provenance": "research/attention/TRANSLATION_AUTHOR_SOURCE_PROVENANCE.v1.json",
   "previous_portfolio_evidence": "research/industry-authority/data/historical_portfolio_evidence.v1.json",
   "counts": {
-    "persons": 14,
-    "sources": 14,
-    "explicit_credits": 23,
-    "explicit_author_bylines": 5,
+    "persons": 15,
+    "sources": 15,
+    "explicit_credits": 24,
+    "explicit_author_bylines": 6,
     "indirect_author_candidates": 1,
     "project_credit_edges": 14
   },
@@ -127,6 +127,14 @@
     {
       "id": "PCP-014",
       "name": "Сергей Чонишвили",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-015",
+      "name": "Ольга Дадишкилиани",
       "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
       "current_studio_employment": "NOT_ESTABLISHED",
       "current_availability": "NOT_ESTABLISHED",
@@ -314,6 +322,19 @@
       "source_path": null,
       "blob_sha": null,
       "read_state": "INDEXED_DESCRIPTION_ONLY",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-015",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aOZFOGFxXWhWoyTX",
+      "title": "Тембр голоса и как он влияет на звучание вашей рекламы.",
+      "publication_date": "2025-10-22T20:19:55.551Z",
+      "topic": "Тембр, референсы и голосовой кастинг",
+      "post_id": "aOZFOGFxXWhWoyTX",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aOZFOGFxXWhWoyTX.md",
+      "blob_sha": "97558d22eb7df9168fbacbce9a1f4d3d7c394098",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
       "live_verified": false
     }
   ],
@@ -668,6 +689,22 @@
       "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT",
       "domains": [
         "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-024",
+      "person_id": "PCP-015",
+      "source_id": "PCS-015",
+      "role": "AUTHOR",
+      "claim": "В прямой авторской подписи названа Ольга Дадишкилиани, продюсер ключевых проектов на момент публикации; статья рассматривает тембр, референсы и выбор исполнителя. Подпись не подтверждает текущую должность или достоверность всех обобщений статьи.",
+      "locator": "Markdown line 111 (intro line 79; role and casting context lines 89–110)",
+      "evidence": "EXPLICIT_ARCHIVED_BYLINE",
+      "domains": [
+        "KB-005",
+        "KB-024"
       ],
       "rights_verified": false,
       "current_contract_verified": false,
