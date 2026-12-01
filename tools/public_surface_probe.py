@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""Read-only public HTTP observations; never a search index or AI citation test."""
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from hashlib import sha256
+from html.parser import HTMLParser
+import json
+import os
+import re
+from urllib.error import HTTPError, URLError
+from urllib.parse import urljoin, urlsplit
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+from xml.etree import ElementTree
+
+STUDIO = "https://www.audio-reclama.ru"
+PAGES = "https://audioreclamaru.github.io/sonic-infrastructure-report"
+TARGETS = (
+    ("studio_home", STUDIO, "html"),
+    ("studio_robots", STUDIO + "/robots.txt", "robots"),
+    ("studio_llms", STUDIO + "/llms.txt", "text"),
+    ("studio_sitemap", STUDIO + "/sitemap.xml", "xml"),
+    ("studio_faq", STUDIO + "/faq.html", "html"),
+    ("studio_translation", STUDIO + "/perevodchiki/", "html"),
+    ("studio_ivr", STUDIO + "/audio/golosovoe-privetstvie-menu-ivr.html", "html"),
+    ("studio_feedback", STUDIO + "/feedbacks.html", "html"),
+    ("pages_home", PAGES + "/", "html"),
+    ("pages_robots", PAGES + "/robots.txt", "robots"),
+    ("pages_llms", PAGES + "/llms.txt", "text"),
+    ("pages_sitemap", PAGES + "/geo/sitemap.xml", "xml"),
+)
+MAX_BYTES = 2 * 1024 * 1024
+MAX_REDIRECTS = 3
+REDIRECT = {301, 302, 303, 307, 308}
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def allowed(url, source):
+    a, b = urlsplit(url), urlsplit(source)
+    return (a.scheme == "https" and a.netloc == b.netloc
+            and not a.username and not a.password and not a.query
+            and not a.fragment
+            and (b.netloc != urlsplit(PAGES).netloc
+                 or a.path.startswith(urlsplit(PAGES).path + "/")))
+
+
+class PageHead(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.canonicals = []
+        self.robots = []
+        self.title = False
+
+    def handle_starttag(self, tag, attrs):
+        d = dict(attrs)
+        if tag == "link" and "canonical" in (d.get("rel") or "").lower().split():
+            self.canonicals.append(d.get("href") or "")
+        if tag == "meta" and (d.get("name") or "").lower() in {"robots", "googlebot"}:
+            self.robots.append({"name": d["name"], "content": d.get("content")})
+        if tag == "title":
+            self.title = True
+
+
+def safe_header(value):
+    return str(value or "")[:512]
+
+
+def analyze(kind, data, complete):
+    # All markers are observations, not validity / indexability verdicts.
+    text = data.decode("utf-8-sig", errors="replace")
+    if kind == "html":
+        p = PageHead()
+        p.feed(text)
+        return {"canonical_hrefs": p.canonicals[:8], "robots_meta": p.robots[:8],
+                "title_tag_observed": p.title,
+                "faq_heading_literal_observed": "часто задаваемые вопросы" in text.lower(),
+                "brand_literal_observed": "Аудио-Реклама•ru" in text}
+    if kind == "robots":
+        return {"user_agent_lines": len(re.findall(r"(?im)^\s*user-agent\s*:", text)),
+                "sitemap_lines": [line.strip()[:512] for line in text.splitlines()
+                                  if re.match(r"(?i)^\s*sitemap\s*:", line)][:16]}
+    if kind == "text":
+        return {"brand_literal_observed": "Аудио-Реклама•ru" in text,
+                "repository_public_review_locator_observed":
+                    "PUBLIC_SOURCE_QUERY_REVIEW" in text}
+    if kind == "xml":
+        if not complete:
+            return {"xml_status": "TRUNCATED_NOT_PARSED"}
+        try:
+            root = ElementTree.fromstring(data)
+        except ElementTree.ParseError:
+            return {"xml_status": "NOT_WELL_FORMED"}
+        tag = root.tag.rsplit("}", 1)[-1]
+        loc = [x.text.strip() for x in root.iter()
+               if x.tag.rsplit("}", 1)[-1] == "loc" and x.text and x.text.strip()]
+        return {"xml_status": "WELL_FORMED", "root_tag": tag, "loc_count": len(loc),
+                "unique_loc_count": len(set(loc)), "not_a_sitemap_index_expansion": True}
+    return {}
+
+
+def observe(target, *, opener=None):
+    ident, source, kind = target
+    started = datetime.now(timezone.utc).isoformat()
+    result = {"id": ident, "requested_url": source, "kind": kind,
+              "started_utc": started, "redirects": [],
+              "http_status": None, "transport": "NOT_COMPLETED"}
+    opener = opener or build_opener(NoRedirect())
+    current = source
+    for _ in range(MAX_REDIRECTS + 1):
+        try:
+            request = Request(current, headers={
+                "User-Agent": "PublicSurfaceObserver/1.0 (read-only HTTP verification)",
+                "Accept": "*/*", "Accept-Encoding": "identity"}, method="GET")
+            try:
+                response = opener.open(request, timeout=10)
+            except HTTPError as exc:
+                response = exc
+            with response:
+                status = response.code
+                result.update(http_status=status, final_requested_url=current,
+                              transport="HTTP_RESPONSE_OBSERVED",
+                              content_type=safe_header(response.headers.get("Content-Type")),
+                              x_robots_tag=safe_header(response.headers.get("X-Robots-Tag")))
+                if status in REDIRECT:
+                    destination = urljoin(current, response.headers.get("Location", ""))
+                    accepted = bool(response.headers.get("Location")) and allowed(destination, source)
+                    result["redirects"].append({"status": status, "followed": accepted and
+                                                len(result["redirects"]) < MAX_REDIRECTS})
+                    if not result["redirects"][-1]["followed"]:
+                        result["transport"] = "REDIRECT_NOT_FOLLOWED"
+                        return result
+                    current = destination
+                    result["http_status"] = None
+                    continue
+                try:
+                    raw = response.read(MAX_BYTES + 1)
+                except (OSError, TimeoutError) as exc:
+                    result.update(body_status="BODY_READ_ERROR", error_type=type(exc).__name__)
+                    return result
+                complete = len(raw) <= MAX_BYTES
+                data = raw[:MAX_BYTES]
+                result.update(body_status="COMPLETE_READ" if complete else "TRUNCATED_PREFIX",
+                              captured_bytes=len(data), captured_sha256=sha256(data).hexdigest(),
+                              markers=analyze(kind, data, complete) if status == 200 else {})
+                return result
+        except (URLError, OSError, TimeoutError, ValueError) as exc:
+            result.update(transport="NO_HTTP_RESPONSE", error_type=type(exc).__name__)
+            return result
+    return result
+
+
+def main():
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        rows = list(pool.map(observe, TARGETS))
+    print(json.dumps({"schema": "public-surface-http-observation/1",
+                      "observation_utc": datetime.now(timezone.utc).isoformat(),
+                      "runner_commit": os.environ.get("GITHUB_SHA"),
+                      "runner_run_id": os.environ.get("GITHUB_RUN_ID"),
+                      "vantage": "HTTP_RUNNER_LOCATION_NOT_ATTESTED",
+                      "method": "ORDINARY_GET_NOT_AI_CRAWLER",
+                      "indexability": "NOT_MEASURED",
+                      "ai_visibility": "NOT_MEASURED",
+                      "rows": rows}, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()
