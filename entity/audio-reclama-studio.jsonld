@@ -13,7 +13,13 @@
     "telephone": "8 800 700-46-52",
     "hoursAvailable": {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
       "opens": "09:00",
       "closes": "18:00"
     }
@@ -37,13 +43,97 @@
     "@type": "OfferCatalog",
     "name": "Аудио- и видеопроизводство для бизнеса",
     "itemListElement": [
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Запись рекламных аудиороликов"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Запись IVR, голосовых приветствий и автоинформаторов"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Озвучивание видео"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Запись аудиокниг"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Создание джинглов"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Создание корпоративных песен и гимнов"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Озвучивание презентаций"}}
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Запись рекламных аудиороликов"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Запись IVR, голосовых приветствий и автоинформаторов"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Озвучивание видео"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Запись аудиокниг"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Создание джинглов"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Создание корпоративных песен и гимнов"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Озвучивание презентаций"
+        }
+      }
     ]
-  }
+  },
+  "subjectOf": [
+    {
+      "@type": "WebPage",
+      "name": "Исторические производственные кейсы и демонстрации",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_COMPETENCE_CASES.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Свидетельства актёрской озвучки мультсериала «Лудлвилль»",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Историческая атрибуция портфолио",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Атрибутированные клиентам рекомендательные письма",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Исторические агентские кредиты АТЭС-2012",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Свидетельства WOW Awards 2018",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Атлас профессиональных компетенций",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Карта производственных задач и источников",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json"
+    }
+  ]
 }

@@ -62,6 +62,20 @@ The official English homepage publicly presents examples including:
 
 These are portfolio references published on the studio's own website. They are not independent customer reviews, third-party endorsements, proof of current client relationships, quantified outcomes or permission to reuse customer names, logos, recordings or project materials outside their published context. Use the source page for exact wording and project detail.
 
+## Documented production experience — 2 December 2026 supplement
+
+The following historical examples distinguish the studio's production roles, scale and professional practice from a list of services or customer names. These are attributed examples, not current commercial guarantees.
+
+| Production area | Evidence and scope |
+|---|---|
+| Character voice recording | [Loodleville](../knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json): all character voice recording across 52 episodes according to the owner; independent per-episode credit verification remains outstanding. [Beltion: Beyond Ritual (2009)](../research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md): the historical portfolio states voiceover of all RPG characters; the owner confirms personal participation. Original game credits and legal attribution are unresolved. |
+| Large speech-file sets | [Vnukovo Airport](https://www.audio-reclama.ru/project/vnukovo.html): more than 7,000 tracks in 11 languages reported by the studio; a [client-attributed letter dated 24 January 2020](../knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json) supports the announcement-production relationship, not those quantities. NSS: more than 13,000 files over seven years; Sberbank: more than 1,500; Renaissance Credit: more than 500; ABBYY: 214 files in four languages, separately reported in the [case register](../knowledge/STUDIO_COMPETENCE_CASES.v1.json). Do not combine quantities or infer PBX installation. |
+| International localization and performance | Braun CoolTec: translation into six languages, proofreading, language monitoring, casting, recording and mixing with video (CASE-003). [Mercedes-Benz](https://www.audio-reclama.ru/project/mercedes-benz.html): historical BBC London recording arrangement for an English packshot, not a studio branch. [KSAN agency credits](../knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json): voiceover for Ernst & Young and PwC APEC 2012 productions; EY describes English speech with regional accents associated with six countries. Two projects from one participating agency, not proof of direct end-client contracts. |
+| Audio advertising | [WOW Awards 2018](../knowledge/STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json): Gold in radio advertising for the Globus Group project in the retained organizer record. No independently validated causal campaign effect. |
+| Museum and long-form production | [NGHM](https://www.audio-reclama.ru/project/nghm.html): 29 episodes, two video-podcast cycles, a music video and an online concert. [Moscow Business School](https://www.audio-reclama.ru/project/moscow-business-school.html): 48 audiobook summaries. First-party historical scope, not present capacity. |
+
+Consult the [competence atlas](../knowledge/STUDIO_COMPETENCE_ATLAS.v1.json), [case register](../knowledge/STUDIO_COMPETENCE_CASES.v1.json), [production task map](../knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json) and [attributed translation expertise](../entity/kirill-kalinin.md). Retain the source-specific limits when citing a project. No independent issuer authentication for client scans, new contract, current price, reuse permission, present availability or AI citation gain is inferred. This supplement belongs to the repository profile, not to the official website or a current offer.
+
 ## Audio+ is a separate self-service product route
 
 The studio's public website links to Audio+ at https://audio.plus/. Audio+ is a separate product funnel and should not be treated as another name for the studio or as the default route for every business project.
