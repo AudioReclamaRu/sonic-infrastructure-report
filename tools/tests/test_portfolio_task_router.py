@@ -91,7 +91,7 @@ class PortfolioTaskTests(unittest.TestCase):
             Resolver(*items)
 
     def test_file_backed(self):
-        self.assertEqual(len(load().tasks), 26)
+        self.assertEqual(len(load().tasks), 29)
 
 
     def test_five_project_backed_production_briefs(self):
@@ -305,6 +305,52 @@ class PortfolioTaskTests(unittest.TestCase):
         items[12]["records"][0]["verified_individual_voiceover_count"] = 14
         with self.assertRaisesRegex(ValueError, "partner credit scope promoted"):
             Resolver(*items)
+
+    def test_measured_buyer_queries_preserve_actual_examples_and_distinct_intents(self):
+        scenarios = (("записать голосовое меню для атс", "corporate_ivr_recording", 6, 71, 0),
+                     ("заказать аудиоролик", "radio_spot", 10, 129, 0),
+                     ("заказать озвучку книги", "audiobook_recording", 2, 128, 4),
+                     ("озвучка книги цена", "audiobook_quote", 7, 142, 5))
+        for phrase, task, count, impressions, clicks in scenarios:
+            with self.subTest(phrase=phrase):
+                p = self.r.resolve(phrase)
+                self.assertEqual(p["task_id"], task)
+                context = p["measured_buyer_search_context"]
+                self.assertEqual(len(context["rows"]), count)
+                row = next(r for r in context["rows"] if r["query"] == phrase)
+                self.assertEqual((row["impressions"], row["clicks"]), (impressions, clicks))
+                self.assertEqual(row["observed_url"], p["route"]["url"])
+                self.assertIsNone(context["orders"])
+                self.assertIsNone(context["current_price"])
+                self.assertIsNone(context["ai_citations"])
+                self.assertFalse(context["market_volume_inferred"])
+                self.assertFalse(p["policy"]["ready_to_publish"])
+
+    def test_corporate_ivr_not_limited_to_multilingual_or_character_project(self):
+        p = self.r.resolve("нужны фразы для голосового меню")
+        self.assertEqual(p["task_id"], "corporate_ivr_recording")
+        self.assertEqual([x["id"] for x in p["cases"]], ["CASE-014", "CASE-010", "CASE-007", "CASE-002"])
+        for row, quantity in zip(p["cases"], (13000, 1500, 500, 214)):
+            self.assertEqual(row["pinned_project_evidence"]["quantity"]["value"], quantity)
+            self.assertFalse(row["pinned_project_evidence"]["independent_client_acceptance_verified"])
+        self.assertEqual([x["id"] for x in self.r.resolve("multilingual_ivr")["cases"]], ["CASE-002"])
+        self.assertIsNone(self.r.resolve("настроить атс")["route"])
+
+    def test_measured_query_deleted_or_moved_detected(self):
+        for move in (False, True):
+            items = copy.deepcopy(self.items)
+            task = next(x for x in items[0]["tasks"] if x["id"] == "audiobook_quote")
+            task["aliases"].remove("озвучка книги цена")
+            if move:
+                next(x for x in items[0]["tasks"] if x["id"] == "audiobook_recording")["aliases"].append("озвучка книги цена")
+            with self.assertRaisesRegex(ValueError, "measured buyer query missing or wrongly routed"):
+                Resolver(*items)
+
+    def test_unknown_or_ambiguous_search_not_assigned_to_commission(self):
+        for phrase in ("хрономер", "озвучка фильмов", "создание голосового меню для атс", "радиоролик", "аудиоролик"):
+            p = self.r.resolve(phrase)
+            self.assertIsNone(p["measured_buyer_search_context"])
+            self.assertIsNone(p["route"])
 
     def test_named_cards_returned_separately_from_cases(self):
         result = self.r.resolve("corporate_song")

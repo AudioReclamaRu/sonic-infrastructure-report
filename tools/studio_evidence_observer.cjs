@@ -42,9 +42,33 @@ function observe(d) {
  const animation=task.get("animation_character_voice");
  const attention_connection=animation?.historical_attention_context==="CARTOON-EXPERT"&&animation?.character_production_context==="LOODLEVILLE_OWNER_ATTESTED"&&metric&&metric.observed_url==="https://www.audio-reclama.ru/blog/osobennosti-ozvuchki-muljtfiljmov.html"?
  {task_id:animation.id,metric_class:"HISTORICAL_ORGANIC_SEARCH_NOT_AI_CITATIONS",observed_url:metric.observed_url,window:d.attention.window,impressions:metric.impressions,clicks:metric.clicks,related_evidence:animation.character_production_context,orders:null,ai_citations:null,causal_effect_measured:false}:null;
+ const queryRules=[
+  ["IVR","corporate_ivr_recording","RECORDING_REQUEST",/^(?:записать |запись )/],
+  ["RADIO","radio_spot","RECORDING_REQUEST",/^(?:заказать |запись |аудиореклама (?:заказать|записать)$)/],
+  ["AUDIOBOOK","audiobook_recording","RECORDING_REQUEST",/^(?:заказать |заказ на )/],
+  ["AUDIOBOOK","audiobook_quote","PRICE_INFORMATION_REQUEST",/^(?:сколько стоит |стоимость )| цена$/]
+ ];
+ const queryOwners=new Map();
+ for(const t of d.tasks.tasks)for(const alias of t.aliases){
+  const key=alias.normalize("NFKC").toLowerCase().replace(/ё/g,"е").trim().replace(/\s+/g," ").replace(/[?! .]+$/,"").trim();
+  if(queryOwners.has(key))throw Error("duplicate query alias");queryOwners.set(key,t.id);
+ }
+ const measured_buyer_query_routes=[],unmapped_measured_buyer_queries=[];
+ for(const [page_id,task_id,intent,rule] of queryRules){
+  const p=d.attention.page_metrics.find(x=>x.route_id===page_id),t=task.get(task_id);
+  if(!p)throw Error("missing measured buyer page");
+  const rows=p.query_sample.rows.filter(r=>rule.test(r.query));
+  for(const r of rows){
+   const aliasOwner=queryOwners.get(r.query);
+   if(aliasOwner!==task_id||t?.measured_buyer_search?.page_id!==page_id||t?.measured_buyer_search?.intent!==intent)
+    unmapped_measured_buyer_queries.push({query:r.query,expected_task_id:task_id,observed_alias_owner:aliasOwner??null,intent,impressions:r.impressions,clicks:r.clicks});
+   else measured_buyer_query_routes.push({query:r.query,task_id,intent,page:p.observed_url,impressions:r.impressions,clicks:r.clicks,orders:null,ai_citations:null,current_price:null});
+  }
+ }
  return {articles_observed:a.entries.length,known_explicit_credit_articles:explicit.length,classification_conflicts,review_candidates,unexposed_direct_credits,
+         measured_buyer_query_routes,unmapped_measured_buyer_queries,
          voice_credit_contexts:exposures.size,translation_credit_contexts:[...exposures.values()].filter(Boolean).length,attention_connection,
-         status:classification_conflicts.length||unexposed_direct_credits.length||!attention_connection?"ACTION_REQUIRED":"KNOWN_CROSS_SOURCE_JOINS_CLOSED",
+         status:classification_conflicts.length||unexposed_direct_credits.length||!attention_connection||unmapped_measured_buyer_queries.length?"ACTION_REQUIRED":"KNOWN_CROSS_SOURCE_JOINS_CLOSED",
          live_media_verified:false,full_editorial_review:false,website_release:"HOLD"};
 }
 if(require.main===module){
