@@ -113,5 +113,32 @@ for(const [name,mutate] of [["fabricated client acceptance",x=>x.records[0].clie
  results.push({name:"reject partner recheck "+name,pass:checkPartnerRecheck(q,d.external).some(x=>!x.pass)});
 }
 
+function checkTranslationScope(doc, translationCases) {
+ const out=[]; const check=(name,ok)=>out.push({name:"translation scope "+name,pass:!!ok});
+ const rows=doc.case_claims, gap=doc.form_gap, ids=new Set(translationCases.entries.map(x=>x.id));
+ check("existing cases only", rows.length===3&&rows.map(x=>x.case_id).join(",")==="TL-C001,TL-C002,TL-C003"&&rows.every(x=>ids.has(x.case_id)&&x.source.includes(doc.source_revision)));
+ check("Braun documented QA not independent execution",rows[0].exact_stage_fragments.includes("Proofreading. Language monitoring.")&&rows[0].target_language_codes.join(",")==="hu,sk,pl,am,lv,lt"&&rows[0].source_language==="en");
+ check("ABBYY translation distinct from recording",rows[1].recorded_languages.join(",")==="ru,en,fr,de"&&rows[1].explicit_translation_targets.join(",")==="en");
+ check("no new independent or rights claims",rows.every(x=>x.independent_execution_verified===false&&x.contract_or_rights_verified===false)&&doc.other_observations.new_independent_client_confirmations===0);
+ check("two equal unique frozen language lists",gap.source_count===62&&gap.target_count===62&&gap.source_options.length===62&&gap.target_options.length===62&&new Set(gap.source_options).size===62&&JSON.stringify(gap.source_options)===JSON.stringify(gap.target_options));
+ check("rare language and fallback evidence bounded",gap.missing_proven_case_language==="Амхарский"&&!gap.source_options.includes("Амхарский")&&!gap.target_options.includes("Амхарский")&&gap.generic_other_option_present===false&&gap.free_description_available===true&&gap.severity==="INFORMATIONAL_CATALOG_NOT_CAPABILITY_BOUNDARY"&&gap.observed_public_extract==="CACHED_TEXT_NOT_LIVE_BROWSER");
+ check("owner-confirmed request-driven scope, no universal guarantee",doc.owner_clarification.source==="DIRECT_OWNER_STATEMENT"&&doc.owner_clarification.historical_example==="TL-C001"&&doc.owner_clarification.universal_availability_guaranteed===false&&doc.owner_clarification.site_change_requested===false);
+ const model=doc.production_model, works=doc.editorial_production_credit_examples;
+ check("historical mechanism stages and pinned locators",model.model==="REQUEST_DRIVEN_DISTRIBUTED_PRODUCTION_AND_CENTRAL_FINISHING"&&model.read_state==="FULL_ARCHIVED_ARTICLE_BODY_READ"&&/^[a-f0-9]{40}$/.test(model.source_blob)&&model.stages.length===10&&new Set(model.stages.map(x=>x.id)).size===10&&model.stages.every(x=>x.fragment.length>0&&x.url===model.source_pinned_url+"#L"+x.line));
+ check("rare-language story not conflated with Braun",model.rare_language_case_id==="TL-C006"&&model.braun_case_id==="TL-C001"&&model.same_project_established===false&&ids.has(model.rare_language_case_id));
+ check("historical network not present capacity",model.historical_network_scale.reported_specialists==="more than 110"&&model.historical_network_scale.reported_continents===6&&model.historical_network_scale.current_specialist_count===null&&model.historical_network_scale.current_geographical_coverage===null&&model.historical_network_scale.actual_historical_date===null&&model.historic_workflow_currently_verified===false&&model.guaranteed_language_availability===false&&model.guaranteed_turnaround===false);
+ check("three archived editorial examples",works.records.map(x=>x.post_id).join(",")==="XkATf4bJ4AVqD21s,XkmXwLtKbTaLjYMR,Xlyylwf6LApmNJLM"&&works.records.every(x=>/^[a-f0-9]{40}$/.test(x.blob_sha)&&x.credit.url===x.source_url+"#L"+x.credit.line&&x.credit.fragment==="Переведено и озвучено: https://www.audio-reclama.ru"&&x.media_embed.startsWith("https://www.youtube.com/embed/")));
+ check("named contributors not assigned invented roles",works.records[0].people.length===1&&works.records[0].people[0].role==="VOICE_PERFORMER"&&works.records[1].people.length===2&&works.records[1].people.every(x=>x.role==="NAMED_CONTRIBUTOR_ROLE_UNSPECIFIED")&&works.records[2].people.length===2&&works.records[2].people.every(x=>x.role==="VOICE_PERFORMER"));
+ check("editorial credits not new commissioned cases",works.new_named_client_cases===0&&works.translation_process_deliverables_verified===false&&works.source_video_identity_verified===false&&works.records.every(x=>x.source_language===null&&x.target_language===null&&x.paid_client_order_verified===false&&x.rights_verified===false&&x.playback_verified===false));
+ check("no publication",gap.site_changed===false&&doc.release==="KNOWLEDGE_ONLY_NO_SITE_PUBLICATION");
+ return out;
+}
+const tsDoc=JSON.parse(fs.readFileSync(path.join(root,"knowledge/STUDIO_TRANSLATION_CASE_SCOPE_AND_FORM_GAP.v1.json"),"utf8"));
+results.push(...checkTranslationScope(tsDoc,d.translationCases));
+for(const [name,mutate] of [["independent proofreading",x=>x.case_claims[0].independent_execution_verified=true],["unproven French translation",x=>x.case_claims[1].explicit_translation_targets.push("fr")],["invented rare language option",x=>x.form_gap.source_options[8]="Амхарский"],["invented live test",x=>x.form_gap.observed_public_extract="LIVE_BROWSER"],["false production fix",x=>x.form_gap.site_changed=true],["universal availability guarantee",x=>x.owner_clarification.universal_availability_guaranteed=true],["conflate rare-language story with Braun",x=>x.production_model.same_project_established=true],["invent current network count",x=>x.production_model.historical_network_scale.current_specialist_count=111],["invent contributor role",x=>x.editorial_production_credit_examples.records[1].people[0].role="VOICE_PERFORMER"],["invent paid order",x=>x.editorial_production_credit_examples.records[0].paid_client_order_verified=true]]) {
+ const q=JSON.parse(JSON.stringify(tsDoc));mutate(q);
+ results.push({name:"reject translation scope "+name,pass:checkTranslationScope(q,d.translationCases).some(x=>!x.pass)});
+}
+
 console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));
 if(results.some(x=>!x.pass))process.exitCode=1;
