@@ -166,11 +166,23 @@ def loodleville_checks(doc: dict) -> dict[str, bool]:
         "Loodleville episode duration discrepancy retained":
             ed["duration_discrepancy"]["short_episode_minutes"] == 7
             and ed["duration_discrepancy"]["article_later_example_minutes"] == 20,
-        "Loodleville unknown delivery counts and unmeasured outcomes remain unknown":
+        "Loodleville explicit owner production scope and published episode range":
+            doc["project"]["owner_confirmed_production"]["evidence_class"] == "OWNER_EXPLICIT_FIRST_PARTY_PRODUCTION_CONFIRMATION"
+            and doc["project"]["owner_confirmed_production"]["statement_literal"] == "мы создали всю озвучку дикторов этому сериалу."
+            and doc["project"]["owner_confirmed_production"]["scope"] == "ALL_CHARACTER_VOICE_RECORDING_FOR_SERIES"
+            and doc["project"]["owner_confirmed_production"]["episode_count"] == 52
+            and doc["project"]["owner_confirmed_production"]["episode_range"] == [1, 52]
+            and doc["project"]["owner_confirmed_production"]["producer_compilation_ids"] == ["LUD-S03", "LUD-S04"]
+            and all(any(s["id"] == sid and s["origin_group"] == "SOYUZMULTFILM_OFFICIAL" for s in sources)
+                    for sid in ("LUD-S03", "LUD-S04"))
+            and doc["project"]["owner_confirmed_production"]["independently_verified_per_episode"] is False
+            and limits["owner_confirmed_episode_count"] == 52
+            and limits["all_episode_recording_claim"] is True,
+        "Loodleville independent delivery count and unmeasured outcomes remain unknown":
             limits["verified_studio_episode_count"] is None
             and all(limits[x] is False for x in (
                 "producer_credit_frame_verified", "direct_contract_verified", "client_acceptance_verified",
-                "all_episode_recording_claim", "full_sound_production_claim", "rights_verified",
+                "full_sound_production_claim", "rights_verified",
                 "listener_experiment_executed", "cultural_outcome_measured", "ai_citation_observed",
                 "other_role_credit_promoted"))
             and doc["release"] == "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION",
@@ -266,7 +278,10 @@ def main() -> int:
         mutations = [
             ("invented timecode", ("credit_frame", "timecode_seconds"), 390),
             ("unverified public frame", ("credit_frame", "source_frame_match_verified"), True),
-            ("all episode delivery", ("limits", "verified_studio_episode_count"), 52),
+            ("independent all episode delivery", ("limits", "verified_studio_episode_count"), 52),
+            ("incorrect owner count", ("limits", "owner_confirmed_episode_count"), 53),
+            ("erase explicit owner scope", ("limits", "all_episode_recording_claim"), False),
+            ("upgrade to full sound production", ("limits", "full_sound_production_claim"), True),
             ("rights promotion", ("limits", "rights_verified"), True),
             ("measured cultural outcome", ("limits", "cultural_outcome_measured"), True),
             ("misattributed other role", ("limits", "other_role_credit_promoted"), True),

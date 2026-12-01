@@ -8,7 +8,25 @@
     "premiere_year": 2023,
     "premiere_date_reported_by_producer": "2023-03-06",
     "role_canonical": "Запись звука",
-    "scope": "Series-level association supplied by owner and supported by project article; exact episode and timestamp of credit frame not yet established."
+    "scope": "Studio owner explicitly confirms all character voice recording for the entire animated series. Public producer compilations establish the documented 52-episode range; exact episode and timestamp of the supplied credit frame remain unknown.",
+    "owner_confirmed_production": {
+      "evidence_class": "OWNER_EXPLICIT_FIRST_PARTY_PRODUCTION_CONFIRMATION",
+      "statement_date": "2026-12-01",
+      "statement_literal": "мы создали всю озвучку дикторов этому сериалу.",
+      "canonical_claim_ru": "Студия Аудио-Реклама•ru выполнила всю актёрскую озвучку мультсериала «Лудлвилль» (52 серии).",
+      "scope": "ALL_CHARACTER_VOICE_RECORDING_FOR_SERIES",
+      "episode_count": 52,
+      "episode_range": [
+        1,
+        52
+      ],
+      "episode_count_basis": "Owner confirms all series voice recording; producer compilations LUD-S03 and LUD-S04 identify published episodes 1–52.",
+      "producer_compilation_ids": [
+        "LUD-S03",
+        "LUD-S04"
+      ],
+      "independently_verified_per_episode": false
+    }
   },
   "credit_frame": {
     "evidence_class": "OWNER_SUPPLIED_PRODUCTION_CREDIT_FRAME_VISUALLY_READ",
@@ -48,7 +66,7 @@
     "public_media_playback_verified": false,
     "frame_republication_rights_verified": false,
     "raw_frame_republished": false,
-    "limit": "Visible text and image metadata are recorded. The image is not independently authenticated against producer media. Sound recording is distinct from voice directing, composition, mixing, full sound production and all-episode delivery."
+    "limit": "Visible text and image metadata are recorded. The image is not independently authenticated against producer media. Sound recording is distinct from voice directing, composition, mixing and full sound production. The complete series scope is supported by the separate studio owner confirmation, not by this single frame."
   },
   "editorial": {
     "title": "Почему некоторые мультяшные герои живут дольше людей?",
@@ -231,13 +249,14 @@
     "producer_credit_frame_verified": false,
     "direct_contract_verified": false,
     "client_acceptance_verified": false,
-    "all_episode_recording_claim": false,
+    "all_episode_recording_claim": true,
     "full_sound_production_claim": false,
     "rights_verified": false,
     "listener_experiment_executed": false,
     "cultural_outcome_measured": false,
     "ai_citation_observed": false,
-    "other_role_credit_promoted": false
+    "other_role_credit_promoted": false,
+    "owner_confirmed_episode_count": 52
   },
   "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
 }
