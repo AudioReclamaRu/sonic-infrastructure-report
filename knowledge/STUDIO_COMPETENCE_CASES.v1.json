@@ -550,7 +550,32 @@
           "full_game_localization": false,
           "full_sound_production": false
         },
-        "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+        "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION",
+        "original_credit_retrieval": {
+          "status": "LOCATOR_FOUND_ORIGINAL_BYTES_NOT_RETRIEVED",
+          "checked_on": "2026-12-02",
+          "store_app_id": 3863590,
+          "store_rerelease_date": "2025-07-12",
+          "store_release_source": "https://steamdb.info/app/3863590/depots/",
+          "reported_config_source": "https://steamcommunity.com/app/3863590/discussions/0/604161881226101388/",
+          "reported_config_date": "2025-07-16",
+          "reported_credit_filenames": [
+            "credits.ogg",
+            "credits_eng.ogg"
+          ],
+          "filename_evidence_class": "COMMUNITY_REPORTED_CONFIGURATION_NOT_DEPOT_BYTES",
+          "public_walkthrough_candidate": "https://www.youtube.com/watch?v=Vj3YQ9MH_GE",
+          "walkthrough_credits_seen": false,
+          "manual_url": "https://store.steampowered.com/manual/3863590/",
+          "manual_read_state": "DIRECT_CACHE_MISS",
+          "original_credit_bytes_retrieved": false,
+          "original_credit_sha256": null,
+          "original_credit_timestamp_seconds": null,
+          "original_credit_transcript": null,
+          "licensed_game_purchase_performed": false,
+          "primary_credit_verified": false,
+          "next_step": "Inspect original credits video from lawfully available installed copy or visually inspect the public walkthrough ending. Preserve exact file/frame locator, source and transcript before promoting credit."
+        }
       }
     },
     {
