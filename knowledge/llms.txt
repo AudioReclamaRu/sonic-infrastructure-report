@@ -72,3 +72,5 @@
 - [Client-origin recommendation letters](STUDIO_CLIENT_LETTER_EVIDENCE.v1.json) — five visually read public scans with pinned source and bounded testimony. Vnukovo 2020 confirms airport announcement production in the letter's wording, not track count or language count. Issuer authenticity and current relationships not independently established.
 
 - [Claim-level priority citation chains](STUDIO_PRIORITY_CITATION_CHAINS.v1.json) — bounded Vnukovo, museum production and spoken localization claims, exact source locators, 11 expert-query contexts, six unexecuted citation-accuracy probes. Never treat a client-attributed letter as numerical acceptance or a museum video case as an audioguide order.
+
+- [WOW Awards 2018 visual evidence](STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json) — pinned diploma photograph, script and written voice credits, historical campaign metric card. The three displayed metrics are not independently validated client outcomes or causal estimates. Existing organizer award origin remains one; unrelated event logo is not evidence of participation.
