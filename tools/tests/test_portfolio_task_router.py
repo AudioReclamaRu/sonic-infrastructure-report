@@ -394,6 +394,43 @@ class PortfolioTaskTests(unittest.TestCase):
     def test_hold_never_returns_source_cards(self):
         for value in ("купить пакет аудио+", "неизвестная задача"):
             self.assertEqual(self.r.resolve(value)["source_observations"], [])
+    def test_exact_observed_search_metrics_and_production_boundaries(self):
+        for phrase, impressions, clicks in (("записать голосовое меню для атс", 71, 0),
+                                            ("заказать аудиоролик", 129, 0),
+                                            ("заказать озвучку книги", 128, 4),
+                                            ("озвучка книги цена", 142, 5),
+                                            ("озвучка ролика стоимость", 103, 2)):
+            p = self.r.resolve(phrase)
+            r = p["measured_search_observations"][0]
+            self.assertEqual((r["impressions"], r["clicks"]), (impressions, clicks))
+            self.assertEqual(r["observed_url"], p["route"]["url"])
+            self.assertIsNone(r["orders"])
+            self.assertIsNone(r["current_price"])
+            self.assertIsNone(r["ai_citations"])
+            self.assertFalse(r["commercial_intent_verified"])
+        self.assertEqual(self.r.resolve("озвучка фильмов")["measured_search_observations"][0]["disposition"],
+                         "UNMAPPED_REQUIRES_CONTEXT")
+        self.assertIsNone(self.r.resolve("озвучка фильмов")["route"])
+        self.assertEqual(self.r.resolve("неизвестный запрос")["measured_search_observations"], [])
+
+    def test_large_ivr_evidence_without_multilingual_promotion(self):
+        p = self.r.resolve("записать голосовое меню для атс")
+        by_id = {x["id"]: x for x in p["cases"]}
+        for cid, value in (("CASE-002", 214), ("CASE-007", 500), ("CASE-010", 1500), ("CASE-014", 13000)):
+            self.assertEqual(by_id[cid]["pinned_project_evidence"]["quantity"]["value"], value)
+            self.assertFalse(by_id[cid]["pinned_project_evidence"]["independent_client_acceptance_verified"])
+        self.assertEqual([x["id"] for x in self.r.resolve("multilingual_ivr")["cases"]], ["CASE-002"])
+
+    def test_measured_search_deleted_or_moved_detected_at_load(self):
+        for move in (False, True):
+            items = copy.deepcopy(self.items)
+            task = next(x for x in items[0]["tasks"] if x["id"] == "audiobook_quote_review")
+            task["aliases"].remove("озвучка книги цена")
+            if move:
+                next(x for x in items[0]["tasks"] if x["id"] == "audiobook_recording")["aliases"].append("озвучка книги цена")
+            with self.assertRaisesRegex(ValueError, "measured search route or disposition drift"):
+                Resolver(*items)
+
     def test_observed_search_query_samples_are_source_bound(self):
         ledger = read(ROOT, "knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json")
         source = read(ROOT, "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json")
