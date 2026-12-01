@@ -34,7 +34,8 @@
     "2026-12-01 semantic recheck of four existing article entries, recorded in semantic_recheck_20261201: original 2026-11-30 review_status and deep_read_article_ids remain historical; these four are not four newly discovered posts. No certification of the full corpus.",
     "2026-12-01: additional semantic rechecks of five existing voice/casting archive entries; two already in the nine-article professional method pack. No new posts, clients or scientific experiments. Related timbre articles are not independent scientific support; the explicit historical byline is recorded only on its own source. Fixed 9/18 professional method pack and historical screening statuses retained.",
     "2026-12-01: four further full-body advertising article rechecks in existing entries. One already in fixed EDK pack. Archive count unchanged. Preserve source-specific conflicting creative and terminology recommendations; no new scientific, commercial or client claims.",
-    "2026-12-01: four further full-body music/brand-voice/rights article rechecks in existing entries. Historical broadcast imaging package scope linked to existing CAP/CQ IDs; no new canonical case or capability. Distinguish commissioned composition from license terms. Archive count unchanged. No current legal conclusions, listening experiments or client outcomes."
+    "2026-12-01: four further full-body music/brand-voice/rights article rechecks in existing entries. Historical broadcast imaging package scope linked to existing CAP/CQ IDs; no new canonical case or capability. Distinguish commissioned composition from license terms. Archive count unchanged. No current legal conclusions, listening experiments or client outcomes.",
+    "2026-12-01: audiobook market article re-read, existing E-2026-020 primary source summary rechecked; no new evidence ID, no market extrapolation."
   ],
   "entries": [
     {
@@ -344,7 +345,28 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "c913995cf6fcb54145906d1b88d819daba366e38",
+        "source_published_at": "2026-11-22T00:12:39.392Z",
+        "locators": [
+          "58% взрослых американцев",
+          "возможность делать несколько дел одновременно",
+          "E-2026-020.md"
+        ],
+        "finding": "Повторно сверено существующее доказательство E-2026-020: Edison Weekly Insights 10.06.2026 — 58% населения США 18+ когда-либо слушали аудиокнигу; 86%, 84% и 70% относятся к слушавшим когда-либо и выбранным преимуществам. Отдельная редакционная интерпретация о рекламном контексте не доказана этим опросом.",
+        "limits": "Не смешивать знаменатели, не выдавать когда-либо слушавших за текущую регулярную аудиторию, не экстраполировать на РФ, эффективность рекламы, платёжный спрос или бизнес-саммари. Первичный отчёт и выборка за пределами опубликованной заметки не перепроверены.",
+        "relation_to_existing_method": "EXISTING_EVIDENCE_RECHECK_NOT_NEW_MARKET_RESEARCH",
+        "existing_target_ids": [
+          "E-2026-020"
+        ],
+        "primary_science_status": "PRIMARY_SOURCE_SUMMARY_RECHECKED; EDITORIAL_INTERPRETATION_SEPARATE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "atnZ0orQR3Gk0W2h",

@@ -9,7 +9,7 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/STUDIO_COMPETENCE_ATLAS.v1.json, 
 
 **Объект:** Аудио-Реклама•ru. **Официальный сайт:** https://www.audio-reclama.ru.
 
-**Дата среза:** 30.11.2026. **Статус:** отраслевой первичный аудит собственной публичной базы услуг и портфолио. Это **не независимый аудит всех заказов** и не проверка действующих договоров, сроков, цен и прав.
+**Дата исходного среза:** 30.11.2026. **Актуализация таблиц по JSON:** 01.12.2026. **Статус:** отраслевой первичный аудит собственной публичной базы услуг и портфолио. Это **не независимый аудит всех заказов** и не проверка действующих договоров, сроков, цен и прав.
 
 ## Зачем понадобилась отдельная карта
 
@@ -38,14 +38,14 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/STUDIO_COMPETENCE_ATLAS.v1.json, 
 
 ## 80 атомарных компетенций
 
-Таблица не создаёт 80 URL, цен или рекламных обещаний. Прямая ссылка указывает на найденную опору; если есть несколько, дополнительные сохранены в JSON.
+Таблица не создаёт 80 URL, цен или рекламных обещаний. Статусы и полный перечень связанных CASE синхронизированы с JSON 01.12.2026; связи могут обозначать демонстрацию формата, а не завершённый полный заказ. Ссылки на первичные источники остаются историческими опорами, дополнительные сохранены в JSON.
 
 ### Сценарии, тексты и речевая редактура (6)
 
 | ID | Компетенция | Тип подтверждения | Опора и пример |
 |---|---|---|---|
-| `CAP-001` | Сценарии рекламных аудиороликов | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/zakaz-scenariya.html) · CASE-001  |
-| `CAP-002` | Сценарии рекламного и презентационного видео | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/zakaz-scenariya.html) · CASE-005  |
+| `CAP-001` | Сценарии рекламных аудиороликов | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/zakaz-scenariya.html) |
+| `CAP-002` | Сценарии рекламного и презентационного видео | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/zakaz-scenariya.html) · CASE-005 |
 | `CAP-003` | Тексты для телефонных приветствий и IVR | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/zakaz-scenariya.html) |
 | `CAP-004` | Подготовка текста к дикторскому исполнению, чтение чисел и имён | Описан рабочий приём | [Источник](https://www.audio-reclama.ru/faq.html) |
 | `CAP-005` | Редактура хронометража и смысловых пауз | Описан рабочий приём | [Источник](https://www.audio-reclama.ru/zakaz-scenariya.html) |
@@ -57,25 +57,25 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/STUDIO_COMPETENCE_ATLAS.v1.json, 
 |---|---|---|---|
 | `CAP-007` | Самостоятельный письменный перевод | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/perevodchiki/) |
 | `CAP-008` | Технический и узкоспециализированный перевод | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/perevodchiki/) |
-| `CAP-009` | Корректура и proofreading локализованных текстов | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/perevodchiki/) |
+| `CAP-009` | Корректура и proofreading локализованных текстов | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/perevodchiki/) · CASE-003 |
 | `CAP-010` | Локализация сайтов и веб-интерфейсов | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/perevodchiki/) |
 | `CAP-011` | Локализация программного обеспечения, интерфейса и справки | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/perevodchiki/) |
 | `CAP-012` | Локализация мобильных приложений | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/perevodchiki/) |
 | `CAP-013` | Текстовая локализация компьютерных игр | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/perevodchiki/) |
 | `CAP-014` | Расшифровка мультимедиа на слух для последующего перевода | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/perevodchiki/) |
-| `CAP-015` | Адаптация рекламы под несколько рынков и языков | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/perevodchiki/) · CASE-003  |
+| `CAP-015` | Адаптация рекламы под несколько рынков и языков | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/perevodchiki/) · CASE-003 |
 | `CAP-016` | Локализация электронных обучающих материалов | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/perevodchiki/) |
-| `CAP-017` | Перевод сценариев для записи на иностранных языках | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/perevodchiki/) · CASE-002  |
-| `CAP-018` | Многоязычная озвучка видео с языковой адаптацией | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-003, CASE-027  |
+| `CAP-017` | Перевод сценариев для записи на иностранных языках | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/perevodchiki/) · CASE-002, CASE-003 |
+| `CAP-018` | Многоязычная озвучка видео с языковой адаптацией | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-003, CASE-027 |
 
 ### Дикторы, актёрский и вокальный кастинг (6)
 
 | ID | Компетенция | Тип подтверждения | Опора и пример |
 |---|---|---|---|
-| `CAP-019` | Русскоязычные профессиональные дикторы | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/diktoryi/) · CASE-028  |
-| `CAP-020` | Иностранные голоса и дикторы-носители | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/diktoryi/) · CASE-002, CASE-009  |
-| `CAP-021` | Персональный кастинг дикторов | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/diktoryi/) · CASE-002, CASE-004 + |
-| `CAP-022` | Кастинг актёров дубляжа и персонажных голосов | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-022  |
+| `CAP-019` | Русскоязычные профессиональные дикторы | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/diktoryi/) · CASE-028 |
+| `CAP-020` | Иностранные голоса и дикторы-носители | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/diktoryi/) · CASE-002, CASE-009, CASE-004 |
+| `CAP-021` | Персональный кастинг дикторов | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/diktoryi/) · CASE-002, CASE-004, CASE-008, CASE-009, CASE-013, CASE-003, CASE-006, CASE-007, CASE-010, CASE-012, CASE-014, CASE-001 |
+| `CAP-022` | Кастинг актёров дубляжа и персонажных голосов | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-022 |
 | `CAP-023` | Организация студийной и удалённой сессии по Zoom | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/diktoryi/) |
 | `CAP-024` | Работа с вокалистами для музыкальных заставок | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) |
 
@@ -83,90 +83,90 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/STUDIO_COMPETENCE_ATLAS.v1.json, 
 
 | ID | Компетенция | Тип подтверждения | Опора и пример |
 |---|---|---|---|
-| `CAP-025` | Аудиоролики для радио и цифровой рекламы | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html) · CASE-001  |
-| `CAP-026` | Запись голоса, режиссура сессий | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/diktoryi/) · CASE-001, CASE-002 + |
-| `CAP-027` | Монтаж и частотная, динамическая, пространственная обработка | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/project/vnukovo.html) · CASE-001, CASE-004 + |
-| `CAP-028` | Саунд-дизайн, шумы, атмосферы и спецэффекты | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-023  |
-| `CAP-029` | Музыкальное оформление из лицензированных источников | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html) · CASE-002, CASE-005  |
-| `CAP-030` | Авторская музыка для аудиовизуального сопровождения | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-023  |
-| `CAP-031` | Закадровая озвучка видео | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-006, CASE-012 + |
+| `CAP-025` | Аудиоролики для радио и цифровой рекламы | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html) · CASE-001 |
+| `CAP-026` | Запись голоса, режиссура сессий | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/diktoryi/) · CASE-001, CASE-002, CASE-004, CASE-013 |
+| `CAP-027` | Монтаж и частотная, динамическая, пространственная обработка | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/project/vnukovo.html) · CASE-001, CASE-004, CASE-008, CASE-013, CASE-002, CASE-009 |
+| `CAP-028` | Саунд-дизайн, шумы, атмосферы и спецэффекты | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-023, CASE-001 |
+| `CAP-029` | Музыкальное оформление из лицензированных источников | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html) · CASE-002, CASE-005 |
+| `CAP-030` | Авторская музыка для аудиовизуального сопровождения | Есть услуга; связан контекст | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-023 |
+| `CAP-031` | Закадровая озвучка видео | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-006, CASE-012, CASE-023, CASE-027, CASE-028, CASE-029, CASE-030 |
 | `CAP-032` | Lipsync и синхронизированная актёрская озвучка | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) |
-| `CAP-033` | Подготовка файлов под формат принимающей системы | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/vnukovo.html) · CASE-004, CASE-008  |
+| `CAP-033` | Подготовка файлов под формат принимающей системы | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/vnukovo.html) · CASE-004, CASE-008, CASE-007, CASE-010, CASE-014, CASE-002 |
 | `CAP-034` | Доставка аудиомастера, контроль текста/формата | Описан рабочий приём | [Источник](https://www.audio-reclama.ru/faq.html) |
 
 ### Телефония, автоинформаторы и системы голосовых сообщений (7)
 
 | ID | Компетенция | Тип подтверждения | Опора и пример |
 |---|---|---|---|
-| `CAP-035` | Телефонные приветствия и автоответчики | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html) · CASE-010, CASE-014  |
+| `CAP-035` | Телефонные приветствия и автоответчики | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html) · CASE-010, CASE-014, CASE-002 |
 | `CAP-036` | Голосовые сообщения ожидания, режим работы и маршрутизационные подсказки | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html) |
-| `CAP-037` | Многоэлементные меню IVR | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html) · CASE-002, CASE-007  |
-| `CAP-038` | Банковские голосовые меню и автоинформаторы | Есть услуга и пример | [Источник](https://www.audio-reclama.ru) · CASE-007, CASE-010 + |
-| `CAP-039` | Четырёхъязычные телефонные меню | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/abbyy.html) · CASE-002  |
-| `CAP-040` | Информационные голосовые сообщения для аэропортов | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/vnukovo.html) · CASE-004  |
-| `CAP-041` | Бортовые информационные объявления поездов | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/rzhd.html) · CASE-008  |
+| `CAP-037` | Многоэлементные меню IVR | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html) · CASE-002, CASE-007 |
+| `CAP-038` | Банковские голосовые меню и автоинформаторы | Есть услуга и пример | [Источник](https://www.audio-reclama.ru) · CASE-007, CASE-010 |
+| `CAP-039` | Четырёхъязычные телефонные меню | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/abbyy.html) · CASE-002 |
+| `CAP-040` | Информационные голосовые сообщения для аэропортов | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/vnukovo.html) · CASE-004 |
+| `CAP-041` | Бортовые информационные объявления поездов | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/rzhd.html) · CASE-008 |
 
 ### Книги, аудиогиды и образовательные записи (7)
 
 | ID | Компетенция | Тип подтверждения | Опора и пример |
 |---|---|---|---|
-| `CAP-042` | Полные аудиокниги | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · CASE-013, CASE-035  |
-| `CAP-043` | Аудиоспектакли и многоголосая художественная запись | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · CASE-036  |
-| `CAP-044` | Краткие бизнес-книги и саммари | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · CASE-013, CASE-037  |
-| `CAP-045` | Производство аудиогидов и тематических экскурсий | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · CASE-015, CASE-016 + |
+| `CAP-042` | Полные аудиокниги | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · CASE-035 |
+| `CAP-043` | Аудиоспектакли и многоголосая художественная запись | Есть услуга; связан контекст | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · CASE-036 |
+| `CAP-044` | Краткие бизнес-книги и саммари | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · CASE-013, CASE-037 |
+| `CAP-045` | Производство аудиогидов и тематических экскурсий | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · CASE-015, CASE-016, CASE-017 |
 | `CAP-046` | Иноязычное производство аудиогидов | Демо + слова владельца | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
-| `CAP-047` | Озвучка учебных курсов и тренингов | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · CASE-018, CASE-019 + |
+| `CAP-047` | Озвучка учебных курсов и тренингов | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) · CASE-018, CASE-019, CASE-020, CASE-021, CASE-030 |
 | `CAP-048` | Сценарии с чтением по ролям | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
 
 ### Музыка, музыкальная идентичность и корпоративное радио (7)
 
 | ID | Компетенция | Тип подтверждения | Опора и пример |
 |---|---|---|---|
-| `CAP-049` | Радиоджинглы, музыкальные заставки и динглы | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-025  |
-| `CAP-050` | Вокальные пропевки и фирменные музыкальные фразы | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-025  |
+| `CAP-049` | Радиоджинглы, музыкальные заставки и динглы | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-025 |
+| `CAP-050` | Вокальные пропевки и фирменные музыкальные фразы | Есть услуга; связан контекст | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-025 |
 | `CAP-051` | Корпоративные песни и гимны | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html) |
-| `CAP-052` | Звуковой логотип и короткая фирменная заставка | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-024  |
-| `CAP-053` | Музыкальное сопровождение документального фильма | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-023  |
-| `CAP-054` | Звуковая идентичность бренда через пэкшот | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/mercedes-benz.html) · CASE-009  |
-| `CAP-055` | Корпоративное радио и программа для офисной/торговой сети | Есть пример в портфолио | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-026  |
+| `CAP-052` | Звуковой логотип и короткая фирменная заставка | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-024 |
+| `CAP-053` | Музыкальное сопровождение документального фильма | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-023 |
+| `CAP-054` | Звуковая идентичность бренда через пэкшот | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/mercedes-benz.html) · CASE-009 |
+| `CAP-055` | Корпоративное радио и программа для офисной/торговой сети | Есть пример в портфолио | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-026 |
 
 ### Видеопроизводство и аудиовизуальный контент (12)
 
 | ID | Компетенция | Тип подтверждения | Опора и пример |
 |---|---|---|---|
-| `CAP-056` | Разработка рекламного видео от сценария до съёмки | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) · CASE-005  |
-| `CAP-057` | Актёрский кастинг для видеопроизводства | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/pegperego.html) · CASE-005, CASE-011  |
-| `CAP-058` | Организация видеосъёмки, света и площадки | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/pegperego.html) · CASE-005, CASE-011  |
-| `CAP-059` | Монтаж видеороликов и постпродакшн | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) · CASE-011  |
-| `CAP-060` | Графика, анимация и анимированные заставки | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) · CASE-011, CASE-024  |
-| `CAP-061` | Видеоподкасты для учреждений культуры | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/nghm.html) · CASE-011  |
-| `CAP-062` | Музыкальный клип | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/nghm.html) · CASE-011  |
-| `CAP-063` | Организация онлайн-концерта как видеопроизводства | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/nghm.html) · CASE-011  |
+| `CAP-056` | Разработка рекламного видео от сценария до съёмки | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) · CASE-005 |
+| `CAP-057` | Актёрский кастинг для видеопроизводства | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/pegperego.html) · CASE-005, CASE-011 |
+| `CAP-058` | Организация видеосъёмки, света и площадки | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/pegperego.html) · CASE-005, CASE-011 |
+| `CAP-059` | Монтаж видеороликов и постпродакшн | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) · CASE-011 |
+| `CAP-060` | Графика, анимация и анимированные заставки | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) · CASE-011, CASE-024 |
+| `CAP-061` | Видеоподкасты для учреждений культуры | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/nghm.html) · CASE-011 |
+| `CAP-062` | Музыкальный клип | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/nghm.html) · CASE-011 |
+| `CAP-063` | Организация онлайн-концерта как видеопроизводства | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/nghm.html) · CASE-011 |
 | `CAP-064` | Наложение субтитров | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) |
 | `CAP-065` | Анимационный эксплейнер и видеографика | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) |
-| `CAP-066` | Озвучка анимированной инфографики | Есть пример в портфолио | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-027  |
-| `CAP-067` | Видео для соцсетей и YouTube: подготовка контента | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/nghm.html) · CASE-011  |
+| `CAP-066` | Озвучка анимированной инфографики | Есть пример в портфолио | [Источник](https://www.audio-reclama.ru/audio/ozvuchka-video.html) · CASE-027 |
+| `CAP-067` | Видео для соцсетей и YouTube: подготовка контента | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/nghm.html) · CASE-011 |
 
 ### Отраслевые производственные решения (5)
 
 | ID | Компетенция | Тип подтверждения | Опора и пример |
 |---|---|---|---|
-| `CAP-068` | Аудиовизуальный контент для музеев | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/nghm.html) · CASE-011  |
-| `CAP-069` | Озвучивание персонажей компьютерной RPG | Есть пример в портфолио | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-022  |
+| `CAP-068` | Аудиовизуальный контент для музеев | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/nghm.html) · CASE-011 |
+| `CAP-069` | Озвучивание персонажей компьютерной RPG | Есть пример в портфолио | [Источник](https://www.audio-reclama.ru/audio/zvuk-media.html) · CASE-022 |
 | `CAP-070` | Корпоративные рекламные аудиоролики по отраслям | Есть услуга, кейс не привязан | [Источник](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html) |
-| `CAP-071` | Торговые сообщения и звуковой контент для торговых центров | Есть пример в портфолио | [Источник](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html) · CASE-026  |
-| `CAP-072` | Профессиональные презентационные озвучки | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html) · CASE-006, CASE-029 + |
+| `CAP-071` | Торговые сообщения и звуковой контент для торговых центров | Есть пример в портфолио | [Источник](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html) · CASE-026 |
+| `CAP-072` | Профессиональные презентационные озвучки | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html) · CASE-006, CASE-029, CASE-031, CASE-032, CASE-033, CASE-034 |
 
 ### Продюсирование, выпуск и права (6)
 
 | ID | Компетенция | Тип подтверждения | Опора и пример |
 |---|---|---|---|
-| `CAP-073` | Координация международной записи на сторонней студии | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/mercedes-benz.html) · CASE-009  |
-| `CAP-074` | Подготовка речевых и музыкальных исходников к передаче заказчику | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/vnukovo.html) · CASE-004  |
-| `CAP-075` | Продюсирование: бриф, подбор исполнителя, ТЗ, согласование | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/faq.html) · CASE-001, CASE-004 + |
-| `CAP-076` | Передача и лицензирование прав на готовые записи | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/vnukovo.html) · CASE-001, CASE-004  |
+| `CAP-073` | Координация международной записи на сторонней студии | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/mercedes-benz.html) · CASE-009 |
+| `CAP-074` | Подготовка речевых и музыкальных исходников к передаче заказчику | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/vnukovo.html) · CASE-004 |
+| `CAP-075` | Продюсирование: бриф, подбор исполнителя, ТЗ, согласование | Есть услуга и пример | [Источник](https://www.audio-reclama.ru/faq.html) · CASE-001, CASE-004, CASE-011 |
+| `CAP-076` | Передача и лицензирование прав на готовые записи | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/vnukovo.html) · CASE-004, CASE-003, CASE-006, CASE-007, CASE-010, CASE-008, CASE-009, CASE-013 |
 | `CAP-077` | Проверка фонетики, терминологии, чтения чисел | Описан рабочий приём | [Источник](https://www.audio-reclama.ru/faq.html) |
-| `CAP-078` | Разработка визуального фирменного стиля к серии аудиокниг | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/moscow-business-school.html) · CASE-013  |
+| `CAP-078` | Разработка фирменного стиля к серии аудиокниг | Есть конкретный кейс | [Источник](https://www.audio-reclama.ru/project/moscow-business-school.html) · CASE-013 |
 
 ### Редакция и научно-исследовательский слой (2)
 
@@ -191,7 +191,7 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/STUDIO_COMPETENCE_ATLAS.v1.json, 
 | `CASE-010` | Сбербанк — автоинформатор | Главная представляет автоинформатор для Волго-Вятского банка Сбербанка России. | [Страница](https://www.audio-reclama.ru) |
 | `CASE-011` | Нижегородский государственный художественный музей — видеоконтент | На странице указано 29 выпусков, два цикла видеоподкастов, клип и онлайн-концерт 2020. | [Страница](https://www.audio-reclama.ru/project/nghm.html) |
 | `CASE-012` | Нижний 800 — озвучка видео | Главная показывает озвучку видео проекта Нижний 800. | [Страница](https://www.audio-reclama.ru) |
-| `CASE-013` | Moscow Business School — бизнес-саммари | В кейсе указаны 48 записанных бизнес-саммари, кастинг, сведение, разработка фирменного стиля. | [Страница](https://www.audio-reclama.ru/project/moscow-business-school.html) |
+| `CASE-013` | Moscow Business School — бизнес-саммари | В кейсе указаны 48 записанных бизнес-саммари, кастинг, сведение, разработка фирменного стиля. Официальная страница проекта дополнительно указывает русский язык, организацию записи, монтаж, пространственную/динамическую/частотную обработку и передачу авторских прав. | [Страница](https://www.audio-reclama.ru/project/moscow-business-school.html) |
 | `CASE-014` | НСС — автоинформатор GSM-оператора | Главная показывает автоинформатор для первого GSM-оператора России. | [Страница](https://www.audio-reclama.ru) |
 | `CASE-015` | Аудиогид — Зоопарк | Отдельная аудиодемонстрация с таким названием на странице аудиокниг; указан диктор Алексей Елёв. | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
 | `CASE-016` | Аудиогид — Музейный город | Отдельная аудиодемонстрация; указан диктор Алексей Елёв. | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
@@ -200,7 +200,7 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/STUDIO_COMPETENCE_ATLAS.v1.json, 
 | `CASE-019` | Обучающий курс — Иркутскэнерго | Заявлен отдельный образец курса с диктором Алексеем Елёвым. | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
 | `CASE-020` | Обучающий курс — Пиццерия Папа Джонс | Заявлен отдельный образец курса с диктором Алексеем Елёвым. | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
 | `CASE-021` | Обучающий курс — Физика 7 класс | Заявлен образец учебной озвучки по физике, диктор Алексей Елёв. | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
-| `CASE-022` | Бельтион: Свод равновесия — персонажи RPG | Портфолио описывает персонажное озвучивание; [историческая атрибуция и границы](../research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md) требуют сверки. | [Страница](https://www.audio-reclama.ru/audio/zvuk-media.html) |
+| `CASE-022` | Бельтион: Свод равновесия — персонажи RPG | Портфолио описывает персонажное озвучивание компьютерной RPG; историческая принадлежность производственного кредита требует сверки. | [Страница](https://www.audio-reclama.ru/audio/zvuk-media.html) |
 | `CASE-023` | Князь — документально-публицистический фильм | Портфолио указывает создание фонограммы: атмосферы, эффекты, музыка, закадровый голос. | [Страница](https://www.audio-reclama.ru/audio/zvuk-media.html) |
 | `CASE-024` | EXEN — логотип-заставка | Портфолио показывает логотип-заставку для презентации EXEN. | [Страница](https://www.audio-reclama.ru/audio/zvuk-media.html) |
 | `CASE-025` | CAAS — музыкальный дингл | Портфолио приводит дингл для сети салонов кожгалантереи. | [Страница](https://www.audio-reclama.ru/audio/zvuk-media.html) |
@@ -215,7 +215,7 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/STUDIO_COMPETENCE_ATLAS.v1.json, 
 | `CASE-034` | DHL — озвучка презентации | Указана озвучка презентации; диктор Константин Гайчук. | [Страница](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html) |
 | `CASE-035` | Женщина с большой буквы Ж — аудиокнига | Примеры аудиокниги Эльвиры Барякиной с диктором Ольгой Салем. | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
 | `CASE-036` | Лабиринт отражений — фрагмент аудиоспектакля | Показан фрагмент на основе произведения Сергея Лукьяненко. | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
-| `CASE-037` | Идеи — бизнес-саммари в аудио | На странице аудиокниг представлены фрагменты проекта «Идеи». | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
+| `CASE-037` | Идеи — бизнес-саммари в аудио | На странице аудиокниг представлены фрагменты проекта «Идеи». Страница /business-sound.html сообщает о сокращённом изложении деловой литературы, переводе непосредственно с первоисточников профессиональными переводчиками делового языка и актёрской записи в студии. Исторически заявленная средняя длительность — около 20 минут. | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
 
 ## 15 вещей, которые нельзя выводить из этой карты
 
@@ -439,3 +439,12 @@ ABBYY: отдельно подтверждён перевод на англий�
 - [WoLLiKhnMWD3x4nn](https://dzen.ru/a/WoLLiKhnMWD3x4nn): Архивная редакционная рекомендация о раздельном исходном и телефонном вариантах записи; проверка тракта доставки. **Предел:** Не все телефонные системы используют одинаковую полосу. Хранить неизменный мастер и согласованный целевой экспорт, не универсализировать предварительную фильтрацию всех исходников. Живая АТС не проверена.
 
 Четыре полных текста перечитаны, совпадение архивных blob SHA 4/4. Ранее существующий переводческий инвентарь уже документирует машинный скрининг всех 153 статей и четыре детально изученных ядровых текста; это не равнозначно полному смысловому аудиту. Прежние 37 CASE, 80 CAP, 136 вопросов и 113 корректных связей сохранены, 2 заменены, итог 115. Никаких новых клиентских проектов в этом цикле не допущено. Сайт, маршрутизатор и редакционные очереди без изменений; CI, независимая рецензия и доставка не подтверждены.
+
+
+## Сверка длинных звуковых произведений — 2026-12-01
+
+[Закреплённый шаблон](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/audiobook.php) содержит 19 буквальных MP3-ссылок, одна в комментарии; 18 активных уникальных путей совпали с существующими SRCMEDIA-195–212 по пути и строке. Это 5 фрагментов CASE-035, 2 CASE-036, 3 CASE-037, 3 аудиогида, 4 курса и один безымянный образец начитки. Не новые медиа или договоры. Не переносить закомментированные кредиты диктора в публичную атрибуцию.
+
+[CASE-013](https://www.audio-reclama.ru/project/moscow-business-school.html): 48 русскоязычных саммари; добавлены документированные запись (CAP-026) и передача прав (CAP-076). Фирменный стиль не уточнён как визуальный, поэтому CAP-078 приведён к формулировке источника. У CAP-042 снята нерелевантная опора SRC-020; пять демонстраций не доказывают полную завершённую книгу. [CASE-037](https://www.audio-reclama.ru/business-sound.html) содержит свидетельство перевода деловой литературы и актёрской записи, шесть видимых названий. Две из трёх связанных страниц прочитаны из кэша, третья недоступна (cache miss). Не считать их отдельными клиентами, не суммировать с MBS и не заявлять самостоятельный переводческий договор. Даты выполнения, права, фактическое аудио и тождество двух проектов неизвестны.
+
+Синхронизация читаемых таблиц: 80 CAP и 37 CASE, удалены 3 устаревшие ссылки на кейсы, восстановлены 46 ранее не перечисленных связей (включая 2 новые подтверждённые). JSON содержит 117 взаимных связей, все 115 прежних сохранены. Схема 32 источников не расширена. Это сверка текущих таблиц, не полная проверка всех исторических приложений. [Методика длинной записи](BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md). HANDOFF_UNVERIFIED.

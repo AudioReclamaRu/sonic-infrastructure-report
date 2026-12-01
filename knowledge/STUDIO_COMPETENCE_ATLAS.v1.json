@@ -555,7 +555,8 @@
       "source_ids": [
         "SRC-012",
         "SRC-015",
-        "SRC-016"
+        "SRC-016",
+        "SRC-020"
       ],
       "service_route_id": "voice_catalogue",
       "limitation": "Качество конкретного тракта зависит от исполнителя/локации.",
@@ -565,7 +566,8 @@
       "related_case_ids": [
         "CASE-001",
         "CASE-002",
-        "CASE-004"
+        "CASE-004",
+        "CASE-013"
       ],
       "knowledge_domain_ids": [
         "KB-002",
@@ -939,11 +941,10 @@
       "name": "Полные аудиокниги",
       "status": "SERVICE_AND_CASE",
       "source_ids": [
-        "SRC-005",
-        "SRC-020"
+        "SRC-005"
       ],
       "service_route_id": "audiobook_production",
-      "limitation": "Объём записей и права на рукопись требуют отдельного согласования.",
+      "limitation": "Объём записей и права на рукопись требуют отдельного согласования. CASE-035 содержит пять фрагментов, а не доказательство завершённой полной книги; SERVICE_AND_CASE здесь означает связанную демонстрацию формата согласно status_legend, не полный заказ. MBS — саммари, не полные книги.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
@@ -1650,7 +1651,8 @@
       "status": "CASE_DOCUMENTED",
       "source_ids": [
         "SRC-015",
-        "SRC-017"
+        "SRC-017",
+        "SRC-020"
       ],
       "service_route_id": "general_voice_order_intake",
       "limitation": "Факт передачи прав в нескольких кейсах не означает одинаковые универсальные условия.",
@@ -1664,7 +1666,8 @@
         "CASE-007",
         "CASE-010",
         "CASE-008",
-        "CASE-009"
+        "CASE-009",
+        "CASE-013"
       ],
       "knowledge_domain_ids": [
         "KB-020",
@@ -1694,13 +1697,13 @@
     {
       "id": "CAP-078",
       "family": "OPERATIONS",
-      "name": "Разработка визуального фирменного стиля к серии аудиокниг",
+      "name": "Разработка фирменного стиля к серии аудиокниг",
       "status": "CASE_DOCUMENTED",
       "source_ids": [
         "SRC-020"
       ],
       "service_route_id": "video_production",
-      "limitation": "Указано в кейсе Moscow Business School; текущий перечень графического дизайна требует подтверждения.",
+      "limitation": "CASE-013 сообщает о разработке фирменного стиля; визуальная, звуковая или комплексная природа этого стиля не уточнена. Связанный маршрут video_production — контекст существующей классификации, не доказательство самостоятельной текущей услуги графического дизайна.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
@@ -2443,5 +2446,38 @@
     "source_registry": "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
     "alias_policy": "Exact post ID + existing source-to-case link establishes same entity; retain observation ID as alias and do not count as separate project. Other compared names/IDs are not proof of global novelty.",
     "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json#dzen_cross_registry_role_reconciliation_20261201"
+  },
+  "longform_source_recheck_20261201": {
+    "proof": {
+      "id": "INT-20261201-STUDIO-LONGFORM-SOURCE-RECHECK",
+      "baseline": "b96ab846d6d27c3db7e86221ea5b8271f4c56c6f",
+      "scope": "Fixed GitLab template and cached first-party page text; not live playback, contract or full corpus audit",
+      "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "template": "ext/audiobook.php",
+      "raw_audio_occurrences": 19,
+      "commented_audio_occurrences": 1,
+      "active_audio_references": 18,
+      "unique_active_references": 18,
+      "inventory_path_and_line_matches": 18,
+      "previous_case_count": 37,
+      "previous_capability_count": 80,
+      "canonical_edges_before": 115,
+      "canonical_edges_after": 117,
+      "prior_edges_preserved": 115,
+      "duplicate_edges": 0,
+      "global_semantic_dedup": "NOT_ESTABLISHED",
+      "independent_client_review": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED"
+    },
+    "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json#longform_source_recheck_20261201",
+    "linked_case_ids": [
+      "CASE-013",
+      "CASE-035",
+      "CASE-036",
+      "CASE-037"
+    ],
+    "source_ledger_unchanged": true,
+    "method_asset": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md",
+    "additional_context": "Integrated business-literature translation in CASE-037 is not standalone written-translation contract proof."
   }
 }

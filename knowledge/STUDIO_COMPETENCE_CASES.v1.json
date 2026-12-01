@@ -378,10 +378,12 @@
         "CAP-021",
         "CAP-027",
         "CAP-044",
-        "CAP-078"
+        "CAP-078",
+        "CAP-026",
+        "CAP-076"
       ],
-      "documented_observation": "В кейсе указаны 48 записанных бизнес-саммари, кастинг, сведение, разработка фирменного стиля.",
-      "scope_limit": "Подтверждённый архивный объём не доказывает текущую производительность.",
+      "documented_observation": "В кейсе указаны 48 записанных бизнес-саммари, кастинг, сведение, разработка фирменного стиля. Официальная страница проекта дополнительно указывает русский язык, организацию записи, монтаж, пространственную/динамическую/частотную обработку и передачу авторских прав.",
+      "scope_limit": "Подтверждённый архивный объём не доказывает текущую производительность. Не доказаны полный текст 48 книг, создание переводов для MBS, тождество с проектом «Идеи», конкретный объём переданных прав, визуальный характер фирменного стиля или текущая доступность услуги.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
@@ -795,7 +797,7 @@
         "CAP-042"
       ],
       "documented_observation": "Примеры аудиокниги Эльвиры Барякиной с диктором Ольгой Салем.",
-      "scope_limit": "Право на публикацию всей книги не установлено.",
+      "scope_limit": "Право на публикацию всей книги не установлено. Пять ссылок на фрагменты не доказывают полноту книги, объём договора или текущую доступность диктора.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
@@ -812,7 +814,7 @@
         "CAP-043"
       ],
       "documented_observation": "Показан фрагмент на основе произведения Сергея Лукьяненко.",
-      "scope_limit": "Не заявлять права на весь оригинальный роман.",
+      "scope_limit": "Не заявлять права на весь оригинальный роман. Два фрагмента описаны как аудиоспектакль; фактическое число голосов, состав музыки/эффектов и исполнительские кредиты не проверены. Имя в HTML-комментарии не является опубликованным кредитом.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
@@ -828,8 +830,8 @@
       "competence_ids": [
         "CAP-044"
       ],
-      "documented_observation": "На странице аудиокниг представлены фрагменты проекта «Идеи».",
-      "scope_limit": "Не считать все серии коммерчески действующими.",
+      "documented_observation": "На странице аудиокниг представлены фрагменты проекта «Идеи». Страница /business-sound.html сообщает о сокращённом изложении деловой литературы, переводе непосредственно с первоисточников профессиональными переводчиками делового языка и актёрской записи в студии. Исторически заявленная средняя длительность — около 20 минут.",
+      "scope_limit": "Не считать все серии коммерчески действующими. Не считать это доказательством самостоятельного письменного заказа, всех языковых пар, авторства каждого пересказа, текущей доступности, лицензирования исходных произведений или тождества с 48 саммари MBS.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
@@ -3604,5 +3606,262 @@
       }
     ],
     "prior_archive_read_scope": "Archive 153 article bodies were accessed and machine keyword-screened, selected article bodies were closely inspected, all other archived article bodies not certified semantically reviewed. Video/short sources have ONLY public title/description and no transcript."
+  },
+  "longform_source_recheck_20261201": {
+    "proof": {
+      "id": "INT-20261201-STUDIO-LONGFORM-SOURCE-RECHECK",
+      "baseline": "b96ab846d6d27c3db7e86221ea5b8271f4c56c6f",
+      "scope": "Fixed GitLab template and cached first-party page text; not live playback, contract or full corpus audit",
+      "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "template": "ext/audiobook.php",
+      "raw_audio_occurrences": 19,
+      "commented_audio_occurrences": 1,
+      "active_audio_references": 18,
+      "unique_active_references": 18,
+      "inventory_path_and_line_matches": 18,
+      "previous_case_count": 37,
+      "previous_capability_count": 80,
+      "canonical_edges_before": 115,
+      "canonical_edges_after": 117,
+      "prior_edges_preserved": 115,
+      "duplicate_edges": 0,
+      "global_semantic_dedup": "NOT_ESTABLISHED",
+      "independent_client_review": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED"
+    },
+    "source_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+    "source_cache_age": "3 months",
+    "source_template_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/audiobook.php",
+    "groups": [
+      {
+        "case_id": "CASE-035",
+        "category": "LITERARY_AUDIOBOOK_FRAGMENTS",
+        "performer_label": "Ольга Салем",
+        "media": [
+          {
+            "source_media_id": "SRCMEDIA-200",
+            "path": "/playerOk/mp3/audiokniga/Jenschina-s-bolshoy-bukvi-j_1.mp3",
+            "line": 365
+          },
+          {
+            "source_media_id": "SRCMEDIA-201",
+            "path": "/playerOk/mp3/audiokniga/Jenschina-s-bolshoy-bukvi-j_2.mp3",
+            "line": 376
+          },
+          {
+            "source_media_id": "SRCMEDIA-202",
+            "path": "/playerOk/mp3/audiokniga/Jenschina-s-bolshoy-bukvi-j_3.mp3",
+            "line": 387
+          },
+          {
+            "source_media_id": "SRCMEDIA-203",
+            "path": "/playerOk/mp3/audiokniga/Jenschina-s-bolshoy-bukvi-j_4.mp3",
+            "line": 398
+          },
+          {
+            "source_media_id": "SRCMEDIA-204",
+            "path": "/playerOk/mp3/audiokniga/Jenschina-s-bolshoy-bukvi-j_5.mp3",
+            "line": 409
+          }
+        ],
+        "evidence": "FIXED_TEMPLATE_REFERENCES_ONLY",
+        "media_playback": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED"
+      },
+      {
+        "case_id": "CASE-036",
+        "category": "AUDIO_DRAMA_FRAGMENTS",
+        "performer_label": null,
+        "media": [
+          {
+            "source_media_id": "SRCMEDIA-195",
+            "path": "/playerOk/mp3/audiokniga/labirint1.mp3",
+            "line": 274
+          },
+          {
+            "source_media_id": "SRCMEDIA-196",
+            "path": "/playerOk/mp3/audiokniga/labirint2.mp3",
+            "line": 285
+          }
+        ],
+        "evidence": "FIXED_TEMPLATE_REFERENCES_ONLY",
+        "media_playback": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED"
+      },
+      {
+        "case_id": "CASE-037",
+        "category": "BUSINESS_SUMMARY_FRAGMENTS",
+        "performer_label": null,
+        "media": [
+          {
+            "source_media_id": "SRCMEDIA-197",
+            "path": "/playerOk/mp3/summary/Summary1.mp3",
+            "line": 314
+          },
+          {
+            "source_media_id": "SRCMEDIA-198",
+            "path": "/playerOk/mp3/summary/Summary2.mp3",
+            "line": 325
+          },
+          {
+            "source_media_id": "SRCMEDIA-199",
+            "path": "/playerOk/mp3/summary/Summary3.mp3",
+            "line": 336
+          }
+        ],
+        "evidence": "FIXED_TEMPLATE_REFERENCES_ONLY",
+        "media_playback": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED"
+      },
+      {
+        "case_id": null,
+        "category": "AUDIO_GUIDE_EXAMPLES",
+        "performer_label": "Алексей Елёв",
+        "media": [
+          {
+            "source_media_id": "SRCMEDIA-205",
+            "path": "/playerOk/mp3/elev/audiogid/Audiogid-zoopark.mp3",
+            "line": 530
+          },
+          {
+            "source_media_id": "SRCMEDIA-206",
+            "path": "/playerOk/mp3/elev/audiogid/Audiogid-muzeyniy-gorod.mp3",
+            "line": 543
+          },
+          {
+            "source_media_id": "SRCMEDIA-207",
+            "path": "/playerOk/mp3/elev/audiogid/Audiogid-vashington.mp3",
+            "line": 556
+          }
+        ],
+        "evidence": "FIXED_TEMPLATE_REFERENCES_ONLY",
+        "media_playback": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED"
+      },
+      {
+        "case_id": null,
+        "category": "TRAINING_AUDIO_EXAMPLES",
+        "performer_label": "Алексей Елёв",
+        "media": [
+          {
+            "source_media_id": "SRCMEDIA-208",
+            "path": "/playerOk/mp3/elev/e-learning/e-learning - Axalta coating systems.mp3",
+            "line": 594
+          },
+          {
+            "source_media_id": "SRCMEDIA-209",
+            "path": "/playerOk/mp3/elev/e-learning/e-learning - irkutskenergo.mp3",
+            "line": 607
+          },
+          {
+            "source_media_id": "SRCMEDIA-210",
+            "path": "/playerOk/mp3/elev/e-learning/e-learning - papa-dzhons.mp3",
+            "line": 620
+          },
+          {
+            "source_media_id": "SRCMEDIA-211",
+            "path": "/playerOk/mp3/elev/e-learning/e-learning - fizika-6-klass.mp3",
+            "line": 633
+          }
+        ],
+        "evidence": "FIXED_TEMPLATE_REFERENCES_ONLY",
+        "media_playback": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED"
+      },
+      {
+        "case_id": null,
+        "category": "UNNAMED_AUDIOBOOK_SAMPLE",
+        "performer_label": "Алексей Елёв",
+        "media": [
+          {
+            "source_media_id": "SRCMEDIA-212",
+            "path": "/playerOk/mp3/elev/elev-audiobook.mp3",
+            "line": 691
+          }
+        ],
+        "evidence": "FIXED_TEMPLATE_REFERENCES_ONLY",
+        "media_playback": "NOT_EXECUTED",
+        "rights_for_republication": "NOT_CHECKED"
+      }
+    ],
+    "commented_media": [
+      {
+        "path": "/playerOk/mp3/elev/audiogid/Audiogid-zoopark.mp3",
+        "line": 570
+      }
+    ],
+    "credits_policy": "Only active published credits; ignore commented narrator names.",
+    "mbs": {
+      "case_id": "CASE-013",
+      "source_id": "SRC-020",
+      "url": "https://www.audio-reclama.ru/project/moscow-business-school.html",
+      "source_published_at": null,
+      "source_cache_age": "3 months",
+      "language_label": "Русский",
+      "reported_summary_count": 48,
+      "operations": [
+        "фирменный стиль",
+        "кастинг",
+        "организация записи",
+        "монтаж и обработка",
+        "передача авторских прав"
+      ],
+      "visual_identity": "NOT_ESTABLISHED",
+      "translation": "NOT_ESTABLISHED",
+      "added_capability_edges": [
+        "CAP-026",
+        "CAP-076"
+      ]
+    },
+    "ideas": {
+      "case_id": "CASE-037",
+      "linked_project_url": "https://www.audio-reclama.ru/business-sound.html",
+      "source_cache_age": "4 months",
+      "source_published_at": null,
+      "first_party_reported_translation": "Перевод напрямую с первоисточника специалистами делового языка",
+      "first_party_reported_recording": "Актёрская запись в студии",
+      "reported_average_duration_minutes_approx": 20,
+      "identity_with_CASE_013": "UNRESOLVED_DO_NOT_SUM",
+      "visible_title_labels": [
+        "51 роковая бизнес-ошибка",
+        "Как создать команду с нуля",
+        "Теория U-образного движения",
+        "Когда выигрывает клиент, вы проиграть не сможете",
+        "Следуй другой стороны",
+        "Ищем новых лидеров! Предлагаем работу!"
+      ],
+      "child_page_readback": [
+        {
+          "url": "https://www.audio-reclama.ru/business-sound/the-51-fatal-business-errors.html",
+          "status": "CACHE_MISS"
+        },
+        {
+          "url": "https://www.audio-reclama.ru/business-sound/Develop-Your-Team-Building-Skills.html",
+          "status": "CACHED_TEXT",
+          "source_title": "Develop Your Team Building Skills",
+          "author_label": "Пол Паркон (Parcon Paul)"
+        },
+        {
+          "url": "https://www.audio-reclama.ru/business-sound/theory-u-scharmer-c-otto.html",
+          "status": "CACHED_TEXT",
+          "source_title": "Theory U",
+          "author_label": "Отто Шармер (Otto Scharmer)"
+        }
+      ],
+      "limit": "6 visible titles not 6 new clients, active full audio or an exhaustive catalogue. No standalone written-translation case admission or source-language inference."
+    },
+    "role_scope_changes": [
+      {
+        "capability_id": "CAP-042",
+        "removed_source_id": "SRC-020",
+        "reason": "Summary case cannot demonstrate full-length original books."
+      },
+      {
+        "capability_id": "CAP-078",
+        "previous_name": "Разработка визуального фирменного стиля к серии аудиокниг",
+        "reviewed_name": "Разработка фирменного стиля к серии аудиокниг",
+        "reason": "Project text does not specify visual identity."
+      }
+    ]
   }
 }
