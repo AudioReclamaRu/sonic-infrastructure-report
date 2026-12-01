@@ -93,6 +93,37 @@ class TestStudioCompetenceAtlas(unittest.TestCase):
         c["production_evidence_followup"]["owner_attestation"]["role_count"] = 20
         self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
 
+    def test_all_named_project_templates_and_stage_anchors(self):
+        p = [x["pinned_project_evidence"] for x in self.c["projects"] if "pinned_project_evidence" in x]
+        self.assertEqual(len(p), 14)
+        self.assertEqual(sum(len(x["stage_anchors"]) for x in p), 71)
+        self.assertEqual(sum(len(x["excluded_template_literals"]) for x in p), 5)
+
+    def test_commented_quantity_cannot_be_promoted(self):
+        p = next(x["pinned_project_evidence"] for x in self.c["projects"] if x["id"] == "CASE-009")
+        p["quantity"] = {"unit": "audio_files", "relation": "greater_than", "value": 7000}
+        self.assertTrue(any("pinned project scope" in s for s in self.issues()))
+
+    def test_hidden_broadcast_region_not_evidence(self):
+        p = next(x["pinned_project_evidence"] for x in self.c["projects"] if x["id"] == "CASE-011")
+        p["excluded_template_literals"][0]["classification"] = "VERIFIED_PROJECT_EVIDENCE"
+        self.assertTrue(any("commented project placeholders promoted" in s for s in self.issues()))
+
+    def test_abbby_translation_targets_are_not_all_recorded_languages(self):
+        p = next(x["pinned_project_evidence"] for x in self.c["projects"] if x["id"] == "CASE-002")
+        p["explicit_translation_targets"].append("fr")
+        self.assertTrue(any("pinned production source boundary" in s for s in self.issues()))
+
+    def test_identity_medium_remains_unknown(self):
+        p = next(x["pinned_project_evidence"] for x in self.c["projects"] if x["id"] == "CASE-013")
+        p["identity_design_medium"] = "visual"
+        self.assertTrue(any("pinned production source boundary" in s for s in self.issues()))
+
+    def test_music_adaptation_permission_cannot_be_inferred(self):
+        p = next(x["pinned_service_evidence"] for x in self.a["competencies"] if x["id"] == "CAP-051")
+        p["adaptation_rights_verified"] = True
+        self.assertTrue(any("pinned music production scope" in s for s in self.issues()))
+
     def test_pinned_project_quantities_not_invented(self):
         c = next(x for x in self.c["projects"] if x["id"] == "CASE-014")
         c["pinned_project_evidence"]["quantity"]["relation"] = "exact_reported"
