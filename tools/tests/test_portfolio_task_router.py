@@ -91,8 +91,63 @@ class PortfolioTaskTests(unittest.TestCase):
             Resolver(*items)
 
     def test_file_backed(self):
-        self.assertEqual(len(load().tasks), 17)
+        self.assertEqual(len(load().tasks), 19)
 
+
+    def test_archived_production_resolves_distinct_briefs(self):
+        for phrase, record, route in (
+            ("radio_spot", "ARC-PROD-001", "radio_advertising_production"),
+            ("автоответчик с актёрским голосом", "ARC-PROD-002", "ivr_voice_production"),
+            ("звуковое сопровождение интерактивного шоу", "ARC-PROD-003", "general_voice_order_intake"),
+        ):
+            with self.subTest(phrase=phrase):
+                result = self.r.resolve(phrase)
+                self.assertEqual(result["route"]["id"], route)
+                self.assertEqual([x["id"] for x in result["archived_production_evidence"]], [record])
+                evidence = result["archived_production_evidence"][0]
+                self.assertFalse(evidence["independent_client_confirmed"])
+                self.assertFalse(evidence["rights_verified"])
+                self.assertFalse(evidence["ready_to_publish"])
+        self.assertEqual(self.r.resolve("custom_event_audio")["route"]["url"],
+                         "https://www.audio-reclama.ru/online-zakaz.html")
+        self.assertEqual(self.r.resolve("character_ivr")["cases"], [])
+        self.assertEqual(self.r.resolve("custom_event_audio")["cases"], [])
+
+    def test_archived_examples_not_returned_for_unrelated_tasks(self):
+        for phrase in ("multilingual_ivr", "full_video", "организовать детский праздник",
+                       "арендовать звуковое оборудование", "озвучить игру и организовать шоу"):
+            self.assertEqual(self.r.resolve(phrase)["archived_production_evidence"], [])
+
+    def test_archived_project_credit_cannot_be_swapped(self):
+        items = copy.deepcopy(self.items)
+        items[7]["records"][2]["production_roles"][0]["name"] = "Другой исполнитель"
+        with self.assertRaisesRegex(ValueError, "credit mismatch"):
+            Resolver(*items)
+
+    def test_archived_example_cannot_be_promoted_to_client_confirmation(self):
+        items = copy.deepcopy(self.items)
+        items[7]["policy"]["independent_client_acceptance_verified"] = True
+        with self.assertRaisesRegex(ValueError, "unsafe archived production contract"):
+            Resolver(*items)
+
+    def test_archived_example_selector_cannot_cross_projects(self):
+        items = copy.deepcopy(self.items)
+        next(x for x in items[0]["tasks"] if x["id"] == "character_ivr")["archived_production_context"] = "ARC-PROD-003"
+        with self.assertRaisesRegex(ValueError, "unsafe archived production selector"):
+            Resolver(*items)
+
+    def test_general_intake_not_permitted_for_other_tasks(self):
+        items = copy.deepcopy(self.items)
+        task = next(x for x in items[0]["tasks"] if x["id"] == "radio_spot")
+        task["route_id"] = "general_voice_order_intake"
+        with self.assertRaisesRegex(ValueError, "unsafe service route"):
+            Resolver(*items)
+
+    def test_custom_event_intake_rejects_wrong_destination(self):
+        items = copy.deepcopy(self.items)
+        next(x for x in items[4]["routes"] if x["id"] == "general_voice_order_intake")["destination_url"] = "https://audio.plus/"
+        with self.assertRaisesRegex(ValueError, "unsafe service route"):
+            Resolver(*items)
 
     def test_character_voice_requests_distinguish_game_and_animation(self):
         for phrase in ("озвучка игр", "заказать озвучку игры", "game voice acting"):
