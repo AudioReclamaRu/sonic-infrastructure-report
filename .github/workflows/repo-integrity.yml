@@ -323,3 +323,6 @@ jobs:
         run: |
           python tools/check_sonic_music_rights.py validate
           python -m unittest tools.tests.test_sonic_music_rights -v
+
+      - name: Pinned archive, portfolio, translation and citation evidence overlay
+        run: node tools/check_studio_evidence_closure.cjs
