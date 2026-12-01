@@ -21,9 +21,9 @@
     "archive_articles": 153,
     "archive_videos_without_transcripts": 172,
     "archive_shorts_without_transcripts": 30,
-    "articles_reviewed_in_this_pack": 16,
-    "knowledge_units": 32,
-    "distinct_cq_ids": 55
+    "articles_reviewed_in_this_pack": 19,
+    "knowledge_units": 38,
+    "distinct_cq_ids": 58
   },
   "articles": [
     {
@@ -905,6 +905,181 @@
           ],
           "method_asset": "guides/audio-advertising-production.md",
           "prohibited_transfer": "Не считать одну-две минуты обязательной длительностью или один ролик на каждую проблему универсальным правилом. Не скрывать существенные условия и не обещать продажи, действующие стажевые показатели или эффективность сценария без подтверждения.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoK3BuhqntsJV8b9",
+      "topic": "Тембр, просодия и восприятие речи",
+      "title": "Психологическое воздействие тембра голоса на эффективность рекламы.",
+      "source_url": "https://dzen.ru/a/WoK3BuhqntsJV8b9",
+      "source_date": "2025-10-22T18:31:40.246Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoK3BuhqntsJV8b9.md",
+      "archived_blob_sha": "b6cdc3e272009f4b8fbac15a134e72b227492715",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-033",
+          "source_locator": "Строки 45–55",
+          "editorial_observation": "Историческая статья рассматривает тембр, высоту, выразительность, артикуляцию, смысловые ударения и паузы как параметры выбора исполнения; при этом смешивает разные акустические и перцептивные признаки.",
+          "proposed_production_check": "В пробах одного текста отдельно оценивать воспринимаемое качество голоса, высоту, интонацию, дикцию и сохранение смысла; условия записи и воспроизведения держать сопоставимыми.",
+          "cq_ids": [
+            "CQ-017",
+            "CQ-020",
+            "CQ-023"
+          ],
+          "domain_ids": [
+            "KB-001",
+            "KB-005",
+            "KB-006"
+          ],
+          "method_asset": "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+          "prohibited_transfer": "Не отождествлять тембр с основной частотой, вокальной классификацией или биометрической идентичностью. Не выдавать богатство обертонов за универсальную меру выразительности.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-034",
+          "source_locator": "Строки 56–83",
+          "editorial_observation": "В архиве обсуждаются ассоциации с высокими и низкими голосами в разных жанрах рекламы. Это редакционные предположения о соответствии роли, а не измерения доверия или продаж.",
+          "proposed_production_check": "До сравнения определить задачу и аудиторию; при добровольном прослушивании раздельно оценить понятность сообщения, уместность подачи и впечатление о голосе.",
+          "cq_ids": [
+            "CQ-017",
+            "CQ-040"
+          ],
+          "domain_ids": [
+            "KB-001",
+            "KB-005",
+            "KB-008"
+          ],
+          "method_asset": "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+          "prohibited_transfer": "Не выводить из высоты голоса честность, надёжность, привлекательность или покупательское поведение. Не использовать гендерные, возрастные и отраслевые стереотипы как обязательные правила кастинга либо обещать подсознательное управление.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoKlsxqoDEhZS__L",
+      "topic": "Речевая техника: сравнение собственных дублей",
+      "title": "3 упражнения для улучшения голоса на каждый день.",
+      "source_url": "https://dzen.ru/a/WoKlsxqoDEhZS__L",
+      "source_date": "2025-10-22T18:27:24.690Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoKlsxqoDEhZS__L.md",
+      "archived_blob_sha": "46dc8af8fb2e5e58ef5394ffd129ed8777f0f62c",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-035",
+          "source_locator": "Строки 85–89",
+          "editorial_observation": "Авторский материал предлагает внимательное прослушивание референса и сопоставление его с собственной записью по произношению, темпу, дикции и смысловым ударениям.",
+          "proposed_production_check": "Выбрать разрешённый референс подачи и один утверждённый текст; в своей записи отдельно отметить произношение сложных слов, артикуляцию и смысловые акценты. Согласовать изменения с режиссёром.",
+          "cq_ids": [
+            "CQ-020",
+            "CQ-029",
+            "CQ-030"
+          ],
+          "domain_ids": [
+            "KB-005",
+            "KB-006",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+          "prohibited_transfer": "Не требовать копирования чужой голосовой идентичности, не считать понравившийся голос эталоном для всех людей, не объявлять сравнение с чужой записью доказательством улучшения или разрешением использовать запись.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-036",
+          "source_locator": "Строки 91–102",
+          "editorial_observation": "Архив рекомендует сохранять записи чтения с разными интонациями и темпом, чтобы отслеживать изменения. Также присутствуют бытовые советы о здоровье голоса.",
+          "proposed_production_check": "Сохранять отдельные версии дублей, дату, текст и задачу режиссуры; сравнивать один и тот же фрагмент на сопоставимых условиях. Оценивать смысловую выразительность отдельно от субъективной привлекательности.",
+          "cq_ids": [
+            "CQ-020",
+            "CQ-030",
+            "CQ-109"
+          ],
+          "domain_ids": [
+            "KB-005",
+            "KB-006",
+            "KB-015",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+          "prohibited_transfer": "Не обещать изменение голоса за заданный срок, универсальный рост уверенности или медицинский эффект. Не назначать режим упражнений и не превращать бытовые советы статьи в лечение или профилактику заболеваний.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "Wrj4XkvxYTasbZn0",
+      "topic": "Речевое дыхание: контроль в записи без медицинских предписаний",
+      "title": "Как развить речевое дыхание?",
+      "source_url": "https://dzen.ru/a/Wrj4XkvxYTasbZn0",
+      "source_date": "2025-10-22T19:22:48.864Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/Wrj4XkvxYTasbZn0.md",
+      "archived_blob_sha": "5716ba0e5490f66dc3d89387c5391eb18763fe2e",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-037",
+          "source_locator": "Строки 51–65, 95–105",
+          "editorial_observation": "Архив поднимает производственную проблему слышимости дыхания у микрофона, непрерывности смысловой фразы и контроля записи. Часть рекомендаций смешивает речевую технику с физиологическими утверждениями.",
+          "proposed_production_check": "При обычной комфортной пробе отметить смысловые паузы и места, где слышимый вдох мешает фразе; согласовать границы реплик с режиссёром и проверить исходную дорожку. При затруднении прекратить запись и пересмотреть задачу, а не удлинять выдох.",
+          "cq_ids": [
+            "CQ-020",
+            "CQ-025",
+            "CQ-030",
+            "CQ-032"
+          ],
+          "domain_ids": [
+            "KB-002",
+            "KB-005",
+            "KB-006",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+          "prohibited_transfer": "Не предписывать исключительно один тип дыхания, не считать длительность выдоха критерием профессионализма. Архив не подтверждает медицинскую безопасность или эффективность упражнений. Не воспроизводить упражнения с форсированным дыханием, напряжением, болью или дискомфортом.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-038",
+          "source_locator": "Строки 67–94, 100–105",
+          "editorial_observation": "Материал сочетает упражнения для контроля речевого дыхания и советы об отслеживании своего звучания с неподтверждёнными лечебными и физиологическими утверждениями.",
+          "proposed_production_check": "Для производственного контроля использовать запись естественно произнесённой реплики, проверку разборчивости, шумов и согласованной подачи; не оценивать здоровье по аудиодорожке. При жалобах на голос не подменять профильного специалиста режиссурой записи.",
+          "cq_ids": [
+            "CQ-025",
+            "CQ-032"
+          ],
+          "domain_ids": [
+            "KB-002",
+            "KB-006",
+            "KB-020"
+          ],
+          "method_asset": "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+          "prohibited_transfer": "Блокировать перенос медицинских обещаний, представлений о влиянии отдельных звуков на органы, профилактике инфекций и опасных упражнений. Не назначать задержку дыхания, максимальную громкость, принудительное удлинение фразы или физическое воздействие. Исторический источник не является медицинским протоколом.",
           "source_kind": "HISTORICAL_EDITORIAL",
           "method_status": "PROPOSED_NOT_EXECUTED",
           "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",

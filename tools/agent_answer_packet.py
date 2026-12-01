@@ -262,8 +262,8 @@ def check_graph(sources: dict, *, root: Path = ROOT) -> tuple[int, int]:
                  f"{qid}: editorial evidence promoted")
         editorial_covered += bool(history["matches"])
         editorial_edges += len(history["matches"])
-    _require(editorial_covered == 55 and editorial_edges == 80,
-             "editorial context must preserve 55 questions and 80 existing links")
+    _require(editorial_covered == 58 and editorial_edges == 97,
+             "editorial context must preserve 58 questions and 97 existing links")
     _require(covered == 16, "psychoacoustic bridge must join to exactly 16 source questions")
     return len(all_ids), covered
 
@@ -279,7 +279,7 @@ def main(args: list[str] | None = None, root: Path = ROOT) -> int:
         if ns.check:
             count, psy = check_graph(sources, root=root)
             print(f"PASS: {count} unreviewed draft routes, {psy} scoped psychoacoustics; "
-                  "55 editorial questions, 80 historical links; 0 live releases")
+                  "58 editorial questions, 97 historical links; 0 live releases")
         else:
             print(json.dumps(make_packet(ns.query_id, sources, root=root), ensure_ascii=False, sort_keys=True, indent=2))
         return 0

@@ -275,10 +275,10 @@ class TestAgentAnswerPacket(unittest.TestCase):
     def test_editorial_coverage_exact(self):
         matches = [self.packet(row["query_id"])["editorial_source_context"]["matches"]
                    for row in self.data[ROUTER]["routes"]]
-        self.assertEqual(sum(bool(x) for x in matches), 55)
-        self.assertEqual(sum(len(x) for x in matches), 80)
-        self.assertEqual(len({m["unit"]["id"] for ms in matches for m in ms}), 32)
-        self.assertEqual(len({m["post_id"] for ms in matches for m in ms}), 16)
+        self.assertEqual(sum(bool(x) for x in matches), 58)
+        self.assertEqual(sum(len(x) for x in matches), 97)
+        self.assertEqual(len({m["unit"]["id"] for ms in matches for m in ms}), 38)
+        self.assertEqual(len({m["post_id"] for ms in matches for m in ms}), 19)
 
     def test_editorial_and_science_are_separate(self):
         packet = self.packet("CQ-033")
@@ -334,6 +334,29 @@ class TestAgentAnswerPacket(unittest.TestCase):
         m = next(x for x in h["matches"] if x["unit"]["id"] == "EDK-032")
         self.assertIn("Не скрывать существенные условия", m["unit"]["prohibited_transfer"])
         self.assertEqual(m["unit"]["independent_evidence"], "NOT_ESTABLISHED_BY_ARTICLE")
+
+    def test_breathing_context_not_medical_advice(self):
+        p = self.packet("CQ-032")
+        h = p["editorial_source_context"]
+        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-037", "EDK-038"})
+        self.assertTrue(all(m["unit"]["method_status"] == "PROPOSED_NOT_EXECUTED" for m in h["matches"]))
+        self.assertTrue(all("Не" in m["unit"]["prohibited_transfer"] for m in h["matches"]))
+        self.assertFalse(h["independent_proof_of_answer"])
+        self.assertFalse(h["publication_allowed"])
+
+    def test_directed_voice_context_keeps_versions_and_limits(self):
+        h = self.packet("CQ-030")["editorial_source_context"]
+        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-035", "EDK-036", "EDK-037"})
+        m = next(x for x in h["matches"] if x["unit"]["id"] == "EDK-036")
+        self.assertIn("версии дублей", m["unit"]["proposed_production_check"])
+        self.assertIn("медицинский эффект", m["unit"]["prohibited_transfer"])
+
+    def test_reviewed_breathing_limits_cannot_be_weakened(self):
+        m = next(u for a in self.data[EDITORIAL_LEDGER]["articles"]
+                 for u in a["units"] if u["id"] == "EDK-038")
+        m["prohibited_transfer"] = "Проверять применимость перед записью."
+        with self.assertRaisesRegex(PacketError, "reviewed safety boundary changed"):
+            self.packet("CQ-136")
 
     def test_editorial_no_mapping_not_absence(self):
         h = self.packet("CQ-136")["editorial_source_context"]
