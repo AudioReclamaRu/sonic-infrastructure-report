@@ -140,5 +140,25 @@ for(const [name,mutate] of [["independent proofreading",x=>x.case_claims[0].inde
  results.push({name:"reject translation scope "+name,pass:checkTranslationScope(q,d.translationCases).some(x=>!x.pass)});
 }
 
+const observer=require("./studio_evidence_observer.cjs");
+const observerInputs=observer.load(root);
+const observed=observer.observe(observerInputs);
+results.push({name:"observer joins explicit production sources across editorial labels",pass:observed.articles_observed===153&&observed.classification_conflicts.length===0&&observed.status==="KNOWN_CROSS_SOURCE_JOINS_CLOSED"});
+results.push({name:"observer exposes all five direct media credits, with three translation credits",pass:observed.voice_credit_contexts===5&&observed.translation_credit_contexts===3&&observed.unexposed_direct_credits.length===0});
+results.push({name:"observer relates animation attention without inventing commercial or AI outcomes",pass:observed.attention_connection?.impressions===12592&&observed.attention_connection?.clicks===302&&observed.attention_connection?.orders===null&&observed.attention_connection?.ai_citations===null&&observed.attention_connection?.causal_effect_measured===false});
+for(const [name,mutate] of [
+ ["revert Loodleville classification",x=>{const a=x.triage.entries.find(y=>y.post_id==="am3Qi0UQRRD5eJYl");a.classification="EDITORIAL_POSITION_OR_AI_SELF_DESCRIPTION";}],
+ ["erase secondary production category from business answering-machine article",x=>{delete x.triage.entries.find(y=>y.post_id==="XjlABqjSwTogZqS3").secondary_classifications;}],
+ ["drop voice-only source",x=>x.triage.observer_voice_only_credits.pop()],
+ ["drop translation route",x=>delete x.tasks.tasks.find(y=>y.id==="localized_video").archive_documentary_context],
+ ["drop animation search attention join",x=>delete x.tasks.tasks.find(y=>y.id==="animation_character_voice").historical_attention_context],
+ ["invent verified paid order",x=>x.triage.observer_voice_only_credits[0].paid_client_order_verified=true],
+]){
+ const q=JSON.parse(JSON.stringify(observerInputs));mutate(q);
+ let rejected=false;try{rejected=observer.observe(q).status==="ACTION_REQUIRED";}catch(e){rejected=true;}
+ results.push({name:"observer rejects "+name,pass:rejected});
+}
+results.push({name:"observer high topical signal does not create case evidence",pass:observed.review_candidates.some(x=>x.post_id==="asdghi2itH9nXdTE")&&observed.review_candidates.every(x=>x.signal==="HIGH_TOPIC_HITS_NOT_PROJECT_PROOF")});
+
 console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));
 if(results.some(x=>!x.pass))process.exitCode=1;

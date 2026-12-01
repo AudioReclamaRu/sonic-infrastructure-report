@@ -20,7 +20,11 @@ INVENTORY = "knowledge/STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json"
 LOODLEVILLE = "knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json"
 ARCHIVED_PRODUCTION = "knowledge/STUDIO_ARCHIVED_CUSTOM_PRODUCTION.v1.json"
 PROFESSIONAL_CREDITS = "research/industry-authority/data/professional_contribution_evidence.v1.json"
-FILES = (MAP, ATLAS, CASES, SOURCES, ROUTES, INVENTORY, LOODLEVILLE, ARCHIVED_PRODUCTION, PROFESSIONAL_CREDITS)
+DZEN_TRIAGE = "knowledge/DZEN_FULL_ARTICLE_TRIAGE_2026-12-01.v1.json"
+TRANSLATION_SCOPE = "knowledge/STUDIO_TRANSLATION_CASE_SCOPE_AND_FORM_GAP.v1.json"
+SEARCH_ATTENTION = "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json"
+FILES = (MAP, ATLAS, CASES, SOURCES, ROUTES, INVENTORY, LOODLEVILLE, ARCHIVED_PRODUCTION, PROFESSIONAL_CREDITS,
+         DZEN_TRIAGE, TRANSLATION_SCOPE, SEARCH_ATTENTION)
 POLICY = {"ready_to_publish":False,"commercial_terms_verified":False,"rights_for_republication_verified":False,"automatic_client_reply_permitted":False,"actual_client_outcomes":"NOT_MEASURED","site_publication":"NOT_AUTHORIZED"}
 
 def normalize(s):
@@ -177,7 +181,8 @@ def validate_archived_production(doc, credits):
 
 
 class Resolver:
-    def __init__(self, data, atlas, cases, sources, routes, inventory, loodleville, archived_production, professional_credits):
+    def __init__(self, data, atlas, cases, sources, routes, inventory, loodleville, archived_production, professional_credits,
+                 dzen_triage, translation_scope, search_attention):
         if (data.get("schema") != "studio-kb/portfolio-task-route-map/1"
                 or data.get("scope") != "knowledge_only" or data.get("policy") != POLICY
                 or data.get("sources") != {"atlas": ATLAS, "cases": CASES,
@@ -188,6 +193,8 @@ class Resolver:
         self.sources, self.routes = index(sources["sources"]), index(routes["routes"])
         self.loodleville = loodleville
         self.archived_production = validate_archived_production(archived_production, professional_credits)
+        self.documentary_credits = self._validate_documentary_credits(dzen_triage, translation_scope)
+        self.search_attention = search_attention
         self.inventory = inventory
         self.observations = validate_inventory(inventory)
         self.aliases = {}
@@ -239,6 +246,8 @@ class Resolver:
             self._archived_context(t)
             for cap_id in cap_ids:
                 self._pinned_service(self.caps[cap_id])
+            self._documentary_context(t)
+            self._search_attention_context(t)
 
         for h in self.holds.values():
             if any(k in h for k in ("route_id", "case_ids", "destination_url")) or not h.get("reason"):
@@ -397,9 +406,81 @@ class Resolver:
                      current_contract_verified=False, media_playback_verified=False,
                      ready_to_publish=False, ledger=ARCHIVED_PRODUCTION)]
 
+    @staticmethod
+    def _validate_documentary_credits(triage, scope):
+        articles = {x["post_id"]: x for x in triage["entries"]}
+        anchors = {x["post_id"]: x for x in triage["production_self_credit_anchors"]}
+        translations = scope["editorial_production_credit_examples"]["records"]
+        voice_only = triage["observer_voice_only_credits"]
+        out = {}
+        for translated, records in ((True, translations), (False, voice_only)):
+            for row in records:
+                pid = row["post_id"]
+                article, anchor = articles[pid], anchors[pid]
+                credit = row["credit"] if translated else {"url": row["source_url"], "line": row["credit_line"]}
+                expected = "ARCHIVED_FIRST_PARTY_EXPLICIT_TRANSLATION_AND_VOICE_CREDIT" if translated else "ARCHIVED_FIRST_PARTY_EXPLICIT_VOICE_CREDIT"
+                blob = row["blob_sha"] if translated else row["archive_markdown_blob"]
+                if (pid in out or anchor["translation"] is not translated
+                        or blob != article["archive_markdown_blob"]
+                        or row["public_url"] != article["url"]
+                        or row["evidence"] != expected
+                        or any(row.get(k) is not False for k in ("paid_client_order_verified", "rights_verified", "playback_verified"))
+                        or row["source_language"] is not None or row["target_language"] is not None
+                        or not credit["url"].endswith("#L" + str(credit["line"]))
+                        or not row["people"]
+                        or any(p["role"] not in {"VOICE_PERFORMER", "NAMED_CONTRIBUTOR_ROLE_UNSPECIFIED"} for p in row["people"])):
+                    raise ValueError("unsafe documentary production credit")
+                if not translated and row["translation_reported"] is not False:
+                    raise ValueError("voice credit promoted to translation")
+                out[pid] = {
+                    "post_id": pid, "title": row["title_label"] if translated else row["title"],
+                    "evidence_class": expected, "source_url": credit["url"], "public_url": row["public_url"],
+                    "source_blob": blob, "people": [{"name": p["name"], "role": p["role"]} for p in row["people"]],
+                    "translation_reported": translated, "voiceover_reported": True,
+                    "source_language": None, "target_language": None,
+                    "paid_client_order_verified": False, "independent_client_confirmed": False,
+                    "rights_verified": False, "playback_verified": False, "ready_to_publish": False,
+                    "scope_limit": "Историческая собственная подпись о работе; не подтверждение оплаченного заказа, полного цикла локализации, прав или языка.",
+                    "ledger": TRANSLATION_SCOPE if translated else DZEN_TRIAGE,
+                }
+        if set(out) != set(anchors):
+            raise ValueError("documentary direct credit coverage drift")
+        return out
+
+    def _documentary_context(self, task):
+        expected = {"localized_video": "TRANSLATION_AND_VOICE", "picture_voiceover": "VOICE"}.get(task["id"])
+        if task.get("archive_documentary_context") != expected:
+            raise ValueError("unsafe documentary task selector")
+        if expected is None:
+            return []
+        return [r for r in self.documentary_credits.values() if expected == "VOICE" or r["translation_reported"]]
+
+    def _search_attention_context(self, task):
+        expected = "CARTOON-EXPERT" if task["id"] == "animation_character_voice" else None
+        if task.get("historical_attention_context") != expected:
+            raise ValueError("unsafe search attention selector")
+        if expected is None:
+            return None
+        rows = [r for r in self.search_attention["page_metrics"] if r["route_id"] == expected]
+        if (len(rows) != 1
+                or self.search_attention["source_system"] != "Google Search Console via connected OpenSEO; free read only"
+                or rows[0]["observed_url"] != "https://www.audio-reclama.ru/blog/osobennosti-ozvuchki-muljtfiljmov.html"
+                or any(not isinstance(rows[0][k], int) or rows[0][k] < 0 for k in ("impressions", "clicks"))
+                or rows[0]["clicks"] > rows[0]["impressions"]):
+            raise ValueError("unsafe historical search attention")
+        row = rows[0]
+        return {
+            "source": SEARCH_ATTENTION, "source_system": self.search_attention["source_system"],
+            "observed_on": self.search_attention["observed_on"], "window": self.search_attention["window"],
+            "observed_url": row["observed_url"], "impressions": row["impressions"], "clicks": row["clicks"],
+            "average_position": row["average_position"], "metric_class": "HISTORICAL_ORGANIC_SEARCH_NOT_AI_CITATIONS",
+            "related_named_evidence": "LOODLEVILLE_OWNER_ATTESTED",
+            "orders": None, "ai_citations": None, "causal_project_effect_measured": False, "live_rechecked": False,
+        }
+
     def resolve(self, request):
         ident = self.aliases.get(normalize(request))
-        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": [], "archived_production_evidence": []}
+        result = {"policy": dict(POLICY), "route": None, "cases": [], "sources": [], "source_observations": [], "character_production_evidence": [], "archived_production_evidence": [], "documentary_production_evidence": [], "historical_search_attention": None}
         if ident is None:
             return dict(result, status="HOLD_UNMAPPED_OR_MIXED", clarify="Select one explicit deliverable; clarify or split mixed tasks.")
         if ident in self.holds:
@@ -414,6 +495,8 @@ class Resolver:
                     source_observations=self._source_context(t),
                     character_production_evidence=self._character_context(t),
                     archived_production_evidence=self._archived_context(t),
+                    documentary_production_evidence=self._documentary_context(t),
+                    historical_search_attention=self._search_attention_context(t),
                     route={"id": route["id"], "url": route["destination_url"], "scope_note": route["scope_note"], "live_verified": False},
                     capabilities=[dict({k: row[k] for k in ("id", "name", "status", "limitation")},
                                        **self._pinned_service(row)) for row in caps],
