@@ -201,8 +201,8 @@
     "generic_other_option_present": false,
     "free_description_available": true,
     "observed_public_extract": "CACHED_TEXT_NOT_LIVE_BROWSER",
-    "severity": "P1_CONVERSION_FRICTION_NOT_TOTAL_ORDER_BLOCK",
-    "recommendation": "В отдельном согласованном изменении проверить текущий релиз, добавить амхарский в оба списка и универсальный вариант другого языка с сохранением точного названия в заявке; проверить серверную обработку и фактическую доставку тестового заказа без изменения внешнего оформления. До проверки не заявлять устранение.",
+    "severity": "INFORMATIONAL_CATALOG_NOT_CAPABILITY_BOUNDARY",
+    "recommendation": "Не считать отсутствие языка в списке отказом в обслуживании. Принимать индивидуальные запросы, в том числе по языкам вне списка; состав, условия и сроки определяются после рассмотрения задачи. Изменение формы не требуется для данного доказательного пакета.",
     "site_changed": false
   },
   "other_observations": {
@@ -216,5 +216,15 @@
     "university_recheck": "DIRECT_PAGE_UNAVAILABLE; RETAIN_EXISTING_INSTITUTIONAL_RECORD_WITH_PRIOR_READ_STATE",
     "new_independent_client_confirmations": 0
   },
-  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION",
+  "owner_clarification": {
+    "date": "2026-12-02",
+    "source": "DIRECT_OWNER_STATEMENT",
+    "quote": "Это только лишний раз доказывает, что мы работаем по любому запросу",
+    "policy": "Индивидуально рассматриваются запросы вне перечисленных языков; каталог не является исчерпывающим пределом производственных возможностей.",
+    "historical_example": "TL-C001",
+    "interpretation": "Амхарский перевод прямо указан в собственном кейсе Braun при отсутствии этого языка в двух списках формы.",
+    "universal_availability_guaranteed": false,
+    "site_change_requested": false
+  }
 }
