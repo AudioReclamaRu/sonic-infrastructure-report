@@ -73,11 +73,11 @@ related: [knowledge/STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json, knowledge/STUDIO_
 | НСС — тариф Сфера | 15 | [Rutube](https://rutube.ru/video/034d3f6846fb42b8649e62cec47a7c35/) |
 | PhotoFunia — изготовление видео | 70 | [Rutube](https://rutube.ru/video/09627b90f0ca72597d928766ca211428/) |
 
-**Четыре сигнала доступности:** в поисковых снимках (около пяти месяцев назад) обнаружено сообщение о временной недоступности «Ушарика», «Роксана», «Открытия» ТЦ Фантастика и «Вкладов» Саров Бизнес Банка. Это не текущий HTTP/плеерный диагноз. Первые два ID находятся в исходнике кандидата, поэтому передать их в действующую задачу [GitLab #20](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/issues/20) для проверки компаратором; два остальных — проверка архива, без добавления на сайт.
+**Четыре сигнала доступности:** в поисковых снимках (около пяти месяцев назад) обнаружено сообщение о временной недоступности «Ушарика», «Роксана», «Открытия» ТЦ Фантастика и «Вкладов» Саров Бизнес Банка. Это не текущий HTTP/плеерный диагноз. Первые два ID находятся в исходнике кандидата, поэтому передать их в действующую задачу GitLab #20 (GitLab project 29409891 issue #20) для проверки компаратором; два остальных — проверка архива, без добавления на сайт.
 
 ### Шесть согласованных замен — подтверждённое чтение source
 
-Ранее открытая задача #20 сохраняет исторические 33/36. [Последнее согласование владельца в патчгайде](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/docs/patchnotes/studio/2026.11.29-forms-speakers-orders-rutube-gate.md) и [документ о шести источниках](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/docs/patchnotes/studio/2026.11.29-rutube-six-source-matching.md) уточняют решения; исходники повторно проверены на точном HEAD `9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9`.
+Ранее открытая задача #20 сохраняет исторические 33/36. Последнее согласование владельца в патчгайде (GitLab project 29409891 @ 9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9: docs/patchnotes/studio/2026.11.29-forms-speakers-orders-rutube-gate.md) и документ о шести источниках (GitLab project 29409891 @ 9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9: docs/patchnotes/studio/2026.11.29-rutube-six-source-matching.md) уточняют решения; исходники повторно проверены на точном HEAD `9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9`.
 
 | Карточка | Прежний YouTube | Согласованный Rutube | Строка исходника |
 |---|---|---|---|
