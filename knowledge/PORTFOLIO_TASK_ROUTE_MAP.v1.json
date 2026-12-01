@@ -60,7 +60,10 @@
       "brief": "Монтаж, сценарий, локали, синхронизация, права, проверка смысла.",
       "limit": "Не переносить языки и состав Braun на IGLA.",
       "scope_review": "REQUIRED",
-      "archive_documentary_context": "TRANSLATION_AND_VOICE"
+      "archive_documentary_context": "TRANSLATION_AND_VOICE",
+      "screen_production_context": [
+        "SCREEN-AVT"
+      ]
     },
     {
       "id": "multilingual_ivr",
@@ -270,7 +273,11 @@
       "deliverable": "Звуковое сопровождение фильма по согласованному составу речи, музыки и эффектов.",
       "brief": "Монтаж, референсы, исходный звук, события, M&E при наличии, права, сдача.",
       "limit": "Кейс Князь описывает фонограмму; не право на фильм или кинопрокат.",
-      "scope_review": "REQUIRED"
+      "scope_review": "REQUIRED",
+      "screen_production_context": [
+        "SCREEN-KNYAZ",
+        "SCREEN-SERVICE"
+      ]
     },
     {
       "id": "corporate_radio",
@@ -737,6 +744,108 @@
       "brief": "Длительность и версия монтажа, объём текста, язык, кастинг, синхронизация, количество дорожек, правки и права.",
       "limit": "Не обещать действующую цену, срок, перевод, полный видеопродакшн или права без согласования.",
       "scope_review": "REQUIRED"
+    },
+    {
+      "id": "serial_dialogue_recording",
+      "aliases": [
+        "записать актёрские диалоги для сериала",
+        "озвучить персонажей сериала",
+        "заказать запись реплик для нескольких серий",
+        "episodic dialogue recording"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-022",
+        "CAP-026",
+        "CAP-032"
+      ],
+      "case_ids": [],
+      "evidence_mode": "NO_NAMED_CASE",
+      "deliverable": "Организация кастинга и актёрской записи диалогов к согласованным эпизодам.",
+      "brief": "Разметка реплик и персонажей, версия монтажа, права, пробы и преемственность голосов, график, единые условия записи, режиссура, сдача и QC.",
+      "limit": "Архивный рассказ об исторической записи не является подтверждением лицензированных современных сериалов, текущей мощности или готовности конкретных актёров.",
+      "scope_review": "REQUIRED",
+      "screen_production_context": [
+        "SCREEN-SERIAL",
+        "SCREEN-AVT",
+        "SCREEN-SERVICE"
+      ]
+    },
+    {
+      "id": "lip_sync_dubbing",
+      "aliases": [
+        "записать дубляж с укладкой в губы",
+        "дубляж фильма с липсинком",
+        "озвучить фильм синхронно с артикуляцией",
+        "lip sync dubbing production"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-032",
+        "CAP-022",
+        "CAP-018"
+      ],
+      "case_ids": [],
+      "evidence_mode": "NO_NAMED_CASE",
+      "deliverable": "Согласованный объём актёрской озвучки с синхронизацией по видимой артикуляции.",
+      "brief": "Сценарий и locked picture, языковая пара и необходимость перевода, таймкоды, укладка текста, кастинг, режиссура, M&E или исходные дорожки, права и финальный QC.",
+      "limit": "Не выдавать методическую публикацию за завершённый лицензированный фильм; не включать автоматически перевод, полный саунд-дизайн или изготовление видеоряда.",
+      "scope_review": "REQUIRED",
+      "screen_production_context": [
+        "SCREEN-SERIAL",
+        "SCREEN-AVT",
+        "SCREEN-SERVICE"
+      ]
+    },
+    {
+      "id": "film_dialogue_voiceover",
+      "aliases": [
+        "записать закадровый голос для фильма",
+        "заказать закадровую озвучку фильма",
+        "записать речевую дорожку к фильму",
+        "film voiceover recording"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-022"
+      ],
+      "case_ids": [],
+      "evidence_mode": "NO_NAMED_CASE",
+      "deliverable": "Запись согласованной речевой дорожки к готовому фильму или его фрагменту.",
+      "brief": "Монтаж, текст, язык, требования к синхронизации, голоса, исходные дорожки и разрешение на использование.",
+      "limit": "Архивная метаинформация о видео не доказывает работу над полным фильмом, всеми персонажами, прокатом или конкретным типом дубляжа.",
+      "scope_review": "REQUIRED",
+      "screen_production_context": [
+        "SCREEN-PETTSON",
+        "SCREEN-SERVICE"
+      ]
+    },
+    {
+      "id": "screen_sound_design",
+      "aliases": [
+        "создать шумы и атмосферу для фильма",
+        "заказать саунд-дизайн видео",
+        "звуковые эффекты для видеоролика на заказ",
+        "screen sound design production"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-028"
+      ],
+      "case_ids": [
+        "CASE-023"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Производство согласованных шумов, атмосферы и звуковых эффектов к изображению.",
+      "brief": "Монтаж, описание сцен и звуковых событий, референсы, исходный звук, лицензии, разделение дорожек и параметры сдачи.",
+      "limit": "Фонограмма Князь и метаданные Quantum and Apollo не доказывают авторство всей музыки, изготовление изображения или права на распространение.",
+      "scope_review": "REQUIRED",
+      "screen_production_context": [
+        "SCREEN-KNYAZ",
+        "SCREEN-QUANTUM",
+        "SCREEN-SERVICE"
+      ]
     }
   ],
   "holds": [
