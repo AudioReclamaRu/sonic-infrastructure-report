@@ -220,5 +220,15 @@
       }
     ]
   },
-  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION",
+  "client_letter_followup": {
+    "source": "knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json",
+    "blob_sha": "472183aea93e11d1818348d3b9d3774dca1796c9",
+    "scans_read": 5,
+    "dated": 2,
+    "undated": 3,
+    "scope": "Separate client-organization-attributed testimony on studio-controlled host; not included in the original ten external-record denominator. Replaces the incomplete reading state of REP-002, not the underlying historical snapshot.",
+    "numeric_outcomes_verified": 0,
+    "independently_authenticated_letters": 0
+  }
 }
