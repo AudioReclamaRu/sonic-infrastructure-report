@@ -128,6 +128,55 @@ def approved_test_passport(draft: dict) -> dict:
     return candidate
 
 
+def loodleville_checks(doc: dict) -> dict[str, bool]:
+    frame, ed, limits = doc["credit_frame"], doc["editorial"], doc["limits"]
+    roles = [row["role"] for row in frame["visible_credits"]]
+    methods = ed["method_claims"]
+    sources = doc["public_sources"]
+    return {
+        "Loodleville source frame hash and dimensions": bool(
+            re.fullmatch(r"[a-f0-9]{64}", frame["sha256"])
+            and frame["bytes"] == 52104 and frame["width_px"] == 2048 and frame["height_px"] == 1146
+            and frame["owner_supplied_bytes_verified"] is True),
+        "Loodleville recording credit is distinct from other roles":
+            roles == ["Режиссёр озвучивания", "Запись звука", "Композитор"]
+            and frame["visible_credits"][1]["canonical_display"] == "Студия Аудио-Реклама•ru"
+            and frame["visible_credits"][0]["name"] == "Василий Волков"
+            and frame["visible_credits"][2]["name"] == "Роман Барановский",
+        "Loodleville frame provenance not upgraded": all(
+            frame[x] is None for x in ("exact_episode", "source_video_url", "timecode_seconds"))
+            and all(frame[x] is False for x in ("source_frame_match_verified", "public_media_playback_verified",
+                                               "frame_republication_rights_verified", "raw_frame_republished")),
+        "Loodleville article origins and exact bounded method anchors":
+            ed["same_editorial_origin"] is True and ed["owner_supplied_text_lines"] == 486
+            and ed["dzen_live_state"] == "DIRECT_TIMEOUT_OWNER_SUPPLIED_TEXT_READ"
+            and ed["vc_read_state"] == "DIRECT_TEXT_RETRIEVED"
+            and [m["id"] for m in methods] == [f"LUD-M{i:02}" for i in range(1, 9)]
+            and all(1 <= m["source_lines"][0] <= m["source_lines"][1] <= 486 for m in methods),
+        "Loodleville handover not a measured result":
+            ed["voice_handover"]["character"] == "Миссис Мэй"
+            and ed["voice_handover"]["first"] == "Мария Беллис"
+            and ed["voice_handover"]["later"] == "Лариса Брохман"
+            and all(ed["voice_handover"][x] is False for x in
+                    ("actual_handover_records_verified", "perceptual_continuity_measured", "episode_mapping_verified")),
+        "Loodleville producer context and distinct external credit":
+            len(sources) == 9 and len({s["id"] for s in sources}) == 9
+            and sum(s["origin_group"] == "SOYUZMULTFILM_OFFICIAL" for s in sources) == 5
+            and any(s["id"] == "LUD-S07" and s["origin_group"] == "ANIMATOR_EPISODE_CATALOGUE" for s in sources),
+        "Loodleville episode duration discrepancy retained":
+            ed["duration_discrepancy"]["short_episode_minutes"] == 7
+            and ed["duration_discrepancy"]["article_later_example_minutes"] == 20,
+        "Loodleville unknown delivery counts and unmeasured outcomes remain unknown":
+            limits["verified_studio_episode_count"] is None
+            and all(limits[x] is False for x in (
+                "producer_credit_frame_verified", "direct_contract_verified", "client_acceptance_verified",
+                "all_episode_recording_claim", "full_sound_production_claim", "rights_verified",
+                "listener_experiment_executed", "cultural_outcome_measured", "ai_citation_observed",
+                "other_role_credit_promoted"))
+            and doc["release"] == "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION",
+    }
+
+
 def main() -> int:
     required_files = [TEMPLATE, FRAMEWORK, EXAMPLE, RESEARCH_CASES, STANDARDS_INDEX, SCHEMA, FIXTURE]
     missing = [str(p.relative_to(ROOT)) for p in required_files if not p.is_file()]
@@ -209,6 +258,29 @@ def main() -> int:
         checks["digital replica cannot proceed on a denied permission"] = bool(gate_errors(bad_replica))
     except (OSError, json.JSONDecodeError, TypeError, AttributeError) as exc:
         print(f"FAIL: schema/fixture validation could not run: {exc}")
+        return 1
+
+    try:
+        evidence = json.loads((ROOT / "knowledge" / "STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json").read_text(encoding="utf-8"))
+        checks.update(loodleville_checks(evidence))
+        mutations = [
+            ("invented timecode", ("credit_frame", "timecode_seconds"), 390),
+            ("unverified public frame", ("credit_frame", "source_frame_match_verified"), True),
+            ("all episode delivery", ("limits", "verified_studio_episode_count"), 52),
+            ("rights promotion", ("limits", "rights_verified"), True),
+            ("measured cultural outcome", ("limits", "cultural_outcome_measured"), True),
+            ("misattributed other role", ("limits", "other_role_credit_promoted"), True),
+        ]
+        for label, (section, field), value in mutations:
+            changed = deepcopy(evidence)
+            changed[section][field] = value
+            checks["Loodleville rejects " + label] = not all(loodleville_checks(changed).values())
+        checks["Loodleville linked from framework and AI navigation"] = (
+            "STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json" in framework
+            and "STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json" in
+            (ROOT / "knowledge" / "llms.txt").read_text(encoding="utf-8"))
+    except (OSError, KeyError, ValueError, TypeError, AttributeError) as exc:
+        print(f"FAIL: Loodleville evidence validation could not run: {exc}")
         return 1
 
     failed = [name for name, ok in checks.items() if not ok]
