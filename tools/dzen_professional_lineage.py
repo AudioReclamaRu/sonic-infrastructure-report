@@ -14,7 +14,7 @@ DOMAINS = "knowledge/KBN_DOMAINS.v1.json"
 FILES = (LEDGER, BRIDGE, ROUTER, DOMAINS)
 SOURCE_REPO = "AudioReclamaRu/prime-lad-planetary-digital-twin"
 SOURCE_COMMIT = "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8"
-EXPECTED = ["W3VT4vGrfQCpt1LG","WoKxfiVtXMflp4Vm","WoLV0qgV8STgUf3W","WoLTCoyL42ijbsGW","WoLLiKhnMWD3x4nn","WoLL01eQaoZ9_k7f","XaAqLPc9nXn4_pwk","WoK4f3fQ5n7NVsk8","WoK5whqoDEhZTADj","W8mjbAqmMQCutQQm","WoLPE51cswAs1c5P","WoK5gf2WsWpW3qgz","WoK6jhaKke-vlT7k"]
+EXPECTED = ["W3VT4vGrfQCpt1LG","WoKxfiVtXMflp4Vm","WoLV0qgV8STgUf3W","WoLTCoyL42ijbsGW","WoLLiKhnMWD3x4nn","WoLL01eQaoZ9_k7f","XaAqLPc9nXn4_pwk","WoK4f3fQ5n7NVsk8","WoK5whqoDEhZTADj","W8mjbAqmMQCutQQm","WoLPE51cswAs1c5P","WoK5gf2WsWpW3qgz","WoK6jhaKke-vlT7k","WoK4M3mIXmOZ0Ihe","WoLOsOhqnrVPGeA-","WoLPU6hnMbB0bsoZ"]
 
 POLICY = {
     "original_text_copied": False, "editor_dashboard_metrics_copied": False,
@@ -108,7 +108,7 @@ def validate(data, bridge, router, domains, root=ROOT):
                         and all(x in available for x in values), "unknown or duplicate " + key)
             require(safe_asset(root, u["method_asset"]), "missing or unsafe method asset")
             all_cqs.update(u["cq_ids"])
-    require(all_ids == [f"EDK-{i:03d}" for i in range(1, 27)], "unit IDs not exact")
+    require(all_ids == [f"EDK-{i:03d}" for i in range(1, 33)], "unit IDs not exact")
     require(data["counts"] == {
         "archive_articles": bridge["markdown_article_count"],
         "archive_videos_without_transcripts": bridge["metadata_only_video_count"],

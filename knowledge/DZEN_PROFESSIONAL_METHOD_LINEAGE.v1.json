@@ -21,9 +21,9 @@
     "archive_articles": 153,
     "archive_videos_without_transcripts": 172,
     "archive_shorts_without_transcripts": 30,
-    "articles_reviewed_in_this_pack": 13,
-    "knowledge_units": 26,
-    "distinct_cq_ids": 46
+    "articles_reviewed_in_this_pack": 16,
+    "knowledge_units": 32,
+    "distinct_cq_ids": 55
   },
   "articles": [
     {
@@ -737,6 +737,174 @@
           ],
           "method_asset": "knowledge/IVR_REFERENCE_PACK_2026-11-30.md",
           "prohibited_transfer": "Не считать музыку обязательной, вокал всегда недопустимым, стиль музыки универсальным или пол голоса гарантией предпочтения; запись файла не подтверждает работающую интеграцию АТС.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoK4M3mIXmOZ0Ihe",
+      "topic": "Музыкальные права и рекламное использование",
+      "title": "Использование авторской и лицензионной музыки в аудиорекламе.",
+      "source_url": "https://dzen.ru/a/WoK4M3mIXmOZ0Ihe",
+      "source_date": "2025-10-22T18:36:34.786Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoK4M3mIXmOZ0Ihe.md",
+      "archived_blob_sha": "f4dac89db639f6bfc219b676c76dfb27eb914c4c",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-027",
+          "source_locator": "Строки 44–54, 61–64",
+          "editorial_observation": "Архив различает заказную музыку и использование готовой композиции по лицензии; отдельно отмечены территориальные и временные ограничения.",
+          "proposed_production_check": "До производства установить идентификаторы композиции и фонограммы, правообладателей, права на исполнение и запись, рекламное использование, синхронизацию, территорию, площадки и срок; сопоставить документы с планируемым использованием.",
+          "cq_ids": [
+            "CQ-045",
+            "CQ-049",
+            "CQ-052",
+            "CQ-131"
+          ],
+          "domain_ids": [
+            "KB-016",
+            "KB-018"
+          ],
+          "method_asset": "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не переносить исторические утверждения о сроках охраны, конкретных правообладателях и ответственности как актуальное право. Заказ музыки не доказывает автоматического перехода всех прав; готовая лицензия не исключает споров. Законодательство и конкретные договоры в этом цикле не проверялись.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-028",
+          "source_locator": "Строки 55–64",
+          "editorial_observation": "В статье выделены разные составляющие работы над заказной музыкой: создание произведения, запись музыкантов и при необходимости вокал; готовая музыка представляет другой производственный сценарий.",
+          "proposed_production_check": "Согласовать творческое задание, состав исполнителей, необходимость аранжировки и записи, форматы версий и отдельные условия использования. Сравнить объём работ с вариантом лицензирования готовой композиции.",
+          "cq_ids": [
+            "CQ-049",
+            "CQ-050",
+            "CQ-053"
+          ],
+          "domain_ids": [
+            "KB-016",
+            "KB-018",
+            "KB-025"
+          ],
+          "method_asset": "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не обещать гарантированную уникальность, определённую цену или срок, более низкую стоимость любого лицензионного трека либо коммерческий эффект. Исторический пример отдельного продукта не является текущим предложением студии.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLOsOhqnrVPGeA-",
+      "topic": "Голос бренда: кастинг и узнавание",
+      "title": "Голос вашего бренда: как его создать и для чего это нужно?",
+      "source_url": "https://dzen.ru/a/WoLOsOhqnrVPGeA-",
+      "source_date": "2025-10-22T18:58:48.187Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLOsOhqnrVPGeA-.md",
+      "archived_blob_sha": "7a20d636b5c66ade728906a220a0017bc4c237a0",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-029",
+          "source_locator": "Строки 55–65",
+          "editorial_observation": "Историческая статья рекомендует отбирать несколько вариантов исполнения, учитывать аудиторию и проверять соответствие голоса рекламной задаче, не ограничиваясь известностью исполнителя.",
+          "proposed_production_check": "Подготовить одинаковые реплики с единым брифом и сопоставимыми условиями воспроизведения; раздельно оценить понятность, актёрскую уместность и предпочтения целевой группы.",
+          "cq_ids": [
+            "CQ-017",
+            "CQ-018",
+            "CQ-019",
+            "CQ-023"
+          ],
+          "domain_ids": [
+            "KB-005",
+            "KB-016"
+          ],
+          "method_asset": "guides/choosing-a-voice.md",
+          "prohibited_transfer": "Не принимать пол, возраст, медийность или произвольную процентную оценку соответствия за универсальные предикторы успеха. Не считать мнение небольшой фокус-группы доказательством роста продаж или гарантией результата.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-030",
+          "source_locator": "Строки 67–72",
+          "editorial_observation": "Архив отделяет производство ролика от рекламной кампании и рассматривает повторное предъявление голоса в релевантных каналах как контекст узнаваемости.",
+          "proposed_production_check": "Раздельно фиксировать прежнее знакомство с голосом и брендом, историю предъявления и распознавание бренда по аудио без визуальных подсказок; учитывать ложные ассоциации и условия прослушивания.",
+          "cq_ids": [
+            "CQ-048"
+          ],
+          "domain_ids": [
+            "KB-016",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+          "prohibited_transfer": "Не использовать старые неподтверждённые цифры аудитории и покупок, утверждения о причинном эффекте рекламы или исторические анекдоты как первичные факты. Методика сравнения музыкальных мотивов не валидирует идентичность голоса.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLPU6hnMbB0bsoZ",
+      "topic": "Сценарное мастерство: задача, предложение и проверка смысла",
+      "title": "Как создать хороший продающий сценарий",
+      "source_url": "https://dzen.ru/a/WoLPU6hnMbB0bsoZ",
+      "source_date": "2025-10-22T19:00:05.369Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLPU6hnMbB0bsoZ.md",
+      "archived_blob_sha": "20cb885107a720e8ece3052ac47f8fdba5f4da07",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-031",
+          "source_locator": "Строки 45–56",
+          "editorial_observation": "Исторический материал ставит в основу сценария изучение задачи заказчика и аудитории, связывает ситуацию героя с предложением и последующим действием.",
+          "proposed_production_check": "Зафиксировать реальную задачу аудитории, проверяемое преимущество продукта, связь ситуации с предложением и понятное действие; проверить, сохраняется ли эта связь при чтении сценария и после пробного прослушивания.",
+          "cq_ids": [
+            "CQ-012",
+            "CQ-014"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-008"
+          ],
+          "method_asset": "guides/audio-advertising-production.md",
+          "prohibited_transfer": "Не представлять драматургическую схему как обязательную, выдуманное спасение героя как подтверждённое свойство продукта или искусственное давление как гарантированный способ продажи.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-032",
+          "source_locator": "Строки 58–64",
+          "editorial_observation": "Статья предостерегает от сюжета, затмевающего предложение, и перегрузки подробностями; рекомендует выделять одну основную проблему и решение.",
+          "proposed_production_check": "Сравнить редакции по способности сохранить основное предложение, существенные условия, идентификацию бренда и следующее действие после одного прослушивания; исключить лишнее, но сохранить обязательные оговорки.",
+          "cq_ids": [
+            "CQ-001",
+            "CQ-009"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-008",
+            "KB-020"
+          ],
+          "method_asset": "guides/audio-advertising-production.md",
+          "prohibited_transfer": "Не считать одну-две минуты обязательной длительностью или один ролик на каждую проблему универсальным правилом. Не скрывать существенные условия и не обещать продажи, действующие стажевые показатели или эффективность сценария без подтверждения.",
           "source_kind": "HISTORICAL_EDITORIAL",
           "method_status": "PROPOSED_NOT_EXECUTED",
           "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
