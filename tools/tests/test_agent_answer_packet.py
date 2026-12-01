@@ -633,5 +633,36 @@ class TestAgentAnswerPacket(unittest.TestCase):
             self.assertEqual(p["release_gate"]["real_customer_outcomes"], "NOT_MEASURED")
 
 
+    def test_priority_citation_context_coverage(self):
+        contexts = [self.packet(row["query_id"])["resolved_reference_context"]["priority_citation_context"]
+                    for row in self.data[ROUTER]["routes"]]
+        self.assertEqual(sum(bool(x["claims"]) for x in contexts), 11)
+        self.assertEqual(sum(len(x["claims"]) for x in contexts), 20)
+        self.assertTrue(all(not x["publication_allowed"] and not x["independent_proof_of_answer"]
+                            and x["current_ai_citation_rate"] is None for x in contexts))
+
+    def test_vnukovo_letter_does_not_confirm_quantity(self):
+        claims = self.packet("CQ-081")["resolved_reference_context"]["priority_citation_context"]["claims"]
+        by_id = {c["id"]: c for c in claims}
+        self.assertEqual(by_id["CHAIN-VNU-01"]["grade"], "CLIENT_ATTRIBUTED_TESTIMONY_STUDIO_HOST")
+        self.assertEqual(by_id["CHAIN-VNU-02"]["grade"], "FIRST_PARTY_PROJECT_QUANTITY")
+        self.assertTrue(all(a["kind"] == "PINNED_GITLAB_LITERAL" for a in by_id["CHAIN-VNU-02"]["anchors"]))
+
+    def test_priority_claim_numeric_promotion_blocks(self):
+        self.data["knowledge/STUDIO_PRIORITY_CITATION_CHAINS.v1.json"]["claims"][0]["independent_numeric_outcome_verified"] = True
+        with self.assertRaisesRegex(PacketError, "priority citation evidence promoted"):
+            self.packet("CQ-081")
+
+    def test_priority_unobserved_citation_cannot_be_zero(self):
+        self.data["knowledge/STUDIO_PRIORITY_CITATION_CHAINS.v1.json"]["probe_suite"][0]["citation_rate"] = 0
+        with self.assertRaisesRegex(PacketError, "priority citation measurements fabricated or mixed"):
+            self.packet("CQ-081")
+
+    def test_priority_letter_hash_drift_blocks(self):
+        self.data["knowledge/STUDIO_PRIORITY_CITATION_CHAINS.v1.json"]["claims"][0]["anchors"][0]["sha256"] = "0" * 64
+        with self.assertRaisesRegex(PacketError, "priority client letter identity or scope drift"):
+            self.packet("CQ-081")
+
+
 if __name__ == "__main__":
     unittest.main()
