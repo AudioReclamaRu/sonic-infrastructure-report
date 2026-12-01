@@ -91,7 +91,7 @@ class PortfolioTaskTests(unittest.TestCase):
             Resolver(*items)
 
     def test_file_backed(self):
-        self.assertEqual(len(load().tasks), 31)
+        self.assertEqual(len(load().tasks), 35)
 
 
     def test_five_project_backed_production_briefs(self):
@@ -491,6 +491,64 @@ class PortfolioTaskTests(unittest.TestCase):
             self.assertFalse(packet["policy"]["automatic_client_reply_permitted"])
         self.assertEqual(self.r.resolve("заказать озвучку книги")["task_id"], "audiobook_recording")
         self.assertEqual(self.r.resolve("озвучить серию бизнес саммари")["task_id"], "business_summary_series")
+
+    def test_screen_production_task_boundaries(self):
+        for phrase, task, expected, cases in (
+            ("озвучить персонажей сериала", "serial_dialogue_recording",
+                ["SCREEN-SERIAL","SCREEN-AVT","SCREEN-SERVICE"], []),
+            ("записать дубляж с укладкой в губы", "lip_sync_dubbing",
+                ["SCREEN-SERIAL","SCREEN-AVT","SCREEN-SERVICE"], []),
+            ("записать закадровый голос для фильма", "film_dialogue_voiceover",
+                ["SCREEN-PETTSON","SCREEN-SERVICE"], []),
+            ("заказать саунд-дизайн видео", "screen_sound_design",
+                ["SCREEN-KNYAZ","SCREEN-QUANTUM","SCREEN-SERVICE"], ["CASE-023"]),
+            ("documentary_soundtrack", "documentary_soundtrack",
+                ["SCREEN-KNYAZ","SCREEN-SERVICE"], ["CASE-023"]),
+            ("localized_video", "localized_video", ["SCREEN-AVT"], []),
+        ):
+            with self.subTest(phrase=phrase):
+                p = self.r.resolve(phrase)
+                self.assertEqual(p["task_id"], task)
+                self.assertEqual([x["id"] for x in p["screen_production_evidence"]], expected)
+                if task != "localized_video":
+                    self.assertEqual([x["id"] for x in p["cases"]], cases)
+                self.assertTrue(all(not x["ready_to_publish"] and not x["rights_verified"]
+                                    for x in p["screen_production_evidence"]))
+
+    def test_screen_historical_work_not_current_license_or_capacity(self):
+        records = self.r.resolve("serial_dialogue_recording")["screen_production_evidence"]
+        history = records[0]
+        self.assertEqual([p["reported_paid"] for p in history["projects"]], [False, True])
+        self.assertIsNone(history["author_name"])
+        self.assertFalse(history["licensing_verified"])
+        self.assertFalse(history["current_serial_operation_verified"])
+        self.assertTrue(all(x["episode_count"] is None for x in history["projects"]))
+        for phrase in ("озвучка фильмов", "озвучка сериалов", "какая озвучка лучше", "game_character_voice"):
+            self.assertEqual(self.r.resolve(phrase)["screen_production_evidence"], [])
+
+    def test_serial_historical_count_cannot_be_invented(self):
+        items = copy.deepcopy(self.items)
+        items[15]["records"][0]["projects"][0]["episode_count"] = 13
+        with self.assertRaisesRegex(ValueError, "serial project or payment scope promoted"):
+            Resolver(*items)
+
+    def test_soundtrack_does_not_prove_original_music(self):
+        items = copy.deepcopy(self.items)
+        items[15]["records"][2]["original_music_composition_verified"] = True
+        with self.assertRaisesRegex(ValueError, "film soundtrack scope promoted"):
+            Resolver(*items)
+
+    def test_sample_cannot_be_promoted_to_full_film(self):
+        items = copy.deepcopy(self.items)
+        items[15]["records"][3]["full_work_scope_verified"] = True
+        with self.assertRaisesRegex(ValueError, "screen sample promoted to full production"):
+            Resolver(*items)
+
+    def test_screen_selector_not_cross_assigned(self):
+        items = copy.deepcopy(self.items)
+        next(x for x in items[0]["tasks"] if x["id"] == "game_character_voice")["screen_production_context"] = ["SCREEN-SERIAL"]
+        with self.assertRaisesRegex(ValueError, "unsafe screen production selector"):
+            Resolver(*items)
 
 
 if __name__ == "__main__":
