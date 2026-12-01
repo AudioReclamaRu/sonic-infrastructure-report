@@ -77,3 +77,5 @@
 
 - [Historical AV localization process photographs](STUDIO_ARCHIVE_AVT_VISUAL_PROCESS.v1.json) — two process photos and eleven illustration exclusions; historical first-person account, not licensed commercial delivery or current capacity.
 - [Client case preview provenance](STUDIO_CLIENT_PREVIEW_PROVENANCE.v1.json) — seven pinned context images with case locators; first-party Braun media metadata, not client acceptance, playback proof or independent outcomes.
+
+- [Direct recheck of historical partner credits](STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json) — supersedes candidate read states EXT-001 and EXT-002: KSAN directly names the studio for voice-over on two APEC 2012 productions (Ernst & Young and PwC), one agency origin, 16 embedded video locators, no playback or end-client acceptance verification. Museum-publisher context is separately bounded; a 2019 campaign is not evidence for the 2018 award.

@@ -93,5 +93,25 @@ const wowArgs=[wowGraph,d.external,d.archive,d.cases];
 results.push(...checkWow(wow,...wowArgs));
 const wowMutations=[["extra award",x=>x.award.additional_awards=1],["verified client performance",x=>x.reported_campaign_metrics.independent_numeric_outcome_verified=true],["unmeasured baseline to zero",x=>x.reported_campaign_metrics.claims[0].baseline=0],["foreign logo as award",x=>x.records[6].grade="AWARD"],["wrong metric",x=>x.reported_campaign_metrics.claims[2].display_value="220"]];
 for(const [name,mutate] of wowMutations){const q=JSON.parse(JSON.stringify(wow));mutate(q);results.push({name:"reject WOW "+name,pass:checkWow(q,...wowArgs).some(x=>!x.pass)});}
+
+function checkPartnerRecheck(doc, ext){
+ const out=[]; const check=(name,ok)=>out.push({name:"partner recheck "+name,pass:!!ok});
+ const rows=doc.records, ids=rows.flatMap(x=>x.embedded_video_ids);
+ check("same existing two claim groups", rows.length===2&&rows.map(x=>x.id).join(",")==="EXT-001,EXT-002"&&rows.every(x=>ext.records.some(y=>y.id===x.id&&y.url===x.url&&y.origin_group===x.origin_group&&y.claim_group===x.claim_group)));
+ check("single agency origin explicit credit",new Set(rows.map(x=>x.origin_group)).size===1&&rows.every(x=>x.origin_group==="KSAN_APEC_2012"&&x.read_state==="DIRECT_TEXT_AND_IFRAME_LINKS_RETRIEVED"&&x.credit_locator==="Команда проекта / Озвучка роликов"&&Array.isArray(x.credit_literal_tokens)&&JSON.stringify(x.credit_literal_tokens)===JSON.stringify(["Студия ","audio","-","reclama",".","ru"])&&x.canonical_credit_display==="Студия Аудио-Реклама•ru"&&x.evidence_class==="PARTICIPATING_AGENCY_EXPLICIT_HISTORICAL_CREDIT"));
+ check("distinct media locators, not verified delivery counts",rows.map(x=>x.embedded_video_count).join(",")==="14,2"&&rows.every(x=>x.embedded_video_ids.length===x.embedded_video_count&&x.verified_individual_voiceover_count===null)&&ids.length===16&&new Set(ids).size===16&&ids.every(x=>/^[A-Za-z0-9_-]{11}$/.test(x)));
+ check("no direct customer, translation, rights or playback promotion",rows.every(x=>x.client_acceptance_verified===false&&x.direct_client_contract_verified===false&&x.rights_verified===false&&x.translation_delivery_verified===false&&x.media_playback_verified===false));
+ check("museum origin and access boundaries",doc.museum.sources.some(x=>x.origin==="NGHM_PUBLISHER"&&x.read_state==="DIRECT_TEXT_RETRIEVED")&&doc.museum.sources.some(x=>x.read_state==="INDEXED_TEXT_DIRECT_404")&&doc.museum.studio_named_by_museum_in_checked_text===false&&doc.museum.studio_role_independently_verified===false&&doc.museum.media_identity_verified===false);
+ check("no cross-campaign promotion",doc.negative_control.publication_date==="2019-02-14"&&doc.negative_control.accepted_as_wow_2018_source===false);
+ check("counts and release scope",doc.counts.agency_credit_claim_groups===2&&doc.counts.agency_credit_origin_groups===1&&doc.counts.embedded_video_ids===16&&doc.counts.verified_playback_count===0&&doc.counts.new_independent_end_customer_acceptances===0&&doc.release==="KNOWLEDGE_ONLY_NO_SITE_PUBLICATION");
+ return out;
+}
+const partnerDoc=JSON.parse(fs.readFileSync(path.join(root,"knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json"),"utf8"));
+results.push(...checkPartnerRecheck(partnerDoc,d.external));
+for(const [name,mutate] of [["fabricated client acceptance",x=>x.records[0].client_acceptance_verified=true],["second agency origin",x=>x.records[1].origin_group="OTHER"],["invented delivered count",x=>x.records[0].verified_individual_voiceover_count=14],["duplicate video",x=>x.records[1].embedded_video_ids[0]=x.records[0].embedded_video_ids[0]],["museum supplier promotion",x=>x.museum.studio_role_independently_verified=true],["cross-campaign credit",x=>x.negative_control.accepted_as_wow_2018_source=true]]){
+ const q=JSON.parse(JSON.stringify(partnerDoc));mutate(q);
+ results.push({name:"reject partner recheck "+name,pass:checkPartnerRecheck(q,d.external).some(x=>!x.pass)});
+}
+
 console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));
 if(results.some(x=>!x.pass))process.exitCode=1;
