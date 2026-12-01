@@ -1,0 +1,58 @@
+#!/usr/bin/env node
+"use strict";
+// Structural checks of the frozen evidence overlay; not a new source retrieval or expert signoff.
+const fs=require("node:fs"),path=require("node:path");
+const paths={
+  "archive": "knowledge/DZEN_FULL_ARTICLE_TRIAGE_2026-12-01.v1.json",
+  "portfolio": "knowledge/STUDIO_PORTFOLIO_LITERAL_EVIDENCE.v1.json",
+  "translation": "knowledge/TRANSLATION_NINE_CAPABILITY_EVIDENCE.v1.json",
+  "citation": "knowledge/STUDIO_EVIDENCE_ORIGIN_CITATION_AUDIT.v1.json",
+  "bridge": "knowledge/DZEN_20261126_V2_SOURCE_BRIDGE.v1.json",
+  "inventory": "knowledge/STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json",
+  "catalog": "knowledge/STUDIO_PORTFOLIO_SEMANTIC_CATALOG.v1.json",
+  "atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+  "cases": "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+  "translationCases": "knowledge/TRANSLATION_LOCALIZATION_CASE_ATLAS.v2.json",
+  "external": "research/industry-authority/data/external_production_credits.v1.json"
+};
+function validate(d) {
+ const result=[];const check=(name,ok)=>{result.push({name,pass:!!ok});};
+ const unique=(v)=>new Set(v).size===v.length, same=(a,b)=>a.length===b.length&&unique(a)&&unique(b)&&a.every(x=>b.includes(x));
+ const {archive:a,portfolio:p,translation:t,citation:c,bridge:b,inventory:i,catalog:m,atlas:k,cases:j,translationCases:tc,external:e}=d;
+ const archived=b.posts.filter(x=>x.type==="article"),byPost=new Map(archived.map(x=>[x.post_id,x])),entries=new Map(a.entries.map(x=>[x.post_id,x]));
+ check("archive exact article ID coverage",same(a.entries.map(x=>x.post_id),archived.map(x=>x.post_id))&&a.entries.length===153);
+ check("archive classifications all assigned",a.entries.every(x=>typeof x.classification==="string"&&x.classification!=="UNCLASSIFIED_REQUIRES_EDITOR"));
+ check("archive bucket counts",Object.values(a.totals.buckets).reduce((x,y)=>x+y,0)===153&&Object.entries(a.totals.buckets).every(([key,n])=>n===a.entries.filter(x=>x.classification===key).length));
+ check("archive pinned Markdown IDs",a.entries.every(x=>x.archive_markdown_blob===byPost.get(x.post_id)?.archived_blob_sha&&x.archive_markdown_path===byPost.get(x.post_id)?.archived_markdown_path));
+ check("archive character totals",a.entries.reduce((n,x)=>n+x.body_characters,0)===712015&&a.totals.body_characters===712015);
+ check("archive direct bylines and credit coverage",a.credit_anchors.length===30&&a.credit_anchors.filter(x=>x.role==="AUTHOR").length===7&&unique(a.credit_anchors.map(x=>x.id))&&same(a.entries.flatMap(x=>x.credit_anchor_ids),a.credit_anchors.map(x=>x.id)));
+ check("archive credit line bounds",a.credit_anchors.concat(a.production_self_credit_anchors).every(x=>entries.has(x.post_id)&&x.jsonl_line===entries.get(x.post_id).jsonl_line&&Number.isInteger(x.body_line)&&x.body_line>=1&&x.body_line<=entries.get(x.post_id).body_lines&&x.exact_fragment.length>0));
+ check("archive not promoted to approved editorial",a.policy.full_editorial_review===false&&a.policy.new_client_cases===0&&a.entries.every(x=>x.full_body_machine_scanned===true&&x.editorial_signoff===false&&x.site_publication==="NOT_AUTHORIZED"));
+ const objects=new Map(m.objects.map(x=>[x.id,x])),occ=new Map(i.media_rows.map(x=>[x.id,x])),cap=new Set(k.competencies.map(x=>x.id)),caseIDs=new Set(j.projects.map(x=>x.id));
+ check("portfolio exact object coverage",same(p.entries.map(x=>x.media_id),m.objects.map(x=>x.id))&&p.entries.length===236);
+ check("portfolio 242 unique occurrence anchors",same(p.entries.flatMap(x=>x.anchors.map(y=>y.occurrence_id)),i.media_rows.map(x=>x.id))&&p.unresolved_occurrences.length===0);
+ check("portfolio original references preserved",p.entries.every(x=>{let o=objects.get(x.media_id);return !!o&&x.reference_key===o.reference_key&&same(x.anchors.map(y=>y.occurrence_id),o.occurrence_ids)&&same(x.prior_case_context_ids,o.case_context_ids)}));
+ check("portfolio literal locators",p.entries.every(x=>x.anchors.every(y=>{let v=occ.get(y.occurrence_id);return !!v&&y.literal===v.media_ref&&y.template===v.template&&y.old_locator===v.line&&Math.abs(y.literal_line-v.line)<=3&&y.url.endsWith("/"+y.template+"#L"+y.literal_line)})));
+ check("portfolio locator correction count",p.entries.flatMap(x=>x.anchors).filter(x=>x.literal_line!==x.old_locator).length===87);
+ check("portfolio 183 formerly unlinked covered",p.entries.filter(x=>!x.prior_case_context_ids.length&&!x.unresolved_occurrence_ids.length).length===183);
+ check("portfolio known capabilities and cases",p.entries.every(x=>x.capability_context_ids.every(y=>cap.has(y))&&x.prior_case_context_ids.every(y=>caseIDs.has(y))&&x.additional_case_context.every(y=>caseIDs.has(y.case_id)&&/NOT_|ONLY/.test(y.relationship))));
+ check("portfolio unknown and Audio+ don't become studio case",p.entries.filter(x=>["audio_plus_sample","unidentified_video"].includes(x.topic_id)).every(x=>x.capability_context_ids.length===0&&x.additional_case_context.length===0));
+ check("portfolio no execution or rights claims",p.entries.every(x=>x.media_bytes_verified===false&&x.playback_verified===false&&x.client_confirmed===false&&x.rights_verified===false&&x.publication==="NOT_AUTHORIZED")&&p.totals.actual_new_confirmed_cases===0);
+ const gaps=k.competencies.filter(x=>x.family==="TRANSLATION"&&!x.related_case_ids.length),trCases=new Set(tc.entries.map(x=>x.id));
+ check("translation exactly nine baseline gaps",same(t.entries.map(x=>x.capability_id),gaps.map(x=>x.id))&&t.entries.length===9);
+ check("translation exact locators 18 and 6",t.entries.flatMap(x=>x.source_anchors).length===18&&t.entries.flatMap(x=>x.archive_anchors).length===6&&t.entries.every(x=>x.source_anchors.every(y=>y.line>0&&y.fragment.length>0&&y.url.endsWith("#L"+y.line))));
+ check("translation context links valid",t.entries.every(x=>x.existing_case_context.every(y=>trCases.has(y))&&x.archive_anchors.every(y=>entries.has(y.post_id)&&y.jsonl_line===entries.get(y.post_id).jsonl_line&&y.body_line<=entries.get(y.post_id).body_lines)));
+ check("translation nine execution gaps remain",t.entries.every(x=>x.execution_status==="NOT_ESTABLISHED_FOR_EXACT_SCOPE"&&x.client_confirmation===false&&x.rights_verified===false&&x.ready_to_publish===false&&x.missing_production_evidence.length>0)&&t.totals.open_execution_gaps===9);
+ check("citation source record IDs",same(c.entries.map(x=>x.id),e.records.map(x=>x.id))&&c.entries.length===10);
+ check("citation award origin deduplication",new Set(c.entries.filter(x=>/AWARD/.test(x.evidence_class)).map(x=>x.origin_group)).size===1&&c.totals.award_origin_groups===1);
+ check("citation participating agency origin deduplication",c.entries.filter(x=>x.evidence_class==="PARTICIPATING_AGENCY_CREDIT_CANDIDATE").length===2&&new Set(c.entries.filter(x=>x.evidence_class==="PARTICIPATING_AGENCY_CREDIT_CANDIDATE").map(x=>x.origin_group)).size===1);
+ check("citation unknown not zero or organic traffic",c.measurement.current_ai_citation_rate===null&&c.measurement.current_bing_citations===null&&c.measurement.search_console.kind==="ORGANIC_SEARCH_NOT_AI_CITATION"&&c.entries.every(x=>x.refetched_external===false&&x.ai_citation_observed===false));
+ return result;
+}
+const root=path.resolve(__dirname,"..");
+const d=Object.fromEntries(Object.entries(paths).map(([k,p])=>[k,JSON.parse(fs.readFileSync(path.join(root,p),"utf8"))]));
+const results=validate(d);
+const mutations=[["false playback proof",x=>x.portfolio.entries[0].playback_verified=true],["remove an archive article",x=>x.archive.entries.pop()],["fabricate completed translation",x=>x.translation.entries[0].client_confirmation=true],["zero unmeasured AI citation",x=>x.citation.measurement.current_ai_citation_rate=0],["wrong locator",x=>x.portfolio.entries[0].anchors[0].literal_line+=10],["double-count award",x=>x.citation.entries.find(y=>y.id==="EXT-004").origin_group="FAKE_SECOND_AWARD"]];
+for(const [name,mutate] of mutations){const q=JSON.parse(JSON.stringify(d));mutate(q);results.push({name:"reject "+name,pass:validate(q).some(y=>!y.pass)});}
+console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));
+if(results.some(x=>!x.pass))process.exitCode=1;
