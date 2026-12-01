@@ -32,7 +32,8 @@
     "Audio and video metadata, old voice catalog price snippets and persona reels are NOT transcripts and not current commercial tariffs",
     "Open access to the archive does not grant right to copy audio, video, images or third-party examples into a public repository",
     "2026-12-01 semantic recheck of four existing article entries, recorded in semantic_recheck_20261201: original 2026-11-30 review_status and deep_read_article_ids remain historical; these four are not four newly discovered posts. No certification of the full corpus.",
-    "2026-12-01: additional semantic rechecks of five existing voice/casting archive entries; two already in the nine-article professional method pack. No new posts, clients or scientific experiments. Related timbre articles are not independent scientific support; the explicit historical byline is recorded only on its own source. Fixed 9/18 professional method pack and historical screening statuses retained."
+    "2026-12-01: additional semantic rechecks of five existing voice/casting archive entries; two already in the nine-article professional method pack. No new posts, clients or scientific experiments. Related timbre articles are not independent scientific support; the explicit historical byline is recorded only on its own source. Fixed 9/18 professional method pack and historical screening statuses retained.",
+    "2026-12-01: four further full-body advertising article rechecks in existing entries. One already in fixed EDK pack. Archive count unchanged. Preserve source-specific conflicting creative and terminology recommendations; no new scientific, commercial or client claims."
   ],
   "entries": [
     {
@@ -1235,7 +1236,32 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "8634dcb74e3d569d0cd6417d9335bdd3b95311fe",
+        "source_published_at": "2025-10-22T18:28:40.822Z",
+        "locators": [
+          "информационный аудиоролик",
+          "игровой (постановочный) радиоролик",
+          "Джигл, он же – музыкальный логотип"
+        ],
+        "finding": "Архив различает информационную, постановочную и музыкальную формы; постановка требует согласования актёрских ролей, а музыкальная форма может включать самостоятельную песенную рекламу или короткий повторяемый знак. Слово «джингл» в этом тексте употреблено как синоним музыкального логотипа.",
+        "limits": "Не принимать жанры за взаимоисключающие классы или юридические категории. Терминология отличается от текущего CQ-043; назначение и комплектность согласовывать явно. Исторические сроки, популярность и превосходство жанров не подтверждены актуальными данными; не переносить в коммерческий SLA студии или Audio+.",
+        "relation_to_existing_method": "TERMINOLOGY_VARIANCE_AND_EXISTING_GENRE_CONTEXT",
+        "existing_target_ids": [
+          "EDK-005",
+          "CQ-003",
+          "CQ-004",
+          "CQ-041",
+          "CQ-043"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoKw0hqoDEhZTABn",
@@ -1452,7 +1478,32 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "20cb885107a720e8ece3052ac47f8fdba5f4da07",
+        "source_published_at": "2025-10-22T19:00:05.369Z",
+        "locators": [
+          "В нашем случае интрига ни к чему",
+          "один сценарий должен содержать одну проблему и одно решение"
+        ],
+        "finding": "Редакционная эвристика: знакомая ситуация, проблема, решение, выгода и действие; история не должна заслонять предмет предложения. Необходимость интриги отрицается в данном тексте.",
+        "limits": "Не считать структуру обязательной, не обещать продажу любого товара. Недоговорённость не разрешает скрыть существенные условия, риски, цену или обязательные сведения. Историческая длительность 1–2 минуты и повтор оффера дважды не являются стандартом. Годы опыта в тексте не пересчитывать по дате публикации.",
+        "relation_to_existing_method": "CONTRAST_WITH_EDK-005_SOURCE; SAME_METHOD_FAMILY",
+        "existing_target_ids": [
+          "EDK-005",
+          "EDK-006",
+          "CQ-001",
+          "CQ-009",
+          "CQ-011",
+          "CQ-014"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoLSgahnMbB0bspS",
@@ -1560,7 +1611,33 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "c90cad5e6159f4fc11b1a52398c598d86459f704",
+        "source_published_at": "2025-10-22T19:18:35.357Z",
+        "locators": [
+          "Создать интригу или конфликт",
+          "что именно он рекламирует",
+          "с вероятностью в 90 %"
+        ],
+        "finding": "Перепроверены существующие EDK-005/006: яркая история не доказывает понимание бренда, предложения или действия. Интрига описана как один из этапов; в другой статье она необязательна.",
+        "limits": "Не применять шоковое звуковое воздействие, громкие сигналы или эксплуатацию страха как способ удержания внимания. Не переносить неподтверждённое 90-процентное обещание запоминания от юмора, гендерные стереотипы и универсальные правила копирования/креатива. Проверять правильную атрибуцию и понимание отдельно от субъективной симпатии.",
+        "relation_to_existing_method": "EXISTING_METHOD_RECHECK_WITH_SOURCE_CONTRAST",
+        "existing_target_ids": [
+          "EDK-005",
+          "EDK-006",
+          "CQ-001",
+          "CQ-008",
+          "CQ-010",
+          "CQ-014"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "WoLVJ1gWaVPEuM-c",
@@ -1740,7 +1817,36 @@
       "text_scope": "article_body",
       "archive_content_status": "ARTICLE_BODY_PRESENT_RETRIEVED_IN_THIS_CYCLE",
       "review_status": "FULL_BODY_KEYWORD_SCREENED_OUT_OF_CORE_TOPIC",
-      "scope_limit": "Archive text/topic not automatically a verified client project"
+      "scope_limit": "Archive text/topic not automatically a verified client project",
+      "semantic_recheck_20261201": {
+        "observed_on": "2026-12-01",
+        "state": "FULL_ARCHIVE_BODY_SEMANTICALLY_REVIEWED",
+        "source_blob_sha": "bd7a37eb6dd316fb3c2aafbd9c2a04c81f492c80",
+        "source_published_at": "2025-10-22T20:14:27.848Z",
+        "locators": [
+          "в 2019 году рынок увеличит",
+          "должны включать чистое начало и конец",
+          "Ролик для радио не подходит для размещения в сети и наоборот"
+        ],
+        "finding": "Историческая статья обсуждает слушателя без экрана и занятого другой задачей, краткое сообщение, баланс музыки и речи, контекст входа/выхода из соседнего контента и повторные контакты. Проверка должна относиться к конкретному формату и каналу, а не только к отдельно проигранному мастеру.",
+        "limits": "Дата архива 2025 не превращает прогнозы 2019–2022, старые цифры Mediascope/Pandora, списки платформ/агентств и цены в актуальные факты. Исходные исследования и современные условия размещения здесь не проверены. Не предписывать всем роликам длительность 15–30 секунд, обязательные три контакта или невозможность использования одного мастера в нескольких каналах. Не заявлять доступ к размещению или медиабаинг.",
+        "relation_to_existing_method": "CHANNEL_CONTEXT_REFINEMENT_OF_EXISTING_METHOD",
+        "existing_target_ids": [
+          "EDK-005",
+          "EDK-006",
+          "EDK-008",
+          "CQ-001",
+          "CQ-002",
+          "CQ-005",
+          "CQ-006",
+          "CQ-008",
+          "CQ-014"
+        ],
+        "primary_science_status": "EDITORIAL_NOT_PRIMARY_SCIENCE",
+        "live_version_match": "NOT_EXECUTED",
+        "scientific_or_client_outcome_verified": false,
+        "rights_for_republication": "NOT_CHECKED"
+      }
     },
     {
       "post_id": "XEWH24loLgCsr2O2",
