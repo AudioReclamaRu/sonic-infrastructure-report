@@ -91,8 +91,47 @@ class PortfolioTaskTests(unittest.TestCase):
             Resolver(*items)
 
     def test_file_backed(self):
-        self.assertEqual(len(load().tasks), 19)
+        self.assertEqual(len(load().tasks), 24)
 
+
+    def test_five_project_backed_production_briefs(self):
+        for phrase, task, route, case_ids in (
+            ("англоязычный пэкшот для рекламы", "brand_packshot", "video_voiceover_production", ["CASE-009"]),
+            ("снять музейный видеоподкаст", "museum_video_content", "video_production", ["CASE-011"]),
+            ("озвучить серию бизнес саммари", "business_summary_series", "audiobook_production", ["CASE-013", "CASE-037"]),
+            ("записать объявления для аэропорта", "airport_announcements", "general_voice_order_intake", ["CASE-004"]),
+            ("записать объявления для поезда", "rail_announcements", "general_voice_order_intake", ["CASE-008"]),
+        ):
+            with self.subTest(phrase=phrase):
+                p = self.r.resolve(phrase)
+                self.assertEqual(p["task_id"], task)
+                self.assertEqual(p["route"]["id"], route)
+                self.assertEqual([x["id"] for x in p["cases"]], case_ids)
+                self.assertIn("pinned_project_evidence", p["cases"][0])
+                self.assertFalse(p["policy"]["ready_to_publish"])
+
+    def test_transport_scope_not_promoted_to_system_installation(self):
+        for phrase in ("установить систему оповещения аэропорта", "установить бортовую систему оповещения"):
+            self.assertIsNone(self.r.resolve(phrase)["route"])
+        rail = self.r.resolve("rail_announcements")["cases"][0]["pinned_project_evidence"]
+        self.assertIsNone(rail["quantity"])
+        self.assertEqual(rail["recorded_languages"], ["ru", "en"])
+        airport = self.r.resolve("airport_announcements")["cases"][0]["pinned_project_evidence"]
+        self.assertFalse(airport["client_letter_quantity_verified"])
+
+    def test_music_production_options_retrieved_without_terms(self):
+        p = self.r.resolve("corporate_song")
+        ev = next(x["pinned_service_evidence"] for x in p["capabilities"] if x["id"] == "CAP-051")
+        self.assertEqual(len(ev["options"]), 5)
+        self.assertFalse(ev["current_terms_verified"])
+        self.assertFalse(ev["adaptation_rights_verified"])
+        self.assertFalse(ev["completed_named_case_verified"])
+
+    def test_music_scope_cannot_be_promoted(self):
+        items = copy.deepcopy(self.items)
+        next(x for x in items[1]["competencies"] if x["id"] == "CAP-051")["pinned_service_evidence"]["adaptation_rights_verified"] = True
+        with self.assertRaisesRegex(ValueError, "unsafe pinned service scope"):
+            Resolver(*items)
 
     def test_archived_production_resolves_distinct_briefs(self):
         for phrase, record, route in (

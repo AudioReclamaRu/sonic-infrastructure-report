@@ -218,7 +218,18 @@ def studio_context(cw, data):
                 "capability verification promoted")
         return {"id": c["id"], "name": c["name"], "recorded_status": c["status"],
                 "scope_limit": c["limitation"], "source_records": studio_sources(c["source_ids"]),
-                "current_terms_verified": False}
+                "current_terms_verified": False, **pinned_service(c)}
+
+    def pinned_service(c):
+        p = c.get("pinned_service_evidence")
+        if p is None:
+            return {}
+        require(c["id"] == "CAP-051"
+                and p["evidence_class"] == "FIRST_PARTY_SERVICE_TEMPLATE_DIRECT_READ"
+                and all(p.get(k) is False for k in (
+                    "current_terms_verified", "completed_named_case_verified", "adaptation_rights_verified")),
+                "pinned service scope improperly promoted")
+        return {"pinned_service_evidence": p}
 
     def pinned_project(c):
         p = c.get("pinned_project_evidence")
