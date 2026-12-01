@@ -720,5 +720,17 @@ class TestAgentAnswerPacket(unittest.TestCase):
             self.packet("CQ-073")
 
 
+    def test_engineering_context_retrieval_and_boundaries(self):
+        for qid, expected in (("CQ-025", [("RECORDING", 12)]),
+                              ("CQ-032", [("RECORDING", 12), ("EDITING", 12), ("PROCESSING", 11)]),
+                              ("CQ-035", [("PROCESSING", 11)]),
+                              ("CQ-050", [("LICENSED_MUSIC", 2)]),
+                              ("CQ-040", [])):
+            ctx = self.packet(qid)["resolved_reference_context"]["engineering_production_context"]
+            self.assertEqual([(x["id"], x["matched_case_count"]) for x in ctx["groups"]], expected)
+            self.assertIsNone(ctx["measured_quality"])
+            self.assertFalse(ctx["independent_proof_of_answer"])
+            self.assertFalse(ctx["publication_allowed"])
+
 if __name__ == "__main__":
     unittest.main()

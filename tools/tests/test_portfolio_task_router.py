@@ -551,5 +551,24 @@ class PortfolioTaskTests(unittest.TestCase):
             Resolver(*items)
 
 
+    def test_engineering_context_stays_inside_task_case_ids(self):
+        for task in self.r.tasks.values():
+            context = self.r.resolve(task["id"])["engineering_production_context"]
+            for group in context["groups"]:
+                self.assertTrue(all(x["case_id"] in task["case_ids"] for x in group["records"]))
+                self.assertTrue(all(x["measured_quality"] is None for x in group["records"]))
+            self.assertFalse(context["publication_allowed"])
+        ctx = self.r.resolve("ivr_menu_recording")["engineering_production_context"]
+        self.assertEqual([x["matched_case_count"] for x in ctx["groups"]], [4, 4, 4, 4, 1])
+        self.assertEqual(self.r.resolve("озвучка фильмов")["engineering_production_context"]["groups"], [])
+
+    def test_recipient_preparation_is_not_installation_or_stems(self):
+        ctx = self.r.resolve("airport_announcements")["engineering_production_context"]
+        group = next(x for x in ctx["groups"] if x["id"] == "RECIPIENT_FILES")
+        self.assertEqual([x["case_id"] for x in group["records"]], ["CASE-004"])
+        self.assertIn("не установка системы", group["scope_limit"])
+        self.assertIn("stems", group["scope_limit"])
+        self.assertIsNone(ctx["measured_quality"])
+
 if __name__ == "__main__":
     unittest.main()

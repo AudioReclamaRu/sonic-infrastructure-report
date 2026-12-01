@@ -5,9 +5,11 @@ from urllib.parse import urlparse
 try:
     from . import partner_credit_context as partner_credit
     from . import screen_production_context as screen
+    from . import engineering_stage_context as engineering
 except ImportError:
     import partner_credit_context as partner_credit
     import screen_production_context as screen
+    import engineering_stage_context as engineering
 
 PACKS = (
     "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
@@ -570,4 +572,6 @@ def resolve(route, cw, data, *, root: Path):
             "partner_production_context": partner_credit.for_query(route["query_id"],
                 partner_credit.validate(*(data[p] for p in partner_credit.FILES))),
             "screen_production_context": screen.for_query(route["query_id"],
-                screen.validate(*(data[p] for p in screen.FILES), data[ARTICLE_TRIAGE], data[STUDIO_CASES]))}
+                screen.validate(*(data[p] for p in screen.FILES), data[ARTICLE_TRIAGE], data[STUDIO_CASES])),
+            "engineering_production_context": engineering.for_query(route["query_id"],
+                engineering.validate(data[ATLAS], data[STUDIO_CASES]))}
