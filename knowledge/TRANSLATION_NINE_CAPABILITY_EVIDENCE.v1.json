@@ -1,0 +1,318 @@
+{
+  "schema": "studio-kb/translation-capability-evidence-overlay/1",
+  "date": "2026-12-01",
+  "brand": "Аудио-Реклама•ru",
+  "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+  "source_path": "ext/perevod.php",
+  "atlas_blob": "8954c8e7547193ac66a739acb27b08cd069e2784",
+  "translation_cases_blob": "3e35c4147458ed2c7cfbbcefce60f81adc9c718a",
+  "archive_blob": "19ca7586284d7de340f6db23f6d6ca73ab735707",
+  "method": "Exact substring checks on pinned GitLab lines and decoded archived article body lines. Explicit separation of listed service, editorial method, neighboring demonstration, and proof of completed standalone delivery. Do not copy unsupported numerical or commercial assertions.",
+  "totals": {
+    "targeted_capabilities": 9,
+    "service_listing_anchored": 9,
+    "source_anchors": 18,
+    "archive_anchors": 6,
+    "new_verified_completed_cases": 0,
+    "open_execution_gaps": 9
+  },
+  "entries": [
+    {
+      "capability_id": "CAP-007",
+      "claim": "Самостоятельный письменный перевод",
+      "source_status": "EXPLICIT_SERVICE_LISTING_PINNED_SOURCE",
+      "source_anchors": [
+        {
+          "line": 405,
+          "fragment": "Услуги письменного перевода, proofreading",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L405",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        },
+        {
+          "line": 606,
+          "fragment": "Перевод текстового материала",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L606",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        }
+      ],
+      "archive_anchors": [
+        {
+          "post_id": "aL2AII5851n4tuoU",
+          "jsonl_line": 8,
+          "body_line": 46,
+          "fragment": "обычный письменный текст, не предназначенный для дальнейшего озвучивания",
+          "scope": "EDITORIAL_DISTINCTION"
+        },
+        {
+          "post_id": "W2APupb5uQCo8mD6",
+          "jsonl_line": 60,
+          "body_line": 3,
+          "fragment": "Мы начали с перевода русскоязычного приветствия",
+          "scope": "FIRST_PARTY_TRANSLATION_STAGE_NOT_STANDALONE"
+        }
+      ],
+      "existing_case_context": [
+        "TL-C001",
+        "TL-C005"
+      ],
+      "case_context_scope": "CONTEXT_ONLY_NOT_EXACT_CAPABILITY_EXECUTION",
+      "missing_production_evidence": "Нужен завершённый письменный заказ без обязательной озвучки: согласованный оригинал, перевод, приёмка.",
+      "execution_status": "NOT_ESTABLISHED_FOR_EXACT_SCOPE",
+      "client_confirmation": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "capability_id": "CAP-008",
+      "claim": "Технический и узкоспециализированный перевод",
+      "source_status": "EXPLICIT_SERVICE_LISTING_PINNED_SOURCE",
+      "source_anchors": [
+        {
+          "line": 618,
+          "fragment": "Технический перевод",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L618",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        },
+        {
+          "line": 619,
+          "fragment": "Узкоспециализированный перевод",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L619",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        }
+      ],
+      "archive_anchors": [
+        {
+          "post_id": "WoK2m4MJBYw7EupE",
+          "jsonl_line": 72,
+          "body_line": 1,
+          "fragment": "технической документации",
+          "scope": "EDITORIAL_TOPIC_ONLY"
+        }
+      ],
+      "existing_case_context": [
+        "TL-C014"
+      ],
+      "case_context_scope": "CONTEXT_ONLY_NOT_EXACT_CAPABILITY_EXECUTION",
+      "missing_production_evidence": "Нужны предметная область, пара языков, оригинал и перевод, терминологическая и предметная проверка.",
+      "execution_status": "NOT_ESTABLISHED_FOR_EXACT_SCOPE",
+      "client_confirmation": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "capability_id": "CAP-009",
+      "claim": "Корректура и proofreading локализованных текстов",
+      "source_status": "EXPLICIT_SERVICE_LISTING_PINNED_SOURCE",
+      "source_anchors": [
+        {
+          "line": 405,
+          "fragment": "Услуги письменного перевода, proofreading",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L405",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        },
+        {
+          "line": 607,
+          "fragment": "Коррекция текстового материала",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L607",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        }
+      ],
+      "archive_anchors": [
+        {
+          "post_id": "WoK3kFeQakVsJYVg",
+          "jsonl_line": 74,
+          "body_line": 13,
+          "fragment": "вычитка переведенного текста диктором",
+          "scope": "EDITORIAL_VOICE_REVIEW_NOT_PROOFREADING_DELIVERY"
+        }
+      ],
+      "existing_case_context": [],
+      "case_context_scope": "CONTEXT_ONLY_NOT_EXACT_CAPABILITY_EXECUTION",
+      "missing_production_evidence": "Нужна пара до/после независимой письменной корректуры и подтверждение приёмки.",
+      "execution_status": "NOT_ESTABLISHED_FOR_EXACT_SCOPE",
+      "client_confirmation": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "capability_id": "CAP-010",
+      "claim": "Локализация сайтов и веб-интерфейсов",
+      "source_status": "EXPLICIT_SERVICE_LISTING_PINNED_SOURCE",
+      "source_anchors": [
+        {
+          "line": 269,
+          "fragment": "Локализация сайтов",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L269",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        },
+        {
+          "line": 272,
+          "fragment": "при переводе как текста целиком, так и отдельных тегов",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L272",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        }
+      ],
+      "archive_anchors": [],
+      "existing_case_context": [],
+      "case_context_scope": "CONTEXT_ONLY_NOT_EXACT_CAPABILITY_EXECUTION",
+      "missing_production_evidence": "Нужен обезличенный пример переведённых веб-строк и проверка отображения; не разработка сайта.",
+      "execution_status": "NOT_ESTABLISHED_FOR_EXACT_SCOPE",
+      "client_confirmation": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "capability_id": "CAP-011",
+      "claim": "Локализация программного обеспечения, интерфейса и справки",
+      "source_status": "EXPLICIT_SERVICE_LISTING_PINNED_SOURCE",
+      "source_anchors": [
+        {
+          "line": 209,
+          "fragment": "Локализация программного обеспечения",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L209",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        },
+        {
+          "line": 212,
+          "fragment": "интерфейс, файлы справки и технической документации",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L212",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        }
+      ],
+      "archive_anchors": [
+        {
+          "post_id": "aMajflt5JBk27TN2",
+          "jsonl_line": 13,
+          "body_line": 21,
+          "fragment": "рекламой программного обеспечения «ActivEngage»",
+          "scope": "EDUCATIONAL_ADVERTISEMENT_NOT_SOFTWARE_UI"
+        }
+      ],
+      "existing_case_context": [],
+      "case_context_scope": "CONTEXT_ONLY_NOT_EXACT_CAPABILITY_EXECUTION",
+      "missing_production_evidence": "Нужны исходные и локализованные строки интерфейса или справки, проверка переменных и отображения.",
+      "execution_status": "NOT_ESTABLISHED_FOR_EXACT_SCOPE",
+      "client_confirmation": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "capability_id": "CAP-012",
+      "claim": "Локализация мобильных приложений",
+      "source_status": "EXPLICIT_SERVICE_LISTING_PINNED_SOURCE",
+      "source_anchors": [
+        {
+          "line": 248,
+          "fragment": "Локализация мобильных приложений",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L248",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        },
+        {
+          "line": 122,
+          "fragment": "Испанский - DeskBell Mobile Application",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L122",
+          "scope": "NEIGHBORING_AUDIO_DEMO_LABEL"
+        }
+      ],
+      "archive_anchors": [],
+      "existing_case_context": [],
+      "case_context_scope": "CONTEXT_ONLY_NOT_EXACT_CAPABILITY_EXECUTION",
+      "missing_production_evidence": "DeskBell — подпись аудиодемо, не доказательство перевода приложения. Нужны строки, сборка или снимок проверки локали.",
+      "execution_status": "NOT_ESTABLISHED_FOR_EXACT_SCOPE",
+      "client_confirmation": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "capability_id": "CAP-013",
+      "claim": "Текстовая локализация компьютерных игр",
+      "source_status": "EXPLICIT_SERVICE_LISTING_PINNED_SOURCE",
+      "source_anchors": [
+        {
+          "line": 287,
+          "fragment": "Локализация компьютерных игр",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L287",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        },
+        {
+          "line": 293,
+          "fragment": "Услуги локализации игр, которые мы предлагаем",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L293",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        }
+      ],
+      "archive_anchors": [],
+      "existing_case_context": [],
+      "case_context_scope": "CONTEXT_ONLY_NOT_EXACT_CAPABILITY_EXECUTION",
+      "missing_production_evidence": "Игровое озвучивание не доказывает текстовую локализацию. Нужны игровые строки, контекст, проверка ограничений и приёмка.",
+      "execution_status": "NOT_ESTABLISHED_FOR_EXACT_SCOPE",
+      "client_confirmation": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "capability_id": "CAP-014",
+      "claim": "Расшифровка мультимедиа на слух для последующего перевода",
+      "source_status": "EXPLICIT_SERVICE_LISTING_PINNED_SOURCE",
+      "source_anchors": [
+        {
+          "line": 233,
+          "fragment": "с расшифровкой «на слух»",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L233",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        },
+        {
+          "line": 608,
+          "fragment": "Перевод с видео или аудио (на слух)",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L608",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        }
+      ],
+      "archive_anchors": [
+        {
+          "post_id": "aL2AII5851n4tuoU",
+          "jsonl_line": 8,
+          "body_line": 16,
+          "fragment": "делает транскрипт («снимает текст с видео»)",
+          "scope": "EDITORIAL_WORKFLOW"
+        }
+      ],
+      "existing_case_context": [],
+      "case_context_scope": "CONTEXT_ONLY_NOT_EXACT_CAPABILITY_EXECUTION",
+      "missing_production_evidence": "Нужны исходное медиа, транскрипт с таймкодами и проверенный перевод.",
+      "execution_status": "NOT_ESTABLISHED_FOR_EXACT_SCOPE",
+      "client_confirmation": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "capability_id": "CAP-016",
+      "claim": "Локализация электронных обучающих материалов",
+      "source_status": "EXPLICIT_SERVICE_LISTING_PINNED_SOURCE",
+      "source_anchors": [
+        {
+          "line": 308,
+          "fragment": "Электронное обучение и перевод",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L308",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        },
+        {
+          "line": 314,
+          "fragment": "качественную локализацию исходных материалов",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L314",
+          "scope": "SERVICE_SCOPE_NOT_COMPLETED_ORDER"
+        }
+      ],
+      "archive_anchors": [],
+      "existing_case_context": [
+        "TL-C012"
+      ],
+      "case_context_scope": "CONTEXT_ONLY_NOT_EXACT_CAPABILITY_EXECUTION",
+      "missing_production_evidence": "Обучающие озвучки подтверждают смежную компетенцию, не перевод курса. Нужны исходный и локализованный урок, QA и подтверждение приёмки.",
+      "execution_status": "NOT_ESTABLISHED_FOR_EXACT_SCOPE",
+      "client_confirmation": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    }
+  ]
+}
