@@ -1,0 +1,227 @@
+{
+  "schema": "studio-kb/archive-avt-visual-process/1",
+  "date": "2026-12-01",
+  "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+  "scope": "13 visually inspected original repository objects; reported SHA-256 from GitLab metadata; not independent rehash",
+  "source_article": {
+    "title": "Путь новичка, или как мы с Димкой сериалы озвучивали",
+    "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php",
+    "public_url": "https://www.audio-reclama.ru/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.html",
+    "classification": "FIRST_PERSON_EDITORIAL_NARRATIVE_STUDIO_PUBLISHED_AUTHOR_UNRESOLVED",
+    "production_claims": [
+      {
+        "lines": "41-42",
+        "observation": "Видеомонитор с таймером и телесуфлёром."
+      },
+      {
+        "lines": "45-45",
+        "observation": "Единые условия записи, один микрофон, режиссура, раздельный график."
+      },
+      {
+        "lines": "46-46",
+        "observation": "Переформулировка субтитров для синхронизации, с сохранением интонации, темпа и ритма."
+      },
+      {
+        "lines": "53-53",
+        "observation": "Историческое ограничение помещения: вентиляция при длительной записи."
+      }
+    ],
+    "rights_and_scope": {
+      "lines": [
+        "29-31",
+        "38-38",
+        "54-55",
+        "63-64"
+      ],
+      "first_project_unpaid_and_public_subtitles": true,
+      "reported_later_paid_order_customer_unidentified": true,
+      "licensing_verified": false,
+      "studio_legal_entity_attribution_verified": false,
+      "commercial_case_admission": false,
+      "finished_delivery_independently_verified": false,
+      "current_capability_inferred": false,
+      "person_identity_inferred": false,
+      "publication_use": "Methodological context only; not a licensed commercial case or customer recommendation. Do not reproduce protected script or media."
+    }
+  },
+  "records": [
+    {
+      "path": "themes/classic/img/blog/kak-my-serialy-ozvuchivali-3.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/kak-my-serialy-ozvuchivali-3.jpg",
+      "blob_sha": "2788f08f39b333a53794d1f2619387e7d22ebccd",
+      "sha256": "8aa57550d581814b46790392e3e010624c963ae51c1c8ae7ceffc3926b128a09",
+      "size_bytes": 134784,
+      "classification": "HISTORICAL_EDITORIAL_PROCESS_PHOTO",
+      "observation": "В кадре микрофон, монитор с видеорядом, таймером и текстом с временными отметками; подпись статьи, строки 41–42, описывает монитор и телесуфлёр.",
+      "caption_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L41-42",
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/kak-my-serialy-ozvuchivali-4.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/kak-my-serialy-ozvuchivali-4.jpg",
+      "blob_sha": "95280aed806f96e064e4f697889410e0388006a9",
+      "sha256": "16dc2138c894c638997598c747e4b2a7f00ca646d2ec1c3ecdcc1876747c3061",
+      "size_bytes": 112594,
+      "classification": "HISTORICAL_EDITORIAL_PROCESS_PHOTO",
+      "observation": "Два кадра записи у микрофона с наушниками, ноутбуками и видеомониторами. Подпись статьи связывает фото с записью персонажей; имена исполнителей по лицам не устанавливались.",
+      "caption_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L49-50",
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/kak-my-serialy-ozvuchivali-1.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/kak-my-serialy-ozvuchivali-1.jpg",
+      "blob_sha": "cdefb2d9610c25ec26e3588e734dfcecc7c764a6",
+      "sha256": "20ca1cee8f791ca4b4d4111b9fa9b329b665a51e548e7d958b2755adcc78f935",
+      "size_bytes": 59686,
+      "classification": "EDITORIAL_ILLUSTRATION_ORIGIN_UNKNOWN",
+      "observation": "Изображение человека у микрофона; источник фотографии и принадлежность к производству не установлены.",
+      "caption_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L16-16",
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/kak-my-serialy-ozvuchivali-2.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/kak-my-serialy-ozvuchivali-2.jpg",
+      "blob_sha": "edf5262d24d397090a5d5743dabfc6c393c7d806",
+      "sha256": "4ef5a648dba2dfad728c08e850fd452b5864c1c83fa6e1f4a366760055eec567",
+      "size_bytes": 133616,
+      "classification": "THIRD_PARTY_TITLE_ILLUSTRATION",
+      "observation": "Иллюстрация сериала по подписи статьи; не доказательство заказа, прав или участия.",
+      "caption_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L34-35",
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/kak-my-serialy-ozvuchivali-5.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/kak-my-serialy-ozvuchivali-5.jpg",
+      "blob_sha": "7cd9bc6bb5605a79c51be97c5c0628b8caa4dbf4",
+      "sha256": "b9271e214e3bebe4a41df3c9d2b7fdd0fc38ec8786d87ef17d88d913900fe864",
+      "size_bytes": 144822,
+      "classification": "THIRD_PARTY_TITLE_ILLUSTRATION",
+      "observation": "Иллюстрация второго сериала по подписи статьи; не доказательство приёмки.",
+      "caption_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L58-59",
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/vnukovo-1.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/vnukovo-1.jpg",
+      "blob_sha": "e401a068cc712d4003ad6be0958e642dd764be82",
+      "sha256": "7041e811a3306996a209acd5beeaf37c122fb774134c361c00b264dbec40a783",
+      "size_bytes": 63625,
+      "classification": "CONTEXT_ILLUSTRATION_ONLY",
+      "observation": "Табло вылетов; не доказывает производство объявлений, число дорожек или языков.",
+      "caption_source": null,
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/kak-ozvuchit-videorolik-01.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/kak-ozvuchit-videorolik-01.jpg",
+      "blob_sha": "e44bbf507cb0816e5a02db8a014c61f7274353fa",
+      "sha256": "0d7ae276f2c2a90a606b3e8a59ad66c5d58425211afac20fd8568ef342e6cbbf",
+      "size_bytes": 43479,
+      "classification": "EDITORIAL_ILLUSTRATION_ORIGIN_UNKNOWN",
+      "observation": "Ноутбук с видеоредактором и наушники.",
+      "caption_source": null,
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/kak-ozvuchit-videorolik-03.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/kak-ozvuchit-videorolik-03.jpg",
+      "blob_sha": "e67b29fb0d4e8acc1fadf4793fbe35f40d97ac67",
+      "sha256": "36ac062786a8bcaa080cbc489fd346b90b6e7fca93c615fd2c68c27b6a428d7f",
+      "size_bytes": 41371,
+      "classification": "EDITORIAL_ILLUSTRATION_ORIGIN_UNKNOWN",
+      "observation": "Человек у микрофона.",
+      "caption_source": null,
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/kak-ozvuchit-videorolik-04.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/kak-ozvuchit-videorolik-04.jpg",
+      "blob_sha": "7e40fc1468ae10ca2668f0131314ab0932a3da61",
+      "sha256": "28e29a4f92b9c048ed9c4a762573beb38cdd705d2224a1704443952ae125d1e6",
+      "size_bytes": 42846,
+      "classification": "EDITORIAL_ILLUSTRATION_ORIGIN_UNKNOWN",
+      "observation": "Экран редактора звука и оборудование.",
+      "caption_source": null,
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/kak-ozvuchit-videorolik-05.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/kak-ozvuchit-videorolik-05.jpg",
+      "blob_sha": "cad1d79c3f70bfab1755b4f06293006b7e1635c3",
+      "sha256": "ea86c42692c022be5c9afbebfdd4d28a5bcce6a6d3002ea7e62f064682fe701c",
+      "size_bytes": 29457,
+      "classification": "EDITORIAL_ILLUSTRATION_ORIGIN_UNKNOWN",
+      "observation": "Микрофон и поп-фильтр.",
+      "caption_source": null,
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/inostrany_dictor_1.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/inostrany_dictor_1.jpg",
+      "blob_sha": "9da6def61d6006f3f4eab7fa537d7d0e03acbba9",
+      "sha256": "89f834900bc3490aa21c3739f08763684f622622dd31e31d2bc2a32e2fafc9a7",
+      "size_bytes": 21458,
+      "classification": "EDITORIAL_ILLUSTRATION_ORIGIN_UNKNOWN",
+      "observation": "Ребёнок у микрофона; не подтверждает наличие конкретного детского голоса или языка.",
+      "caption_source": null,
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/inostrany_dictor_2.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/inostrany_dictor_2.jpg",
+      "blob_sha": "d46476f0025c0f8114508ebc5ea83407a0328d39",
+      "sha256": "335fdf7b666217a245ad0e6b9c084a67425b534aa972128cc4ed5c70fd89d104",
+      "size_bytes": 17832,
+      "classification": "EDITORIAL_ILLUSTRATION_ORIGIN_UNKNOWN",
+      "observation": "Микрофон.",
+      "caption_source": null,
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    },
+    {
+      "path": "themes/classic/img/blog/inostrany_dictor_3.jpg",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/blog/inostrany_dictor_3.jpg",
+      "blob_sha": "30b7f656417218db5cfbe03104638feaebf30838",
+      "sha256": "5c53dbceaf6aaf4949336bd6ca83564c6a58675040cc150b56355d21010f7a9e",
+      "size_bytes": 62039,
+      "classification": "EDITORIAL_ILLUSTRATION_ORIGIN_UNKNOWN",
+      "observation": "Человек с наушниками у микрофона; язык и личность не определены.",
+      "caption_source": null,
+      "visual_read": true,
+      "rights_verified": false,
+      "independent_client_evidence": false
+    }
+  ],
+  "coverage": {
+    "visual_reads": 13,
+    "process_photos": 2,
+    "other_illustrations": 11,
+    "client_logo_directory_entries_listed": 57,
+    "client_logo_entries_visually_read": 0,
+    "client_logos_as_client_evidence": false
+  },
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+}
