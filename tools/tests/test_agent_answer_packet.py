@@ -515,9 +515,9 @@ class TestAgentAnswerPacket(unittest.TestCase):
     def test_public_review_coverage_and_no_release(self):
         contexts = [self.packet(row["query_id"])["resolved_reference_context"]["public_source_review"]
                     for row in self.data[ROUTER]["routes"]]
-        self.assertEqual(sum(bool(c["sources"]) for c in contexts), 30)
-        self.assertEqual(sum(len(c["sources"]) for c in contexts), 51)
-        self.assertEqual(len({s["id"] for c in contexts for s in c["sources"]}), 17)
+        self.assertEqual(sum(bool(c["sources"]) for c in contexts), 42)
+        self.assertEqual(sum(len(c["sources"]) for c in contexts), 72)
+        self.assertEqual(len({s["id"] for c in contexts for s in c["sources"]}), 27)
         self.assertTrue(all(not c["publication_allowed"] and not c["independent_proof_of_answer"]
                             and not c["live_http_revalidated"] for c in contexts))
 
@@ -550,9 +550,54 @@ class TestAgentAnswerPacket(unittest.TestCase):
         self.assertTrue(all(s["kind"] != "TREATY_TEXT_SELECTED_ARTICLES" for s in c["sources"]))
 
     def test_public_review_no_mapping_not_absence(self):
-        c = self.packet("CQ-002")["resolved_reference_context"]["public_source_review"]
+        c = self.packet("CQ-001")["resolved_reference_context"]["public_source_review"]
         self.assertEqual(c["status"], "NO_MAPPED_PUBLIC_REVIEW_NOT_EVIDENCE_ABSENCE")
         self.assertEqual(c["sources"], [])
+
+    def test_closing_platform_specs_not_universal_timing(self):
+        c = self.packet("CQ-002")["resolved_reference_context"]["public_source_review"]
+        self.assertEqual(c["relationship"], "PLATFORM_SPECIFIC_CONTEXT")
+        self.assertEqual([s["id"] for s in c["sources"]], ["PSR-018", "PSR-019"])
+        self.assertIn("не является универсальным", c["limits"])
+
+    def test_closing_historical_legal_guidance_not_russian_law(self):
+        c = self.packet("CQ-011")["resolved_reference_context"]["public_source_review"]
+        self.assertEqual(c["sources"][0]["kind"], "HISTORICAL_JURISDICTION_SPECIFIC_GUIDANCE")
+        self.assertIn("российским законом", c["limits"])
+        self.assertEqual(c["current_legal_review"], "NOT_EXECUTED")
+        self.assertFalse(c["rights_verified"])
+
+    def test_closing_ssml_analogy_not_human_performance_proof(self):
+        c = self.packet("CQ-013")["resolved_reference_context"]["public_source_review"]
+        self.assertEqual(c["relationship"], "TECHNICAL_ANALOGY_AND_CREATIVE_CONTEXT")
+        self.assertIn("синтезу", c["limits"])
+        self.assertFalse(c["independent_proof_of_answer"])
+
+    def test_closing_bpm_not_experiment(self):
+        c = self.packet("CQ-051")["resolved_reference_context"]["public_source_review"]
+        self.assertIn("не содержат проверки оптимального BPM", c["limits"])
+        self.assertFalse(c["independent_proof_of_answer"])
+
+    def test_closing_concatenative_research_not_pa_acceptance(self):
+        c = self.packet("CQ-084")["resolved_reference_context"]["public_source_review"]
+        self.assertEqual(c["relationship"], "RESEARCH_ANALOGY_AND_PROJECT_CONTEXT")
+        self.assertEqual(c["sources"][0]["kind"], "RESEARCH_ABSTRACT_ONLY")
+        self.assertIn("не является испытанием", c["limits"])
+        self.assertFalse(c["independent_proof_of_answer"])
+
+    def test_closing_source_relationship_cannot_drift(self):
+        row = next(r for r in self.data[PUBLIC_REVIEW]["routes"] if r["query_id"] == "CQ-084")
+        row["relationship"] = "TECHNICAL_REFERENCE"
+        with self.assertRaisesRegex(PacketError, "closing public review relationship drift"):
+            self.packet("CQ-084")
+
+    def test_closing_lms_and_opening_hours_not_automatic_integration(self):
+        for qid, expected in (("CQ-059", "PSR-024"), ("CQ-110", "PSR-027")):
+            with self.subTest(qid=qid):
+                c = self.packet(qid)["resolved_reference_context"]["public_source_review"]
+                self.assertEqual(c["sources"][0]["id"], expected)
+                self.assertFalse(c["publication_allowed"])
+                self.assertFalse(c["independent_proof_of_answer"])
 
     def test_public_source_identity_swap_blocks(self):
         self.data[PUBLIC_REVIEW]["sources"][0]["url"] = "https://example.invalid"

@@ -102,7 +102,7 @@
 
 ## Доказательства и проектные упоминания
 
-- [Scoped public source review](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/PUBLIC_SOURCE_QUERY_REVIEW_2026-12-01.md): 17 public source records, 51 contextual links to 30 additional buyer questions. Distinguishes selected standard sections, publisher abstracts, historical guidance, institutional examples and first-party portfolio snapshots. No current legal clearance, live HTTP verification or measured outcomes.
+- [Scoped public source review](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/PUBLIC_SOURCE_QUERY_REVIEW_2026-12-01.md): 27 public source records, 72 contextual links to 42 additional buyer questions. All 136 existing questions now have at least one specialized context, not independent proof of all answers. Distinguishes selected standard sections, publisher abstracts, historical guidance, institutional examples and first-party portfolio snapshots. No current legal clearance, live HTTP verification or measured outcomes.
 
 - [Resolved reference context for 136 buyer answers](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/AGENT_136_ANSWER_PACKET_PLAYBOOK.md): source records, recorded scope and limitations from existing answer packs, capabilities and cases; 263 direct reference occurrences, four explicitly assigned external references and 1253 existing studio-context links. Read-only assembly, no fresh verification or release authorization.
 

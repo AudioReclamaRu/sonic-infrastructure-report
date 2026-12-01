@@ -289,7 +289,7 @@ def check_graph(sources: dict, *, root: Path = ROOT) -> tuple[int, int]:
         external_refs += len(answer["explicit_external_references"])
         context_edges += sum(len(studio[k]) for k in ("direct_studio_source_records",
                              "capabilities", "illustrative_cases", "illustrative_translation_cases"))
-    _require((public_covered, public_edges, len(specialized)) == (30, 51, 124),
+    _require((public_covered, public_edges, len(specialized)) == (42, 72, 136),
              "public review or specialized context coverage drift")
     _require((direct_refs, external_refs, context_edges) == (263, 4, 1253),
              "resolved reference coverage drift")
@@ -312,7 +312,7 @@ def main(args: list[str] | None = None, root: Path = ROOT) -> int:
             print(f"PASS: {count} unreviewed draft routes, {psy} scoped psychoacoustics; "
                   "85 editorial questions, 175 historical links; "
                   "263 answer refs, 4 explicit external refs, 1253 studio context refs; "
-                  "30 public reviews, 51 public source links, 124 specialized contexts; 0 live releases")
+                  "42 public reviews, 72 public source links, 136 specialized contexts; 0 live releases")
         else:
             print(json.dumps(make_packet(ns.query_id, sources, root=root), ensure_ascii=False, sort_keys=True, indent=2))
         return 0
