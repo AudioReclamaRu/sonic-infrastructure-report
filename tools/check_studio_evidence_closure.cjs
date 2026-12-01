@@ -68,5 +68,30 @@ const forgedLetter=JSON.parse(JSON.stringify(letters));forgedLetter.records[0].q
 results.push({name:"reject promotion of Vnukovo quantity to verified client evidence",pass:validateLetters(forgedLetter).some(x=>!x)});
 const mutations=[["false playback proof",x=>x.portfolio.entries[0].playback_verified=true],["remove an archive article",x=>x.archive.entries.pop()],["fabricate completed translation",x=>x.translation.entries[0].client_confirmation=true],["zero unmeasured AI citation",x=>x.citation.measurement.current_ai_citation_rate=0],["wrong locator",x=>x.portfolio.entries[0].anchors[0].literal_line+=10],["double-count award",x=>x.citation.entries.find(y=>y.id==="EXT-004").origin_group="FAKE_SECOND_AWARD"]];
 for(const [name,mutate] of mutations){const q=JSON.parse(JSON.stringify(d));mutate(q);results.push({name:"reject "+name,pass:validate(q).some(y=>!y.pass)});}
+
+function checkWow(doc,graph,external,archive,cases){
+ const result=[];const check=(name,ok)=>result.push({name:"WOW "+name,pass:!!ok});
+ const rows=doc.records, byID=new Map(rows.map(x=>[x.id,x]));
+ check("exact visual record identities",rows.length===7&&byID.size===7&&new Set(rows.map(x=>x.blob_sha)).size===7&&Array.from({length:7},(_,i)=>"WOW-VIS-0"+(i+1)).every(id=>byID.has(id)));
+ check("pinned source locators",rows.every(x=>/^[a-f0-9]{64}$/.test(x.sha256)&&/^[a-f0-9]{40}$/.test(x.blob_sha)&&x.repository_url==="https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/"+doc.source_revision+"/"+x.path.split("/").map(encodeURIComponent).join("/")&&x.read_status==="VISUALLY_READ_PINNED_IMAGE"&&x.size_bytes>0&&x.live_image_revalidated===false&&x.rights_verified===false&&x.limit.length>0));
+ const award=doc.award, ex=external.records.filter(x=>award.existing_source_ids.includes(x.id));
+ check("same award origin not extra wins",award.additional_awards===0&&award.origin_group==="WOW_2018_RESULTS"&&award.claim_group==="WOW_2018_RADIO_GOLD"&&ex.length===2&&ex.every(x=>x.origin_group===award.origin_group&&x.claim_group===award.claim_group)&&award.visual_document_id==="WOW-VIS-01"&&byID.get(award.visual_document_id)?.grade==="ORGANIZER_ATTRIBUTED_DIPLOMA_PHOTOGRAPH");
+ check("official grade distinct from historical wording",award.official_grade==="GOLD_PER_EXISTING_ORGANIZER_RECORD"&&award.historical_grand_prix_wording_not_canonical===true&&award.existing_organizer_record_retrieved_this_cycle===false&&ex.some(x=>x.id==="EXT-003"&&x.url===award.organizer_url));
+ const p=doc.production, ar=archive.entries.find(x=>x.post_id===p.archive.post_id);
+ check("archive source and existing case linkage",doc.case_id==="CASE-001"&&cases.projects.some(x=>x.id===doc.case_id)&&ar?.jsonl_line===p.archive.jsonl_line&&ar?.url===p.archive.public_url&&p.archive.body_line>0&&p.archive.body_line<=ar.body_lines&&p.archive.blob_sha===archive.source.blob_sha);
+ check("historical written credits only",p.source_id==="WOW-VIS-04"&&byID.get(p.source_id)?.grade==="FIRST_PARTY_PRODUCTION_SCRIPT_AND_CREDIT_CARD"&&p.related_professional_ids.join(",")==="AP-004,AP-005,AP-006"&&p.related_professional_ids.every(id=>graph.persons.some(x=>x.id===id)&&graph.credits.some(x=>x.person_id===id&&x.post_id===p.archive.post_id&&x.role==="VOICE")));
+ const m=doc.reported_campaign_metrics;
+ check("reported metric identities and source",m.source_id==="WOW-VIS-05"&&byID.get(m.source_id)?.grade==="HISTORICAL_CAMPAIGN_METRIC_CARD_ORIGIN_UNVERIFIED"&&m.classification==="HISTORICAL_GRAPHIC_REPORTED_NOT_INDEPENDENTLY_VERIFIED"&&m.claims.map(x=>x.id+":"+x.metric+":"+x.display_value).join(",")==="WOW-METRIC-01:calls:×2,WOW-METRIC-02:brand_recognition:×1.7,WOW-METRIC-03:apartments_sold_per_month:22");
+ check("unmeasured inputs stay unknown",m.claims.every(x=>x.baseline===null&&x.period===null&&x.measurement_method===null&&x.fragment.length>0));
+ check("no outcome promotion",m.raw_data_available===false&&m.customer_source_authenticated===false&&m.causal_attribution_verified===false&&m.independent_numeric_outcome_verified===false&&m.required_evidence.length===4);
+ check("unrelated award logo is not a win",byID.get("WOW-VIS-07")?.grade==="THIRD_PARTY_EVENT_LOGO_ONLY"&&doc.release==="KNOWLEDGE_ONLY_NO_SITE_PUBLICATION");
+ return result;
+}
+const wow=JSON.parse(fs.readFileSync(path.join(root,"knowledge/STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json"),"utf8"));
+const wowGraph=JSON.parse(fs.readFileSync(path.join(root,"research/industry-authority/data/archive_professional_graph.v1.json"),"utf8"));
+const wowArgs=[wowGraph,d.external,d.archive,d.cases];
+results.push(...checkWow(wow,...wowArgs));
+const wowMutations=[["extra award",x=>x.award.additional_awards=1],["verified client performance",x=>x.reported_campaign_metrics.independent_numeric_outcome_verified=true],["unmeasured baseline to zero",x=>x.reported_campaign_metrics.claims[0].baseline=0],["foreign logo as award",x=>x.records[6].grade="AWARD"],["wrong metric",x=>x.reported_campaign_metrics.claims[2].display_value="220"]];
+for(const [name,mutate] of wowMutations){const q=JSON.parse(JSON.stringify(wow));mutate(q);results.push({name:"reject WOW "+name,pass:checkWow(q,...wowArgs).some(x=>!x.pass)});}
 console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));
 if(results.some(x=>!x.pass))process.exitCode=1;
