@@ -1,6 +1,6 @@
 {
   "schema": "studio-kb/dzen-professional-method-lineage/1",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "brand": "Аудио-Реклама•ru",
   "scope": "knowledge_only",
   "source_bridge": "knowledge/DZEN_20261126_V2_SOURCE_BRIDGE.v1.json",
@@ -21,9 +21,9 @@
     "archive_articles": 153,
     "archive_videos_without_transcripts": 172,
     "archive_shorts_without_transcripts": 30,
-    "articles_reviewed_in_this_pack": 9,
-    "knowledge_units": 18,
-    "distinct_cq_ids": 32
+    "articles_reviewed_in_this_pack": 13,
+    "knowledge_units": 26,
+    "distinct_cq_ids": 46
   },
   "articles": [
     {
@@ -509,6 +509,234 @@
           ],
           "method_asset": "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
           "prohibited_transfer": "Не переносить правило 3–5 минут, универсальные цветовые ассоциации или утверждение, что плохой звук всегда исключает просмотр.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "W8mjbAqmMQCutQQm",
+      "topic": "Локаль и произношение",
+      "title": "Когда нужно подбирать иностранного диктора для озвучки?",
+      "source_url": "https://dzen.ru/a/W8mjbAqmMQCutQQm",
+      "source_date": "2025-10-22T19:38:57.063Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/W8mjbAqmMQCutQQm.md",
+      "archived_blob_sha": "507d4dd3e5a0ee7739dcac082df4831114b44a7a",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-019",
+          "source_locator": "Строки 60–69, 76–79",
+          "editorial_observation": "Историческая статья выделяет локальное произношение, языковой опыт, роль диктора и согласование названия бренда как отдельные требования к иностранной озвучке.",
+          "proposed_production_check": "Зафиксировать целевую локаль, получить согласованный образец произношения бренда, сравнить пробы на одном утверждённом тексте с локальным редактором.",
+          "cq_ids": [
+            "CQ-074",
+            "CQ-079"
+          ],
+          "domain_ids": [
+            "KB-005",
+            "KB-006",
+            "KB-012"
+          ],
+          "method_asset": "guides/international-voice.md",
+          "prohibited_transfer": "Не выводить языковую компетентность из гражданства или происхождения, не обещать автоматического роста доверия и не считать исполнителя переводчиком без отдельного согласования.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-020",
+          "source_locator": "Строки 70–77",
+          "editorial_observation": "Авторский материал указывает на различие длительности речи после перевода и необходимость профессиональной подготовки текста перед записью.",
+          "proposed_production_check": "До записи проверить речевые окна в пробном чтении; при превышении адаптировать текст с сохранением обязательных смыслов, согласовать изменения с владельцем версии.",
+          "cq_ids": [
+            "CQ-076",
+            "CQ-077"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-012"
+          ],
+          "method_asset": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+          "prohibited_transfer": "Не утверждать, что любой перевод длиннее или короче оригинала, что видео обязательно нужно переснять или что языковая ошибка необратимо разрушит репутацию.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoLPE51cswAs1c5P",
+      "topic": "Режимы закадрового перевода и синхронизации",
+      "title": "Нюансы озвучивания закадрового текста.",
+      "source_url": "https://dzen.ru/a/WoLPE51cswAs1c5P",
+      "source_date": "2025-10-22T18:59:28.717Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoLPE51cswAs1c5P.md",
+      "archived_blob_sha": "c3163c83816f4da9705cdb803070afa223c77cf1",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-021",
+          "source_locator": "Строки 46–57",
+          "editorial_observation": "Архив различает требования к длительности реплик, синхронизации с изображением и артикуляцией, а также сохранение или замену оригинальной речи.",
+          "proposed_production_check": "В техническом задании отдельно закрепить режим озвучки, правила оригинальной речи, допустимые речевые окна и критические точки совпадения с изображением; проверить на одном фрагменте.",
+          "cq_ids": [
+            "CQ-073",
+            "CQ-093"
+          ],
+          "domain_ids": [
+            "KB-012",
+            "KB-013"
+          ],
+          "method_asset": "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+          "prohibited_transfer": "Не объявлять закадровую речь всегда монотонной, замену речи всегда более дорогой или любое совпадение длительности достаточным липсинком. Исторический текст не задаёт цены.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-022",
+          "source_locator": "Строки 61–74",
+          "editorial_observation": "В старом материале согласование голоса, темпа, назначения файла и возможной корректировки задания предшествует работе с закадровым текстом.",
+          "proposed_production_check": "Согласовать образец подачи на фактическом видео, проверить речь на временной шкале и экспорт под профиль получателя; при нехватке времени сначала исправлять редакцию текста.",
+          "cq_ids": [
+            "CQ-076",
+            "CQ-089",
+            "CQ-090"
+          ],
+          "domain_ids": [
+            "KB-007",
+            "KB-012",
+            "KB-013",
+            "KB-020"
+          ],
+          "method_asset": "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+          "prohibited_transfer": "Не переносить стереотипы о поле голоса, универсальные сравнения темпа языков и видео с радио, обещания лёгкого исправления любой синхронизации или обязательного искусственного замедления.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoK5gf2WsWpW3qgz",
+      "topic": "Смысловая функция звукового наполнения",
+      "title": "Как звуковое наполнение влияет на подачу информации.",
+      "source_url": "https://dzen.ru/a/WoK5gf2WsWpW3qgz",
+      "source_date": "2025-10-22T18:40:39.865Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoK5gf2WsWpW3qgz.md",
+      "archived_blob_sha": "d898ecfb0c07b90d4d370c5dd402cd49982fe9aa",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-023",
+          "source_locator": "Строки 39–44, 51–63; в строках 48–51 редакционный хвост внутри абзаца",
+          "editorial_observation": "Исторический текст различает информационные и игровые ролики; для информационной речи и шумной среды отдельно поднимается проблема конкуренции подложки со смыслом.",
+          "proposed_production_check": "Сравнить одинаковую фразу с фоном и без него, затем проверить понимание и слышимость на предполагаемом устройстве или в помещении; выбор жанра отделить от измерения разборчивости.",
+          "cq_ids": [
+            "CQ-004",
+            "CQ-121",
+            "CQ-124"
+          ],
+          "domain_ids": [
+            "KB-004",
+            "KB-008",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+          "prohibited_transfer": "Не обещать подсознательное управление, универсальную выгоду отсутствия музыки, гендерные правила кастинга или игнорирование шумов конференц-зала. В тексте обнаружена склейка редакционного хвоста; отсутствующие фразы не восстанавливать догадкой.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-024",
+          "source_locator": "Строки 64–71",
+          "editorial_observation": "Статья отдельно перечисляет эффекты и шумы, музыку и голоса как элементы звуковой работы с изображением.",
+          "proposed_production_check": "Заранее согласовать состав независимых дорожек, точки входа эффектов и речевой приоритет, сравнить исходный и финальный микс; запросить существующий M&E или stems, если нужны отдельные версии.",
+          "cq_ids": [
+            "CQ-094",
+            "CQ-095"
+          ],
+          "domain_ids": [
+            "KB-003",
+            "KB-013",
+            "KB-020"
+          ],
+          "method_asset": "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+          "prohibited_transfer": "Не выводить из исторического описания наличие исходных stems у любого заказчика, универсальный порядок сведения или подтверждение конкретной технологии разделения готового микса.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        }
+      ]
+    },
+    {
+      "post_id": "WoK6jhaKke-vlT7k",
+      "topic": "Телефонное приветствие: действие и слышимость",
+      "title": "Роль голосового приветствия в имидже компании.",
+      "source_url": "https://dzen.ru/a/WoK6jhaKke-vlT7k",
+      "source_date": "2025-10-22T18:42:34.405Z",
+      "archived_markdown_path": "research/dzen-content-archive-20261126-v2/posts/WoK6jhaKke-vlT7k.md",
+      "archived_blob_sha": "f66af5ab56265133742176061a3ed0b0a9bf4a46",
+      "text_review": "ARCHIVED_BODY_AND_END_INSPECTED",
+      "live_comparison": "NOT_EXECUTED",
+      "attribution": "CHANNEL_ARCHIVE_NOT_PERSONAL_BYLINE_VERIFIED",
+      "units": [
+        {
+          "id": "EDK-025",
+          "source_locator": "Строки 44–62",
+          "editorial_observation": "Архив выделяет смысловую, функциональную и имиджевую задачи приветствия, возможность обратного звонка и анализ поведения абонентов.",
+          "proposed_production_check": "До записи согласовать фактически доступные действия и режимы работы, измерить время до первого полезного действия, проверить поведение маршрута при занятости и вне рабочего времени.",
+          "cq_ids": [
+            "CQ-058",
+            "CQ-060",
+            "CQ-062"
+          ],
+          "domain_ids": [
+            "KB-009",
+            "KB-010",
+            "KB-020"
+          ],
+          "method_asset": "problem-solutions/IVR_DESIGN_STANDARD.md",
+          "prohibited_transfer": "Не считать исторический совет 5–7 секунд универсальным нормативом, не обещать обратный звонок без действующего процесса, не использовать неподтверждённый пример Virgin как свидетельство эффективности.",
+          "source_kind": "HISTORICAL_EDITORIAL",
+          "method_status": "PROPOSED_NOT_EXECUTED",
+          "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",
+          "site_publication": "NOT_AUTHORIZED"
+        },
+        {
+          "id": "EDK-026",
+          "source_locator": "Строки 63–73",
+          "editorial_observation": "Старая статья связывает выбор фоновой музыки и исполнителя с особенностями телефонного канала и необходимостью услышать информацию.",
+          "proposed_production_check": "Проверить одинаковые сообщения с музыкой и без неё через конкретный профиль телефонии, оценить разборчивость и комфорт, подтвердить права на музыкальный материал.",
+          "cq_ids": [
+            "CQ-064",
+            "CQ-022",
+            "CQ-063"
+          ],
+          "domain_ids": [
+            "KB-004",
+            "KB-005",
+            "KB-009",
+            "KB-018"
+          ],
+          "method_asset": "knowledge/IVR_REFERENCE_PACK_2026-11-30.md",
+          "prohibited_transfer": "Не считать музыку обязательной, вокал всегда недопустимым, стиль музыки универсальным или пол голоса гарантией предпочтения; запись файла не подтверждает работающую интеграцию АТС.",
           "source_kind": "HISTORICAL_EDITORIAL",
           "method_status": "PROPOSED_NOT_EXECUTED",
           "independent_evidence": "NOT_ESTABLISHED_BY_ARTICLE",

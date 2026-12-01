@@ -257,10 +257,10 @@ class TestAgentAnswerPacket(unittest.TestCase):
     def test_editorial_coverage_exact(self):
         matches = [self.packet(row["query_id"])["editorial_source_context"]["matches"]
                    for row in self.data[ROUTER]["routes"]]
-        self.assertEqual(sum(bool(x) for x in matches), 32)
-        self.assertEqual(sum(len(x) for x in matches), 44)
-        self.assertEqual(len({m["unit"]["id"] for ms in matches for m in ms}), 18)
-        self.assertEqual(len({m["post_id"] for ms in matches for m in ms}), 9)
+        self.assertEqual(sum(bool(x) for x in matches), 46)
+        self.assertEqual(sum(len(x) for x in matches), 64)
+        self.assertEqual(len({m["unit"]["id"] for ms in matches for m in ms}), 26)
+        self.assertEqual(len({m["post_id"] for ms in matches for m in ms}), 13)
 
     def test_editorial_and_science_are_separate(self):
         packet = self.packet("CQ-033")
@@ -276,6 +276,25 @@ class TestAgentAnswerPacket(unittest.TestCase):
         self.assertEqual(len(m["source_blob"]), 40)
         self.assertNotIn("pinned_source_url", m)
         self.assertTrue(packet["psychoacoustic_source_boundary"]["reviewed_claims"])
+
+    def test_new_editorial_localization_context_keeps_claims_separate(self):
+        p = self.packet("CQ-074")
+        h = p["editorial_source_context"]
+        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-019"})
+        self.assertIn("гражданства", h["matches"][0]["unit"]["prohibited_transfer"])
+        self.assertFalse(h["independent_proof_of_answer"])
+        self.assertFalse(p["release_gate"]["ready_to_publish"])
+
+    def test_new_editorial_ivr_music_is_not_a_requirement(self):
+        h = self.packet("CQ-064")["editorial_source_context"]
+        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-026"})
+        self.assertIn("Не считать музыку обязательной", h["matches"][0]["unit"]["prohibited_transfer"])
+
+    def test_new_editorial_source_defect_preserved(self):
+        h = self.packet("CQ-121")["editorial_source_context"]
+        m = next(x for x in h["matches"] if x["unit"]["id"] == "EDK-023")
+        self.assertIn("редакционный хвост", m["unit"]["source_locator"])
+        self.assertIn("не восстанавливать догадкой", m["unit"]["prohibited_transfer"])
 
     def test_editorial_no_mapping_not_absence(self):
         h = self.packet("CQ-136")["editorial_source_context"]

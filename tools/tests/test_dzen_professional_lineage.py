@@ -16,12 +16,12 @@ class DzenProfessionalLineageTests(unittest.TestCase):
             validate(*self.data)
 
     def test_baseline(self):
-        self.assertEqual(validate(*self.data), (9, 18, 32))
+        self.assertEqual(validate(*self.data), (13, 26, 46))
 
     def test_cq_retrieval(self):
         p = retrieve(*self.data, cq="CQ-063")
         self.assertEqual(p["status"], "EDITORIAL_CONTEXT_ONLY")
-        self.assertEqual({x["post_id"] for x in p["matches"]}, {"WoLLiKhnMWD3x4nn"})
+        self.assertEqual({x["post_id"] for x in p["matches"]}, {"WoLLiKhnMWD3x4nn", "WoK6jhaKke-vlT7k"})
         self.assertFalse(p["policy"]["automatic_client_reply_permitted"])
 
     def test_article_retrieval_pinned_not_live(self):
@@ -35,6 +35,15 @@ class DzenProfessionalLineageTests(unittest.TestCase):
         p = retrieve(*self.data, domain="KB-002")
         self.assertTrue(any("50/80%" in x["unit"]["prohibited_transfer"] for x in p["matches"]))
         self.assertFalse(p["policy"]["independent_expert_review"])
+
+    def test_new_archive_units_are_pinned_and_nonpublished(self):
+        for row in self.data[0]["articles"][9:]:
+            p = retrieve(*self.data, article=row["post_id"])
+            self.assertEqual(len(p["matches"]), 2)
+            for match in p["matches"]:
+                self.assertEqual(match["live_comparison"], "NOT_EXECUTED")
+                self.assertEqual(match["unit"]["site_publication"], "NOT_AUTHORIZED")
+                self.assertEqual(match["unit"]["method_status"], "PROPOSED_NOT_EXECUTED")
 
     def test_no_match_does_not_infer(self):
         self.assertEqual(retrieve(*self.data, cq="CQ-136")["status"], "NO_LINK_IN_THIS_PACK")
