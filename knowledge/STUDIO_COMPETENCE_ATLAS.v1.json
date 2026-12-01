@@ -426,7 +426,8 @@
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-002",
-        "CASE-009"
+        "CASE-009",
+        "CASE-004"
       ],
       "knowledge_domain_ids": [
         "KB-005"
@@ -594,7 +595,8 @@
         "CASE-004",
         "CASE-008",
         "CASE-013",
-        "CASE-002"
+        "CASE-002",
+        "CASE-009"
       ],
       "knowledge_domain_ids": [
         "KB-002",
@@ -1662,7 +1664,8 @@
         "CASE-006",
         "CASE-007",
         "CASE-010",
-        "CASE-008"
+        "CASE-008",
+        "CASE-009"
       ],
       "knowledge_domain_ids": [
         "KB-020",
@@ -2270,5 +2273,32 @@
         "media_count": 6
       }
     ]
+  },
+  "multilingual_project_evidence_20261201": {
+    "proof": {
+      "id": "INT-20261201-STUDIO-MULTILINGUAL-PROJECT-EVIDENCE",
+      "baseline": "1d5335341f3274bd69c3cbd9256bac2d568bae01",
+      "scope": "Existing case IDs and exact source labels; recorded-language evidence not a catalogue census",
+      "case_count": 37,
+      "capability_count": 80,
+      "case_language_records": 8,
+      "case_language_pairs": 27,
+      "distinct_source_language_labels": 18,
+      "filename_hints_held": 8,
+      "unverified_filename_language_promotions": 0,
+      "canonical_edges_before": 112,
+      "canonical_edges_after": 115,
+      "prior_edges_preserved": 112,
+      "duplicate_case_language_pairs": 0,
+      "reciprocity": "PASS",
+      "prior_portfolio_groups_preserved": 34,
+      "prior_portfolio_observations_preserved": 26,
+      "independent_client_review": "NOT_EXECUTED",
+      "live_audio": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED"
+    },
+    "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json#multilingual_project_evidence_20261201",
+    "source_ledger_unchanged": true,
+    "language_label_policy": "Не смешивать язык записи, письменный перевод, рыночную локаль, доступность диктора и название файла; молдавский сохранён как формулировка источника."
   }
 }

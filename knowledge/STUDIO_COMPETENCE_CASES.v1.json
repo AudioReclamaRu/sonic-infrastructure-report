@@ -119,7 +119,8 @@
         "CAP-074",
         "CAP-076",
         "CAP-026",
-        "CAP-075"
+        "CAP-075",
+        "CAP-020"
       ],
       "documented_observation": "Кейс заявляет 11 языков и свыше 7 000 треков, кастинг, запись, обработку и подготовку файлов.",
       "scope_limit": "Объёмы со слов самой студии; нельзя выводить разработку или эксплуатацию системы оповещения.",
@@ -256,7 +257,9 @@
         "CAP-020",
         "CAP-021",
         "CAP-054",
-        "CAP-073"
+        "CAP-073",
+        "CAP-027",
+        "CAP-076"
       ],
       "documented_observation": "Указана англоязычная запись, организованная на BBC London по заказу BBDO Moscow.",
       "scope_limit": "BBC London — место организации записи в этом кейсе, а не собственный филиал.",
@@ -2890,5 +2893,336 @@
     ],
     "normalization_policy": "Retain exact source category and label; cross-reference prior cases/observations without promoting source card groups to new CASE IDs. Language hints in filenames are NOT verified languages.",
     "applicability": "Use verified source group links for industry-specific knowledge, editorial research and future on-site QA. Do not generate industry doorway pages or claim ad results."
+  },
+  "multilingual_project_evidence_20261201": {
+    "proof": {
+      "id": "INT-20261201-STUDIO-MULTILINGUAL-PROJECT-EVIDENCE",
+      "baseline": "1d5335341f3274bd69c3cbd9256bac2d568bae01",
+      "scope": "Existing case IDs and exact source labels; recorded-language evidence not a catalogue census",
+      "case_count": 37,
+      "capability_count": 80,
+      "case_language_records": 8,
+      "case_language_pairs": 27,
+      "distinct_source_language_labels": 18,
+      "filename_hints_held": 8,
+      "unverified_filename_language_promotions": 0,
+      "canonical_edges_before": 112,
+      "canonical_edges_after": 115,
+      "prior_edges_preserved": 112,
+      "duplicate_case_language_pairs": 0,
+      "reciprocity": "PASS",
+      "prior_portfolio_groups_preserved": 34,
+      "prior_portfolio_observations_preserved": 26,
+      "independent_client_review": "NOT_EXECUTED",
+      "live_audio": "NOT_EXECUTED",
+      "handoff": "HANDOFF_UNVERIFIED"
+    },
+    "language_records": [
+      {
+        "case_id": "CASE-004",
+        "recorded_language_labels": [
+          "русский",
+          "английский",
+          "немецкий",
+          "испанский",
+          "греческий",
+          "турецкий",
+          "азербайджанский",
+          "молдавский",
+          "узбекский",
+          "таджикский",
+          "казахский"
+        ],
+        "source_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+        "source_published_at": null,
+        "source_kind": "FIRST_PARTY_PROJECT_OR_SERVICE_PAGE",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "audio_playback": "NOT_EXECUTED",
+        "source_id": "SRC-015",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "cache_age": "8 months ago",
+        "stage": "PROJECT_SUMMARY",
+        "reported_tracks_lower_bound_exclusive": 7000,
+        "translation_scope": "NOT_ESTABLISHED_BY_PROJECT_IMPLEMENTATION_LIST",
+        "scope_limit": "Молдавский сохранён как обозначение источника; не выводить отдельную ISO-локаль, текущее сотрудничество, системную интеграцию или измеренный эффект."
+      },
+      {
+        "case_id": "CASE-002",
+        "recorded_language_labels": [
+          "русский",
+          "французский",
+          "английский",
+          "немецкий"
+        ],
+        "source_url": "https://www.audio-reclama.ru/project/abbyy.html",
+        "source_published_at": null,
+        "source_kind": "FIRST_PARTY_PROJECT_OR_SERVICE_PAGE",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "audio_playback": "NOT_EXECUTED",
+        "source_id": "SRC-016",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "cache_age": "5 months ago",
+        "translation_target_labels_explicit": [
+          "английский"
+        ],
+        "existing_evidence_ref": "INT-20261201-ABBYY-TRANSLATION-SCOPE",
+        "scope_limit": "Четыре языка записи не доказывают три направления письменного перевода."
+      },
+      {
+        "case_id": "CASE-003",
+        "recorded_language_labels": [
+          "венгерский",
+          "словацкий",
+          "польский",
+          "амхарский",
+          "латышский",
+          "литовский"
+        ],
+        "source_url": "https://www.audio-reclama.ru/perevodchiki/",
+        "source_published_at": null,
+        "source_kind": "FIRST_PARTY_PROJECT_OR_SERVICE_PAGE",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "audio_playback": "NOT_EXECUTED",
+        "source_id": "SRC-011",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "cache_age": "last week",
+        "translation_source_label": "английский",
+        "localized_target_labels_explicit": [
+          "венгерский",
+          "словацкий",
+          "польский",
+          "амхарский",
+          "латышский",
+          "литовский"
+        ],
+        "raw_source_label_variants": {
+          "латышский": "латвийский"
+        },
+        "existing_evidence_refs": [
+          "INT-20261201-BRAUN-SOURCE-LANGUAGE",
+          "INT-20261201-CASE-003"
+        ],
+        "scope_limit": "Повторное открытие отдельной проектной страницы не состоялось; языки взяты из доступного описания локализации и предыдущего recheck, не из прослушивания. Не выводить шесть договоров или конкретного исполнителя каждого перевода."
+      },
+      {
+        "case_id": "CASE-008",
+        "recorded_language_labels": [
+          "русский",
+          "английский"
+        ],
+        "source_url": "https://www.audio-reclama.ru/project/rzhd.html",
+        "source_published_at": null,
+        "source_kind": "FIRST_PARTY_PROJECT_OR_SERVICE_PAGE",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "audio_playback": "NOT_EXECUTED",
+        "source_id": "SRC-017",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "cache_age": "5 months ago",
+        "translation_scope": "NOT_ESTABLISHED",
+        "scope_limit": "Оповещения для ряда направлений, не разработка бортовой инфраструктуры."
+      },
+      {
+        "case_id": "CASE-009",
+        "recorded_language_labels": [
+          "английский"
+        ],
+        "source_url": "https://www.audio-reclama.ru/project/mercedes-benz.html",
+        "source_published_at": null,
+        "source_kind": "FIRST_PARTY_PROJECT_OR_SERVICE_PAGE",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "audio_playback": "NOT_EXECUTED",
+        "source_id": "SRC-021",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "cache_age": "1.7 years ago",
+        "translation_scope": "NOT_ESTABLISHED",
+        "scope_limit": "Заказ BBDO Moscow, запись организована на BBC London, вещание в РФ; не собственный филиал."
+      },
+      {
+        "case_id": "CASE-027",
+        "recorded_language_labels": [
+          "французский"
+        ],
+        "source_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+        "source_published_at": null,
+        "source_kind": "FIRST_PARTY_PROJECT_OR_SERVICE_PAGE",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "audio_playback": "NOT_EXECUTED",
+        "source_id": "SRC-004",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "cache_age": "4 months ago",
+        "translation_scope": "NOT_ESTABLISHED",
+        "scope_limit": "Озвучка инфографики IGLA, не создание исходной графики."
+      },
+      {
+        "case_id": "CASE-028",
+        "recorded_language_labels": [
+          "русский"
+        ],
+        "source_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+        "source_published_at": null,
+        "source_kind": "FIRST_PARTY_PROJECT_OR_SERVICE_PAGE",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "audio_playback": "NOT_EXECUTED",
+        "source_id": "SRC-004",
+        "retrieval": "WEB_CACHED_PAGE_TEXT",
+        "cache_age": "4 months ago",
+        "translation_scope": "NOT_ESTABLISHED",
+        "scope_limit": "Озвучивание для финской компании не доказывает язык оригинала."
+      },
+      {
+        "case_id": "CASE-006",
+        "recorded_language_labels": [
+          "русский"
+        ],
+        "source_url": "https://www.audio-reclama.ru/project/microsoft.html",
+        "source_published_at": null,
+        "source_kind": "FIRST_PARTY_PROJECT_OR_SERVICE_PAGE",
+        "independent_client_confirmation": "NOT_EXECUTED",
+        "audio_playback": "NOT_EXECUTED",
+        "retrieval": "PRIOR_PRESERVED_WEB_RECHECK",
+        "existing_evidence_ref": "INT-20261201-CASE-006",
+        "translation_scope": "NOT_ESTABLISHED",
+        "scope_limit": "Предыдущее первичное наблюдение; в текущем прогоне отдельная страница не перечитана."
+      }
+    ],
+    "existing_milestone_detail": {
+      "case_id": "CASE-004",
+      "existing_milestone_ref": "BF-VNUKOVO-001",
+      "source_url": "https://www.audio-reclama.ru/blog/devyat-yazikov-dlya-vnukovo.html",
+      "source_published_at": null,
+      "retrieval": "WEB_CACHED_PAGE_TEXT",
+      "cache_age": "10 months ago",
+      "stage": "INTERMEDIATE_INCOMPLETE",
+      "foreign_language_labels": [
+        "немецкий",
+        "испанский",
+        "греческий",
+        "турецкий",
+        "азербайджанский",
+        "молдавский",
+        "узбекский",
+        "таджикский",
+        "казахский"
+      ],
+      "reported_tracks_lower_bound_exclusive": 2000,
+      "reported_duration_lower_bound_hours_exclusive": 3,
+      "conflicting_count_in_file_breakdown": 8,
+      "reported_target_language_count": 9,
+      "contradiction_status": "UNRESOLVED_SOURCE_INTERNAL",
+      "process_evidence": [
+        "Подбор женских голосов по тембру уже использованных русской и английской записей.",
+        "Кастинг с участием носителей; взаимодействие с дружественными студиями Узбекистана и Таджикистана при поиске голосов; утверждённые варианты из собственной базы.",
+        "Удалённая координация записи и сроков с учётом часовых поясов.",
+        "Учёт акустики помещения и оборудования вещания при обработке; цель — понятность сообщений, измерения не опубликованы.",
+        "Монтаж составных фраз с учётом артикуляции и порядка слов; именование файлов для передачи заказчику."
+      ],
+      "scope_limit": "Не складывать промежуточный объём с итоговым; не экстраполировать число файлов на девять языков; участие партнёров в кастинге не доказывает запись на их площадках; нет подтверждения Zoom, инструментальных измерений STI или разработки системы PA."
+    },
+    "filename_hints": [
+      {
+        "portfolio_group_id": "PORTFOLIO-RADIO-ddd7e2f1",
+        "media_path": "/playerOk/mp3/audio/metallinvest_rus_1.mp3",
+        "source_line": 543,
+        "raw_marker": "rus",
+        "verified_language": null,
+        "status": "FILENAME_HINT_ONLY"
+      },
+      {
+        "portfolio_group_id": "PORTFOLIO-RADIO-ddd7e2f1",
+        "media_path": "/playerOk/mp3/audio/metallinvest_kaz_1.mp3",
+        "source_line": 558,
+        "raw_marker": "kaz",
+        "verified_language": null,
+        "status": "FILENAME_HINT_ONLY"
+      },
+      {
+        "portfolio_group_id": "PORTFOLIO-RADIO-ddd7e2f1",
+        "media_path": "/playerOk/mp3/audio/metallinvest_rus_2.mp3",
+        "source_line": 573,
+        "raw_marker": "rus",
+        "verified_language": null,
+        "status": "FILENAME_HINT_ONLY"
+      },
+      {
+        "portfolio_group_id": "PORTFOLIO-RADIO-ddd7e2f1",
+        "media_path": "/playerOk/mp3/audio/metallinvest_kaz_2.mp3",
+        "source_line": 588,
+        "raw_marker": "kaz",
+        "verified_language": null,
+        "status": "FILENAME_HINT_ONLY"
+      },
+      {
+        "portfolio_group_id": "PORTFOLIO-RADIO-27e42ec8",
+        "media_path": "/playerOk/mp3/audio/apteka-plus_ru_2.mp3",
+        "source_line": 918,
+        "raw_marker": "ru",
+        "verified_language": null,
+        "status": "FILENAME_HINT_ONLY"
+      },
+      {
+        "portfolio_group_id": "PORTFOLIO-RADIO-27e42ec8",
+        "media_path": "/playerOk/mp3/audio/apteka-plus_ru_3.mp3",
+        "source_line": 933,
+        "raw_marker": "ru",
+        "verified_language": null,
+        "status": "FILENAME_HINT_ONLY"
+      },
+      {
+        "portfolio_group_id": "PORTFOLIO-RADIO-27e42ec8",
+        "media_path": "/playerOk/mp3/audio/apteka-plus_kz_2.mp3",
+        "source_line": 948,
+        "raw_marker": "kz",
+        "verified_language": null,
+        "status": "FILENAME_HINT_ONLY"
+      },
+      {
+        "portfolio_group_id": "PORTFOLIO-RADIO-27e42ec8",
+        "media_path": "/playerOk/mp3/audio/apteka-plus_kz_3.mp3",
+        "source_line": 963,
+        "raw_marker": "kz",
+        "verified_language": null,
+        "status": "FILENAME_HINT_ONLY"
+      }
+    ],
+    "commercial_source_guard": {
+      "post_id": "atnZzIrQR3Gk0W2f",
+      "publication_date": "2026-10-22T09:39:24.000Z",
+      "source_url": "https://dzen.ru/a/atnZzIrQR3Gk0W2f",
+      "archive_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/atnZzIrQR3Gk0W2f.md",
+      "archive_blob_sha": "69c165d3876856832a78c5b63156fcec9cb0b8eb",
+      "status": "HISTORICAL_COMMERCIAL_CLAIMS_NOT_VALIDATED",
+      "observed_claim_types": [
+        "starting_prices",
+        "delivery_promises",
+        "language_order_shares",
+        "revision_terms"
+      ],
+      "policy": "Не использовать как текущую цену, SLA, фактическое распределение заказов или доказательство завершённых проектов без сверки с актуальными договорными условиями и первичной статистикой. Не смешивать с коммерческими условиями Audio+."
+    },
+    "added_edges": [
+      {
+        "case_id": "CASE-004",
+        "capability_id": "CAP-020",
+        "reason": "Native-speaker selection documented in the existing BF-VNUKOVO-001 milestone."
+      },
+      {
+        "case_id": "CASE-009",
+        "capability_id": "CAP-027",
+        "reason": "Project page lists montage and spatial, dynamic and frequency processing."
+      },
+      {
+        "case_id": "CASE-009",
+        "capability_id": "CAP-076",
+        "reason": "Project page lists transfer of rights."
+      }
+    ],
+    "handoff_reference_only": {
+      "targets": [
+        "Studio SEO / AI Discoverability",
+        "Культура Голоса"
+      ],
+      "status": "HANDOFF_UNVERIFIED",
+      "application": "Подтверждённые языковые обозначения и этапы работы; для редакции — материал о тембровой согласованности и составной речи, не научная валидация."
+    }
   }
 }
