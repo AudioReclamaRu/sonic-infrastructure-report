@@ -68,6 +68,31 @@ class TestStudioCompetenceAtlas(unittest.TestCase):
         c["historical_attribution"]["legal_successor_verified"] = True
         self.assertTrue(any("historical attribution uncertainty lost" in s for s in self.issues()))
 
+    def test_beltion_owner_contribution_cannot_disappear(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["production_evidence_followup"].pop("owner_attestation")
+        self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
+
+    def test_beltion_unofficial_count_not_verified_character_count(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["production_evidence_followup"]["limits"]["verified_character_count"] = 26
+        self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
+
+    def test_beltion_scope_not_independently_verified(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["production_evidence_followup"]["limits"]["all_character_scope_independently_verified"] = True
+        self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
+
+    def test_beltion_voiceover_not_game_development(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["production_evidence_followup"]["limits"]["full_game_development"] = True
+        self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
+
+    def test_beltion_no_invented_actor_role_count(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["production_evidence_followup"]["owner_attestation"]["role_count"] = 20
+        self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
+
     def test_historical_scope_cannot_be_dropped(self):
         c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
         c["scope_limit"] = "Example"
