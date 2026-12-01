@@ -437,8 +437,8 @@
         "CAP-022",
         "CAP-069"
       ],
-      "documented_observation": "Портфолио описывает персонажное озвучивание компьютерной RPG; историческая принадлежность производственного кредита требует сверки.",
-      "scope_limit": "Историческая атрибуция не установлена: игра выпущена 16.04.2009; неофициальная карточка называет SoundFabrika, а интервью связывает нынешнее название студии с 2010 годом. Это контекст профессиональной истории, не доказательство договора нынешнего бренда, юридического правопреемства, разработки или полной локализации. См. research/industry-authority/data/historical_portfolio_evidence.v1.json (HIST-004).",
+      "documented_observation": "Портфолио прямо указывает озвучивание всех персонажей RPG «Бельтион: Свод равновесия». Владелец студии подтвердил личное участие в озвучивании многих персонажей; внешняя карточка Gameloc отдельно перечисляет Игоря Табакова среди 26 актёров. Это исторический опыт игровой актёрской озвучки всей игры, а не только отдельной демонстрационной реплики.",
+      "scope_limit": "Исторический производственный опыт и личное участие подтверждены раздельно от юридической атрибуции (HIST-004). Игра выпущена 16.04.2009; неофициальная карточка Gameloc называет SoundFabrika, а интервью описывает работу Игоря Табакова в «Саундфабрике» до продолжения собственного дела в 2010 году. Объём «все персонажи» заявлен в собственном портфолио; исходные титры, число персонажей, договор нынешнего юридического лица, правопреемство и права на републикацию не установлены. Не приписывать разработку игры, интеграцию движка, перевод или полный звуковой продакшн.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
@@ -451,6 +451,106 @@
         "brand_name_year_reported": 2010,
         "legal_successor_verified": false,
         "original_credits_verified": false
+      },
+      "production_evidence_followup": {
+        "date": "2026-12-02",
+        "evidence_class": "OWNER_PERSONAL_ATTESTATION_AND_PUBLIC_PORTFOLIO_WITH_SECONDARY_CAST_CONTEXT",
+        "scope": "ALL_CHARACTER_VOICEOVER_FIRST_PARTY_PORTFOLIO",
+        "scope_canonical_ru": "Историческое портфолио студии: озвучивание всех персонажей компьютерной RPG «Бельтион: Свод равновесия» (2009).",
+        "owner_attestation": {
+          "date": "2026-12-01",
+          "person": "Игорь Табаков",
+          "claim": "Лично участвовал в озвучивании многих персонажей игры.",
+          "origin": "FIRST_PARTY_DIRECT_OWNER_STATEMENT",
+          "role_count": null,
+          "character_names": null
+        },
+        "project": {
+          "title": "Бельтион: Свод равновесия",
+          "english_title": "Beltion: Beyond Ritual",
+          "release_date": "2009-04-16",
+          "developer": "Rostok Games",
+          "voice_language": "ru",
+          "store_url": "https://store.steampowered.com/app/3863590/",
+          "store_voice_language_confirmed": true
+        },
+        "sources": [
+          {
+            "id": "BEL-S01",
+            "origin": "FIRST_PARTY_PORTFOLIO",
+            "url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+            "claim": "Озвучивание всех персонажей компьютерной RPG игры",
+            "read_state": "PUBLIC_INDEXED_TEXT_READ"
+          },
+          {
+            "id": "BEL-S02",
+            "origin": "FIRST_PARTY_PINNED_TEMPLATE",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/zvuk-dlya-media.php#L264-274",
+            "claim": "Точное название и объём озвучивания на строке 271, встроенный Rutube ID на строке 266.",
+            "read_state": "RAW_SOURCE_DIRECT_READ"
+          },
+          {
+            "id": "BEL-S03",
+            "origin": "FIRST_PARTY_ARCHIVE_MEDIA",
+            "url": "https://rutube.ru/video/4821ddce9ac0dbe57bb641bd1732defc/",
+            "media_id": "MEDIA-SRCMEDIA-220",
+            "duration_seconds": 583,
+            "claim": "Архивная демонстрация озвучивания игры.",
+            "read_state": "PUBLIC_INDEXED_METADATA_READ",
+            "playback_verified": false
+          },
+          {
+            "id": "BEL-S04",
+            "origin": "PUBLISHER_STOREFRONT",
+            "url": "https://store.steampowered.com/app/3863590/",
+            "claim": "Дата релиза 16.04.2009, разработчик Rostok Games, русская полная озвучка.",
+            "read_state": "PUBLIC_INDEXED_TEXT_READ"
+          },
+          {
+            "id": "BEL-S05",
+            "origin": "UNOFFICIAL_COMMUNITY_CREDIT",
+            "url": "https://gameloc.ru/games/beltion-beyond-ritual",
+            "claim": "Указаны SoundFabrika, 26 актёров, в том числе Игорь Табаков.",
+            "read_state": "PUBLIC_INDEXED_TEXT_READ",
+            "actor_count_reported": 26,
+            "actor_count_independently_verified": false,
+            "person_credit": "Игорь Табаков",
+            "person_role": "Актёр озвучания",
+            "credit_studio": "SoundFabrika"
+          },
+          {
+            "id": "BEL-S06",
+            "origin": "OWNER_INTERVIEW_EXTERNAL_HOST",
+            "url": "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/",
+            "claim": "Интервью 22.03.2016 связывает профессиональную биографию Игоря Табакова с «Саундфабрикой», работой студии до второй половины 2009 и продолжением дела в 2010.",
+            "read_state": "DIRECT_TEXT_READ",
+            "publication_date": "2016-03-22"
+          }
+        ],
+        "prior_historical_record": "HIST-004",
+        "prior_media_id": "MEDIA-SRCMEDIA-220",
+        "related_case": "CASE-022",
+        "related_capabilities": [
+          "CAP-022",
+          "CAP-069"
+        ],
+        "task_route": "game_character_voice",
+        "limits": {
+          "actor_count_reported": 26,
+          "verified_actor_count": null,
+          "verified_character_count": null,
+          "owner_role_count": null,
+          "all_character_scope_independently_verified": false,
+          "original_credits_verified": false,
+          "legal_successor_verified": false,
+          "rights_verified": false,
+          "client_acceptance_verified": false,
+          "current_relationship": false,
+          "full_game_development": false,
+          "full_game_localization": false,
+          "full_sound_production": false
+        },
+        "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
       }
     },
     {

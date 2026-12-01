@@ -281,6 +281,45 @@ def validate(
     }
     if game.get("historical_attribution") != expected_historical or "HIST-004" not in game.get("scope_limit", ""):
         issues.append("historical attribution uncertainty lost: CASE-022")
+    # Separate the owner's personal credit and the first-party scope from original legal credits.
+    beltion = game.get("production_evidence_followup", {})
+    owner = beltion.get("owner_attestation", {})
+    project = beltion.get("project", {})
+    bel_sources = {x.get("id"): x for x in beltion.get("sources", []) if isinstance(x, dict)}
+    lim = beltion.get("limits", {})
+    if not (
+        beltion.get("evidence_class") == "OWNER_PERSONAL_ATTESTATION_AND_PUBLIC_PORTFOLIO_WITH_SECONDARY_CAST_CONTEXT"
+        and beltion.get("scope") == "ALL_CHARACTER_VOICEOVER_FIRST_PARTY_PORTFOLIO"
+        and owner.get("person") == "Игорь Табаков"
+        and owner.get("origin") == "FIRST_PARTY_DIRECT_OWNER_STATEMENT"
+        and owner.get("claim") == "Лично участвовал в озвучивании многих персонажей игры."
+        and owner.get("role_count") is None and owner.get("character_names") is None
+        and project.get("release_date") == "2009-04-16" and project.get("voice_language") == "ru"
+        and beltion.get("related_case") == "CASE-022"
+        and set(beltion.get("related_capabilities", [])) == {"CAP-022", "CAP-069"}
+        and beltion.get("task_route") == "game_character_voice"
+        and beltion.get("prior_historical_record") == "HIST-004"
+        and beltion.get("prior_media_id") == "MEDIA-SRCMEDIA-220"
+        and set(bel_sources) == {"BEL-S01", "BEL-S02", "BEL-S03", "BEL-S04", "BEL-S05", "BEL-S06"}
+        and bel_sources.get("BEL-S01", {}).get("origin") == "FIRST_PARTY_PORTFOLIO"
+        and bel_sources.get("BEL-S01", {}).get("claim") == "Озвучивание всех персонажей компьютерной RPG игры"
+        and bel_sources.get("BEL-S02", {}).get("url", "").endswith("ext/zvuk-dlya-media.php#L264-274")
+        and bel_sources.get("BEL-S03", {}).get("url") == "https://rutube.ru/video/4821ddce9ac0dbe57bb641bd1732defc/"
+        and bel_sources.get("BEL-S03", {}).get("playback_verified") is False
+        and bel_sources.get("BEL-S05", {}).get("origin") == "UNOFFICIAL_COMMUNITY_CREDIT"
+        and bel_sources.get("BEL-S05", {}).get("actor_count_reported") == 26
+        and bel_sources.get("BEL-S05", {}).get("actor_count_independently_verified") is False
+        and bel_sources.get("BEL-S05", {}).get("person_credit") == "Игорь Табаков"
+        and bel_sources.get("BEL-S05", {}).get("credit_studio") == "SoundFabrika"
+        and lim.get("actor_count_reported") == 26
+        and all(k in lim and lim[k] is None for k in ("verified_actor_count", "verified_character_count", "owner_role_count"))
+        and all(lim.get(k) is False for k in (
+            "all_character_scope_independently_verified", "original_credits_verified",
+            "legal_successor_verified", "rights_verified", "client_acceptance_verified",
+            "current_relationship", "full_game_development", "full_game_localization", "full_sound_production"))
+        and beltion.get("release") == "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+    ):
+        issues.append("Beltion first-party scope or historical evidence boundary lost: CASE-022")
     if "HIST-004" not in cap_map.get("CAP-069", {}).get("limitation", ""):
         issues.append("historical attribution caveat lost: CAP-069")
     if (root / expected_historical["evidence_ref"]).is_file():
