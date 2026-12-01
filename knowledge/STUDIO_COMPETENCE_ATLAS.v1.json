@@ -2300,5 +2300,78 @@
     "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json#multilingual_project_evidence_20261201",
     "source_ledger_unchanged": true,
     "language_label_policy": "Не смешивать язык записи, письменный перевод, рыночную локаль, доступность диктора и название файла; молдавский сохранён как формулировка источника."
+  },
+  "dzen_named_case_recovery_20261201": {
+    "proof": {
+      "id": "INT-20261201-DZEN-NAMED-CASE-RECOVERY",
+      "baseline": "aa65a88afff0047151201e9e05fa38631bed64f1",
+      "archive_index_blob": "5225ddfef68f7eb3d69481698db2a6a256ec18cf",
+      "source_archive": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "archived_article_count": 153,
+      "articles_read_in_this_cycle": 4,
+      "full_text_blob_matches": 4,
+      "source_locator_checks": 16,
+      "named_alias_matches_in_compared_ledgers": 0,
+      "unique_observation_ids": 4,
+      "existing_CASE_count": 37,
+      "existing_CAP_count": 80,
+      "previous_edges_preserved": 115,
+      "existing_questions_preserved": 136,
+      "contextual_question_links": 7,
+      "global_semantic_dedup": "NOT_ESTABLISHED",
+      "source_audio_and_client_review": "NOT_EXECUTED",
+      "production": "NOT_AUTHORIZED",
+      "handoff": "HANDOFF_UNVERIFIED"
+    },
+    "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json#dzen_named_case_recovery_20261201",
+    "observations": [
+      {
+        "id": "DZEN-CASE-W2APupb5uQCo8mD6",
+        "capability_context_ids": [
+          "CAP-017",
+          "CAP-021",
+          "CAP-035",
+          "CAP-075"
+        ]
+      },
+      {
+        "id": "DZEN-CASE-W3FKm9F3SwCp9HR4",
+        "capability_context_ids": [
+          "CAP-001",
+          "CAP-021",
+          "CAP-025",
+          "CAP-070",
+          "CAP-075"
+        ]
+      },
+      {
+        "id": "DZEN-CASE-W3FOG48p9gCphKjt",
+        "capability_context_ids": [
+          "CAP-021",
+          "CAP-022",
+          "CAP-035",
+          "CAP-036"
+        ]
+      },
+      {
+        "id": "DZEN-CASE-W3Laa_Q6CQCp8R5p",
+        "capability_context_ids": [
+          "CAP-005",
+          "CAP-026",
+          "CAP-028"
+        ]
+      }
+    ],
+    "competence_gap": {
+      "title": "Звуковое сопровождение живых интерактивных мероприятий",
+      "evidence_ref": "DZEN-CASE-W3Laa_Q6CQCp8R5p",
+      "status": "CANDIDATE_SCOPE_REFINEMENT",
+      "existing_capability_context_ids": [
+        "CAP-005",
+        "CAP-026",
+        "CAP-028"
+      ],
+      "limits": "Do not introduce a new CAP ID or commercial promise until scope and schema reviewed."
+    }
   }
 }
