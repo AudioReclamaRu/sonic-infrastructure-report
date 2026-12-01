@@ -102,7 +102,10 @@
 
 ## Доказательства и проектные упоминания
 
-- [Professional contribution and authorship evidence](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-008_PROFESSIONAL_CONTRIBUTION_2026-12-01.md): five archived author bylines, one cross-referenced candidate, historical production roles, university evidence and explicit limits; no present employment or voice availability claim.
+- [Editorial professional method lineage](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/DZEN_PROFESSIONAL_METHOD_LINEAGE_2026-11-30.md): 31 selected archived articles, 62 historical editorial units and 175 contextual links to 85 existing buyer questions. Proposed checks and historical claims are not independently validated outcomes.
+- [Professional question context](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-010_PROFESSIONAL_QUERY_CONTEXT_2026-12-01.md): 15 existing questions and 46 bounded professional-source links; no automated customer reply, current contract or publication authorization.
+
+- [Professional contribution and authorship evidence](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-008_PROFESSIONAL_CONTRIBUTION_2026-12-01.md): seven archived author bylines from three named authors, one cross-referenced candidate, historical production roles, university evidence and explicit limits; no present employment or voice availability claim.
 
 
 - [Historical portfolio attribution and archive recovery](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md): three first-party archive candidates, two existing case contexts, pre-brand credit uncertainty and no new canonical orders.

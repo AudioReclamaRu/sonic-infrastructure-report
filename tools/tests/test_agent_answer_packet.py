@@ -201,8 +201,9 @@ class TestAgentAnswerPacket(unittest.TestCase):
                 mapped.append(row["query_id"])
             self.assertFalse(ctx["automatic_client_reply_permitted"])
             self.assertFalse(ctx["rights_verified"])
-        self.assertEqual(mapped, ["CQ-017", "CQ-018", "CQ-019", "CQ-023", "CQ-057", "CQ-061",
-                                  "CQ-063", "CQ-076", "CQ-077", "CQ-078"])
+        self.assertEqual(mapped, ["CQ-015", "CQ-017", "CQ-018", "CQ-019", "CQ-023",
+                                  "CQ-057", "CQ-058", "CQ-060", "CQ-061", "CQ-063",
+                                  "CQ-064", "CQ-071", "CQ-076", "CQ-077", "CQ-078"])
 
     def test_professional_context_keeps_author_and_project_roles_distinct(self):
         author = self.packet("CQ-076")["professional_source_context"]
@@ -275,10 +276,10 @@ class TestAgentAnswerPacket(unittest.TestCase):
     def test_editorial_coverage_exact(self):
         matches = [self.packet(row["query_id"])["editorial_source_context"]["matches"]
                    for row in self.data[ROUTER]["routes"]]
-        self.assertEqual(sum(bool(x) for x in matches), 58)
-        self.assertEqual(sum(len(x) for x in matches), 97)
-        self.assertEqual(len({m["unit"]["id"] for ms in matches for m in ms}), 38)
-        self.assertEqual(len({m["post_id"] for ms in matches for m in ms}), 19)
+        self.assertEqual(sum(bool(x) for x in matches), 85)
+        self.assertEqual(sum(len(x) for x in matches), 175)
+        self.assertEqual(len({m["unit"]["id"] for ms in matches for m in ms}), 62)
+        self.assertEqual(len({m["post_id"] for ms in matches for m in ms}), 31)
 
     def test_editorial_and_science_are_separate(self):
         packet = self.packet("CQ-033")
@@ -298,7 +299,7 @@ class TestAgentAnswerPacket(unittest.TestCase):
     def test_new_editorial_localization_context_keeps_claims_separate(self):
         p = self.packet("CQ-074")
         h = p["editorial_source_context"]
-        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-019"})
+        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-019", "EDK-044", "EDK-049"})
         self.assertIn("гражданства", h["matches"][0]["unit"]["prohibited_transfer"])
         self.assertFalse(h["independent_proof_of_answer"])
         self.assertFalse(p["release_gate"]["ready_to_publish"])
@@ -338,7 +339,7 @@ class TestAgentAnswerPacket(unittest.TestCase):
     def test_breathing_context_not_medical_advice(self):
         p = self.packet("CQ-032")
         h = p["editorial_source_context"]
-        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-037", "EDK-038"})
+        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-037", "EDK-038", "EDK-052"})
         self.assertTrue(all(m["unit"]["method_status"] == "PROPOSED_NOT_EXECUTED" for m in h["matches"]))
         self.assertTrue(all("Не" in m["unit"]["prohibited_transfer"] for m in h["matches"]))
         self.assertFalse(h["independent_proof_of_answer"])
@@ -346,7 +347,7 @@ class TestAgentAnswerPacket(unittest.TestCase):
 
     def test_directed_voice_context_keeps_versions_and_limits(self):
         h = self.packet("CQ-030")["editorial_source_context"]
-        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-035", "EDK-036", "EDK-037"})
+        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-035", "EDK-036", "EDK-037", "EDK-051"})
         m = next(x for x in h["matches"] if x["unit"]["id"] == "EDK-036")
         self.assertIn("версии дублей", m["unit"]["proposed_production_check"])
         self.assertIn("медицинский эффект", m["unit"]["prohibited_transfer"])
@@ -357,6 +358,39 @@ class TestAgentAnswerPacket(unittest.TestCase):
         m["prohibited_transfer"] = "Проверять применимость перед записью."
         with self.assertRaisesRegex(PacketError, "reviewed safety boundary changed"):
             self.packet("CQ-136")
+
+    def test_infrastructure_editorial_context_is_not_deployment(self):
+        p = self.packet("CQ-083")
+        h = p["editorial_source_context"]
+        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-040"})
+        self.assertIn("Не заявлять существующий CI/CD", h["matches"][0]["unit"]["prohibited_transfer"])
+        self.assertFalse(h["independent_proof_of_answer"])
+        self.assertFalse(p["release_gate"]["ready_to_publish"])
+
+    def test_indoor_context_is_not_sales_evidence(self):
+        p = self.packet("CQ-122")
+        h = p["editorial_source_context"]
+        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-061"})
+        self.assertIn("Не переносить старые проценты роста продаж", h["matches"][0]["unit"]["prohibited_transfer"])
+        self.assertEqual(p["psychoacoustic_source_boundary"]["support_type"], "ANALOGY_NO_TRANSFER")
+
+    def test_ivr_author_and_repeat_credit_keep_source_identity(self):
+        h = self.packet("CQ-057")["professional_source_context"]
+        by_id = {c["reference"]: c for c in h["credits"] if c["registry"] == "AUTH-008"}
+        self.assertEqual(by_id["PCC-025"]["professional_name_label"], "Андрей Алексеев")
+        self.assertEqual(by_id["PCC-025"]["role"], "AUTHOR")
+        self.assertEqual(by_id["PCC-026"]["professional_name_label"], "Александр Головчанский")
+        self.assertEqual(by_id["PCC-026"]["role"], "VOICE_PERFORMER")
+        self.assertEqual(by_id["PCC-013"]["professional_name_label"], by_id["PCC-027"]["professional_name_label"])
+        self.assertNotEqual(by_id["PCC-013"]["source_url"], by_id["PCC-027"]["source_url"])
+        self.assertTrue(all(c["not_proof_of_answer_claims"] for c in by_id.values()))
+        self.assertFalse(h["rights_verified"])
+
+    def test_professional_context_exact_link_count(self):
+        all_credits = [c for row in self.data[ROUTER]["routes"]
+                       for c in self.packet(row["query_id"])["professional_source_context"]["credits"]]
+        self.assertEqual(len(all_credits), 46)
+        self.assertEqual(len({(c["registry"], str(c["reference"])) for c in all_credits}), 28)
 
     def test_editorial_no_mapping_not_absence(self):
         h = self.packet("CQ-136")["editorial_source_context"]
