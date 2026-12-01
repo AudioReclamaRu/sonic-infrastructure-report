@@ -14,6 +14,7 @@ from tools.agent_answer_packet import (
 
 
 from tools.professional_query_context import CONTEXT, PROFESSIONAL, ARCHIVE
+from tools.dzen_professional_lineage import LEDGER as EDITORIAL_LEDGER
 
 
 class TestAgentAnswerPacket(unittest.TestCase):
@@ -252,6 +253,59 @@ class TestAgentAnswerPacket(unittest.TestCase):
         self.data[CONTEXT]["policy"]["rights_verified"] = True
         with self.assertRaisesRegex(PacketError, "professional context policy changed"):
             self.packet("CQ-018")
+
+    def test_editorial_coverage_exact(self):
+        matches = [self.packet(row["query_id"])["editorial_source_context"]["matches"]
+                   for row in self.data[ROUTER]["routes"]]
+        self.assertEqual(sum(bool(x) for x in matches), 32)
+        self.assertEqual(sum(len(x) for x in matches), 44)
+        self.assertEqual(len({m["unit"]["id"] for ms in matches for m in ms}), 18)
+        self.assertEqual(len({m["post_id"] for ms in matches for m in ms}), 9)
+
+    def test_editorial_and_science_are_separate(self):
+        packet = self.packet("CQ-033")
+        h = packet["editorial_source_context"]
+        self.assertEqual(h["status"], "HISTORICAL_EDITORIAL_CONTEXT_NOT_ANSWER_PROOF")
+        self.assertFalse(h["independent_proof_of_answer"])
+        self.assertFalse(h["publication_allowed"])
+        m = h["matches"][0]
+        self.assertEqual(m["unit"]["id"], "EDK-008")
+        self.assertIn("не доказана", m["unit"]["prohibited_transfer"])
+        self.assertEqual(m["unit"]["method_status"], "PROPOSED_NOT_EXECUTED")
+        self.assertTrue(m["source_url"].startswith("https://dzen.ru/a/"))
+        self.assertEqual(len(m["source_blob"]), 40)
+        self.assertNotIn("pinned_source_url", m)
+        self.assertTrue(packet["psychoacoustic_source_boundary"]["reviewed_claims"])
+
+    def test_editorial_no_mapping_not_absence(self):
+        h = self.packet("CQ-136")["editorial_source_context"]
+        self.assertEqual(h["status"], "NO_MAPPED_EDITORIAL_CONTEXT_NOT_EVIDENCE_ABSENCE")
+        self.assertEqual(h["matches"], [])
+
+    def test_editorial_source_swap_blocks_all_packets(self):
+        self.data[EDITORIAL_LEDGER]["articles"][0]["source_url"] = "https://example.invalid"
+        with self.assertRaisesRegex(PacketError, "source locator drift"):
+            self.packet("CQ-136")
+
+    def test_editorial_proposed_test_not_promoted(self):
+        self.data[EDITORIAL_LEDGER]["articles"][0]["units"][0]["method_status"] = "PASS"
+        with self.assertRaisesRegex(PacketError, "unit evidence falsely promoted"):
+            self.packet("CQ-017")
+
+    def test_editorial_unknown_question_blocks(self):
+        self.data[EDITORIAL_LEDGER]["articles"][0]["units"][0]["cq_ids"].append("CQ-999")
+        with self.assertRaisesRegex(PacketError, "unknown or duplicate cq_ids"):
+            self.packet("CQ-017")
+
+    def test_editorial_unsafe_asset_blocks(self):
+        self.data[EDITORIAL_LEDGER]["articles"][0]["units"][0]["method_asset"] = "../secret"
+        with self.assertRaisesRegex(PacketError, "missing or unsafe method asset"):
+            self.packet("CQ-017")
+
+    def test_editorial_missing_limit_blocks(self):
+        self.data[EDITORIAL_LEDGER]["articles"][0]["units"][0]["prohibited_transfer"] = ""
+        with self.assertRaisesRegex(PacketError, "missing observation, check or limitation"):
+            self.packet("CQ-017")
 
     def test_no_web_or_live_site_release_in_packets(self):
         for row in self.data[ROUTER]["routes"]:
