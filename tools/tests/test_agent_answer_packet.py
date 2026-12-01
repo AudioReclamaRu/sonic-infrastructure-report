@@ -257,10 +257,10 @@ class TestAgentAnswerPacket(unittest.TestCase):
     def test_editorial_coverage_exact(self):
         matches = [self.packet(row["query_id"])["editorial_source_context"]["matches"]
                    for row in self.data[ROUTER]["routes"]]
-        self.assertEqual(sum(bool(x) for x in matches), 46)
-        self.assertEqual(sum(len(x) for x in matches), 64)
-        self.assertEqual(len({m["unit"]["id"] for ms in matches for m in ms}), 26)
-        self.assertEqual(len({m["post_id"] for ms in matches for m in ms}), 13)
+        self.assertEqual(sum(bool(x) for x in matches), 55)
+        self.assertEqual(sum(len(x) for x in matches), 80)
+        self.assertEqual(len({m["unit"]["id"] for ms in matches for m in ms}), 32)
+        self.assertEqual(len({m["post_id"] for ms in matches for m in ms}), 16)
 
     def test_editorial_and_science_are_separate(self):
         packet = self.packet("CQ-033")
@@ -295,6 +295,27 @@ class TestAgentAnswerPacket(unittest.TestCase):
         m = next(x for x in h["matches"] if x["unit"]["id"] == "EDK-023")
         self.assertIn("редакционный хвост", m["unit"]["source_locator"])
         self.assertIn("не восстанавливать догадкой", m["unit"]["prohibited_transfer"])
+
+    def test_music_license_history_does_not_grant_rights(self):
+        p = self.packet("CQ-052")
+        h = p["editorial_source_context"]
+        self.assertEqual({m["unit"]["id"] for m in h["matches"]}, {"EDK-027"})
+        self.assertIn("не доказывает автоматического перехода всех прав", h["matches"][0]["unit"]["prohibited_transfer"])
+        self.assertFalse(h["independent_proof_of_answer"])
+        self.assertFalse(h["publication_allowed"])
+
+    def test_brand_voice_history_not_recognition_result(self):
+        p = self.packet("CQ-048")
+        m = p["editorial_source_context"]["matches"][0]
+        self.assertEqual(m["unit"]["id"], "EDK-030")
+        self.assertIn("не валидирует идентичность голоса", m["unit"]["prohibited_transfer"])
+        self.assertEqual(m["unit"]["method_status"], "PROPOSED_NOT_EXECUTED")
+
+    def test_script_history_preserves_material_terms(self):
+        h = self.packet("CQ-009")["editorial_source_context"]
+        m = next(x for x in h["matches"] if x["unit"]["id"] == "EDK-032")
+        self.assertIn("Не скрывать существенные условия", m["unit"]["prohibited_transfer"])
+        self.assertEqual(m["unit"]["independent_evidence"], "NOT_ESTABLISHED_BY_ARTICLE")
 
     def test_editorial_no_mapping_not_absence(self):
         h = self.packet("CQ-136")["editorial_source_context"]

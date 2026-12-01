@@ -16,7 +16,7 @@ class DzenProfessionalLineageTests(unittest.TestCase):
             validate(*self.data)
 
     def test_baseline(self):
-        self.assertEqual(validate(*self.data), (13, 26, 46))
+        self.assertEqual(validate(*self.data), (16, 32, 55))
 
     def test_cq_retrieval(self):
         p = retrieve(*self.data, cq="CQ-063")
@@ -44,6 +44,12 @@ class DzenProfessionalLineageTests(unittest.TestCase):
                 self.assertEqual(match["live_comparison"], "NOT_EXECUTED")
                 self.assertEqual(match["unit"]["site_publication"], "NOT_AUTHORIZED")
                 self.assertEqual(match["unit"]["method_status"], "PROPOSED_NOT_EXECUTED")
+
+    def test_music_rights_context_keeps_historical_limits(self):
+        p = retrieve(*self.data, cq="CQ-049")
+        self.assertEqual({m["unit"]["id"] for m in p["matches"]}, {"EDK-027", "EDK-028"})
+        self.assertTrue(all(m["unit"]["site_publication"] == "NOT_AUTHORIZED" for m in p["matches"]))
+        self.assertFalse(p["policy"]["rights_for_republication_verified"])
 
     def test_no_match_does_not_infer(self):
         self.assertEqual(retrieve(*self.data, cq="CQ-136")["status"], "NO_LINK_IN_THIS_PACK")
