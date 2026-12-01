@@ -11,23 +11,23 @@
   "public_text_observations": [
     {
       "url": "https://www.audio-reclama.ru/video/videoroliki-zakaz.html",
-      "finding": "Retrieved web text shows 3 named new projects and 6 service categories; 36-card extended template not observed on this checked URL. Other routes, PHP execution and current deployment revision not established."
+      "finding": "Search snapshot retrieved 2026-12-01 (reported crawl two weeks earlier) shows three named examples and six service categories; direct fetch cache miss. The 36 extended cards were not observed in the retrieved text; runtime route not established."
     },
     {
       "url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
-      "finding": "Four named voiceover examples match descriptions; no playback."
+      "finding": "Cached page text retrieved 2026-12-01 (reported crawl four months earlier): four named voiceover examples match descriptions; no playback."
     },
     {
       "url": "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html",
-      "finding": "Four named presentation voiceover examples match text; retrieved public extraction shows YouTube iframe links while pinned source uses Rutube. Media equivalence not proven."
+      "finding": "Search snapshot retrieved 2026-12-01 (reported crawl last week) shows four named examples and credits; direct fetch cache miss. Actual public iframe providers not established by this retrieval. Pinned source uses Rutube."
     },
     {
       "url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
-      "finding": "Four media examples match captions; public extraction shows YouTube iframe links while pinned source uses Rutube. Media equivalence not proven."
+      "finding": "Cached page text retrieved 2026-12-01 (reported crawl four months earlier): four media examples match captions. Actual public iframe providers not established by this retrieval. Pinned source uses Rutube."
     },
     {
       "url": "https://www.audio-reclama.ru/project/nghm.html",
-      "finding": "Named studio case describes casting, shoot organization, light, filming, editing, graphics, postproduction, social video; 29 episodes stated. No independent client acceptance."
+      "finding": "Cached project page text retrieved 2026-12-01 (reported crawl ten months earlier) describes 29 episodes, casting, shoot organization, light, filming, editing, graphics, postproduction and social video; no independent client acceptance."
     }
   ],
   "totals": {
@@ -54,7 +54,11 @@
     "existing_case_link_occurrences": 14,
     "distinct_linked_existing_cases": 12,
     "media_playbacks": 0,
-    "new_case_ids": 0
+    "new_case_ids": 0,
+    "archive_metadata_exact_matches": 15,
+    "additional_archival_candidate_ids": 9,
+    "cached_unavailable_banners": 4,
+    "documented_migration_pairs_source_matches": 6
   },
   "rows": [
     {
@@ -76,7 +80,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/978a48f41efdc18d26e63a282e60ad29/",
+        "normalized_title": "Fashion-ролик для международного фестиваля",
+        "reported_duration_seconds": 56,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "DIRECT_PAGE_SNAPSHOT",
+        "reported_crawl_age": "10 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-151",
@@ -139,7 +156,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/58c1e89fc367b4118e9827d77e5877a3/",
+        "normalized_title": "Мир Пиццы — Селфи",
+        "reported_duration_seconds": 20,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-154",
@@ -225,7 +255,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/ada00e6ec66dbe3b85ef567fd1aca1cf/",
+        "normalized_title": "Корпоративный фильм Банк Ассоциация",
+        "reported_duration_seconds": 506,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-158",
@@ -269,7 +312,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/b3e2a4a1c46a20604ceeabc55d6c8105/",
+        "normalized_title": "Презентационный видеофильм ТМК",
+        "reported_duration_seconds": 355,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-160",
@@ -417,7 +473,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/5b21be953497c4fe03f65cefd9ea5bf2/",
+        "normalized_title": "Мир пиццы",
+        "reported_duration_seconds": 15,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-167",
@@ -438,7 +507,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/2809d37bc5fcb25082a72a39a3020e51/",
+        "normalized_title": "Роксан",
+        "reported_duration_seconds": 10,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "CACHED_TEMPORARILY_UNAVAILABLE_BANNER",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-168",
@@ -480,7 +562,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/5816f0a2f896b567c3e8ee8a005065b2/",
+        "normalized_title": "Мир пиццы",
+        "reported_duration_seconds": 15,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "today",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-170",
@@ -501,7 +596,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/e17b28e059712091e1f7cd0982c45385/",
+        "normalized_title": "Скоровар",
+        "reported_duration_seconds": 19,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-171",
@@ -522,7 +630,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/bc723201ecd1beb0ac584754cd8b38a8/",
+        "normalized_title": "Ушарик",
+        "reported_duration_seconds": 123,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "CACHED_TEMPORARILY_UNAVAILABLE_BANNER",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-172",
@@ -564,7 +685,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/6fb4a0ab5da571465083e14655d70769/",
+        "normalized_title": "OneOwner",
+        "reported_duration_seconds": 62,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-174",
@@ -669,7 +803,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/28df5b25d9da7750c04f0d2d2733cadd/",
+        "normalized_title": "МЕГА",
+        "reported_duration_seconds": 15,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-179",
@@ -711,7 +858,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/25f54baf0758c846baf3158f79cbec87/",
+        "normalized_title": "РИО",
+        "reported_duration_seconds": 30,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-181",
@@ -753,7 +913,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/e985a4bbf55715b863390ae8ca0d3b90/",
+        "normalized_title": "GoodWood",
+        "reported_duration_seconds": 20,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-183",
@@ -795,7 +968,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/14327d4b94f89f915137f3e9487b6867/",
+        "normalized_title": "НЕПРОСПИ",
+        "reported_duration_seconds": 15,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-185",
@@ -816,7 +1002,20 @@
       "media_playback": "NOT_TESTED",
       "independent_client_acceptance": "NOT_VERIFIED",
       "rights_for_republication": "NOT_VERIFIED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "archive_metadata": {
+        "url": "https://rutube.ru/video/51c689a2cb1f2be96cba26e62c3885fa/",
+        "normalized_title": "Сумки Домой",
+        "reported_duration_seconds": 15,
+        "reported_upload_date": "2025-12-18",
+        "observed_date": "2026-12-01",
+        "retrieval": "SEARCH_SNAPSHOT",
+        "reported_crawl_age": "5 months",
+        "publisher_label_indicates_studio": true,
+        "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+        "live_playback": "NOT_TESTED",
+        "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA"
+      }
     },
     {
       "source_media_id": "SRCMEDIA-186",
@@ -1288,5 +1487,259 @@
       "site_publication": "NOT_AUTHORIZED"
     }
   ],
-  "policy": "No hidden prices, commented credits, source code, client contracts or copied media. No claim that distinct keys are distinct commissions. No website change or publication authorization."
+  "policy": "No hidden prices, commented credits, source code, client contracts or copied media. No claim that distinct keys are distinct commissions. No website change or publication authorization.",
+  "archival_additional_candidates": [
+    {
+      "url": "https://rutube.ru/video/5f3588f51ab3fdf2428cb9c0660f0bba/",
+      "normalized_title": "Peg Perego — рекламный ролик",
+      "reported_duration_seconds": 52,
+      "reported_upload_date": "2025-12-18",
+      "observed_date": "2026-12-01",
+      "retrieval": "SEARCH_SNAPSHOT",
+      "reported_crawl_age": "11 months",
+      "publisher_label_indicates_studio": true,
+      "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+      "live_playback": "NOT_TESTED",
+      "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA",
+      "existing_case_context": "CASE-005",
+      "exact_id_present_in_prior_semantic_catalog": false,
+      "exact_id_present_in_prior_historical_registry": false,
+      "scope_limit": "Контекст существующего проекта; не доказано совпадение конкретного файла с проектной страницей.",
+      "status": "ARCHIVAL_CANDIDATE_NOT_NEW_CASE"
+    },
+    {
+      "url": "https://rutube.ru/video/38ec363d48974710f62d4f37359f3a7a/",
+      "normalized_title": "НСС — видеоролик, синхрон",
+      "reported_duration_seconds": 30,
+      "reported_upload_date": "2025-12-18",
+      "observed_date": "2026-12-01",
+      "retrieval": "SEARCH_SNAPSHOT",
+      "reported_crawl_age": "within 7 days",
+      "publisher_label_indicates_studio": true,
+      "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+      "live_playback": "NOT_TESTED",
+      "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA",
+      "existing_case_context": null,
+      "exact_id_present_in_prior_semantic_catalog": false,
+      "exact_id_present_in_prior_historical_registry": false,
+      "scope_limit": "Подпись заявляет синхрон; не приравнивать к CASE-014 автоинформатор.",
+      "status": "ARCHIVAL_CANDIDATE_NOT_NEW_CASE"
+    },
+    {
+      "url": "https://rutube.ru/video/445a18355264e92daf06c882db8af1d0/",
+      "normalized_title": "ТЦ Фантастика — Открытие",
+      "reported_duration_seconds": 20,
+      "reported_upload_date": "2025-12-18",
+      "observed_date": "2026-12-01",
+      "retrieval": "SEARCH_SNAPSHOT",
+      "reported_crawl_age": "5 months",
+      "publisher_label_indicates_studio": true,
+      "availability_observation": "CACHED_TEMPORARILY_UNAVAILABLE_BANNER",
+      "live_playback": "NOT_TESTED",
+      "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA",
+      "existing_case_context": null,
+      "exact_id_present_in_prior_semantic_catalog": false,
+      "exact_id_present_in_prior_historical_registry": false,
+      "scope_limit": "Архивная подпись рекламного видео, конкретная роль не указана.",
+      "status": "ARCHIVAL_CANDIDATE_NOT_NEW_CASE"
+    },
+    {
+      "url": "https://rutube.ru/video/89307ed31032dbecc1a2f45c5edfc90b/",
+      "normalized_title": "Саров Бизнес Банк — Вклады",
+      "reported_duration_seconds": 10,
+      "reported_upload_date": "2025-12-18",
+      "observed_date": "2026-12-01",
+      "retrieval": "SEARCH_SNAPSHOT",
+      "reported_crawl_age": "5 months",
+      "publisher_label_indicates_studio": true,
+      "availability_observation": "CACHED_TEMPORARILY_UNAVAILABLE_BANNER",
+      "live_playback": "NOT_TESTED",
+      "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA",
+      "existing_case_context": null,
+      "exact_id_present_in_prior_semantic_catalog": false,
+      "exact_id_present_in_prior_historical_registry": false,
+      "scope_limit": "Подпись заявляет озвучивание видеоролика, не съёмку.",
+      "status": "ARCHIVAL_CANDIDATE_NOT_NEW_CASE"
+    },
+    {
+      "url": "https://rutube.ru/video/2fbb6ea80d8fa7a9c701f0d162c53c62/",
+      "normalized_title": "Андрей Лысенко — дубляж и липсинк",
+      "reported_duration_seconds": 100,
+      "reported_upload_date": "2025-12-18",
+      "observed_date": "2026-12-01",
+      "retrieval": "SEARCH_SNAPSHOT",
+      "reported_crawl_age": "5 months",
+      "publisher_label_indicates_studio": true,
+      "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+      "live_playback": "NOT_TESTED",
+      "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA",
+      "existing_case_context": null,
+      "exact_id_present_in_prior_semantic_catalog": false,
+      "exact_id_present_in_prior_historical_registry": false,
+      "scope_limit": "Архивная профессиональная демонстрация; не доказаны языки, конкретный клиент или текущая доступность исполнителя.",
+      "status": "ARCHIVAL_CANDIDATE_NOT_NEW_CASE"
+    },
+    {
+      "url": "https://rutube.ru/video/1933b59b42d5be8115397a7e9c33f589/",
+      "normalized_title": "Quantum and Apollo — саунд-дизайн",
+      "reported_duration_seconds": 30,
+      "reported_upload_date": "2025-12-18",
+      "observed_date": "2026-12-01",
+      "retrieval": "SEARCH_SNAPSHOT",
+      "reported_crawl_age": "5 months",
+      "publisher_label_indicates_studio": true,
+      "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+      "live_playback": "NOT_TESTED",
+      "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA",
+      "existing_case_context": null,
+      "exact_id_present_in_prior_semantic_catalog": false,
+      "exact_id_present_in_prior_historical_registry": false,
+      "scope_limit": "Подпись заявляет звуковой дизайн; без просмотра нельзя установить конкретные звуковые слои.",
+      "status": "ARCHIVAL_CANDIDATE_NOT_NEW_CASE"
+    },
+    {
+      "url": "https://rutube.ru/video/0fb0aa3d67a88fc1206829bc2f4a82c8/",
+      "normalized_title": "Развлекательный центр Тактика — озвучивание рекламы",
+      "reported_duration_seconds": 5,
+      "reported_upload_date": "2025-12-18",
+      "observed_date": "2026-12-01",
+      "retrieval": "SEARCH_SNAPSHOT",
+      "reported_crawl_age": "5 months",
+      "publisher_label_indicates_studio": true,
+      "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+      "live_playback": "NOT_TESTED",
+      "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA",
+      "existing_case_context": null,
+      "exact_id_present_in_prior_semantic_catalog": false,
+      "exact_id_present_in_prior_historical_registry": false,
+      "scope_limit": "Возможная связь с закомментированной карточкой Тактика Милитари; совпадение произведения и версии не установлено.",
+      "status": "ARCHIVAL_CANDIDATE_NOT_NEW_CASE"
+    },
+    {
+      "url": "https://rutube.ru/video/034d3f6846fb42b8649e62cec47a7c35/",
+      "normalized_title": "НСС — тариф Сфера",
+      "reported_duration_seconds": 15,
+      "reported_upload_date": "2025-12-18",
+      "observed_date": "2026-12-01",
+      "retrieval": "SEARCH_SNAPSHOT",
+      "reported_crawl_age": "within 7 days",
+      "publisher_label_indicates_studio": true,
+      "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+      "live_playback": "NOT_TESTED",
+      "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA",
+      "existing_case_context": null,
+      "exact_id_present_in_prior_semantic_catalog": false,
+      "exact_id_present_in_prior_historical_registry": false,
+      "scope_limit": "Подпись заявляет озвучивание видео; не смешивать с отдельным кейсом IVR.",
+      "status": "ARCHIVAL_CANDIDATE_NOT_NEW_CASE"
+    },
+    {
+      "url": "https://rutube.ru/video/09627b90f0ca72597d928766ca211428/",
+      "normalized_title": "PhotoFunia — изготовление видео",
+      "reported_duration_seconds": 70,
+      "reported_upload_date": "2025-12-18",
+      "observed_date": "2026-12-01",
+      "retrieval": "SEARCH_SNAPSHOT",
+      "reported_crawl_age": "5 months",
+      "publisher_label_indicates_studio": true,
+      "availability_observation": "NO_UNAVAILABLE_BANNER_IN_RETRIEVED_TEXT_NOT_PLAYBACK_PASS",
+      "live_playback": "NOT_TESTED",
+      "production_stage_proof": "NOT_ESTABLISHED_BY_METADATA",
+      "existing_case_context": null,
+      "exact_id_present_in_prior_semantic_catalog": false,
+      "exact_id_present_in_prior_historical_registry": false,
+      "scope_limit": "Подпись заявляет изготовление видео; состав работ не раскрыт.",
+      "status": "ARCHIVAL_CANDIDATE_NOT_NEW_CASE"
+    }
+  ],
+  "migration_reconciliation": {
+    "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "release_mr": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/merge_requests/167",
+    "historical_issue": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/issues/20",
+    "owner_decision_documents": [
+      "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/docs/patchnotes/studio/2026.11.29-rutube-six-source-matching.md",
+      "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/docs/patchnotes/studio/2026.11.29-forms-speakers-orders-rutube-gate.md"
+    ],
+    "pairs": [
+      {
+        "label": "Мир Пиццы №1",
+        "template": "ext/video-proizvodstvo.php",
+        "line": 378,
+        "youtube_id": "fTGjqLn6edY",
+        "rutube_id": "5b21be953497c4fe03f65cefd9ea5bf2",
+        "documented_owner_decision": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/docs/patchnotes/studio/2026.11.29-forms-speakers-orders-rutube-gate.md",
+        "current_source_id_match": true,
+        "old_id_absent_from_active_template": true,
+        "access_key_absent": true,
+        "content_equivalence": "OWNER_DECISION_RECORDED_NOT_INDEPENDENTLY_PLAYED",
+        "playback": "NOT_EXECUTED"
+      },
+      {
+        "label": "Мир Пиццы №2",
+        "template": "ext/video-proizvodstvo.php",
+        "line": 426,
+        "youtube_id": "AWkJtxcNaSU",
+        "rutube_id": "5816f0a2f896b567c3e8ee8a005065b2",
+        "documented_owner_decision": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/docs/patchnotes/studio/2026.11.29-forms-speakers-orders-rutube-gate.md",
+        "current_source_id_match": true,
+        "old_id_absent_from_active_template": true,
+        "access_key_absent": true,
+        "content_equivalence": "OWNER_DECISION_RECORDED_NOT_INDEPENDENTLY_PLAYED",
+        "playback": "NOT_EXECUTED"
+      },
+      {
+        "label": "Соки 4U",
+        "template": "ext/video-proizvodstvo.php",
+        "line": 350,
+        "youtube_id": "YvvRPfsXOLM",
+        "rutube_id": "f6f34741c6647e93aafc5eb5649a09c8",
+        "documented_owner_decision": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/docs/patchnotes/studio/2026.11.29-forms-speakers-orders-rutube-gate.md",
+        "current_source_id_match": true,
+        "old_id_absent_from_active_template": true,
+        "access_key_absent": true,
+        "content_equivalence": "OWNER_DECISION_RECORDED_NOT_INDEPENDENTLY_PLAYED",
+        "playback": "NOT_EXECUTED"
+      },
+      {
+        "label": "Бельтион",
+        "template": "ext/zvuk-dlya-media.php",
+        "line": 266,
+        "youtube_id": "VagYkwfcI1g",
+        "rutube_id": "4821ddce9ac0dbe57bb641bd1732defc",
+        "documented_owner_decision": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/docs/patchnotes/studio/2026.11.29-forms-speakers-orders-rutube-gate.md",
+        "current_source_id_match": true,
+        "old_id_absent_from_active_template": true,
+        "access_key_absent": true,
+        "content_equivalence": "OWNER_DECISION_RECORDED_NOT_INDEPENDENTLY_PLAYED",
+        "playback": "NOT_EXECUTED"
+      },
+      {
+        "label": "DHL",
+        "template": "ext/presentations.php",
+        "line": 152,
+        "youtube_id": "O9b7mJng4fs",
+        "rutube_id": "0f7e86e23b1c9be9ca4c088e5ba68902",
+        "documented_owner_decision": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/docs/patchnotes/studio/2026.11.29-forms-speakers-orders-rutube-gate.md",
+        "current_source_id_match": true,
+        "old_id_absent_from_active_template": true,
+        "access_key_absent": true,
+        "content_equivalence": "OWNER_DECISION_RECORDED_NOT_INDEPENDENTLY_PLAYED",
+        "playback": "NOT_EXECUTED"
+      },
+      {
+        "label": "JokaSafe — Было",
+        "template": "ext/ozvuchka-video-posadochnaya.php",
+        "line": 45,
+        "youtube_id": "4xfi6v7WJ8s",
+        "rutube_id": "7b3fb63f75e673befd1028ddfe75a39f",
+        "documented_owner_decision": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/docs/patchnotes/studio/2026.11.29-forms-speakers-orders-rutube-gate.md",
+        "current_source_id_match": true,
+        "old_id_absent_from_active_template": true,
+        "access_key_absent": true,
+        "content_equivalence": "OWNER_DECISION_RECORDED_NOT_INDEPENDENTLY_PLAYED",
+        "playback": "NOT_EXECUTED"
+      }
+    ],
+    "conclusion": "Latest source agrees with all six documented owner decisions. Earlier 33/36 and 35/36 are historical. The three newly uploaded assets were subsequently made public per patchnote. Runtime playback, moderation, bytes and current public availability not tested. No source edits authorized."
+  }
 }
