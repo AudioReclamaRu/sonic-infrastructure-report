@@ -69,8 +69,13 @@ def source_targets(doc):
                     "label_origin": row["label_origin"], "source_context": row["source_context"]})
     return out
 
-def download(path, destination, *, opener=None, max_bytes=MAX_BYTES):
-    if path not in ALLOWED:
+def download(path, destination, *, opener=None, max_bytes=MAX_BYTES, allowed_paths=None):
+    # The caller must bind any alternate scope to its frozen inventory before GET.
+    # Preserve the default music allowlist and reject absolute URLs, query strings,
+    # escapes and traversal even when an alternate scope is supplied.
+    import re
+    allowed = ALLOWED if allowed_paths is None else allowed_paths
+    if path not in allowed or not re.fullmatch(r"/playerOk/mp3/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.mp3", path):
         raise ValueError("not a fixed public music URL")
     r = {"url": ORIGIN + path, "http_status": None, "transport": "NOT_COMPLETED",
          "body_status": "NOT_READ", "bytes": None, "sha256": None}
