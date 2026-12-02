@@ -1,0 +1,960 @@
+{
+  "schema": "studio-kb/caas-spatial-observation/1",
+  "date": "2026-12-02",
+  "brand": "Аудио-Реклама•ru",
+  "source": {
+    "pr": 229,
+    "pr_head": "ed25bfe3347e0ecc25a5149c74c379e541468f13",
+    "checkout_sha": "d82d33b5f0522cac96602ad3586ba8cfc71d2b44",
+    "workflow_run_id": 46855157197,
+    "job_id": 143369695941,
+    "run_url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/46855157197",
+    "original_observation_blob": "1ed3eaa7b18269ff9545e3ad860e75c5c880a94c",
+    "extraction": "EXACT_CAAS_SPATIAL_AND_SPATIAL_BENCHMARK_JSON_FROM_SUCCESSFUL_JOB"
+  },
+  "existing_case_id": "CASE-025",
+  "report": {
+    "checkout_sha": "d82d33b5f0522cac96602ad3586ba8cfc71d2b44",
+    "hash_bound_inputs": 4,
+    "inputs": [
+      {
+        "expected_sha256": "0c180d5e21729c86586e369ca7a20c08df8a2c1fb73dbc4cba02939e5b8f14c6",
+        "id": "SRCMEDIA-213",
+        "measurements": {
+          "spatial": {
+            "center_mask_energy_fraction": 0.483324,
+            "left_right_uncentered_correlation": 0.650467,
+            "mid_energy_fraction": 0.825232,
+            "side_energy_fraction": 0.174768,
+            "source_identity_verified": false,
+            "stereo_duration_seconds": 13.270204,
+            "view_energy_fractions_not_source_fractions": true
+          },
+          "views": {
+            "CENTER_DOMINANT_MASK": {
+              "global_pitch_class_entropy_normalized": 0.776585,
+              "nonzero_pitch_class_bins": 53,
+              "pitch_class_bins": 53,
+              "status": "MIXTURE_VIEW_FEATURES_MEASURED"
+            },
+            "SIDE_DIFFERENCE": {
+              "global_pitch_class_entropy_normalized": 0.776947,
+              "nonzero_pitch_class_bins": 53,
+              "pitch_class_bins": 53,
+              "status": "MIXTURE_VIEW_FEATURES_MEASURED"
+            }
+          }
+        },
+        "observed_sha256": "0c180d5e21729c86586e369ca7a20c08df8a2c1fb73dbc4cba02939e5b8f14c6",
+        "source_url": "https://www.audio-reclama.ru/playerOk/mp3/jingl/kaas-1.mp3",
+        "status": "HASH_BOUND_STEREO_MEASURED"
+      },
+      {
+        "expected_sha256": "19ebae0ff387b14f46b82eb904ea0ebff0c59b3c96f107d5568d589b26e3f443",
+        "id": "SRCMEDIA-215",
+        "measurements": {
+          "spatial": {
+            "center_mask_energy_fraction": 0.685708,
+            "left_right_uncentered_correlation": 0.827717,
+            "mid_energy_fraction": 0.913843,
+            "side_energy_fraction": 0.086157,
+            "source_identity_verified": false,
+            "stereo_duration_seconds": 24.739048,
+            "view_energy_fractions_not_source_fractions": true
+          },
+          "views": {
+            "CENTER_DOMINANT_MASK": {
+              "global_pitch_class_entropy_normalized": 0.861307,
+              "nonzero_pitch_class_bins": 92,
+              "pitch_class_bins": 98,
+              "status": "MIXTURE_VIEW_FEATURES_MEASURED"
+            },
+            "SIDE_DIFFERENCE": {
+              "global_pitch_class_entropy_normalized": 0.843778,
+              "nonzero_pitch_class_bins": 92,
+              "pitch_class_bins": 98,
+              "status": "MIXTURE_VIEW_FEATURES_MEASURED"
+            }
+          }
+        },
+        "observed_sha256": "19ebae0ff387b14f46b82eb904ea0ebff0c59b3c96f107d5568d589b26e3f443",
+        "source_url": "https://www.audio-reclama.ru/playerOk/mp3/jingl/kaas-2.mp3",
+        "status": "HASH_BOUND_STEREO_MEASURED"
+      },
+      {
+        "expected_sha256": "eb1dd606415f17e9515a7951401ac21018f4a32da9dfdedc0f92a475bd952135",
+        "id": "SRCMEDIA-216",
+        "measurements": {
+          "spatial": {
+            "center_mask_energy_fraction": 0.660064,
+            "left_right_uncentered_correlation": 0.75616,
+            "mid_energy_fraction": 0.877446,
+            "side_energy_fraction": 0.122554,
+            "source_identity_verified": false,
+            "stereo_duration_seconds": 14.603537,
+            "view_energy_fractions_not_source_fractions": true
+          },
+          "views": {
+            "CENTER_DOMINANT_MASK": {
+              "global_pitch_class_entropy_normalized": 0.885058,
+              "nonzero_pitch_class_bins": 50,
+              "pitch_class_bins": 58,
+              "status": "MIXTURE_VIEW_FEATURES_MEASURED"
+            },
+            "SIDE_DIFFERENCE": {
+              "global_pitch_class_entropy_normalized": 0.929166,
+              "nonzero_pitch_class_bins": 50,
+              "pitch_class_bins": 58,
+              "status": "MIXTURE_VIEW_FEATURES_MEASURED"
+            }
+          }
+        },
+        "observed_sha256": "eb1dd606415f17e9515a7951401ac21018f4a32da9dfdedc0f92a475bd952135",
+        "source_url": "https://www.audio-reclama.ru/playerOk/mp3/jingl/kaas-3.mp3",
+        "status": "HASH_BOUND_STEREO_MEASURED"
+      },
+      {
+        "expected_sha256": "3d3f88e947197519dbfd16026009b7770a07ebdb91426b785dfebba34d1acb46",
+        "id": "SRCMEDIA-217",
+        "measurements": {
+          "spatial": {
+            "center_mask_energy_fraction": 0.622703,
+            "left_right_uncentered_correlation": 0.75641,
+            "mid_energy_fraction": 0.8782,
+            "side_energy_fraction": 0.1218,
+            "source_identity_verified": false,
+            "stereo_duration_seconds": 12.06966,
+            "view_energy_fractions_not_source_fractions": true
+          },
+          "views": {
+            "CENTER_DOMINANT_MASK": {
+              "global_pitch_class_entropy_normalized": 0.89826,
+              "nonzero_pitch_class_bins": 48,
+              "pitch_class_bins": 48,
+              "status": "MIXTURE_VIEW_FEATURES_MEASURED"
+            },
+            "SIDE_DIFFERENCE": {
+              "global_pitch_class_entropy_normalized": 0.842997,
+              "nonzero_pitch_class_bins": 47,
+              "pitch_class_bins": 48,
+              "status": "MIXTURE_VIEW_FEATURES_MEASURED"
+            }
+          }
+        },
+        "observed_sha256": "3d3f88e947197519dbfd16026009b7770a07ebdb91426b785dfebba34d1acb46",
+        "source_url": "https://www.audio-reclama.ru/playerOk/mp3/jingl/kaas-4.mp3",
+        "status": "HASH_BOUND_STEREO_MEASURED"
+      }
+    ],
+    "observed_utc": "2026-12-02T09:51:59.632742+00:00",
+    "pairs": [
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 11,
+          "other_span_bins": 10,
+          "other_start_seconds": 20.75,
+          "other_time_ratio": 0.8,
+          "pitch_class_rotation_other_to_reference": 1,
+          "reference_bins": 12,
+          "reference_start_seconds": 9.25,
+          "score": 0.857836,
+          "window_origin": "REFERENCE"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-215",
+        "reference": "SRCMEDIA-213",
+        "score_minus_shuffled_q95": 0.009676,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.84816,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 9,
+          "other_span_bins": 10,
+          "other_start_seconds": 5.75,
+          "other_time_ratio": 0.8,
+          "pitch_class_rotation_other_to_reference": 8,
+          "reference_bins": 12,
+          "reference_start_seconds": 1.75,
+          "score": 0.847826,
+          "window_origin": "REFERENCE"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-215",
+        "reference": "SRCMEDIA-213",
+        "score_minus_shuffled_q95": -0.005003,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.852829,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "SIDE_DIFFERENCE"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 10,
+          "other_span_bins": 10,
+          "other_start_seconds": 8,
+          "other_time_ratio": 0.8,
+          "pitch_class_rotation_other_to_reference": 11,
+          "reference_bins": 12,
+          "reference_start_seconds": 9.25,
+          "score": 0.912307,
+          "window_origin": "REFERENCE"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-216",
+        "reference": "SRCMEDIA-213",
+        "score_minus_shuffled_q95": 0.206639,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.705668,
+        "status": "ORDERED_CHROMA_SIMILARITY_CANDIDATE",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 4,
+          "other_span_bins": 10,
+          "other_start_seconds": 3.25,
+          "other_time_ratio": 0.8,
+          "pitch_class_rotation_other_to_reference": 7,
+          "reference_bins": 12,
+          "reference_start_seconds": 1.25,
+          "score": 0.669734,
+          "window_origin": "REFERENCE"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-216",
+        "reference": "SRCMEDIA-213",
+        "score_minus_shuffled_q95": -0.068841,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.738576,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "SIDE_DIFFERENCE"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 7,
+          "other_span_bins": 12,
+          "other_start_seconds": 8,
+          "other_time_ratio": 1.25,
+          "pitch_class_rotation_other_to_reference": 9,
+          "reference_bins": 10,
+          "reference_start_seconds": 6.25,
+          "score": 0.744235,
+          "window_origin": "OTHER"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-217",
+        "reference": "SRCMEDIA-213",
+        "score_minus_shuffled_q95": -0.029406,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.773641,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 10,
+          "other_span_bins": 12,
+          "other_start_seconds": 8.5,
+          "other_time_ratio": 1,
+          "pitch_class_rotation_other_to_reference": 4,
+          "reference_bins": 12,
+          "reference_start_seconds": 0.75,
+          "score": 0.854384,
+          "window_origin": "REFERENCE"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-217",
+        "reference": "SRCMEDIA-213",
+        "score_minus_shuffled_q95": 0.078219,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.776165,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "SIDE_DIFFERENCE"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 6,
+          "other_span_bins": 12,
+          "other_start_seconds": 7.75,
+          "other_time_ratio": 0.8,
+          "pitch_class_rotation_other_to_reference": 3,
+          "reference_bins": 15,
+          "reference_start_seconds": 3.25,
+          "score": 0.807139,
+          "window_origin": "OTHER"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-216",
+        "reference": "SRCMEDIA-215",
+        "score_minus_shuffled_q95": 0.084182,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.722957,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 4,
+          "other_span_bins": 10,
+          "other_start_seconds": 3,
+          "other_time_ratio": 0.8,
+          "pitch_class_rotation_other_to_reference": 11,
+          "reference_bins": 12,
+          "reference_start_seconds": 6,
+          "score": 0.654055,
+          "window_origin": "REFERENCE"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-216",
+        "reference": "SRCMEDIA-215",
+        "score_minus_shuffled_q95": -0.044373,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.698428,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "SIDE_DIFFERENCE"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 8,
+          "other_span_bins": 10,
+          "other_start_seconds": 3.5,
+          "other_time_ratio": 0.8,
+          "pitch_class_rotation_other_to_reference": 5,
+          "reference_bins": 12,
+          "reference_start_seconds": 7,
+          "score": 0.765325,
+          "window_origin": "REFERENCE"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-217",
+        "reference": "SRCMEDIA-215",
+        "score_minus_shuffled_q95": 0.079243,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.686082,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 9,
+          "other_span_bins": 12,
+          "other_start_seconds": 8.5,
+          "other_time_ratio": 1.25,
+          "pitch_class_rotation_other_to_reference": 8,
+          "reference_bins": 10,
+          "reference_start_seconds": 5.75,
+          "score": 0.850833,
+          "window_origin": "OTHER"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-217",
+        "reference": "SRCMEDIA-215",
+        "score_minus_shuffled_q95": 0.087494,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.763339,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "SIDE_DIFFERENCE"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 5,
+          "other_span_bins": 10,
+          "other_start_seconds": 8.25,
+          "other_time_ratio": 0.8,
+          "pitch_class_rotation_other_to_reference": 5,
+          "reference_bins": 12,
+          "reference_start_seconds": 7.25,
+          "score": 0.688437,
+          "window_origin": "REFERENCE"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-217",
+        "reference": "SRCMEDIA-216",
+        "score_minus_shuffled_q95": 0.004282,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.684155,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "best": {
+          "bins_at_or_above_support_threshold": 8,
+          "other_span_bins": 12,
+          "other_start_seconds": 8,
+          "other_time_ratio": 1.25,
+          "pitch_class_rotation_other_to_reference": 9,
+          "reference_bins": 10,
+          "reference_start_seconds": 2.5,
+          "score": 0.729868,
+          "window_origin": "OTHER"
+        },
+        "melody_identity_established": false,
+        "other": "SRCMEDIA-217",
+        "reference": "SRCMEDIA-216",
+        "score_minus_shuffled_q95": 0.079506,
+        "shuffle_controls": 19,
+        "shuffled_max_q95": 0.650362,
+        "status": "NO_CANDIDATE_UNDER_FIXED_SCREEN",
+        "view": "SIDE_DIFFERENCE"
+      }
+    ],
+    "parameters": {
+      "center_energy_ratio": 0.9,
+      "comparison": "UNCHANGED_V02_SCREEN_PER_VIEW_EXPLORATORY_NOT_JOINT_TEST",
+      "minimum_view_energy_fraction": 0.05,
+      "rate_hz": 22050,
+      "stft_fft": 2048,
+      "stft_hop": 512,
+      "views": [
+        "CENTER_DOMINANT_MASK",
+        "SIDE_DIFFERENCE"
+      ]
+    },
+    "policy": {
+      "audio_exported": false,
+      "human_listening": false,
+      "lead_melody_relation": null,
+      "lead_position_verified": false,
+      "publication_allowed": false,
+      "quality_approved": false,
+      "recognition_measured": false,
+      "rights_verified": false,
+      "source_separation_verified": false
+    },
+    "prior_structure_run_id": 46853070205,
+    "run_id": "46855157197",
+    "schema": "studio-caas-spatial-diagnostic/1",
+    "scope": "HISTORICAL_EXPLORATORY_STEREO_VIEWS",
+    "source_run_id": 46770109932
+  },
+  "benchmark": {
+    "fixed_seeds": [
+      7103,
+      8129,
+      9151,
+      10133
+    ],
+    "groups": [
+      {
+        "candidates": 0,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "view": "MID_SUM"
+      },
+      {
+        "candidates": 0,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidates": 0,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "view": "MID_SUM"
+      },
+      {
+        "candidates": 4,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidates": 0,
+        "geometry": "COLOCATED_CENTER",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "view": "MID_SUM"
+      },
+      {
+        "candidates": 0,
+        "geometry": "COLOCATED_CENTER",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidates": 0,
+        "geometry": "COLOCATED_CENTER",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "view": "MID_SUM"
+      },
+      {
+        "candidates": 0,
+        "geometry": "COLOCATED_CENTER",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidates": 4,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "view": "MID_SUM"
+      },
+      {
+        "candidates": 4,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidates": 4,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "view": "MID_SUM"
+      },
+      {
+        "candidates": 4,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "ineligible": 0,
+        "n": 4,
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "view": "CENTER_DOMINANT_MASK"
+      }
+    ],
+    "lead_separation_verified": false,
+    "real_world_accuracy_verified": false,
+    "rows": [
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.856287,
+        "seed": 7103,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 1,
+        "seed": 7103,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.486259,
+        "seed": 7103,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.45595,
+        "seed": 7103,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.841907,
+        "seed": 7103,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.841907,
+        "seed": 7103,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.821422,
+        "seed": 7103,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.821422,
+        "seed": 7103,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.981529,
+        "seed": 7103,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.994187,
+        "seed": 7103,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.986135,
+        "seed": 7103,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 1,
+        "seed": 7103,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.862616,
+        "seed": 8129,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 1,
+        "seed": 8129,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.458598,
+        "seed": 8129,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.473772,
+        "seed": 8129,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.783511,
+        "seed": 8129,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.783511,
+        "seed": 8129,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.82048,
+        "seed": 8129,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.82048,
+        "seed": 8129,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.978082,
+        "seed": 8129,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.994249,
+        "seed": 8129,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.984706,
+        "seed": 8129,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 1,
+        "seed": 8129,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.86891,
+        "seed": 9151,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 1,
+        "seed": 9151,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.484422,
+        "seed": 9151,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.506693,
+        "seed": 9151,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.803982,
+        "seed": 9151,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.803982,
+        "seed": 9151,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.807378,
+        "seed": 9151,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.807378,
+        "seed": 9151,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.978498,
+        "seed": 9151,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.994253,
+        "seed": 9151,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.982718,
+        "seed": 9151,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 1,
+        "seed": 9151,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.875871,
+        "seed": 10133,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 1,
+        "seed": 10133,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.405972,
+        "seed": 10133,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "CENTER_LEAD_PANNED_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.551512,
+        "seed": 10133,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.852574,
+        "seed": 10133,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.852574,
+        "seed": 10133,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.81723,
+        "seed": 10133,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": false,
+        "geometry": "COLOCATED_CENTER",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.81723,
+        "seed": 10133,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.985475,
+        "seed": 10133,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "SAME_LEAD_CHANGED_BACKING",
+        "score": 0.995495,
+        "seed": 10133,
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 0.983128,
+        "seed": 10133,
+        "view": "MID_SUM"
+      },
+      {
+        "candidate": true,
+        "geometry": "PANNED_LEAD_CENTER_BACKING",
+        "relation_by_construction": "DIFFERENT_LEAD_SHARED_BACKING",
+        "score": 1,
+        "seed": 10133,
+        "view": "CENTER_DOMINANT_MASK"
+      }
+    ],
+    "scope": "SYNTHETIC_KNOWN_STEMS_NOT_CAAS"
+  },
+  "derived": {
+    "hash_bound_inputs": 4,
+    "pair_view_comparisons": 12,
+    "screen_candidates": 1,
+    "center_candidates": 1,
+    "side_candidates": 0,
+    "mono_baseline_score": 0.876899,
+    "highest_candidate": {
+      "reference": "SRCMEDIA-213",
+      "other": "SRCMEDIA-216",
+      "view": "CENTER_DOMINANT_MASK",
+      "score": 0.912307,
+      "reference_start_seconds": 9.25,
+      "other_start_seconds": 8,
+      "support_bins": 10,
+      "shuffle_margin": 0.206639
+    },
+    "lead_melody_relation": null
+  },
+  "policy": {
+    "scope": "HISTORICAL_EXPLORATORY_MIXTURE_VIEWS",
+    "source_separation_verified": false,
+    "lead_position_verified": false,
+    "lead_melody_relation": null,
+    "recognition_measured": false,
+    "rights_verified": false,
+    "human_listening": false,
+    "quality_approved": false,
+    "new_named_cases": 0,
+    "publication_allowed": false,
+    "ai_citations": null
+  }
+}

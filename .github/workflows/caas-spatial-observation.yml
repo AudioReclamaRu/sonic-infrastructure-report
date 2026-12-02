@@ -1,0 +1,57 @@
+name: caas-spatial-observation
+on:
+  pull_request:
+    paths:
+      - 'tools/caas_structure_probe/caas_spatial_probe.py'
+      - 'tools/caas_structure_probe/test_caas_spatial_probe.py'
+      - '.github/workflows/caas-spatial-observation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: tools/caas_structure_probe
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Require existing media tools
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          python -m pip install --disable-pip-version-check --only-binary=:all: -r requirements.txt
+      - name: Confirm unchanged source bindings and prior frozen algorithm
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          import caas_music_structure_probe as p
+          m=json.loads(Path("transfer_manifest.json").read_text())
+          for item in m["exact_sources"]:
+              assert hashlib.sha256((Path("../..")/item["path"]).read_bytes()).hexdigest()==item["sha256"]
+          d=json.loads(Path("../../knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.v1.json").read_text())
+          rows={x["id"]:x for x in d["rows"]}
+          for ident,name,digest,duration in p.TARGETS:
+              x=rows[ident]
+              assert p.ORIGIN+name==x["url"] and digest==x["sha256"]
+              assert abs(duration-x["signal"]["decoded_seconds"])<1e-6
+          print("SOURCE_BINDING_PASS")
+          PY
+      - name: Spatial identifiability positive and negative controls
+        run: python -m unittest -v test_caas_spatial_probe
+      - name: Predeclared stereo geometry benchmark
+        run: python caas_spatial_probe.py --benchmark
+      - name: Observe actual four hash-bound stereo originals
+        run: python caas_spatial_probe.py
