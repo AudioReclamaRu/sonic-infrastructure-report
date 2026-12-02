@@ -751,5 +751,15 @@ class TestAgentAnswerPacket(unittest.TestCase):
             self.assertFalse(ctx["brand_recognition_measured"])
 
 
+    def test_spatial_observation_is_not_melody_or_recognition_proof(self):
+        for qid,include in (("CQ-042",True),("CQ-043",True),("CQ-053",True),
+                            ("CQ-044",False),("CQ-045",False),("CQ-048",False),("CQ-056",False)):
+            ctx=self.packet(qid)["resolved_reference_context"]["measured_music_spatial_context"]
+            self.assertEqual(ctx["observation"] is not None,include)
+            self.assertIsNone(ctx["lead_melody_relation"])
+            self.assertFalse(ctx["source_separation_verified"])
+            self.assertFalse(ctx["publication_allowed"])
+
+
 if __name__ == "__main__":
     unittest.main()
