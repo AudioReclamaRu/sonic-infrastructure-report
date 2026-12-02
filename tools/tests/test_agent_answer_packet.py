@@ -732,5 +732,14 @@ class TestAgentAnswerPacket(unittest.TestCase):
             self.assertFalse(ctx["independent_proof_of_answer"])
             self.assertFalse(ctx["publication_allowed"])
 
+    def test_measured_music_only_relevant_cqs(self):
+        for qid,n in (("CQ-042",4),("CQ-043",4),("CQ-053",4),("CQ-045",0),("CQ-048",0),("CQ-056",0)):
+            ctx=self.packet(qid)["resolved_reference_context"]["measured_music_context"]
+            self.assertEqual(len(ctx["records"]),n)
+            self.assertFalse(ctx["independent_proof_of_answer"])
+            self.assertFalse(ctx["brand_recognition_measured"])
+            self.assertFalse(ctx["musical_structure_verified"])
+
+
 if __name__ == "__main__":
     unittest.main()

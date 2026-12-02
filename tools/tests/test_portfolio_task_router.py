@@ -570,5 +570,21 @@ class PortfolioTaskTests(unittest.TestCase):
         self.assertIn("stems", group["scope_limit"])
         self.assertIsNone(ctx["measured_quality"])
 
+    def test_measured_music_exact_contexts(self):
+        for ident,n,case_ids in (("corporate_song",11,[]),("jingle",4,["CASE-025"]),
+                                ("corporate_radio",1,["CASE-026"]),("sonic_logo",0,["CASE-024"]),
+                                ("radio_spot",0,["CASE-001"])):
+            p=self.r.resolve(ident)
+            ctx=p["measured_music_context"]
+            self.assertEqual(len(ctx["records"]),n)
+            self.assertEqual([x["id"] for x in p["cases"]],case_ids)
+            self.assertEqual(ctx["caas_waveform_comparison"] is not None,ident=="jingle")
+            self.assertFalse(ctx["musical_structure_verified"])
+            self.assertFalse(ctx["publication_allowed"])
+        song=self.r.resolve("corporate_song")["measured_music_context"]
+        self.assertEqual(sum(x["archived_label"] is not None for x in song["records"]),9)
+        self.assertEqual(self.r.resolve("музыка")["measured_music_context"]["records"],[])
+
+
 if __name__ == "__main__":
     unittest.main()

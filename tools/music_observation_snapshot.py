@@ -3,7 +3,10 @@ import json
 import math
 import re
 from pathlib import Path
-from tools.public_music_probe import TARGETS, INVENTORY, duplicate_groups, source_targets
+try:
+    from .public_music_probe import TARGETS, INVENTORY, duplicate_groups, source_targets
+except ImportError:
+    from public_music_probe import TARGETS, INVENTORY, duplicate_groups, source_targets
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = "knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.v1.json"
