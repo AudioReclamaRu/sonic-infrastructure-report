@@ -210,6 +210,32 @@ class PortfolioTaskTests(unittest.TestCase):
             self.assertFalse(e["independently_verified_per_episode"])
             self.assertFalse(e["ready_to_publish"])
 
+    def test_animation_work_identity_and_distribution_not_studio_credit(self):
+        e = self.r.resolve("animation_character_voice")["character_production_evidence"][0]
+        w = e["work_distribution_context"]
+        self.assertEqual(w["identity"]["international_catalog_title"], "The Loodles")
+        self.assertEqual(w["format"]["nominal_programme_minutes"], 364)
+        self.assertEqual([x["id"] for x in w["source_records"]], ["LUD-D01","LUD-D02","LUD-D03"])
+        self.assertEqual(w["distribution_events"], 2)
+        self.assertFalse(w["production_credit_boundary"]["english_recording_by_studio_verified"])
+        self.assertFalse(w["platform_playback_verified"])
+        self.assertNotIn("work_distribution_context", self.r.resolve("game_character_voice")["character_production_evidence"][0])
+
+    def test_animation_work_scope_rejects_credit_and_duration_promotion(self):
+        for mutate in (
+            lambda w: w["production_credit_boundary"].update(english_recording_by_studio_verified=True),
+            lambda w: w["production_credit_boundary"].update(distribution_by_studio_verified=True),
+            lambda w: w["format"].update(nominal_programme_minutes=546),
+            lambda w: w["format"].update(nominal_programme_minutes_not_recording_duration=False),
+            lambda w: w["recovery_review"].update(distribution_events=3),
+            lambda w: w["records"][0].update(source_url="https://example.com/"),
+        ):
+            items = copy.deepcopy(self.items)
+            d = next(x for x in items if isinstance(x,dict) and x.get("project",{}).get("title") == "Лудлвилль")
+            mutate(d["work_distribution_context"])
+            with self.assertRaisesRegex(ValueError, "unsafe animation work distribution evidence"):
+                Resolver(*items)
+
     def test_character_scope_not_returned_for_unrelated_or_mixed_request(self):
         for phrase in ("игры", "мультфильм", "озвучка игр и мультфильмов",
                        "разработать игру целиком", "озвучить уже снятое видео"):
