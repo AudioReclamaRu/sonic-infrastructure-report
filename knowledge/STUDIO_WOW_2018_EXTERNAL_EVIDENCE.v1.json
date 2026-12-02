@@ -1,0 +1,77 @@
+{
+  "schema": "studio-kb/wow-2018-external-evidence/1",
+  "date": "2026-12-02",
+  "brand": "Аудио-Реклама•ru",
+  "case_id": "CASE-001",
+  "handoff_id": "STUDIO-WOW2018-EXTERNAL-20261202",
+  "sources": [
+    {
+      "url": "https://gorod48.ru/news/1212545/",
+      "date": "2018-09-12",
+      "origin": "CLIENT_ATTRIBUTED_PR_HOSTED_BY_MEDIA",
+      "author_attribution": "ООО «ГЛОБУС ГРУПП»",
+      "publication_label": "PR",
+      "supports": [
+        "Client-reported Halloween campaign context in autumn 2017",
+        "radio broadcast",
+        "preceding outdoor installations",
+        "award victory"
+      ],
+      "does_not_support": [
+        "independent editorial verification",
+        "studio-specific role or contractual chain",
+        "client acceptance",
+        "numerical outcomes",
+        "causal attribution"
+      ],
+      "origin_groups": [
+        "CLIENT_GLOBUS_2018_PR",
+        "WOW_2018_RESULTS"
+      ]
+    },
+    {
+      "url": "https://wowfest.ru/archive/2018/",
+      "origin": "AWARD_ORGANIZER",
+      "existing_source_id": "EXT-003",
+      "origin_groups": [
+        "WOW_2018_RESULTS"
+      ],
+      "new_award": false
+    },
+    {
+      "url": "https://repa-pr.ru/obyavleny-pobediteli-premii-wow-awards/",
+      "origin": "AWARD_ORGANIZER",
+      "retrieval": "SEARCH_EXCERPT_FULL_PAGE_TIMEOUT",
+      "origin_groups": [
+        "WOW_2018_RESULTS"
+      ],
+      "already_cited_in_methodology": true
+    },
+    {
+      "url": "https://www.kommersant.ru/doc/3724036",
+      "origin": "ORGANIZER_FINALIST_ANNOUNCEMENT_HOSTED_BY_MEDIA",
+      "origin_groups": [
+        "WOW_2018_FINALISTS"
+      ],
+      "scope": "Finalist and studio attribution; not a second award or independent editorial verification"
+    },
+    {
+      "url": "https://kvobzor.ru/news/i38038",
+      "origin": "MEDIA_REPORT_OF_AWARD_RESULTS",
+      "origin_groups": [
+        "WOW_2018_RESULTS"
+      ],
+      "scope": "Winner and joint attribution; same award"
+    }
+  ],
+  "limitations": {
+    "additional_awards": 0,
+    "independent_client_acceptance_verified": false,
+    "numeric_outcomes_independently_verified": false,
+    "causal_attribution_verified": false,
+    "metric_grade": "HISTORICAL_CAMPAIGN_METRIC_CARD_ORIGIN_UNVERIFIED",
+    "site_changes": false,
+    "deployment_changes": false
+  },
+  "coordination_url": "https://github.com/AudioReclamaRu/prime-lad-megabrain-runtime/issues/5#issuecomment-7341254379"
+}
