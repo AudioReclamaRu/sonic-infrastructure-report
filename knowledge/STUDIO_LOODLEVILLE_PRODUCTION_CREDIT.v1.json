@@ -258,5 +258,203 @@
     "other_role_credit_promoted": false,
     "owner_confirmed_episode_count": 52
   },
-  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION",
+  "work_distribution_context": {
+    "scope": "WORK_IDENTITY_FORMAT_AND_DISTRIBUTION_NOT_STUDIO_DELIVERY_PROOF",
+    "identity": {
+      "title_ru": "Лудлвилль",
+      "international_catalog_title": "The Loodles",
+      "historical_english_title": "Loodleville",
+      "producer": "Soyuzmultfilm / SMF Animation",
+      "source_ids": [
+        "LUD-D01",
+        "LUD-D02",
+        "LUD-D05"
+      ]
+    },
+    "production_credit_boundary": {
+      "owner_confirmed_character_voice_recording_episode_count": 52,
+      "independent_per_episode_studio_credit_verified": false,
+      "foreign_language_recording_by_studio_verified": false,
+      "english_recording_by_studio_verified": false,
+      "distribution_by_studio_verified": false,
+      "marketing_by_studio_verified": false,
+      "source_frame_match_verified": false
+    },
+    "format": {
+      "catalog_episode_count": 52,
+      "nominal_minutes_per_episode": 7,
+      "nominal_programme_minutes": 364,
+      "nominal_programme_minutes_not_recording_duration": true,
+      "source_ids": [
+        "LUD-D01",
+        "LUD-D02",
+        "LUD-D05"
+      ],
+      "catalog_version_discrepancy": {
+        "reported_2024_market_package_episode_count": 26,
+        "source_id": "LUD-D06",
+        "reconciled": false,
+        "rule": "Do not add 26 to 52, infer a separate production order, or infer season boundaries from these catalog counts."
+      }
+    },
+    "records": [
+      {
+        "id": "LUD-D01",
+        "source_url": "https://twelvep.ae/projects/the-loodles",
+        "publisher": "TwelveP Animation",
+        "origin_group": "TWELVEP_CATALOG",
+        "source_type": "DISTRIBUTOR_PROJECT_CATALOG",
+        "publication_date": null,
+        "read_state": "DIRECT_PAGE_TEXT_RETRIEVED",
+        "locator": "Title and format, lines 75-89; About Project, lines 131-147 in retrieved text",
+        "observation": "The Loodles is a 2D preschool animation catalog entry, 52 episodes of seven minutes, with English listed under languages. The synopsis identifies the town of Loodleville and Anne.",
+        "limit": "Catalog format and offered language, not proof of actual viewing, studio English recording, direct contract or localization credit."
+      },
+      {
+        "id": "LUD-D02",
+        "source_url": "https://licensing-in-russia.com/news/multserialy-soyuzmultfilma-vyshli-na-krupneyshikh-platformakh-kitaya/",
+        "publisher": "Licensing in Russia",
+        "attributed_author": "Soyuzmultfilm",
+        "origin_group": "SMF_CHINA_2026_04_RELEASE",
+        "source_type": "PRODUCER_ATTRIBUTED_NEWS_ON_TRADE_HOST",
+        "publication_date": "2026-04-19",
+        "read_state": "DIRECT_PAGE_TEXT_RETRIEVED",
+        "locator": "Article attribution and paragraph on Loodleville, lines 134-147",
+        "observation": "Producer reports availability on Youku, Tencent Video, iQIYI and MangoTV, with OTT/IPTV distribution beginning in March 2026 including Xiaomi, TCL, Coocaa and Huawei. The announced package is 52 episodes.",
+        "platforms": [
+          "Youku",
+          "Tencent Video",
+          "iQIYI",
+          "MangoTV"
+        ],
+        "additional_distribution_channels": [
+          "Xiaomi",
+          "TCL",
+          "Coocaa",
+          "Huawei"
+        ],
+        "territory": "CN",
+        "limit": "Producer announcement; no platform playback, full episode availability, languages, recording contractor or distribution agreement independently verified."
+      },
+      {
+        "id": "LUD-D03",
+        "source_url": "https://licensingrussia.ru/article/14834-multserialy-soiuzmultfilma-pokazhut-v-efire-odnogo-iz-glavnykh-detskikh-telekanalov-v-oae/",
+        "publisher": "Vestnik Licenzionnogo Rynka",
+        "attributed_author": "Soyuzmultfilm press service",
+        "origin_group": "SMF_UAE_2025_02_RELEASE",
+        "source_type": "PRODUCER_ATTRIBUTED_NEWS_ON_TRADE_HOST",
+        "publication_date": "2025-02-26",
+        "read_state": "DIRECT_PAGE_TEXT_RETRIEVED",
+        "locator": "Article lines 103-109 and 122",
+        "observation": "Producer press service reports availability from January 2025 on Majid Kids TV and ADtv in the UAE, including Loodleville.",
+        "territory": "AE",
+        "platforms": [
+          "Majid Kids TV",
+          "ADtv"
+        ],
+        "limit": "Work distribution context, not a studio contract or foreign-language recording credit."
+      },
+      {
+        "id": "LUD-D04",
+        "source_url": "https://twelvep.ae/news/twelvep-animation-launches-four-new-series-on-majid-and-adtv",
+        "publisher": "TwelveP Animation",
+        "origin_group": "TWELVEP_UAE_2025_02_LAUNCH",
+        "source_type": "DISTRIBUTOR_ANNOUNCEMENT",
+        "publication_date": "2025-02-04",
+        "read_state": "INDEXED_TEXT_READ_DIRECT_RETRIEVAL_404",
+        "locator": "Headline and first paragraph in indexed text; homepage also retains headline in news section",
+        "observation": "Distributor announcement lists The Loodles among four series available on Majid Kids TV and ADtv.",
+        "territory": "AE",
+        "platforms": [
+          "Majid Kids TV",
+          "ADtv"
+        ],
+        "limit": "Direct article returned HTTP 404 in retrieval; corroborating indexed announcement, not a live channel test. Same UAE distribution event as LUD-D03, not a second release."
+      },
+      {
+        "id": "LUD-D05",
+        "source_url": "https://www.animationxpress.com/animation/animated-series-loodleville-takes-russias-smf-studio-to-mipjunior-project-pitch-finals/",
+        "publisher": "AnimationXpress",
+        "origin_group": "MIPJUNIOR_2021_FINALISTS_REPORTED",
+        "source_type": "TRADE_PRESS_REPORT",
+        "publication_date": "2021-10-08",
+        "read_state": "INDEXED_TEXT_READ",
+        "locator": "First two paragraphs of indexed article",
+        "observation": "Reports the project as one of five finalists from 115 submissions spanning 41 countries, the only Russian finalist, with a planned 52-by-seven-minute format.",
+        "limit": "Pre-release selection of the work, not an award to the recording studio; no organizer 2021 primary result retrieved."
+      },
+      {
+        "id": "LUD-D06",
+        "source_url": "https://prod.roskino.org/film-markets/dubai/projects/the-loodles",
+        "publisher": "Roskino",
+        "origin_group": "ROSKINO_DUBAI_MARKET_CATALOG",
+        "source_type": "MARKET_CATALOG",
+        "publication_date": null,
+        "read_state": "INDEXED_TEXT_READ_DIRECT_CACHE_MISS",
+        "locator": "Title, Details, Duration, Production Companies",
+        "observation": "The Loodles entry lists a completed 2024 package of 26 episodes of seven minutes, produced by SMF Animation.",
+        "limit": "Package or season boundary not resolved; do not treat as contradictory overall total or add to the 52."
+      },
+      {
+        "id": "LUD-D07",
+        "source_url": "https://licensingrussia.ru/article/11347-ludlvill-zanial-pervoe-mesto-na-telekanale-karusel/",
+        "publisher": "Vestnik Licenzionnogo Rynka",
+        "origin_group": "LOODLEVILLE_KARUSEL_2023_RATING_REPORT",
+        "source_type": "TRADE_PRESS_REPORT",
+        "publication_date": "2023-04-19",
+        "read_state": "INDEXED_TEXT_READ_DIRECT_CACHE_MISS",
+        "locator": "Opening paragraph of indexed article",
+        "observation": "Reports first place by rating in the 4-45 audience on Karusel in Q1 2023; the share is reported as 23.7 percent higher than the channel share.",
+        "limit": "No underlying panel data or methodology retrieved. Not causal effect of the voice recording, not an independent studio performance metric."
+      },
+      {
+        "id": "LUD-D08",
+        "source_url": "https://aakr.ru/dlja-sojuzmultfilma-i-multilandii-budushhee-uzhe-nastupilo/",
+        "publisher": "Association of Animation Film of Russia",
+        "origin_group": "SMF_CAMPAIGN_2024_REPORT",
+        "source_type": "PRODUCER_EXECUTIVE_TRADE_INTERVIEW",
+        "publication_date": "2024-04-15",
+        "read_state": "INDEXED_TEXT_READ",
+        "locator": "Native and sincere marketing section",
+        "observation": "Producer analytics executive reports around 30 million people reached by a marketing campaign focused on the pronunciation of the letter L.",
+        "limit": "Marketing campaign reach, not series audience, studio award, paid studio work or a measured effect of recording."
+      }
+    ],
+    "reuse_policy": {
+      "international_alias_link": "Loodleville / The Loodles / Russian series title refer to the same work in the catalog and project sources. Do not create a duplicate project.",
+      "studio_claim_ru_scope": "Retain the existing owner-confirmed all-character recording for 52 episodes; attach distribution and recognition as work-level context only.",
+      "allowed_external_context": "Internationally distributed animated series, distributor catalog format 52 x 7 min, producer-reported distribution in UAE and China.",
+      "forbidden_inferences": [
+        "Studio produced English, Chinese or Arabic language versions",
+        "Studio performed international distribution or licensing",
+        "Studio received MIPJunior or marketing awards",
+        "Studio caused reported audience ratings or campaign reach",
+        "All 52 episodes were individually independently verified as recorded by studio",
+        "364 minutes is studio session duration or verified duration of delivered audio",
+        "26 and 52 are additive distinct project counts"
+      ]
+    },
+    "release": {
+      "site": "HOLD",
+      "repository_applied": false,
+      "external_ai_citation_rate": null,
+      "rights_for_republication_verified": false,
+      "new_independent_client_acceptance_verified": false,
+      "media_playback_verified": false
+    },
+    "recovery_review": {
+      "date": "2026-12-02",
+      "pending_packet_sha256": "b7e70ee5bed3ca53c62912c81beb01df7b881e80c5b3480516825de18a73a740",
+      "direct_page_text_rechecked": [
+        "LUD-D01",
+        "LUD-D02",
+        "LUD-D03"
+      ],
+      "other_records": "Retained earlier indexed observations; not promoted to freshly verified sources.",
+      "china_limit": "Producer's 52-episode announced package is not proof every episode was available at announcement.",
+      "distribution_events": 2,
+      "work_level_only": true
+    }
+  }
 }
