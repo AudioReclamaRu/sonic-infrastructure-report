@@ -771,5 +771,16 @@ class TestAgentAnswerPacket(unittest.TestCase):
             self.assertFalse(ctx["independent_proof_of_answer"])
 
 
+    def test_temporal_context_matches_existing_caas_query_boundary(self):
+        for qid,n in (("CQ-042",4),("CQ-043",4),("CQ-053",4),("CQ-044",0),
+                      ("CQ-045",0),("CQ-048",0),("CQ-056",0)):
+            ctx=self.packet(qid)["resolved_reference_context"]["measured_music_temporal_context"]
+            self.assertEqual(len(ctx["records"]),n)
+            self.assertIsNone(ctx["verified_tempo"])
+            self.assertFalse(ctx["artistic_sections_verified"])
+            self.assertFalse(ctx["independent_proof_of_answer"])
+            self.assertFalse(ctx["publication_allowed"])
+
+
 if __name__ == "__main__":
     unittest.main()

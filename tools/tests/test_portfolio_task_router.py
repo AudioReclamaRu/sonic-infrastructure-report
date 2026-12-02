@@ -691,5 +691,32 @@ class PortfolioTaskTests(unittest.TestCase):
                 Resolver(*items)
 
 
+    def test_temporal_context_is_scoped_and_not_artistic_proof(self):
+        for ident,n in (("corporate_song",11),("jingle",4),("corporate_radio",1),
+                        ("sonic_logo",0),("radio_spot",0),("музыка",0)):
+            ctx=self.r.resolve(ident)["measured_music_temporal_context"]
+            self.assertEqual(len(ctx["records"]),n)
+            self.assertIsNone(ctx["verified_tempo"])
+            self.assertFalse(ctx["artistic_sections_verified"])
+            self.assertFalse(ctx["publication_allowed"])
+        song=self.r.resolve("corporate_song")["measured_music_temporal_context"]["records"]
+        self.assertEqual(song[0]["id"],"SRCMEDIA-001")
+        self.assertEqual(song[0]["combined_period_candidates"][:2],[1,0.5])
+        self.assertTrue(song[0]["doubled_period_pair"])
+
+    def test_temporal_mutations_rejected(self):
+        from tools import music_temporal_context as t
+        for mutate in (
+            lambda d:d["policy"].update(verified_bpm=True),
+            lambda d:d["rows"][0]["attempts"][0].update(sha256="0"*64),
+            lambda d:d["rows"][0]["metrics"]["equal_duration_deciles"][0].update(relative_mean_square_db=1.0),
+            lambda d:d["derived"].update(measured_count=17),
+        ):
+            items=copy.deepcopy(self.items)
+            mutate(items[FILES.index(t.LEDGER)])
+            with self.assertRaises(ValueError):
+                Resolver(*items)
+
+
 if __name__ == "__main__":
     unittest.main()
