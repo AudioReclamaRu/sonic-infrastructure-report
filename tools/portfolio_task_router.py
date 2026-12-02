@@ -299,6 +299,46 @@ class Resolver:
             live_verified=False, rights_verified=False, client_confirmed=False,
         ) for row in selected]
 
+    @staticmethod
+    def _work_distribution_context(d):
+        w = d["work_distribution_context"]
+        f, b, identity = w["format"], w["production_credit_boundary"], w["identity"]
+        records = index(w["records"])
+        expected = {
+            "LUD-D01": "https://twelvep.ae/projects/the-loodles",
+            "LUD-D02": "https://licensing-in-russia.com/news/multserialy-soyuzmultfilma-vyshli-na-krupneyshikh-platformakh-kitaya/",
+            "LUD-D03": "https://licensingrussia.ru/article/14834-multserialy-soiuzmultfilma-pokazhut-v-efire-odnogo-iz-glavnykh-detskikh-telekanalov-v-oae/",
+        }
+        if (w["scope"] != "WORK_IDENTITY_FORMAT_AND_DISTRIBUTION_NOT_STUDIO_DELIVERY_PROOF"
+                or identity["title_ru"] != d["project"]["title"]
+                or identity["international_catalog_title"] != "The Loodles"
+                or identity["historical_english_title"] != "Loodleville"
+                or len(records) != 8 or set(records) != {"LUD-D%02d" % i for i in range(1, 9)}
+                or any(records[k]["source_url"] != v or records[k]["read_state"] != "DIRECT_PAGE_TEXT_RETRIEVED" for k,v in expected.items())
+                or any(not x.get("limit") or not x.get("origin_group") for x in records.values())
+                or (f["catalog_episode_count"], f["nominal_minutes_per_episode"], f["nominal_programme_minutes"]) != (52,7,364)
+                or f["nominal_programme_minutes_not_recording_duration"] is not True
+                or f["catalog_version_discrepancy"]["reported_2024_market_package_episode_count"] != 26
+                or f["catalog_version_discrepancy"]["reconciled"] is not False
+                or b["owner_confirmed_character_voice_recording_episode_count"] != 52
+                or set(b) != {"owner_confirmed_character_voice_recording_episode_count", "independent_per_episode_studio_credit_verified",
+                    "foreign_language_recording_by_studio_verified", "english_recording_by_studio_verified",
+                    "distribution_by_studio_verified", "marketing_by_studio_verified", "source_frame_match_verified"}
+                or any(v is not False for k,v in b.items() if k != "owner_confirmed_character_voice_recording_episode_count")
+                or w["recovery_review"]["direct_page_text_rechecked"] != list(expected)
+                or w["recovery_review"]["work_level_only"] is not True
+                or w["recovery_review"]["distribution_events"] != 2):
+            raise ValueError("unsafe animation work distribution evidence")
+        # Only the three directly reviewed source cards enter the answer packet.
+        # Earlier indexed recognition/rating/campaign records remain in the ledger.
+        return {
+            "scope": w["scope"], "identity": identity, "format": f,
+            "source_records": [records[k] for k in expected],
+            "production_credit_boundary": b,
+            "reuse_policy": w["reuse_policy"], "distribution_events": 2,
+            "platform_playback_verified": False, "ready_to_publish": False,
+        }
+
     def _character_context(self, task):
         """Return attributed project evidence, not independent outcome or publication proof."""
         ident = task["id"]
@@ -392,6 +432,7 @@ class Resolver:
                 *[{"url": src[s]["url"], "origin": src[s]["origin_group"], "claim": src[s]["claim"]}
                   for s in ("LUD-S03", "LUD-S04")]],
             "credit_frame_status": frame["evidence_class"],
+            "work_distribution_context": self._work_distribution_context(d),
             "independently_verified_per_episode": False, "rights_verified": False,
             "independent_client_confirmed": False, "ready_to_publish": False,
             "scope_limit": task["limit"], "ledger": LOODLEVILLE,

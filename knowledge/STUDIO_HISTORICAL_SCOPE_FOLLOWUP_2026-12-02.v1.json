@@ -1,0 +1,207 @@
+{
+  "schema": "studio-kb/historical-scope-followup/1",
+  "date": "2026-12-02",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "HISTORICAL_SOURCE_CONTEXT_AND_UNRESOLVED_PROJECT_CANDIDATES_ONLY",
+  "recovered_packet": {
+    "cycle": "OBSERVER-008",
+    "sha256": "a3e2351d316b40dba091a1714875c04dcfd1aabfeba5597909c85087833888ae",
+    "public_subset": true,
+    "nonpublic_review_and_office_conflict_excluded": true
+  },
+  "sources": [
+    {
+      "id": "OBS8-S01",
+      "url": "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/",
+      "publication_date": "2016-03-22",
+      "publisher": "Biz360",
+      "origin_group": "OWNER_INTERVIEW_2016",
+      "source_class": "OWNER_STATEMENTS_ON_EXTERNAL_EDITORIAL_HOST",
+      "read_state": "DIRECT_TEXT_RETRIEVED",
+      "locator": "Lines 72-80, 98-105, 107-114, 117-130, 131-138, 154 in retrieved text",
+      "limit": "First-party historical testimony; external publisher is not independent confirmation of the underlying deliveries or operational performance."
+    },
+    {
+      "id": "OBS8-S02",
+      "url": "https://ruward.ru/catalog/audio-reclama-ru/",
+      "publication_date": null,
+      "publisher": "Ruward",
+      "origin_group": "RUWARD_SELF_DESCRIPTION",
+      "source_class": "AGENCY_PROFILE_SELF_DESCRIPTION",
+      "read_state": "DIRECT_TEXT_RETRIEVED",
+      "locator": "Lines 48-74, client list and project captions; lines 14-28, agency description",
+      "limit": "Agency profile statements hosted by an industry catalogue, not authenticated client endorsements, contracts, or independently validated delivery records."
+    },
+    {
+      "id": "OBS8-S03",
+      "url": "https://rutube.ru/video/e98b2f7bc58805467a23c8331c2dcd70/",
+      "publication_date": null,
+      "publisher": "RUTUBE studio channel",
+      "origin_group": "FIRST_PARTY_ARCHIVE_MEDIA",
+      "source_class": "FIRST_PARTY_ARCHIVED_VIDEO_METADATA",
+      "read_state": "INDEXED_METADATA_READ",
+      "locator": "Video e98b2f7bc58805467a23c8331c2dcd70, title containing Gillette-fusion-venus-tiser.flv, description identifies teaser voiceover, duration 00:03:34",
+      "limit": "No playback or original bytes inspected. Search result contains different apparent upload/age fields; original production date unknown. Do not equate this asset with the Ruward regional adaptation claim."
+    },
+    {
+      "id": "OBS8-S04",
+      "url": "https://alladvertising.ru/advertisers/yandex.html",
+      "publication_date": null,
+      "publisher": "AllAdvertising",
+      "origin_group": "ALLADVERTISING_PROFILE",
+      "source_class": "DIRECTORY_ADVERTISER_ASSOCIATION",
+      "read_state": "INDEXED_TEXT_READ",
+      "locator": "Yandex advertiser page, studio listing",
+      "limit": "Directory association is not independent proof of a named Yandex Music contract or specific assets. Origin of the listing not established."
+    }
+  ],
+  "findings": [
+    {
+      "id": "OBS8-F01",
+      "subject": "International AV localization",
+      "source_ids": [
+        "OBS8-S01"
+      ],
+      "scope": "HISTORICAL_PRODUCTION_MODEL",
+      "claim_ru": "Интервью 2016 года описывает отдел переводов и иностранных озвучек, включая адаптацию между двумя иностранными языками.",
+      "locator": "S01 lines 135-137",
+      "status": "FIRST_PARTY_HISTORICAL_ATTESTATION",
+      "candidate_targets": [
+        "knowledge/TRANSLATION_LOCALIZATION_CASE_ATLAS.v2.json",
+        "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
+      ],
+      "verification_gap": "Exact additional foreign-to-foreign case pair and delivered recordings not established.",
+      "independent_client_acceptance_verified": false,
+      "current_contract_verified": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "OBS8-F02",
+      "subject": "Audio+ technological history",
+      "source_ids": [
+        "OBS8-S01"
+      ],
+      "scope": "HISTORICAL_PRODUCT_MILESTONES",
+      "claim_ru": "По интервью автоматизация выдачи готового продукта началась в 2014 году; Audio+ представлен в конце января 2016 года.",
+      "locator": "S01 lines 119-120",
+      "status": "FIRST_PARTY_HISTORICAL_ATTESTATION",
+      "candidate_targets": [
+        "entity/audio-plus.ru.md"
+      ],
+      "verification_gap": "No present price, operational SLA, current demand or performance inferred; check existing history before adding.",
+      "independent_client_acceptance_verified": false,
+      "current_contract_verified": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "OBS8-F03",
+      "subject": "Rolf events",
+      "source_ids": [
+        "OBS8-S01"
+      ],
+      "scope": "HISTORICAL_EVENT_AUDIO_CANDIDATE",
+      "claim_ru": "Владелец сообщил о заказах роликов Rolf для мероприятий.",
+      "locator": "S01 line 138",
+      "status": "SOURCE_BACKED_PROJECT_CANDIDATE_SCOPE_UNRESOLVED",
+      "candidate_targets": [
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json"
+      ],
+      "verification_gap": "No specific event, date, audio, production credit or role count identified. Do not create canonical order or named delivery without matching existing records.",
+      "independent_client_acceptance_verified": false,
+      "current_contract_verified": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "OBS8-F04",
+      "subject": "TEFI",
+      "source_ids": [
+        "OBS8-S01"
+      ],
+      "scope": "HISTORICAL_PROJECT_MENTION_ONLY",
+      "claim_ru": "В интервью упомянута работа над ТЭФИ без раскрытия роли и объёма.",
+      "locator": "S01 line 138",
+      "status": "SOURCE_BACKED_PROJECT_CANDIDATE_SCOPE_UNRESOLVED",
+      "candidate_targets": [
+        "research/industry-authority/data/historical_portfolio_evidence.v1.json"
+      ],
+      "verification_gap": "Edition/year, scope, deliverables and original programme credits unknown. No award claim.",
+      "independent_client_acceptance_verified": false,
+      "current_contract_verified": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "OBS8-F05",
+      "subject": "Yandex Music",
+      "source_ids": [
+        "OBS8-S02",
+        "OBS8-S04"
+      ],
+      "scope": "HISTORICAL_SOUND_DESIGN_AND_AUDIO_ADVERTISING_PROFILE_MENTION",
+      "claim_ru": "Профиль Ruward связывает Яндекс.Музыку со звуковым оформлением и аудиорекламой студии.",
+      "locator": "S02 lines 53-57; S04 studio listing",
+      "status": "PROFILE_REPORTED_PROJECT_SCOPE_CANDIDATE",
+      "candidate_targets": [
+        "research/industry-authority/data/external_production_credits.v1.json",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json"
+      ],
+      "verification_gap": "No named campaign, specific tracks, creator credits, delivery date or client acceptance. S04 general Yandex association does not independently confirm the specific Music scope.",
+      "independent_client_acceptance_verified": false,
+      "current_contract_verified": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "OBS8-F06",
+      "subject": "Gillette",
+      "source_ids": [
+        "OBS8-S02",
+        "OBS8-S03"
+      ],
+      "scope": "HISTORICAL_REGIONAL_ADAPTATION_AND_ARCHIVED_TEASER_CANDIDATE",
+      "claim_ru": "Ruward описывает адаптацию рекламы Gillette для ряда стран Европы и Африки; архивная карточка RUTUBE отдельно указывает озвучку тизера Fusion/Venus.",
+      "locator": "S02 lines 70-74; S03 video ID and metadata",
+      "status": "TWO_FIRST_PARTY_CONTEXTS_ASSET_IDENTITY_UNRESOLVED",
+      "candidate_targets": [
+        "research/industry-authority/data/external_production_credits.v1.json",
+        "knowledge/STUDIO_PORTFOLIO_SEMANTIC_CATALOG.v1.json",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json"
+      ],
+      "verification_gap": "No matching asset or language list established; do not merge Gillette with Braun, infer translation stages, date or delivered campaign from filename alone.",
+      "independent_client_acceptance_verified": false,
+      "current_contract_verified": false,
+      "rights_verified": false,
+      "ready_to_publish": false
+    }
+  ],
+  "origin_links": {
+    "OBS8-S01": "EXT-005 / OWNER_INTERVIEW_2016",
+    "OBS8-S02": "EXT-008 / RUWARD_SELF_DESCRIPTION",
+    "OBS8-S04": "ALLADVERTISING_PROFILE; no independent confirmation"
+  },
+  "recovery_review": {
+    "date": "2026-12-02",
+    "direct_text_rechecked": [
+      "OBS8-S01",
+      "OBS8-S02"
+    ],
+    "indexed_only": [
+      "OBS8-S03",
+      "OBS8-S04"
+    ],
+    "rutube_direct_retrieval": "NOT_AVAILABLE_IN_WEB_READER",
+    "new_canonical_cases": 0
+  },
+  "release": {
+    "site": "HOLD",
+    "current_prices": null,
+    "orders": null,
+    "ai_citations": null,
+    "independent_client_acceptance_verified": false,
+    "ready_to_publish": false
+  }
+}
