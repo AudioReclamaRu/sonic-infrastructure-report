@@ -14,7 +14,7 @@ site: https://audio.plus/
 
 | Файл | Содержание | Статус |
 |---|---|---|
-| [llms.txt](llms.txt) | Live-снимок 26.11.2026, навигация по Audio+ и условия обнаружения публичного архива | UPDATED 2026-11-26 — архивный `public=true` требует проверки из-за checkbox по умолчанию |
+| [llms.txt](llms.txt) | Датированный снимок 26.11.2026, выбор продуктового или профессионального маршрута, границы автоматизации и согласия на публикацию | REVIEW-ONLY — обновление 02.12.2026; клиентский архив HOLD, текущие коммерческие условия не подтверждены |
 | [robots.txt](robots.txt) | Search/retrieval agents may crawl public demos; client-media remains excluded from every group | REVIEW-ONLY — owner states NDA files are independently protected; robots is not ACL |
 | [sitemap.xml](sitemap.xml) | Две URL-записи: главная страница и публичная страница оферты | REVIEW-ONLY — две записи были отмечены как HTTP 200 в аудите 2026-11-22; свежий live GET не подтверждён |
 
