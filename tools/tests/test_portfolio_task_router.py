@@ -612,5 +612,31 @@ class PortfolioTaskTests(unittest.TestCase):
                 Resolver(*items)
 
 
+    def test_spatial_candidate_remains_mixture_context(self):
+        for ident in ("jingle","sonic_logo","corporate_song","corporate_radio","radio_spot","музыка"):
+            ctx=self.r.resolve(ident)["measured_music_spatial_context"]
+            self.assertEqual(ctx["observation"] is not None,ident=="jingle")
+            self.assertIsNone(ctx["lead_melody_relation"])
+            self.assertFalse(ctx["source_separation_verified"])
+        ctx=self.r.resolve("jingle")["measured_music_spatial_context"]
+        self.assertEqual(ctx["observation"]["derived"]["screen_candidates"],1)
+        self.assertEqual(ctx["observation"]["derived"]["highest_candidate"]["score"],0.912307)
+
+    def test_spatial_promotions_rejected(self):
+        from tools import music_spatial_context as s
+        mutations=[
+            lambda d:d["policy"].update(lead_melody_relation="SAME"),
+            lambda d:d["report"]["policy"].update(source_separation_verified=True),
+            lambda d:d["report"]["inputs"][0].update(observed_sha256="0"*64),
+            lambda d:d["report"]["pairs"][0]["best"].update(score=1.0),
+            lambda d:d["benchmark"]["groups"][0].update(candidates=4),
+        ]
+        for change in mutations:
+            items=copy.deepcopy(self.items)
+            change(items[FILES.index(s.LEDGER)])
+            with self.assertRaises(ValueError):
+                Resolver(*items)
+
+
 if __name__ == "__main__":
     unittest.main()
