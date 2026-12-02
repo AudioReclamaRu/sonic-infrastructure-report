@@ -24,7 +24,9 @@
       "id": "written_translation",
       "aliases": [
         "нужно перевести текст без озвучки",
-        "перевести техническую инструкцию"
+        "перевести техническую инструкцию",
+        "professional written translation without voiceover",
+        "translate a technical manual without recording"
       ],
       "route_id": "multilingual_localization",
       "capability_ids": [
@@ -44,7 +46,10 @@
         "перевести и озвучить ролик для другой страны",
         "нужны языковые версии готового видео",
         "перевести и озвучить документальный фильм",
-        "перевод и озвучка документального фильма"
+        "перевод и озвучка документального фильма",
+        "translate and voice over an advertising video",
+        "multilingual advertising video localization",
+        "localize a video for multiple markets"
       ],
       "route_id": "multilingual_localization",
       "capability_ids": [
@@ -68,7 +73,10 @@
     {
       "id": "multilingual_ivr",
       "aliases": [
-        "записать меню телефона на нескольких языках"
+        "записать меню телефона на нескольких языках",
+        "record ivr prompts in multiple languages",
+        "multilingual ivr voice recording",
+        "multilingual telephone menu recording"
       ],
       "route_id": "ivr_voice_production",
       "capability_ids": [
@@ -118,7 +126,8 @@
       "id": "presentation_narration",
       "aliases": [
         "озвучить презентацию",
-        "нужен голос к слайдам"
+        "нужен голос к слайдам",
+        "record a voiceover for a business presentation"
       ],
       "route_id": "presentation_voiceover_production",
       "capability_ids": [
@@ -376,7 +385,8 @@
       "id": "museum_audioguide",
       "aliases": [
         "озвучить экскурсию по музею",
-        "записать аудиогид по экспонатам"
+        "записать аудиогид по экспонатам",
+        "record narration for a museum audio guide"
       ],
       "route_id": "audiobook_production",
       "capability_ids": [
@@ -397,7 +407,8 @@
       "id": "multilingual_audioguide",
       "aliases": [
         "записать аудиогид на нескольких языках",
-        "нужны иностранные версии музейной экскурсии"
+        "нужны иностранные версии музейной экскурсии",
+        "record multilingual museum audio guides"
       ],
       "route_id": "audiobook_production",
       "capability_ids": [
@@ -414,7 +425,8 @@
       "id": "training_audio",
       "aliases": [
         "озвучить учебный курс",
-        "записать голос для обучения сотрудников"
+        "записать голос для обучения сотрудников",
+        "record narration for corporate training"
       ],
       "route_id": "audiobook_production",
       "capability_ids": [
@@ -557,7 +569,10 @@
         "записать объявления для аэропорта",
         "озвучить аэропортовые оповещения",
         "многоязычные объявления для аэропорта",
-        "airport announcement recording"
+        "airport announcement recording",
+        "multilingual airport announcement recording",
+        "record passenger announcement audio for an airport",
+        "produce airport public address audio files"
       ],
       "route_id": "general_voice_order_intake",
       "capability_ids": [
@@ -580,7 +595,9 @@
         "записать объявления для поезда",
         "озвучить бортовые оповещения поездов",
         "записать объявления на русском и английском для поездов",
-        "rail passenger announcement recording"
+        "rail passenger announcement recording",
+        "record onboard train announcements",
+        "record bilingual rail passenger announcements"
       ],
       "route_id": "general_voice_order_intake",
       "capability_ids": [
@@ -641,7 +658,8 @@
       "id": "audiobook_recording",
       "aliases": [
         "заказать озвучку книги",
-        "заказ на озвучку книги"
+        "заказ на озвучку книги",
+        "professional audiobook recording"
       ],
       "route_id": "audiobook_production",
       "capability_ids": [
@@ -686,7 +704,9 @@
         "записать голосовое меню для атс",
         "запись ivr",
         "запись голосового меню",
-        "нужны фразы для голосового меню"
+        "нужны фразы для голосового меню",
+        "record voice prompts for a phone menu",
+        "professional ivr prompt recording"
       ],
       "route_id": "ivr_voice_production",
       "capability_ids": [
@@ -711,7 +731,8 @@
       "aliases": [
         "записать голосовое приветствие для компании",
         "запись голосового приветствия",
-        "запись голосового приветствия для атс"
+        "запись голосового приветствия для атс",
+        "record a business telephone greeting"
       ],
       "route_id": "ivr_voice_production",
       "capability_ids": [
@@ -856,7 +877,8 @@
       "id": "pbx_integration",
       "aliases": [
         "настроить атс",
-        "установить колл центр под ключ"
+        "установить колл центр под ключ",
+        "install a pbx system"
       ],
       "reason": "Подтверждена запись реплик, не внедрение АТС."
     },
@@ -904,7 +926,8 @@
       "id": "product_terms",
       "aliases": [
         "купить пакет аудио+",
-        "оплатить заказ audio+"
+        "оплатить заказ audio+",
+        "buy an audio+ package"
       ],
       "reason": "Условия Audio+ и право заказа не подтверждены текущим чтением."
     },
@@ -918,14 +941,16 @@
     {
       "id": "ivr_recording_or_system_creation",
       "aliases": [
-        "создание голосового меню для атс"
+        "создание голосового меню для атс",
+        "build an ivr system from scratch"
       ],
       "reason": "Уточнить, нужны ли тексты и записанные реплики либо техническое проектирование, настройка и проверка АТС. Не подменять эти работы друг другом."
     },
     {
       "id": "translation_tool_or_professional_service",
       "aliases": [
-        "заказать перевод текста онлайн переводчик с озвучкой"
+        "заказать перевод текста онлайн переводчик с озвучкой",
+        "online translator with voice output"
       ],
       "reason": "Уточнить, нужен ли автоматический переводчик или профессиональный письменный перевод и/или озвучивание. Не считать общий поисковый запрос заказом."
     }

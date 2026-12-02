@@ -37,6 +37,9 @@ SECTOR_FILTERS = {
     "pharma": {"Фарма"}, "industry": {"Industry"},
 }
 NO_ORDER = {"airport", "rail", "streaming", "smb_product"}
+# A general brief is not a dedicated service checkout or proof of installation.
+BRIEF_INTAKE_TASKS = {"airport_announcements": "airport_announcements",
+                      "rail_messages": "rail_announcements"}
 
 def read(root, rel):
     return json.loads((root / rel).read_text(encoding="utf-8"))
@@ -111,6 +114,21 @@ class Bridge:
             tid = a.get("task_id")
             if tid is not None and (tid not in self.tasks or self.tasks[tid]["route_id"] != rid):
                 raise ValueError("task route mismatch")
+            brief_task = a.get("brief_intake_task_id")
+            if brief_task != BRIEF_INTAKE_TASKS.get(a["id"]):
+                raise ValueError("brief intake link drift")
+            if brief_task is not None:
+                task = self.tasks.get(brief_task, {})
+                intake = self.routes.get(task.get("route_id"), {})
+                if (rid is not None or tid is not None
+                        or sector not in {"airport", "rail"}
+                        or task.get("route_id") != "general_voice_order_intake"
+                        or intake.get("route_kind") != "general_intake"
+                        or intake.get("audience_class") != "general_intake"
+                        or intake.get("destination_url") != "https://www.audio-reclama.ru/online-zakaz.html"
+                        or task.get("case_ids") != a["case_ids"]
+                        or not capset.issubset(task.get("capability_ids", []))):
+                    raise ValueError("unsafe brief intake")
             proof = a.get("case_reference_route_id")
             if proof is not None and (rid is not None or sector != "airport"
                     or self.routes.get(proof, {}).get("route_kind") != "case_reference"):
@@ -173,13 +191,22 @@ class Bridge:
                            for a in self.lanes.values() if a["sector_id"] == ident])
 
     def lane(self, ident):
-        out = {"policy": dict(POLICY), "route": None, "proof_reference": None, "objects": [], "cases": []}
+        out = {"policy": dict(POLICY), "route": None, "proof_reference": None, "brief_intake": None, "objects": [], "cases": []}
         a = self.lanes.get(ident)
         if a is None:
             return dict(out, status="HOLD_UNKNOWN_DELIVERABLE")
         rid, proof = a["route_id"], a["case_reference_route_id"]
+        brief_task = a.get("brief_intake_task_id")
+        brief = None
+        if brief_task is not None:
+            task = self.tasks[brief_task]
+            route = self.routes[task["route_id"]]
+            brief = {"task_id": brief_task, "id": route["id"],
+                     "url": route["destination_url"], "scope_note": route["scope_note"],
+                     "status": "GENERAL_BRIEF_SCOPE_REVIEW_REQUIRED",
+                     "not_dedicated_checkout": True, "live_verified": False}
         # Never choose a route merely from the industry name or a logo.
-        return dict(out, status=a["route_status"], lane=a,
+        return dict(out, status=a["route_status"], lane=a, brief_intake=brief,
                     route={"id": rid, "url": self.routes[rid]["destination_url"],
                            "scope_note": self.routes[rid]["scope_note"], "live_verified": False}
                     if rid else None,

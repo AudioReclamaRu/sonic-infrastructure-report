@@ -27,6 +27,55 @@ class PortfolioTaskTests(unittest.TestCase):
                 self.assertIsNone(result["route"])
                 self.assertEqual(result["cases"], [])
 
+    def test_international_buyer_phrases_use_existing_scope(self):
+        for phrase, task_id, route in (
+            ("professional written translation without voiceover", "written_translation", "multilingual_localization"),
+            ("translate a technical manual without recording", "written_translation", "multilingual_localization"),
+            ("translate and voice over an advertising video", "localized_video", "multilingual_localization"),
+            ("multilingual advertising video localization", "localized_video", "multilingual_localization"),
+            ("localize a video for multiple markets", "localized_video", "multilingual_localization"),
+            ("record ivr prompts in multiple languages", "multilingual_ivr", "ivr_voice_production"),
+            ("multilingual ivr voice recording", "multilingual_ivr", "ivr_voice_production"),
+            ("multilingual telephone menu recording", "multilingual_ivr", "ivr_voice_production"),
+            ("record voice prompts for a phone menu", "ivr_menu_recording", "ivr_voice_production"),
+            ("professional ivr prompt recording", "ivr_menu_recording", "ivr_voice_production"),
+            ("record a business telephone greeting", "telephone_greeting_recording", "ivr_voice_production"),
+            ("multilingual airport announcement recording", "airport_announcements", "general_voice_order_intake"),
+            ("record passenger announcement audio for an airport", "airport_announcements", "general_voice_order_intake"),
+            ("produce airport public address audio files", "airport_announcements", "general_voice_order_intake"),
+            ("record onboard train announcements", "rail_announcements", "general_voice_order_intake"),
+            ("record bilingual rail passenger announcements", "rail_announcements", "general_voice_order_intake"),
+            ("professional audiobook recording", "audiobook_recording", "audiobook_production"),
+            ("record a voiceover for a business presentation", "presentation_narration", "presentation_voiceover_production"),
+            ("record narration for a museum audio guide", "museum_audioguide", "audiobook_production"),
+            ("record multilingual museum audio guides", "multilingual_audioguide", "audiobook_production"),
+            ("record narration for corporate training", "training_audio", "audiobook_production"),
+        ):
+            with self.subTest(phrase=phrase):
+                result = self.r.resolve(phrase)
+                self.assertEqual(result["task_id"], task_id)
+                self.assertEqual(result["route"]["id"], route)
+                self.assertFalse(result["route"]["live_verified"])
+                self.assertFalse(result["policy"]["commercial_terms_verified"])
+                self.assertFalse(result["policy"]["ready_to_publish"])
+                self.assertEqual(result["measured_search_observations"], [])
+
+    def test_international_nonproduction_or_ambiguous_intents_hold(self):
+        for phrase in (
+            "install a pbx system",
+            "build an ivr system from scratch",
+            "online translator with voice output",
+            "buy an audio+ package",
+            "install an airport public address system",
+            "install onboard train announcement hardware",
+            "record airport announcements and install pa hardware",
+            "translate a technical manual and build an app",
+        ):
+            with self.subTest(phrase=phrase):
+                result = self.r.resolve(phrase)
+                self.assertIsNone(result["route"])
+                self.assertEqual(result["cases"], [])
+
     def test_unknown_or_mixed(self):
         for value in ["", "неизвестное задание", "озвучить презентацию и установить атс"]:
             self.assertEqual(self.r.resolve(value)["status"], "HOLD_UNMAPPED_OR_MIXED")

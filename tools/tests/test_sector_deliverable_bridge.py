@@ -38,6 +38,38 @@ class SectorBridgeTests(unittest.TestCase):
         self.assertIsNone(airport["route"])
         self.assertTrue(airport["proof_reference"]["not_an_order_route"])
         self.assertIsNone(self.b.lane("rail_messages")["route"])
+        for ident, task_id in (("airport_announcements", "airport_announcements"),
+                               ("rail_messages", "rail_announcements")):
+            packet = self.b.lane(ident)
+            brief = packet["brief_intake"]
+            self.assertEqual(brief["task_id"], task_id)
+            self.assertEqual(brief["id"], "general_voice_order_intake")
+            self.assertEqual(brief["url"], "https://www.audio-reclama.ru/online-zakaz.html")
+            self.assertTrue(brief["not_dedicated_checkout"])
+            self.assertFalse(brief["live_verified"])
+            self.assertFalse(packet["policy"]["ready_to_publish"])
+        self.assertIsNone(self.b.lane("smb_separate_product")["brief_intake"])
+        self.assertIsNone(self.b.lane("bank_ivr")["brief_intake"])
+        self.assertIsNone(self.b.lane("unknown")["brief_intake"])
+        self.assertNotIn("brief_intake", self.b.sector("airport"))
+
+    def test_brief_intake_wrong_or_missing_link_rejected(self):
+        for lane, task_id in (("airport_announcements", "rail_announcements"),
+                              ("airport_announcements", None),
+                              ("bank_ivr", "airport_announcements"),
+                              ("smb_separate_product", "airport_announcements")):
+            data = copy.deepcopy(self.data)
+            next(a for a in data["lanes"] if a["id"] == lane)["brief_intake_task_id"] = task_id
+            with self.subTest(lane=lane, task=task_id):
+                with self.assertRaisesRegex(ValueError, "brief intake link drift"):
+                    self.modified(data)
+
+    def test_brief_intake_cannot_be_redirected_to_product(self):
+        refs = copy.deepcopy(self.refs)
+        route = next(r for r in refs[4]["routes"] if r["id"] == "general_voice_order_intake")
+        route["destination_url"] = "https://audio.plus/"
+        with self.assertRaisesRegex(ValueError, "unsafe brief intake"):
+            Bridge(self.data, self.catalog, *refs, self.historical)
 
     def test_pharma_translation_not_proven_by_ads(self):
         self.assertEqual(len(self.b.lane("pharma_ad")["objects"]), 4)

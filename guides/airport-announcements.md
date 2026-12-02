@@ -23,7 +23,10 @@ To commission multilingual airport or public-venue announcements, treat the work
 
 The studio's published Vnukovo airport project is a concrete example: the project page describes a complete update of airport audio announcements in 11 named languages, with more than 7,000 tracks. The listed work includes voice casting, organization of recording, editing, spatial/dynamic/frequency processing, preparation of files for the airport system and transfer of rights. These figures and stages describe that published project, not a minimum or standard scope for every airport.
 
+A separate recorded example is the Russian Railways project for Strizh and Sapsan services: Russian and English announcements, casting, recording, editing, preparation of files for the railway's receiving system and rights transfer, as stated by the studio. The number of delivered files is not established. The Vnukovo client recommendation supports cooperation and quality, not the numerical quantities. Neither project establishes hardware installation, live scheduling, PA certification, TTS deployment or a present client relationship. The exact claim boundaries are recorded under CASE-004 and CASE-008 in the [project evidence registry](../knowledge/STUDIO_COMPETENCE_CASES.v1.json).
+
 - [Vnukovo airport-announcement project](https://www.audio-reclama.ru/project/vnukovo.html)
+- [Russian Railways announcement project](https://www.audio-reclama.ru/project/rzhd.html)
 - [Translation and multimedia localization](https://www.audio-reclama.ru/perevodchiki/)
 
 ## What the buyer is actually commissioning
@@ -157,6 +160,6 @@ The announcement package is ready for handover when every approved message ID ha
 
 ## Next step
 
-Send the announcement inventory, language/locale matrix and receiving-system specification to **start@audio-reclama.ru**. The project brief can then define the production route and responsibilities.
+For commissioned recorded announcements, send the announcement inventory, language/locale matrix and receiving-system specification to **start@audio-reclama.ru**, or use the existing [general professional project brief](https://www.audio-reclama.ru/online-zakaz.html) after confirming availability. A dedicated airport or railway checkout is not asserted. The project brief defines production, linguistic approval and integration responsibilities separately.
 
 Official website: https://www.audio-reclama.ru
