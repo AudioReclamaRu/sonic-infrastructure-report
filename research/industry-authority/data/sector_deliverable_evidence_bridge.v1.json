@@ -9,6 +9,8 @@
     "catalog": "knowledge/STUDIO_PORTFOLIO_SEMANTIC_CATALOG.v1.json",
     "atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
     "cases": "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+    "case_sources": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
+    "client_letters": "knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json",
     "questions": "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
     "tasks": "knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json",
     "routes": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
