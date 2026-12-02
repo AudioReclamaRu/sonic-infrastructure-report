@@ -664,5 +664,59 @@ class PortfolioTaskTests(unittest.TestCase):
                 Resolver(*items)
 
 
+    def test_register_diagnostic_only_for_caas_jingle(self):
+        for ident in ("jingle","sonic_logo","corporate_song","corporate_radio","radio_spot","музыка"):
+            ctx=self.r.resolve(ident)["measured_music_register_context"]
+            self.assertEqual(ctx["observation"] is not None,ident=="jingle")
+            self.assertIsNone(ctx["lead_melody_relation"])
+            self.assertFalse(ctx["common_accompaniment_verified"])
+        d=self.r.resolve("jingle")["measured_music_register_context"]["observation"]["derived"]
+        self.assertEqual(d["mono_low_margin"],0.00049)
+        self.assertEqual(d["center_mid_score"],-0.056761)
+        self.assertIsNone(d["center_mid_cyclic_q95"])
+
+    def test_register_result_cannot_be_promoted(self):
+        from tools import music_register_context as q
+        mutations=[
+            lambda d:d["policy"].update(common_accompaniment_verified=True),
+            lambda d:d["derived"].update(lead_melody_relation="DIFFERENT"),
+            lambda d:d["report"]["inputs"][0].update(observed_sha256="0"*64),
+            lambda d:d["report"]["parameters"]["alignment"].update(b_start=9.0),
+            lambda d:d["report"]["views"][1]["bands"][1].update(mean_centered_cosine=1.0),
+        ]
+        for change in mutations:
+            items=copy.deepcopy(self.items)
+            change(items[FILES.index(q.LEDGER)])
+            with self.assertRaises(ValueError):
+                Resolver(*items)
+
+
+    def test_temporal_context_is_scoped_and_not_artistic_proof(self):
+        for ident,n in (("corporate_song",11),("jingle",4),("corporate_radio",1),
+                        ("sonic_logo",0),("radio_spot",0),("музыка",0)):
+            ctx=self.r.resolve(ident)["measured_music_temporal_context"]
+            self.assertEqual(len(ctx["records"]),n)
+            self.assertIsNone(ctx["verified_tempo"])
+            self.assertFalse(ctx["artistic_sections_verified"])
+            self.assertFalse(ctx["publication_allowed"])
+        song=self.r.resolve("corporate_song")["measured_music_temporal_context"]["records"]
+        self.assertEqual(song[0]["id"],"SRCMEDIA-001")
+        self.assertEqual(song[0]["combined_period_candidates"][:2],[1,0.5])
+        self.assertTrue(song[0]["doubled_period_pair"])
+
+    def test_temporal_mutations_rejected(self):
+        from tools import music_temporal_context as t
+        for mutate in (
+            lambda d:d["policy"].update(verified_bpm=True),
+            lambda d:d["rows"][0]["attempts"][0].update(sha256="0"*64),
+            lambda d:d["rows"][0]["metrics"]["equal_duration_deciles"][0].update(relative_mean_square_db=1.0),
+            lambda d:d["derived"].update(measured_count=17),
+        ):
+            items=copy.deepcopy(self.items)
+            mutate(items[FILES.index(t.LEDGER)])
+            with self.assertRaises(ValueError):
+                Resolver(*items)
+
+
 if __name__ == "__main__":
     unittest.main()
