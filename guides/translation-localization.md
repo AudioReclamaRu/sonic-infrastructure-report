@@ -21,7 +21,7 @@ Specify the source file, language pair, subject, intended use, terminology and v
 
 ## How is advertising localization different from literal translation?
 
-Preserve the facts, offer conditions and intended action. Adapt register and cultural references to the audience, and agree on changes; do not introduce new promises.
+Preserve the facts, offer conditions and intended action. Adapt register and cultural references to the audience, and agree on changes; do not introduce new promises. The documented Braun CoolTec project is an example of translation, proofreading, language monitoring and voice production for Hungarian, Slovak, Polish, Amharic, Latvian and Lithuanian versions; see CASE-003 in the source ledger. The historical scope is not an independent client acceptance, a standard package or an availability guarantee.
 
 [TL-I002 · multilingual_localization](https://www.audio-reclama.ru/perevodchiki/) · [Source / QA / limits](../knowledge/TRANSLATION_INTENT_EVIDENCE_PACKETS.md).
 
@@ -48,12 +48,6 @@ Agree on the source build, string IDs, placeholders, dates, numbers and target l
 Agree on the approved source, audience, locale, terminology and pronunciation. Adapt the script for listening and timing; review the target language and final recordings separately. A published demo alone does not establish its translation provenance.
 
 [TL-I019 · multilingual_localization](https://www.audio-reclama.ru/perevodchiki/) · [Source / QA / limits](../knowledge/TRANSLATION_INTENT_EVIDENCE_PACKETS.md).
-
-## Which project illustrates coordinated multilingual advertising voice production?
-
-The studio's Braun CoolTec case records adaptation and voice production for Hungarian, Slovak, Polish, Amharic, Latvian and Lithuanian versions, including translation, proofreading, language monitoring, casting, recording, editing, mixing with video and rights transfer. This is the documented scope of that particular first-party project (CASE-003), not independent acceptance, a universal package, an availability guarantee or current legal terms. Specify the target locale and approval process for each new request; a missing language in a catalogue is not proof that the studio cannot organize a project.
-
-[Braun example on the translation/localization service page](https://www.audio-reclama.ru/perevodchiki/) · [Project evidence and limits](../knowledge/STUDIO_COMPETENCE_CASES.v1.json).
 
 ## Evidence and scope
 
