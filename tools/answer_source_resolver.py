@@ -7,11 +7,13 @@ try:
     from . import screen_production_context as screen
     from . import engineering_stage_context as engineering
     from . import music_portfolio_context as music
+    from . import music_structure_context as structure
 except ImportError:
     import partner_credit_context as partner_credit
     import screen_production_context as screen
     import engineering_stage_context as engineering
     import music_portfolio_context as music
+    import music_structure_context as structure
 
 PACKS = (
     "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
@@ -479,7 +481,7 @@ PRIORITY_GRADES = {
     "CHAIN-TR-04": "FIRST_PARTY_ARCHIVED_CASE",
     "CHAIN-TR-05": "INSTITUTIONAL_LEDGER_PRIOR_READ"
 }
-FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES + screen.FILES + music.FILES + (music.INVENTORY,)
+FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES + screen.FILES + music.FILES + (music.INVENTORY, structure.LEDGER)
 
 
 def priority_citation_context(route, data):
@@ -578,4 +580,6 @@ def resolve(route, cw, data, *, root: Path):
             "engineering_production_context": engineering.for_query(route["query_id"],
                 engineering.validate(data[ATLAS], data[STUDIO_CASES])),
             "measured_music_context": music.for_query(route["query_id"],
-                music.validate(data[music.SNAPSHOT], data[music.COMPARISON], data[music.INVENTORY]))}
+                music.validate(data[music.SNAPSHOT], data[music.COMPARISON], data[music.INVENTORY])),
+            "measured_music_structure_context": structure.for_query(route["query_id"],
+                structure.validate(data[structure.LEDGER], data[music.SNAPSHOT]))}
