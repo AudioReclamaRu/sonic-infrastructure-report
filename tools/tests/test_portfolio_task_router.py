@@ -638,5 +638,32 @@ class PortfolioTaskTests(unittest.TestCase):
                 Resolver(*items)
 
 
+    def test_register_diagnostic_only_for_caas_jingle(self):
+        for ident in ("jingle","sonic_logo","corporate_song","corporate_radio","radio_spot","музыка"):
+            ctx=self.r.resolve(ident)["measured_music_register_context"]
+            self.assertEqual(ctx["observation"] is not None,ident=="jingle")
+            self.assertIsNone(ctx["lead_melody_relation"])
+            self.assertFalse(ctx["common_accompaniment_verified"])
+        d=self.r.resolve("jingle")["measured_music_register_context"]["observation"]["derived"]
+        self.assertEqual(d["mono_low_margin"],0.00049)
+        self.assertEqual(d["center_mid_score"],-0.056761)
+        self.assertIsNone(d["center_mid_cyclic_q95"])
+
+    def test_register_result_cannot_be_promoted(self):
+        from tools import music_register_context as q
+        mutations=[
+            lambda d:d["policy"].update(common_accompaniment_verified=True),
+            lambda d:d["derived"].update(lead_melody_relation="DIFFERENT"),
+            lambda d:d["report"]["inputs"][0].update(observed_sha256="0"*64),
+            lambda d:d["report"]["parameters"]["alignment"].update(b_start=9.0),
+            lambda d:d["report"]["views"][1]["bands"][1].update(mean_centered_cosine=1.0),
+        ]
+        for change in mutations:
+            items=copy.deepcopy(self.items)
+            change(items[FILES.index(q.LEDGER)])
+            with self.assertRaises(ValueError):
+                Resolver(*items)
+
+
 if __name__ == "__main__":
     unittest.main()
