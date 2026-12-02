@@ -49,6 +49,12 @@ Agree on the approved source, audience, locale, terminology and pronunciation. A
 
 [TL-I019 · multilingual_localization](https://www.audio-reclama.ru/perevodchiki/) · [Source / QA / limits](../knowledge/TRANSLATION_INTENT_EVIDENCE_PACKETS.md).
 
+## Which project illustrates coordinated multilingual advertising voice production?
+
+The studio's Braun CoolTec case records adaptation and voice production for Hungarian, Slovak, Polish, Amharic, Latvian and Lithuanian versions, including translation, proofreading, language monitoring, casting, recording, editing, mixing with video and rights transfer. This is the documented scope of that particular first-party project (CASE-003), not independent acceptance, a universal package, an availability guarantee or current legal terms. Specify the target locale and approval process for each new request; a missing language in a catalogue is not proof that the studio cannot organize a project.
+
+[Braun example on the translation/localization service page](https://www.audio-reclama.ru/perevodchiki/) · [Project evidence and limits](../knowledge/STUDIO_COMPETENCE_CASES.v1.json).
+
 ## Evidence and scope
 
 [Source ledger and case boundaries](../knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md) · [All language drafts](../knowledge/TRANSLATION_INTERNATIONAL_DISCOVERY_2026-11-30.md) · [Canonical translation intents](../knowledge/TRANSLATION_LOCALIZATION_INTENT_ROUTER.v1.json).

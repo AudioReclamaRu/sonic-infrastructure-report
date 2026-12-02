@@ -159,6 +159,7 @@
       "title": "Многоязычные объявления для терминала",
       "route_id": null,
       "task_id": null,
+      "brief_intake_task_id": "airport_announcements",
       "capability_ids": [
         "CAP-040",
         "CAP-033"
@@ -202,6 +203,7 @@
       "title": "Реплики для поездов и вокзалов",
       "route_id": null,
       "task_id": null,
+      "brief_intake_task_id": "rail_announcements",
       "capability_ids": [
         "CAP-041",
         "CAP-033"
