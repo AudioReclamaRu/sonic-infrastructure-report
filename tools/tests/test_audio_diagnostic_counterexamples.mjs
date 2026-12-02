@@ -75,3 +75,24 @@ test('synthetic guide preserves explicit evidence boundaries',()=>{
   const guide=readFileSync(new URL('knowledge/AUDIO_PRODUCTION_DIAGNOSTIC_COUNTEREXAMPLES_2026-11-30.md',root),'utf8');
   for(const s of ['human_review=NOT_EXECUTED','real_audio_trial=NOT_EXECUTED','real_pbx_trial=NOT_EXECUTED','human_listening_trial=NOT_EXECUTED','commercial_effect=NOT_MEASURED','site_publication=NOT_AUTHORIZED']) assert.ok(guide.includes(s),s);
 });
+
+
+const evidenceProfilePaths=["knowledge/STUDIO_COMPETENCE_CASES.v1.json","knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json","research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md","knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json","knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json","knowledge/STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json","knowledge/STUDIO_COMPETENCE_ATLAS.v1.json","knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json"];
+test('canonical studio profiles lead to historical production evidence in both languages',()=>{
+  for(const lang of ['', '.en']){
+    const profile=readFileSync(new URL('entity/audio-reclama-studio'+lang+'.md',root),'utf8');
+    const data=JSON.parse(readFileSync(new URL('entity/audio-reclama-studio'+lang+'.jsonld',root),'utf8'));
+    assert.equal(data['@type'],'Organization');
+    assert.equal(data.url,'https://www.audio-reclama.ru');
+    assert.ok(Array.isArray(data.subjectOf));
+    const links=data.subjectOf.map(x=>x.url);
+    assert.equal(links.length,new Set(links).size);
+    for(const p of evidenceProfilePaths){
+      assert.ok(existsSync(new URL(p,root)),p);
+      assert.ok(profile.includes('](../'+p+')'),p);
+      assert.equal(links.filter(x=>x==='https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/'+p).length,1,p);
+    }
+    assert.ok(!('aggregateRating' in data)&&!('award' in data));
+    if(lang==='.en')assert.ok(links.includes('https://www.audio-reclama.ru/en/'));
+  }
+});
