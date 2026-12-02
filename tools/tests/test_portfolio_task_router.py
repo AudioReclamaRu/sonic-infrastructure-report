@@ -586,5 +586,31 @@ class PortfolioTaskTests(unittest.TestCase):
         self.assertEqual(self.r.resolve("музыка")["measured_music_context"]["records"],[])
 
 
+    def test_structure_context_is_only_for_caas_jingle(self):
+        for ident in ("jingle","sonic_logo","corporate_song","corporate_radio","radio_spot","музыка"):
+            p=self.r.resolve(ident)
+            ctx=p["measured_music_structure_context"]
+            self.assertEqual(ctx["observation"] is not None,ident=="jingle")
+            self.assertIsNone(ctx["lead_melody_relation"])
+            self.assertIsNone(ctx["verified_tempo"])
+            self.assertFalse(ctx["publication_allowed"])
+        self.assertEqual(self.r.resolve("jingle")["measured_music_structure_context"]["observation"]["derived"]["screen_candidates"],0)
+
+    def test_structure_mutations_rejected(self):
+        from tools import music_structure_context as s
+        mutations=[
+            lambda d:d["policy"].update(same_lead_melody=False),
+            lambda d:d["report"]["inputs"][0].update(observed_sha256="0"*64),
+            lambda d:d["report"]["inputs"][0]["features"].update(tempo_verified=True),
+            lambda d:d["report"]["pairs"][0]["best"].update(score=1.0),
+            lambda d:d["synthetic_benchmarks"][3]["summaries"][1].update(candidates=0),
+        ]
+        for change in mutations:
+            items=copy.deepcopy(self.items)
+            change(items[FILES.index(s.LEDGER)])
+            with self.assertRaises(ValueError):
+                Resolver(*items)
+
+
 if __name__ == "__main__":
     unittest.main()
