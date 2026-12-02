@@ -11,6 +11,7 @@ try:
     from . import music_spatial_context as spatial
     from . import music_register_context as register
     from . import music_temporal_context as temporal
+    from . import music_recurrence_context as recurrence
 except ImportError:
     import partner_credit_context as partner_credit
     import screen_production_context as screen
@@ -20,6 +21,7 @@ except ImportError:
     import music_spatial_context as spatial
     import music_register_context as register
     import music_temporal_context as temporal
+    import music_recurrence_context as recurrence
 
 PACKS = (
     "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
@@ -487,7 +489,7 @@ PRIORITY_GRADES = {
     "CHAIN-TR-04": "FIRST_PARTY_ARCHIVED_CASE",
     "CHAIN-TR-05": "INSTITUTIONAL_LEDGER_PRIOR_READ"
 }
-FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES + screen.FILES + music.FILES + (music.INVENTORY, structure.LEDGER, spatial.LEDGER, register.LEDGER, temporal.LEDGER)
+FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES + screen.FILES + music.FILES + (music.INVENTORY, structure.LEDGER, spatial.LEDGER, register.LEDGER, temporal.LEDGER, recurrence.LEDGER)
 
 
 def priority_citation_context(route, data):
@@ -594,4 +596,6 @@ def resolve(route, cw, data, *, root: Path):
             "measured_music_register_context": register.for_query(route["query_id"],
                 register.validate(data[register.LEDGER],data[music.SNAPSHOT],data[spatial.LEDGER])),
             "measured_music_temporal_context": temporal.for_query(route["query_id"],
-                temporal.validate(data[temporal.LEDGER],data[music.SNAPSHOT]))}
+                temporal.validate(data[temporal.LEDGER],data[music.SNAPSHOT])),
+            "measured_music_recurrence_context": recurrence.for_query(route["query_id"],
+                recurrence.validate(data[recurrence.LEDGER],data[music.SNAPSHOT],data[temporal.LEDGER]))}
