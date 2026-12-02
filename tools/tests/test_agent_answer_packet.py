@@ -782,5 +782,24 @@ class TestAgentAnswerPacket(unittest.TestCase):
             self.assertFalse(ctx["publication_allowed"])
 
 
+    def test_recurrence_context_preserves_caas_insufficient_support(self):
+        for qid,n in (("CQ-042",4),("CQ-043",4),("CQ-053",4),("CQ-044",0),
+                      ("CQ-045",0),("CQ-048",0),("CQ-056",0)):
+            ctx=self.packet(qid)["resolved_reference_context"]["measured_music_recurrence_context"]
+            self.assertEqual(len(ctx["records"]),n)
+            self.assertTrue(all(x["status"]=="INSUFFICIENT_ELIGIBLE_WINDOWS" for x in ctx["records"]))
+            self.assertIsNone(ctx["descriptive_candidate_chain"])
+            self.assertFalse(ctx["musical_sections_verified"])
+            self.assertFalse(ctx["independent_proof_of_answer"])
+
+
+    def test_selected_song_waveform_not_routed_as_caas_evidence(self):
+        for qid in ("CQ-042","CQ-043","CQ-053","CQ-044","CQ-045","CQ-048","CQ-056"):
+            ctx=self.packet(qid)["resolved_reference_context"]["measured_music_recurrence_context"]["selected_waveform_followup"]
+            self.assertEqual(ctx["records"],[])
+            self.assertIsNone(ctx["source"])
+            self.assertFalse(ctx["different_recording_verified"])
+
+
 if __name__ == "__main__":
     unittest.main()

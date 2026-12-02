@@ -718,5 +718,59 @@ class PortfolioTaskTests(unittest.TestCase):
                 Resolver(*items)
 
 
+    def test_recurrence_context_is_scoped_and_not_section_proof(self):
+        for ident,n in (("corporate_song",11),("jingle",4),("corporate_radio",1),
+                        ("sonic_logo",0),("radio_spot",0),("музыка",0)):
+            ctx=self.r.resolve(ident)["measured_music_recurrence_context"]
+            self.assertEqual(len(ctx["records"]),n)
+            self.assertFalse(ctx["musical_sections_verified"])
+            self.assertFalse(ctx["verified_silence"])
+            self.assertFalse(ctx["publication_allowed"])
+            self.assertEqual(ctx["descriptive_candidate_chain"] is not None,ident=="corporate_song")
+        song=self.r.resolve("corporate_song")["measured_music_recurrence_context"]
+        self.assertEqual(song["descriptive_candidate_chain"]["span_s"],40)
+        self.assertEqual([x["candidate_count"] for x in song["records"][:2]],[8,13])
+        self.assertTrue(all(x["status"]=="INSUFFICIENT_ELIGIBLE_WINDOWS"
+                            for x in self.r.resolve("jingle")["measured_music_recurrence_context"]["records"]))
+
+    def test_recurrence_mutations_rejected(self):
+        from tools import music_recurrence_context as q
+        for mutate in (
+            lambda d:d["policy"].update(musical_sections_verified=True),
+            lambda d:d["rows"][0]["attempts"][0].update(sha256="0"*64),
+            lambda d:d["rows"][0]["metrics"].update(candidate_count=9),
+            lambda d:d["derived"]["contiguous_retained_candidate_chain"].update(span_s=80),
+        ):
+            items=copy.deepcopy(self.items)
+            mutate(items[FILES.index(q.LEDGER)])
+            with self.assertRaises(ValueError):
+                Resolver(*items)
+
+
+    def test_selected_waveform_followup_remains_inside_recurrence_scope(self):
+        for ident,n in (("corporate_song",2),("jingle",0),("corporate_radio",0),
+                        ("sonic_logo",0),("radio_spot",0),("музыка",0)):
+            ctx=self.r.resolve(ident)["measured_music_recurrence_context"]["selected_waveform_followup"]
+            self.assertEqual(len(ctx["records"]),n)
+            self.assertFalse(ctx["same_recording_verified"])
+            self.assertFalse(ctx["different_recording_verified"])
+            self.assertFalse(ctx["musical_sections_verified"])
+        ctx=self.r.resolve("corporate_song")["measured_music_recurrence_context"]["selected_waveform_followup"]
+        self.assertEqual([x["maximum_min_channel_correlation"] for x in ctx["records"]],[0.789798,0.467597])
+        self.assertEqual([x["waveform_candidates"] for x in ctx["records"]],[0,0])
+
+    def test_waveform_followup_mutations_rejected(self):
+        from tools import music_recurrence_waveform_context as w
+        for mutate in (
+            lambda d:d["policy"].update(different_recording_verified=True),
+            lambda d:d["rows"][0]["pairs"][0]["holdouts"][0].update(hit=True),
+            lambda d:d["rows"][0]["pairs"][0].update(a_start_s=8),
+        ):
+            items=copy.deepcopy(self.items)
+            mutate(items[FILES.index(w.LEDGER)])
+            with self.assertRaises(ValueError):
+                Resolver(*items)
+
+
 if __name__ == "__main__":
     unittest.main()
