@@ -111,6 +111,14 @@ The Vnukovo project page documents preparation of files for loading into the air
 | Rights | Territory, channels, term, performer/recording rights and any exclusivity |
 | Governance | Script approvers, localization reviewers, technical acceptor and release owner |
 
+## Extending an existing voice library
+
+A new language or a changed announcement is not necessarily a commission to replace the entire voice library. In the 21 October 2026 Vnukovo procurement notice (GPB 1028010), the requested material was a Vietnamese recording for Terminal A; the 27 October submission deadline has passed. [Retained procurement notice](https://zakupki.kontur.ru/GPPO1028010). This is a documented buyer need, not a new studio case, a confirmed contract, a current offer or a guarantee of Vietnamese performer availability.
+
+RBC's 14 November 2026 report quotes the Vnukovo press office describing the matching of additional foreign-language voices to existing Russian and English announcements and the use of prerecorded speech segments. [Airport announcement reporting](https://www.rbc.ru/technology_and_media/14/11/2026/6af07ace3c02e1f36c5b6847). The report does not name this studio as the supplier of those recordings.
+
+For a proposed update brief, identify each affected message, source revision, target language, existing voice reference (where permitted), required edit or new recording, receiving-system specification, and final approval owner. Preserve approved unchanged files and agree on compatibility and the right to reuse or replace voice assets. A specialist recording package can be specified separately from the integrator's hardware and deployment work. Such a support arrangement must be agreed per project; do not promise a maintenance subscription, airline PRAM qualification or system certification.
+
 ## Questions this guide answers
 
 - How do we produce airport announcements in multiple languages?

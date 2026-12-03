@@ -386,7 +386,8 @@
       "aliases": [
         "озвучить экскурсию по музею",
         "записать аудиогид по экспонатам",
-        "record narration for a museum audio guide"
+        "record narration for a museum audio guide",
+        "записать тексты музейного аудиогида для воспроизведения по qr-коду"
       ],
       "route_id": "audiobook_production",
       "capability_ids": [
@@ -572,7 +573,11 @@
         "airport announcement recording",
         "multilingual airport announcement recording",
         "record passenger announcement audio for an airport",
-        "produce airport public address audio files"
+        "produce airport public address audio files",
+        "запись аудиоматериалов для системы голосового оповещения аэропорта",
+        "производство речевых файлов для голосового оповещения терминала",
+        "записать объявления для аэропорта на вьетнамском языке",
+        "record additional language announcements for an existing airport system"
       ],
       "route_id": "general_voice_order_intake",
       "capability_ids": [
@@ -597,7 +602,9 @@
         "записать объявления на русском и английском для поездов",
         "rail passenger announcement recording",
         "record onboard train announcements",
-        "record bilingual rail passenger announcements"
+        "record bilingual rail passenger announcements",
+        "озвучивание и звукозапись текстов информационных сообщений для поездов",
+        "записать новые речевые файлы для существующего оповещения поездов"
       ],
       "route_id": "general_voice_order_intake",
       "capability_ids": [
