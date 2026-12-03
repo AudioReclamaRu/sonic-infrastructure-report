@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -18,6 +19,8 @@ REFS = {
     "catalog": "knowledge/STUDIO_PORTFOLIO_SEMANTIC_CATALOG.v1.json",
     "atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
     "cases": "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+    "case_sources": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
+    "client_letters": "knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json",
     "questions": "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
     "tasks": "knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json",
     "routes": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
@@ -59,8 +62,96 @@ def refs_valid(ids, mapping):
     return (isinstance(ids, list) and all(isinstance(x, str) and x in mapping for x in ids)
             and len(set(ids)) == len(ids))
 
+# Case citation candidates come from the retained public source ledger only.
+# Do not derive URLs from private templates, media filenames or a case name.
+PUBLIC_CASE_URL = re.compile(
+    r"https://www\.audio-reclama\.ru(?:/(?:project|audio)/[a-z0-9-]+\.html|/perevodchiki/)?\Z"
+)
+CASE_FIELDS = ("id", "name", "documented_observation", "scope_limit", "proof_level",
+               "source_ids", "rights_for_republication")
+
+
+def case_citation_context(case, sources, letters):
+    if (not case.get("scope_limit")
+            or case.get("independent_client_confirmed") != "NOT_EXECUTED"
+            or case.get("claims_current_relationship") is not False
+            or case.get("rights_for_republication") != "NOT_CHECKED"
+            or case.get("site_publication") != "NOT_AUTHORIZED"):
+        raise ValueError("case citation scope drift")
+    ids = case.get("source_ids")
+    if not ids or not refs_valid(ids, sources):
+        raise ValueError("missing case citation source")
+    public = []
+    for sid in ids:
+        s = sources[sid]
+        if (not PUBLIC_CASE_URL.fullmatch(s.get("url") or "")
+                or s.get("observation") != "SNAPSHOT"
+                or not (s.get("kind") in ("SITE_HOME", "PROJECTS_MAIN_NAV") or
+                        (s.get("kind") or "").startswith(("PROJECT_", "SERVICE_")))
+                or not all(isinstance(s.get(k), str) and s[k].strip()
+                           for k in ("locator", "limitation", "observed_on"))):
+            raise ValueError("unsafe case citation source")
+        public.append({**{k: s[k] for k in
+                          ("id", "kind", "url", "locator", "limitation", "observed_on", "observation")},
+                       "origin": "FIRST_PARTY_STUDIO_SNAPSHOT",
+                       "live_verified": False, "independent_outcome_proof": False})
+    testimony = []
+    for letter in letters.values():
+        if case["id"] not in letter["case_context_ids"]:
+            continue
+        src = letter["source"]
+        testimony.append({
+            "id": letter["id"], "issuer": letter["issuer"],
+            "document_date": letter["document_date"], "claim": letter["claim"],
+            "limits": letter["limits"], "provenance": letter["provenance"],
+            "issuer_authentication": letter["issuer_authentication"],
+            "public_page": src["public_page"], "public_image": src["public_image"],
+            "scan_sha256": src["content_sha256"],
+            "public_image_live_bytes": letter["public_image_live_bytes"],
+            "quantitative_outcome_verified": False, "contract_acceptance_verified": False,
+            "current_relationship": "NOT_ESTABLISHED",
+            "redistribution_rights": letter["redistribution_rights"],
+            "publication_allowed": False,
+        })
+    return {**{k: case[k] for k in CASE_FIELDS},
+            "citation_sources": public, "client_attributed_testimony": testimony,
+            "citation_scope": "HISTORICAL_CONTEXT_NOT_INDEPENDENT_ANSWER_PROOF",
+            "current_contract_verified": False, "publication_allowed": False}
+
+
+def validate_client_letters(doc):
+    records = index(doc["records"])
+    if (doc.get("schema") != "studio-kb/client-origin-letter-evidence/1"
+            or doc.get("brand") != "Аудио-Реклама•ru"
+            or set(records) != {f"LETTER-{n:03}" for n in range(1, 6)}):
+        raise ValueError("client letter identity drift")
+    for ident, letter in records.items():
+        expected = ["CASE-004"] if ident == "LETTER-001" else []
+        if (letter.get("case_context_ids") != expected
+                or letter.get("provenance") != "CLIENT_ORGANIZATION_ATTRIBUTED_DOCUMENT_ON_STUDIO_HOST"
+                or letter.get("read_status") != "VISUALLY_READ_FROM_PINNED_REPOSITORY_SCAN"
+                or letter.get("issuer_authentication") != "NOT_INDEPENDENTLY_AUTHENTICATED"
+                or letter.get("public_image_live_bytes") != "NOT_RETRIEVED_DIRECTLY"
+                or letter.get("quantitative_outcome_verified") is not False
+                or letter.get("contract_acceptance_verified") is not False
+                or letter.get("current_relationship") != "NOT_ESTABLISHED"
+                or letter.get("redistribution_rights") != "NOT_REVALIDATED"
+                or letter.get("publication") != "REPOSITORY_EVIDENCE_ONLY"
+                or not all(letter.get(k) for k in ("issuer", "claim", "limits"))):
+            raise ValueError("client letter scope drift")
+        if expected:
+            src = letter["source"]
+            if (letter["document_date"] != "2020-01-24"
+                    or src.get("public_page") != "https://www.audio-reclama.ru/feedbacks.html"
+                    or src.get("public_image") != "https://www.audio-reclama.ru/themes/classic/img/recommendation/vnukovo-500.jpg"
+                    or src.get("content_sha256") != "91943ca91d611499045fe5651f34151760f5668acd1ebacf572fda1574640f54"):
+                raise ValueError("linked client letter locator drift")
+    return records
+
+
 class Bridge:
-    def __init__(self, data, catalog, atlas, cases, questions, tasks, routes, auth, historic):
+    def __init__(self, data, catalog, atlas, cases, questions, tasks, routes, auth,
+                 case_sources, client_letters, historic):
         if (data.get("schema") != "studio-kb/sector-deliverable-evidence-bridge/1"
                 or data.get("scope") != "knowledge_only"
                 or data.get("brand") != "Аудио-Реклама•ru"
@@ -77,6 +168,11 @@ class Bridge:
         self.tasks = index(tasks["tasks"])
         self.routes = index(routes["routes"])
         self.auth = index(auth["items"])
+        if (case_sources.get("schema") != "studio/competence-source-ledger/1"
+                or case_sources.get("brand") != "Аудио-Реклама•ru"):
+            raise ValueError("case source ledger identity drift")
+        sources = index(case_sources["sources"])
+        letters = validate_client_letters(client_letters)
         old = {}
         for line in historic.splitlines():
             if line.startswith("| ") and len(line) > 5 and line[2:4].isdigit() and line[4:6] == " |":
@@ -181,6 +277,20 @@ class Bridge:
         }
         if data.get("totals") != totals:
             raise ValueError("bridge totals drift")
+        # Validate all reachable case citations even if the caller selects only one lane.
+        case_ids = sorted({i for a in lanes for i in a["case_ids"]})
+        self.case_citations = {i: case_citation_context(self.cases[i], sources, letters)
+                               for i in case_ids}
+        all_sources = [s for c in self.case_citations.values() for s in c["citation_sources"]]
+        self.citation_coverage = {
+            "case_ids": len(self.case_citations),
+            "source_records": len({s["id"] for s in all_sources}),
+            "distinct_public_urls": len({s["url"] for s in all_sources}),
+            "case_source_links": len(all_sources),
+            "case_context_lanes": sum(bool(a["case_ids"]) for a in lanes),
+            "case_linked_client_letters": sum(len(c["client_attributed_testimony"])
+                                               for c in self.case_citations.values()),
+        }
 
     def sector(self, ident):
         out = {"policy": dict(POLICY), "route": None, "lanes": []}
@@ -215,9 +325,7 @@ class Bridge:
                     objects=[dict(self.catalog.objects[i],
                                   topic=self.catalog.topics[self.catalog.objects[i]["topic_id"]])
                              for i in a["object_ids"]],
-                    cases=[{k: self.cases[i][k] for k in ("id", "name", "documented_observation",
-                            "scope_limit", "proof_level", "source_ids", "rights_for_republication")}
-                           for i in a["case_ids"]],
+                    cases=[self.case_citations[i] for i in a["case_ids"]],
                     questions=[{k: self.questions[i].get(k) for k in ("query_id", "question", "answer_id")}
                                for i in a["query_ids"]],
                     authority=[{k: self.auth[i][k] for k in ("id", "title", "disposition",
@@ -228,7 +336,8 @@ def load(root=ROOT):
     data = read(root, BRIDGE)
     catalog = load_catalog(root)
     return Bridge(data, catalog, *(read(root, REFS[k]) for k in
-                  ("atlas", "cases", "questions", "tasks", "routes", "authority_dedup")),
+                  ("atlas", "cases", "questions", "tasks", "routes", "authority_dedup",
+                   "case_sources", "client_letters")),
                   (root / REFS["historical_sector_atlas"]).read_text(encoding="utf-8"))
 
 def main():
@@ -243,7 +352,8 @@ def main():
         if args.check:
             for ident in bridge.lanes:
                 bridge.lane(ident)
-            value = {"status": "PASS_STRUCTURE_ONLY", "totals": bridge.data["totals"], "release": "HOLD"}
+            value = {"status": "PASS_STRUCTURE_ONLY", "totals": bridge.data["totals"],
+                     "citation_coverage": bridge.citation_coverage, "release": "HOLD"}
         elif args.sector is not None:
             value = bridge.sector(args.sector)
         else:
