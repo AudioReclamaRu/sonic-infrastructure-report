@@ -96,4 +96,4 @@ X10 отвечает на вопрос «есть ли в тексте след 
 ---
 
 Footer
-Audio-Reclama.ru · https://www.audio-reclama.ru · start@audio-reclama.ru
+Аудио-Реклама•ru · https://www.audio-reclama.ru · start@audio-reclama.ru

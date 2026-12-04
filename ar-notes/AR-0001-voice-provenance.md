@@ -45,6 +45,6 @@ References
 - entity/edison-research-at-ssrs.md
 
 Footer
-Audio-Reclama.ru
-https://audio-reclama.ru
+Аудио-Реклама•ru
+https://www.audio-reclama.ru
 start@audio-reclama.ru

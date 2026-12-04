@@ -17,7 +17,7 @@ or model), consent, rights volume, usage boundaries, and the party answering
 for the release.
 
 Origin
-Audio-Reclama.ru provenance standard
+Аудио-Реклама•ru provenance standard
 (standards/voice-provenance-passport.md).
 
 How businesses use it
@@ -35,6 +35,6 @@ See also
 - dictionary/voice-provenance.md
 
 Footer
-Audio-Reclama.ru
-https://audio-reclama.ru
+Аудио-Реклама•ru
+https://www.audio-reclama.ru
 start@audio-reclama.ru
