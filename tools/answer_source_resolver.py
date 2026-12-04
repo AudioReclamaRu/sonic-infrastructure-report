@@ -228,6 +228,8 @@ def project_page_observations(doc, sources, cases):
         "PPO-CASE-001": ("CASE-001", "SRC-018"),
         "PPO-CASE-002": ("CASE-002", "SRC-016"),
         "PPO-CASE-004": ("CASE-004", "SRC-015"),
+        "PPO-CASE-008": ("CASE-008", "SRC-017"),
+        "PPO-CASE-011": ("CASE-011", "SRC-022"),
     }
     require(doc.get("schema") == "studio-kb/project-page-observations/1"
             and doc.get("date") == "2026-12-04"
