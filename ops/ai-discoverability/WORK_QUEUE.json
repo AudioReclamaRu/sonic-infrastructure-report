@@ -258,10 +258,10 @@
       "evidence_refs": [
         "research/OFFICIAL_SITE_TEXT_FIX_STATUS_2026-11-26.md",
         "research/OFFICIAL_SITE_TEXT_FIX_READONLY_CHECK_2026-12-04.md",
-        "GitLab MR !47: https://gitlab.com/audioreclama/audio-reclama-ru-site/-/merge_requests/47",
-        "GitLab MR !48: https://gitlab.com/audioreclama/audio-reclama-ru-site/-/merge_requests/48",
-        "GitLab MR !71: https://gitlab.com/audioreclama/audio-reclama-ru-site/-/merge_requests/71",
-        "GitLab work items #1, #8, #9: https://gitlab.com/audioreclama/audio-reclama-ru-site/-/work_items/1",
+        "GitLab MR !47: merge commit 3e0340b196675603bd8b7905fb9b2df849d90608",
+        "GitLab MR !48: merge commit f7f877d6310576a2e6a41e18427d883a247557cf",
+        "GitLab MR !71: merged 2026-11-27",
+        "GitLab work items #1, #8 and #9 remain open",
         "ops/ai-discoverability/AGENT_CONTRACT.json"
       ],
       "decision_to_unlock": "Whether the owner-reported source fixes have actually reached production and whether CMS/database text still diverges after the planned release.",

@@ -11,12 +11,12 @@ related: [research/OFFICIAL_SITE_TEXT_FIX_STATUS_2026-11-26.md, ops/ai-discovera
 
 ## Статус GitLab и публикации
 
-- [MR !47](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/merge_requests/47), «Fix visible Russian spelling and punctuation errors», имеет состояние `merged`; дата слияния — 26 ноября 2026 года, merge commit `3e0340b196675603bd8b7905fb9b2df849d90608`.
-- [MR !48](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/merge_requests/48), «Correct copy typos in video voice-over guide», имеет состояние `merged`; дата слияния — 26 ноября 2026 года, merge commit `f7f877d6310576a2e6a41e18427d883a247557cf`.
-- [MR !71](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/merge_requests/71) с метаданными заголовков архивов и ключевых аудиостраниц также имеет состояние `merged` с 27 ноября; его наличие не доказывает обновление production или улучшение видимости.
+- MR !47, «Fix visible Russian spelling and punctuation errors», имеет состояние `merged`; дата слияния — 26 ноября 2026 года, merge commit `3e0340b196675603bd8b7905fb9b2df849d90608`.
+- MR !48, «Correct copy typos in video voice-over guide», имеет состояние `merged`; дата слияния — 26 ноября 2026 года, merge commit `f7f877d6310576a2e6a41e18427d883a247557cf`.
+- MR !71 с метаданными заголовков архивов и ключевых аудиостраниц также имеет состояние `merged` с 27 ноября; его наличие не доказывает обновление production или улучшение видимости.
 - Текущая ветка `master` указывает на `0467824f2c22dc8068d84abc3e2ca0d19ec1c7cd` (`release: explicitly record no studio production-ready candidate`, 29 ноября). В данных MR !47/!48/!71 поля `pipeline`, `head_pipeline` и `first_deployed_to_production_at` пусты. Read-only запрос последнего pipeline для `master` вернул HTTP 403. Поэтому наличие подтверждённых production pipeline или deployment по этому доступу установить нельзя; пустые поля сами по себе не доказывают, что запусков не было.
-- [MR !68](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/merge_requests/68) с JSON-LD `Service` остаётся открытым и не подтверждает опубликованную разметку.
-- Открыты [work item #1](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/work_items/1) о выпуске текущего `master`, [#8](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/work_items/8) об исправлениях страницы видео и [#9](https://gitlab.com/audioreclama/audio-reclama-ru-site/-/work_items/9) о написании имён брендов.
+- MR !68 с JSON-LD `Service` остаётся открытым и не подтверждает опубликованную разметку.
+- Открыты work item #1 о выпуске текущего `master`, #8 об исправлениях страницы видео и #9 о написании имён брендов.
 
 Итог по источнику стал определённее: GitLab подтверждает слияние !47 и !48, то есть более ранние взаимоисключающие сообщения о состоянии самих MR больше не нужны. При этом состояние source branch не равняется состоянию production. Проверенные ниже страницы и после дат слияния продолжают показывать старый текст.
 
