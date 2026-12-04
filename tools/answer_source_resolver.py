@@ -34,6 +34,7 @@ PACKS = (
 )
 STUDIO_SOURCES = "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json"
 STUDIO_CASES = "knowledge/STUDIO_COMPETENCE_CASES.v1.json"
+PROJECT_PAGE_OBSERVATIONS = "knowledge/STUDIO_PROJECT_PAGE_OBSERVATIONS_2026-12-04.v1.json"
 ATLAS = "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
 TRANSLATION_CASES = "knowledge/TRANSLATION_LOCALIZATION_CASE_ATLAS.v2.json"
 TRANSLATION_SOURCES = "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json"
@@ -45,7 +46,7 @@ PUBLIC_REVIEW_POLICY = {
     "current_legal_review": "NOT_EXECUTED", "commercial_terms_verified": False,
     "rights_verified": False, "client_outcomes": "NOT_MEASURED",
 }
-FILES = PACKS + (STUDIO_SOURCES, STUDIO_CASES, ATLAS, TRANSLATION_CASES,
+FILES = PACKS + (STUDIO_SOURCES, STUDIO_CASES, PROJECT_PAGE_OBSERVATIONS, ATLAS, TRANSLATION_CASES,
                  TRANSLATION_SOURCES, MUSEUM, PUBLIC_REVIEW)
 
 
@@ -222,10 +223,84 @@ def answer_context(route, data, root):
     }
 
 
+def project_page_observations(doc, sources, cases):
+    expected = {
+        "PPO-CASE-001": ("CASE-001", "SRC-018"),
+        "PPO-CASE-002": ("CASE-002", "SRC-016"),
+        "PPO-CASE-004": ("CASE-004", "SRC-015"),
+    }
+    require(doc.get("schema") == "studio-kb/project-page-observations/1"
+            and doc.get("date") == "2026-12-04"
+            and doc.get("status") == "DIRECT_HTTP_OBSERVATIONS_NO_PUBLICATION"
+            and doc.get("site_publication") == "NOT_AUTHORIZED",
+            "official project-page observation policy changed")
+    records = index(doc.get("records"), "id")
+    require(set(records) == set(expected), "official project-page observation identity drift")
+    source_by_id = index(sources.get("sources"), "id")
+    case_by_id = index(cases.get("projects"), "id")
+    result = {}
+    for ident, record in records.items():
+        case_id, source_id = expected[ident]
+        case = case_by_id[case_id]
+        source = source_by_id[source_id]
+        canonical_url = url(record.get("canonical_url"))
+        response = record.get("response")
+        require(record.get("case_id") == case_id
+                and record.get("source_id") == source_id
+                and source_id in case.get("source_ids", [])
+                and source.get("kind", "").startswith("PROJECT_")
+                and canonical_url == source.get("url")
+                and urlparse(canonical_url).hostname == "www.audio-reclama.ru"
+                and not urlparse(canonical_url).query and not urlparse(canonical_url).fragment,
+                "official project-page source/case identity drift")
+        require(record.get("observed_on") == doc["date"]
+                and record.get("source_class") == "FIRST_PARTY_PROJECT_PAGE_CONTENT"
+                and isinstance(response, dict)
+                and response.get("method") == "UNAUTHENTICATED_HTTPS_GET"
+                and response.get("status_code") == 200
+                and url(response.get("final_url")) == canonical_url
+                and isinstance(response.get("page_title"), str)
+                and response["page_title"].strip(),
+                "official project-page response observation invalid")
+        digest = response.get("decoded_html_utf8_sha256")
+        require(isinstance(digest, str) and len(digest) == 64
+                and all(char in "0123456789abcdef" for char in digest)
+                and response.get("hash_scope") ==
+                    "SHA256_UTF8_REENCODED_DECODED_HTML_STRING_NOT_WIRE_BYTES",
+                "official project-page digest is missing or mislabeled")
+        anchors = record.get("anchors")
+        require(isinstance(anchors, list) and anchors,
+                "official project-page observation has no exact anchor")
+        copied_words = len(response["page_title"].split())
+        for anchor in anchors:
+            require(isinstance(anchor, dict)
+                    and isinstance(anchor.get("locator"), str) and anchor["locator"].strip()
+                    and isinstance(anchor.get("text"), str) and anchor["text"].strip()
+                    and anchor.get("scope") == "STUDIO_PUBLISHED_PROJECT_DETAIL_ONLY",
+                    "official project-page exact anchor or scope missing")
+            copied_words += len(anchor["text"].split())
+        require(copied_words <= 25,
+                "official project-page quotation exceeds the short-anchor limit")
+        require(record.get("independent_client_confirmation") is False
+                and record.get("independent_claim_verification") is False
+                and record.get("client_acceptance_verified") is False
+                and record.get("current_contract_verified") is False
+                and record.get("rights_verified") is False
+                and record.get("media_playback_verified") is False
+                and record.get("site_publication") == "NOT_AUTHORIZED"
+                and isinstance(record.get("limitations"), str)
+                and record["limitations"].strip(),
+                "official project-page observation promoted beyond first-party evidence")
+        result.setdefault(case_id, []).append(record)
+    return result
+
+
 def studio_context(cw, data):
     sr = index(data[STUDIO_SOURCES]["sources"], "id")
     caps = index(data[ATLAS]["competencies"], "id")
     cases = index(data[STUDIO_CASES]["projects"], "id")
+    page_observations = project_page_observations(
+        data[PROJECT_PAGE_OBSERVATIONS], data[STUDIO_SOURCES], data[STUDIO_CASES])
     tl = index(data[TRANSLATION_CASES]["entries"], "id")
     ts = index(data[TRANSLATION_SOURCES]["sources"], "id")
 
@@ -274,7 +349,9 @@ def studio_context(cw, data):
         return {"id": c["id"], "name": c["name"], "recorded_proof_level": c["proof_level"],
                 "recorded_observation": c["documented_observation"],
                 "scope_limit": c["scope_limit"], "source_records": studio_sources(c["source_ids"]),
-                "rights_verified": False, "independent_client_confirmed": False, **pinned_project(c)}
+                "rights_verified": False, "independent_client_confirmed": False,
+                "official_page_observations": page_observations.get(c["id"], []),
+                **pinned_project(c)}
 
     def translation(c):
         require(c["site_release"] == "NOT_AUTHORIZED"
