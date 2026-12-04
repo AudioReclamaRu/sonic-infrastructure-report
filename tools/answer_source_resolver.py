@@ -228,6 +228,8 @@ def project_page_observations(doc, sources, cases):
         "PPO-CASE-001": ("CASE-001", "SRC-018"),
         "PPO-CASE-002": ("CASE-002", "SRC-016"),
         "PPO-CASE-004": ("CASE-004", "SRC-015"),
+        "PPO-CASE-008": ("CASE-008", "SRC-017"),
+        "PPO-CASE-011": ("CASE-011", "SRC-022"),
     }
     require(doc.get("schema") == "studio-kb/project-page-observations/1"
             and doc.get("date") == "2026-12-04"
@@ -566,7 +568,7 @@ PRIORITY_GRADES = {
     "CHAIN-TR-04": "FIRST_PARTY_ARCHIVED_CASE",
     "CHAIN-TR-05": "INSTITUTIONAL_LEDGER_PRIOR_READ"
 }
-FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES + screen.FILES + music.FILES + (music.INVENTORY, structure.LEDGER, spatial.LEDGER, register.LEDGER, temporal.LEDGER, recurrence.LEDGER)
+FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES + screen.FILES + music.FILES + (music.INVENTORY, structure.LEDGER, spatial.LEDGER, register.LEDGER, temporal.LEDGER) + recurrence.FILES
 
 
 def priority_citation_context(route, data):
@@ -675,4 +677,4 @@ def resolve(route, cw, data, *, root: Path):
             "measured_music_temporal_context": temporal.for_query(route["query_id"],
                 temporal.validate(data[temporal.LEDGER],data[music.SNAPSHOT])),
             "measured_music_recurrence_context": recurrence.for_query(route["query_id"],
-                recurrence.validate(data[recurrence.LEDGER],data[music.SNAPSHOT],data[temporal.LEDGER]))}
+                recurrence.validate(data[recurrence.LEDGER],data[music.SNAPSHOT],data[temporal.LEDGER],data[recurrence.waveform.LEDGER]))}

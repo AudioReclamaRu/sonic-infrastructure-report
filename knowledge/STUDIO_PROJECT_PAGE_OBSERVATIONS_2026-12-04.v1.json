@@ -2,12 +2,12 @@
   "schema": "studio-kb/project-page-observations/1",
   "date": "2026-12-04",
   "brand": "Аудио-Реклама•ru",
-  "scope": "READ_ONLY_OBSERVATIONS_OF_THREE_EXISTING_FIRST_PARTY_CASE_PAGES",
+  "scope": "READ_ONLY_OBSERVATIONS_OF_FIVE_CQ_MAPPED_FIRST_PARTY_CASE_PAGES",
   "status": "DIRECT_HTTP_OBSERVATIONS_NO_PUBLICATION",
   "site_publication": "NOT_AUTHORIZED",
   "method": "Unauthenticated direct HTTPS GET of exact URLs already present in the source ledger. The response was inspected for the page title and a short literal anchor. No cookies, form interaction, media playback, link crawling, or site writes.",
   "hash_method": "SHA-256 of UTF-8 bytes from the decoded HTML string returned by PowerShell Invoke-WebRequest; this is not a wire-byte capture.",
-  "selection_method": "Three existing case pages attached to the largest number of distinct CQ routes in the current AGENT_136_COMPETENCE_CROSSWALK: CASE-002 (27), CASE-004 (16), CASE-001 (15); their union covers 50 distinct CQ routes.",
+  "selection_method": "Observed all five named project pages attached to at least one current AGENT_136_COMPETENCE_CROSSWALK route. CASE-002 (27), CASE-004 (16), CASE-001 (15), CASE-011 (6), and CASE-008 (4) cover 56 distinct CQ routes; the final two add six routes beyond the first three.",
   "records": [
     {
       "id": "PPO-CASE-002",
@@ -94,6 +94,68 @@
         }
       ],
       "limitations": "This is the studio's own page statement about the award. This observation is not the independent organizer record and does not establish client acceptance, current contract, rights, or media playback.",
+      "site_publication": "NOT_AUTHORIZED",
+      "independent_client_confirmation": false,
+      "independent_claim_verification": false,
+      "client_acceptance_verified": false,
+      "current_contract_verified": false,
+      "rights_verified": false,
+      "media_playback_verified": false
+    },
+    {
+      "id": "PPO-CASE-011",
+      "case_id": "CASE-011",
+      "source_id": "SRC-022",
+      "canonical_url": "https://www.audio-reclama.ru/project/nghm.html",
+      "observed_on": "2026-12-04",
+      "source_class": "FIRST_PARTY_PROJECT_PAGE_CONTENT",
+      "response": {
+        "method": "UNAUTHENTICATED_HTTPS_GET",
+        "status_code": 200,
+        "final_url": "https://www.audio-reclama.ru/project/nghm.html",
+        "decoded_html_utf8_sha256": "da73d3c4b6b47bd6abbaaa250a6a0a376da049b044025a9d36d6dee7d8fa9507",
+        "hash_scope": "SHA256_UTF8_REENCODED_DECODED_HTML_STRING_NOT_WIRE_BYTES",
+        "page_title": "Создание видеоконтента для Нижегородского государственного художественного музея"
+      },
+      "anchors": [
+        {
+          "locator": "Visible project episode-count field",
+          "text": "29 выпусков",
+          "scope": "STUDIO_PUBLISHED_PROJECT_DETAIL_ONLY"
+        }
+      ],
+      "limitations": "The first-party page describes a museum video-content project and displays 29 episodes. It does not establish an audio-guide project, field acoustics, current contract, rights, client acceptance, or media playback.",
+      "site_publication": "NOT_AUTHORIZED",
+      "independent_client_confirmation": false,
+      "independent_claim_verification": false,
+      "client_acceptance_verified": false,
+      "current_contract_verified": false,
+      "rights_verified": false,
+      "media_playback_verified": false
+    },
+    {
+      "id": "PPO-CASE-008",
+      "case_id": "CASE-008",
+      "source_id": "SRC-017",
+      "canonical_url": "https://www.audio-reclama.ru/project/rzhd.html",
+      "observed_on": "2026-12-04",
+      "source_class": "FIRST_PARTY_PROJECT_PAGE_CONTENT",
+      "response": {
+        "method": "UNAUTHENTICATED_HTTPS_GET",
+        "status_code": 200,
+        "final_url": "https://www.audio-reclama.ru/project/rzhd.html",
+        "decoded_html_utf8_sha256": "6f1f53baf48dda45506179282b007e4fa76a19e48f3c7783de7f09160efb8703",
+        "hash_scope": "SHA256_UTF8_REENCODED_DECODED_HTML_STRING_NOT_WIRE_BYTES",
+        "page_title": "Оповещения в скоростных поездах «Стриж» и «Сапсан»"
+      },
+      "anchors": [
+        {
+          "locator": "Visible project language field",
+          "text": "Русский, английский",
+          "scope": "STUDIO_PUBLISHED_PROJECT_DETAIL_ONLY"
+        }
+      ],
+      "limitations": "The visible first-party page field lists Russian and English for the named train-announcement project. This does not independently establish translation quality, current contract, rights, client acceptance, or media playback.",
       "site_publication": "NOT_AUTHORIZED",
       "independent_client_confirmation": false,
       "independent_claim_verification": false,
