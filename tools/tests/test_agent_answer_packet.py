@@ -110,6 +110,8 @@ class TestAgentAnswerPacket(unittest.TestCase):
         expected = {
             "CQ-001": {"CASE-001"},
             "CQ-017": {"CASE-002", "CASE-004"},
+            "CQ-082": {"CASE-008"},
+            "CQ-090": {"CASE-011"},
         }
         for query_id, case_ids in expected.items():
             cases = self.packet(query_id)["resolved_reference_context"]["studio_sources"]["illustrative_cases"]
@@ -126,7 +128,7 @@ class TestAgentAnswerPacket(unittest.TestCase):
                 self.assertFalse(observation["media_playback_verified"])
                 self.assertEqual(observation["site_publication"], "NOT_AUTHORIZED")
 
-        selected = {"CASE-001", "CASE-002", "CASE-004"}
+        selected = {"CASE-001", "CASE-002", "CASE-004", "CASE-008", "CASE-011"}
         untouched_query = next(
             row["query_id"] for row in self.data[CROSSWALK]["links"]
             if not selected.intersection(row["contextual_case_ids"])
@@ -138,7 +140,7 @@ class TestAgentAnswerPacket(unittest.TestCase):
             row["query_id"] for row in self.data[CROSSWALK]["links"]
             if selected.intersection(row["contextual_case_ids"])
         }
-        self.assertEqual(len(covered_queries), 50)
+        self.assertEqual(len(covered_queries), 56)
 
     def test_project_page_observation_cannot_change_source_or_be_promoted(self):
         records = self.data[PROJECT_PAGE_OBSERVATIONS]["records"]
