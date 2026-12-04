@@ -76,6 +76,40 @@ class PortfolioTaskTests(unittest.TestCase):
                 self.assertIsNone(result["route"])
                 self.assertEqual(result["cases"], [])
 
+    def test_procurement_vocabulary_routes_only_explicit_recording_scope(self):
+        for phrase, task_id, route in (
+            ("запись аудиоматериалов для системы голосового оповещения аэропорта", "airport_announcements", "general_voice_order_intake"),
+            ("производство речевых файлов для голосового оповещения терминала", "airport_announcements", "general_voice_order_intake"),
+            ("записать объявления для аэропорта на вьетнамском языке", "airport_announcements", "general_voice_order_intake"),
+            ("record additional language announcements for an existing airport system", "airport_announcements", "general_voice_order_intake"),
+            ("озвучивание и звукозапись текстов информационных сообщений для поездов", "rail_announcements", "general_voice_order_intake"),
+            ("записать новые речевые файлы для существующего оповещения поездов", "rail_announcements", "general_voice_order_intake"),
+            ("записать тексты музейного аудиогида для воспроизведения по qr-коду", "museum_audioguide", "audiobook_production"),
+        ):
+            with self.subTest(phrase=phrase):
+                result = self.r.resolve(phrase)
+                self.assertEqual(result["task_id"], task_id)
+                self.assertEqual(result["route"]["id"], route)
+                self.assertFalse(result["route"]["live_verified"])
+                self.assertFalse(result["policy"]["commercial_terms_verified"])
+                self.assertFalse(result["policy"]["ready_to_publish"])
+                self.assertEqual(result["measured_search_observations"], [])
+
+    def test_procurement_scope_is_not_automatic_supplier_qualification(self):
+        for phrase in (
+            "поставка оборудования и выполнение работ по оснащению системы звукового информирования пассажиров аэровокзального комплекса",
+            "поставка комплекта аудиогидов",
+            "аренда аудиогидов с радиочастотными метками",
+            "создание аудиогида и разработка приложения",
+            "запись и внедрение бортовых объявлений для воздушных судов PRAM",
+            "озвучивание и звукозапись текстов информационных сообщений метрополитена",
+            "устный и письменный перевод и озвучивание мероприятий под ключ",
+        ):
+            with self.subTest(phrase=phrase):
+                result = self.r.resolve(phrase)
+                self.assertIsNone(result["route"])
+                self.assertEqual(result["cases"], [])
+
     def test_unknown_or_mixed(self):
         for value in ["", "неизвестное задание", "озвучить презентацию и установить атс"]:
             self.assertEqual(self.r.resolve(value)["status"], "HOLD_UNMAPPED_OR_MIXED")
