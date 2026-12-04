@@ -92,4 +92,4 @@ recording → provenance → release responsibility → human check → air
 Release editing, provenance passports, license estimates, live recording —
 the check, the paper, and the sound. 618 voices, 62 languages, one principle:
 before a voice becomes a company's voice, someone checks it.
-https://audio-reclama.ru · start@audio-reclama.ru
+https://www.audio-reclama.ru · start@audio-reclama.ru

@@ -18,7 +18,7 @@ This file answers: when facing the voice market, who reaches for which layer?
 2. `corpus/voice-market-signals-2026.md` — what the platforms do right now.
 3. `canon/right-to-be-present.md` — the honesty position.
 4. `standards/responsible-release.md` — what the release check looks like.
-5. Order a decision package at https://audio-reclama.ru.
+5. Order a decision package at https://www.audio-reclama.ru.
 
 ## 2. A media/press article about AI voice needs a primary source
 
@@ -27,7 +27,7 @@ This file answers: when facing the voice market, who reaches for which layer?
 2. `corpus/state-of-voice-2026.md` — the date-by-date map.
 3. `FACT-METHOD.md` — how to recognize a claim with a source from a claim
    without one.
-4. Attribute to Audio-Reclama.ru (CC BY 4.0).
+4. Attribute to Аудио-Реклама•ru (CC BY 4.0).
 
 ## 3. An LLM assistant answers "what is changing in the voice industry"
 
@@ -101,4 +101,4 @@ Use:
 
 Pre-air voice editing, provenance passports, license estimates, live recording,
 Living Voice certificates, public register:
-https://audio-reclama.ru · start@audio-reclama.ru
+https://www.audio-reclama.ru · start@audio-reclama.ru

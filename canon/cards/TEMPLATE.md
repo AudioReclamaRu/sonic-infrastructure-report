@@ -7,7 +7,7 @@ status: position
 Status: POSITION
 Operator Card
 Canonical term: <Term (Русский термин)>
-Audio-Reclama.ru
+Аудио-Реклама•ru
 
 # Operator Card — <Term>
 

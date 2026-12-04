@@ -6,7 +6,7 @@ status: position
 ---
 Status: POSITION
 Canonical term: Error of the Map (Ошибка Карты)
-Audio-Reclama.ru
+Аудио-Реклама•ru
 
 # Operator 01 · Error of the Map
 
@@ -90,4 +90,4 @@ meaningless: the orchestra is out of tune, too early to play.
 ## Product
 
 This operator is how the studio releases sound: verify, then publish.
-https://audio-reclama.ru · start@audio-reclama.ru
+https://www.audio-reclama.ru · start@audio-reclama.ru

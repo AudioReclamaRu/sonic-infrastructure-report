@@ -40,6 +40,6 @@ Related
 - guides/choosing-a-voice.md
 
 Footer
-Audio-Reclama.ru
+Аудио-Реклама•ru
 https://www.audio-reclama.ru/online-zakaz.html
 start@audio-reclama.ru

@@ -7,7 +7,7 @@ status: position
 Status: POSITION
 Operator Card
 Canonical term: Field of Belonging (Поле Принадлежности)
-Audio-Reclama.ru
+Аудио-Реклама•ru
 
 # Operator Card — Field of Belonging
 
@@ -43,4 +43,4 @@ Environment creates return before attention becomes the goal.
 Full operator text: `../field-of-belonging.md`.
 Facts: `../../corpus/kto-vypuskaet-golos.md`, `../../corpus/state-of-voice-2026.md`.
 Standard implementing: `../../standards/responsible-release.md`.
-Product: https://audio-reclama.ru · start@audio-reclama.ru
+Product: https://www.audio-reclama.ru · start@audio-reclama.ru
