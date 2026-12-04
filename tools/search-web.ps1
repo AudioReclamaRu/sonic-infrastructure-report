@@ -5,10 +5,74 @@ param(
     [Parameter(Mandatory = $true)][string]$Query,
     [Parameter(Mandatory = $true)][string]$Out,
     [int]$Max = 8,
-    [string]$Proxy = ''
+    [string]$Proxy = '',
+    [switch]$EditorialTransport
 )
 
 $script:ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
+
+# Research transport only: do not infer success from a file being present.
+# The normal commercial caller remains on the existing path below.
+if ($EditorialTransport) {
+    $payload = [ordered]@{
+        schema = 'kg-search-transport/1'
+        provider = 'duckduckgo-html'
+        query = $Query
+        origin = 'NATIVE_TRANSPORT'
+        curl_exit = $null
+        http_status = $null
+        status = 'FAILED'
+        html = $null
+    }
+    $bodyFile = $null
+    $errorFile = $null
+    try {
+        if ([string]::IsNullOrWhiteSpace($Query) -or $Query.Length -gt 1000 -or $Max -lt 1 -or $Max -gt 5) { throw 'Invalid research query bounds' }
+        $curl = 'C:\WINDOWS\system32\curl.exe'
+        if (-not (Test-Path -LiteralPath $curl -PathType Leaf)) { throw 'Existing curl unavailable' }
+        $bodyFile = Join-Path ([System.IO.Path]::GetTempPath()) ('kg_body_' + [guid]::NewGuid().ToString('N') + '.html')
+        $errorFile = Join-Path ([System.IO.Path]::GetTempPath()) ('kg_error_' + [guid]::NewGuid().ToString('N') + '.txt')
+        $url = 'https://html.duckduckgo.com/html/?q=' + [System.Uri]::EscapeDataString($Query)
+        # No shell string assembly, no redirect, no implicit proxy retry.
+        # An explicit existing proxy remains available to a caller that is authorized to use it.
+        $curlArguments = @('-q', '--silent', '--show-error', '--max-time', '20', '--max-filesize', '524288',
+            '--proto', '=https', '--output', $bodyFile, '--write-out', '%{http_code}', '--user-agent', $script:ua)
+        if ($Proxy) { $curlArguments += @('--proxy', $Proxy) }
+        $curlArguments += @('--', $url)
+        $http = & $curl @curlArguments 2> $errorFile
+        $exitCode = $LASTEXITCODE
+        $payload.curl_exit = $exitCode
+        $httpText = (($http | ForEach-Object { [string]$_ }) -join '').Trim()
+        if ($httpText -match '^[1-5][0-9]{2}$') { $payload.http_status = [int]$httpText }
+        if ($exitCode -eq 28) { $payload.status = 'TIMED_OUT' }
+        elseif ($exitCode -eq 63) { $payload.status = 'INVALID_RESPONSE' }
+        elseif ($exitCode -ne 0) { $payload.status = 'FAILED' }
+        elseif ($null -eq $payload.http_status) { $payload.status = 'INVALID_RESPONSE' }
+        elseif ($payload.http_status -ne 200) { $payload.status = 'HTTP_ERROR' }
+        elseif (-not (Test-Path -LiteralPath $bodyFile -PathType Leaf)) { $payload.status = 'INVALID_RESPONSE' }
+        else {
+            $length = (Get-Item -LiteralPath $bodyFile).Length
+            if ($length -lt 1 -or $length -gt 524288) { $payload.status = 'INVALID_RESPONSE' }
+            else {
+                $strictUtf8 = New-Object System.Text.UTF8Encoding($false, $true)
+                try {
+                    $payload.html = [System.IO.File]::ReadAllText($bodyFile, $strictUtf8)
+                    $payload.status = 'HTTP_OK_UNPARSED'
+                } catch { $payload.status = 'INVALID_RESPONSE'; $payload.html = $null }
+            }
+        }
+    } catch {
+        $payload.status = 'FAILED'
+        $payload.html = $null
+    } finally {
+        if ($bodyFile) { Remove-Item -LiteralPath $bodyFile -Force -ErrorAction SilentlyContinue }
+        if ($errorFile) { Remove-Item -LiteralPath $errorFile -Force -ErrorAction SilentlyContinue }
+    }
+    # Ephemeral per-query file; no raw provider response is copied to the report.
+    $json = $payload | ConvertTo-Json -Depth 4 -Compress
+    [System.IO.File]::WriteAllText($Out, $json, (New-Object System.Text.UTF8Encoding($false)))
+    exit 0
+}
 
 function Invoke-Curl([string]$curlArgs) {
     $outF = Join-Path $env:TEMP ("curl_out_" + [guid]::NewGuid().ToString('N') + ".txt")

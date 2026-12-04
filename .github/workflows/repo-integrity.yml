@@ -30,6 +30,71 @@ jobs:
       - name: every hand-authored .md has frontmatter
         run: python tools/add_frontmatter.py --check
 
+      - name: Editorial observer archive and research-only offline checks
+        shell: bash
+        run: |
+          node tools/editorial_scan_archive_audit.cjs --self-test
+          node tools/editorial_scan_archive_audit.cjs --from 2026-09-11 --through 2026-09-23 > "$RUNNER_TEMP/kg-archive-audit.json"
+          node tools/editorial_research_scan.cjs --self-test
+          pwsh -NoLogo -NoProfile -NonInteractive -File tools/search-web.ps1 -EditorialTransport -Query 'offline-invalid-bound' -Max 6 -Out "$RUNNER_TEMP/kg-transport-denied.json"
+          node -e 'const p=require(process.argv[1]); if(p.schema!=="kg-search-transport/1" || p.status!=="FAILED" || p.html!==null || p.curl_exit!==null || p.http_status!==null || p.query!=="offline-invalid-bound") process.exit(1)' "$RUNNER_TEMP/kg-transport-denied.json"
+          node <<'NODE'
+          const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process'),assert=require('node:assert/strict');
+          const dir=fs.mkdtempSync(path.join(process.env.RUNNER_TEMP,'kg-doc-pair-'));
+          const a=path.join(dir,'before.json'),b=path.join(dir,'after.json');
+          const capture={schema:'kg-editorial-document-observation/1',editorial_research_only:true,publication_authorized:false,commercial_routing_authorized:false,source_url:'https://example.org/doc',resource_url:'https://example.org/doc',capture_url:'https://example.org/doc/v1',source_version:'v1',observed_at_utc:'2026-11-30T20:00:00.000Z',capture_method:'fixture-source-text/1',scope_id:'full-doc',representation:'SOURCE_FILE_TEXT_UTF8',capture_status:'CAPTURED',content:'One\nArabic'};
+          const next={...capture,capture_url:'https://example.org/doc/v2',source_version:'v2',observed_at_utc:'2026-11-30T21:00:00.000Z',content:'One\n<span dir="rtl">Arabic</span>'};
+          const hash=s=>crypto.createHash('sha256').update(s,'utf8').digest('hex');
+          const compare=()=>JSON.parse(cp.execFileSync(process.execPath,['tools/editorial_research_scan.cjs','--compare-documents',a,b],{encoding:'utf8'}));
+          try{
+            fs.writeFileSync(a,JSON.stringify(capture));fs.writeFileSync(b,JSON.stringify(next));
+            const r=compare();assert.equal(r.status,'SOURCE_TEXT_DIFFERENT_REVIEW');assert.equal(r.before.text_utf8_sha256,hash(capture.content));assert.equal(r.after.text_utf8_sha256,hash(next.content));assert.equal(r.before.capture_url,capture.capture_url);assert.equal(r.after.capture_url,next.capture_url);assert.equal(r.publication_authorized,false);assert.equal(r.commercial_routing_authorized,false);assert.equal(r.editorial_significance,'UNASSESSED');assert.equal(r.before.content,undefined);assert.equal(r.source_change_at,null);
+            fs.writeFileSync(b,JSON.stringify({...next,capture_status:'ACCESS_FAILED',content:null}));const unavailable=compare();assert.equal(unavailable.status,'CAPTURE_UNAVAILABLE_NOT_REMOVAL');assert.equal(unavailable.after.text_utf8_sha256,null);
+            fs.writeFileSync(b,Buffer.from([0xff,0xfe]));const invalid=cp.spawnSync(process.execPath,['tools/editorial_research_scan.cjs','--compare-documents',a,b]);assert.equal(invalid.status,2);
+            console.log('Document comparison CLI: hashes, capture provenance, unavailable response, malformed UTF-8 PASS');
+          }finally{fs.rmSync(dir,{recursive:true,force:true});}
+          NODE
+          pwsh -NoLogo -NoProfile -NonInteractive -File tools/signal-scan.ps1 -EditorialPlan > "$RUNNER_TEMP/kg-research-plan.json"
+          node -e 'const p=require(process.argv[1]); if(p.schema!=="kg-editorial-research-plan/1" || p.queries.length!==11 || p.commercial_routing_authorized!==false || p.publication_authorized!==false) process.exit(1)' "$RUNNER_TEMP/kg-research-plan.json"
+          set +e
+          pwsh -NoLogo -NoProfile -NonInteractive -File tools/lead-intent.ps1 -Scan "$RUNNER_TEMP/kg-research-plan.json" > "$RUNNER_TEMP/kg-research-intake.log" 2>&1
+          status=$?
+          set -e
+          test "$status" -eq 2
+          grep -q 'EDITORIAL_RESEARCH_ONLY: commercial intake forbidden' "$RUNNER_TEMP/kg-research-intake.log"
+
+      # Bounded candidate-only read of three explicitly approved immutable public
+      # source files. This diagnostic is not a production or Windows host test.
+      # No source text is logged or uploaded, no credentials or private inputs.
+      - name: Editorial source capture live read (PR 178 only)
+        if: github.event_name == 'pull_request' && github.event.pull_request.number == 178
+        shell: bash
+        run: |
+          dir="$(mktemp -d)"
+          trap 'rm -rf "$dir"' EXIT
+          node tools/editorial_research_scan.cjs --capture-source 'https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/ab05486495a6b4ceb4243ede9ecaff219073afba/docs/VOICES.md' 676706c4d97ba8677d8b5f27629bd023498d0b16 > "$dir/before.json" || { node -e 'const r=require(process.argv[1]);console.error(r.status,r.http_status,r.curl_exit)' "$dir/before.json"; exit 1; }
+          node tools/editorial_research_scan.cjs --capture-source 'https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/9c6fe8e9f3cfb578a385d04ff92911e531701c2d/docs/VOICES.md' 91267b225d3efe3e2d841813209bf5d52c0491a1 > "$dir/after.json" || { node -e 'const r=require(process.argv[1]);console.error(r.status,r.http_status,r.curl_exit)' "$dir/after.json"; exit 1; }
+          node tools/editorial_research_scan.cjs --compare-documents "$dir/before.json" "$dir/after.json" > "$dir/comparison.json"
+          node tools/editorial_research_scan.cjs --capture-source 'https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/d2600a19ea3ecd55731034b75e23962607b75c38/docs/VOICES.md' 71a7ff401c3d43844a02cb2cc724ee42cb2660bd > "$dir/older.json" || { node -e 'const r=require(process.argv[1]);console.error(r.status,r.http_status,r.curl_exit)' "$dir/older.json"; exit 1; }
+          # The earlier source was retrieved after the newer pair above.
+          # Re-capture the later immutable version rather than invent its observation time.
+          node tools/editorial_research_scan.cjs --capture-source 'https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/ab05486495a6b4ceb4243ede9ecaff219073afba/docs/VOICES.md' 676706c4d97ba8677d8b5f27629bd023498d0b16 > "$dir/later.json" || { node -e 'const r=require(process.argv[1]);console.error(r.status,r.http_status,r.curl_exit)' "$dir/later.json"; exit 1; }
+          node tools/editorial_research_scan.cjs --review-source "$dir/before.json" "$dir/after.json" > "$dir/rtl-review.json"
+          node tools/editorial_research_scan.cjs --review-source "$dir/older.json" "$dir/later.json" > "$dir/language-review.json"
+          node -e 'const a=require(process.argv[1]),b=require(process.argv[2]),assert=require("node:assert/strict");assert.equal(a.triage.classification,"KNOWN_RTL_MARKUP_ONLY_REVIEW");assert.equal(b.triage.classification,"DOCUMENTED_LANGUAGE_LIST_DELTA_REVIEW");assert.deepEqual(b.triage.locale_delta,{added:["te_IN"],removed:[],entry_text_changed:[]});for(const r of [a,b]){assert.equal(r.publication_authorized,false);assert.equal(r.commercial_routing_authorized,false);assert.equal(r.triage.capability_verified,false);assert.equal(r.triage.automatic_suppression,false);assert.equal(r.editorial_verdict,"UNASSESSED");assert.equal(r.discovery.status,"NO_SEARCH_REPORT_SUPPLIED");assert.equal(r.provenance,"SUPPLIED_UTF8_BYTES_REVALIDATED_AGAINST_EXPECTED_GIT_BLOBS");}console.log(JSON.stringify({rtl:a.triage,language:b.triage,actual_native_search:"NOT_TESTED",publication:false},null,2))' "$dir/rtl-review.json" "$dir/language-review.json"
+          node -e 'const a=require(process.argv[1]),b=require(process.argv[2]),c=require(process.argv[3]),assert=require("node:assert/strict");for(const r of [a,b]){assert.equal(r.status,"GIT_BLOB_TEXT_CAPTURED");assert.equal(r.http_status,200);assert.equal(r.git_blob_sha1,r.expected_git_blob_sha1);assert.equal(r.publication_authorized,false);assert.equal(r.commercial_routing_authorized,false)} assert.equal(c.status,"SOURCE_TEXT_DIFFERENT_REVIEW");assert.equal(c.before.text_utf8_sha256,a.raw_sha256);assert.equal(c.after.text_utf8_sha256,b.raw_sha256);assert.equal(c.editorial_significance,"UNASSESSED"); console.log(JSON.stringify({before:{blob:a.git_blob_sha1,bytes:a.bytes,sha256:a.raw_sha256,observed:a.observed_at_utc},after:{blob:b.git_blob_sha1,bytes:b.bytes,sha256:b.raw_sha256,observed:b.observed_at_utc},comparison:c.status,environment:"GitHub Actions Linux; NOT Windows publisher"},null,2))' "$dir/before.json" "$dir/after.json" "$dir/comparison.json"
+
+      - name: Editorial draft requirement delta live read (PR 178 only)
+        if: github.event_name == 'pull_request' && github.event.pull_request.number == 178
+        shell: bash
+        run: |
+          dir="$(mktemp -d)"
+          trap 'rm -rf "$dir"' EXIT
+          node tools/editorial_research_scan.cjs --capture-source 'https://raw.githubusercontent.com/WebAudio/web-speech-api/a8681ed42837e457181f3160a240e59152d92d4b/index.bs' 472605100fdd4e9d00fb6515d9859c002695c5ec > "$dir/before.json" || { node -e 'const r=require(process.argv[1]);console.error(r.status,r.http_status,r.curl_exit)' "$dir/before.json"; exit 1; }
+          node tools/editorial_research_scan.cjs --capture-source 'https://raw.githubusercontent.com/WebAudio/web-speech-api/3c9c3f88c4905ec8cb5585b2521a5879f8153ac9/index.bs' d4462558a92d6b970d8e6c3f7fd7e1109640c58b > "$dir/after.json" || { node -e 'const r=require(process.argv[1]);console.error(r.status,r.http_status,r.curl_exit)' "$dir/after.json"; exit 1; }
+          node tools/editorial_research_scan.cjs --review-source "$dir/before.json" "$dir/after.json" > "$dir/review.json"
+          node -e 'const a=require(process.argv[1]),b=require(process.argv[2]),r=require(process.argv[3]),assert=require("node:assert/strict");for(const v of [a,b]){assert.equal(v.git_blob_sha1,v.expected_git_blob_sha1);assert.equal(v.status,"GIT_BLOB_TEXT_CAPTURED");assert.equal(v.http_status,200)}const t=r.triage;assert.equal(t.classification,"DRAFT_REQUIREMENT_ANCHOR_REVIEW");assert.equal(t.legal_effect,"NOT_ESTABLISHED");assert.equal(t.capability_verified,false);assert.equal(t.draft_anchors.length,4);assert(t.draft_anchors.every(x=>x.status==="NEW_LOCATED_ANCHOR_REVIEW"));assert(t.draft_anchors.find(x=>x.anchor==="req-user-input-training").modal_markers_after.includes("MUST NOT"));assert.equal(r.publication_authorized,false);assert.equal(r.commercial_routing_authorized,false);console.log(JSON.stringify({before:{blob:a.git_blob_sha1,sha256:a.raw_sha256,bytes:a.bytes},after:{blob:b.git_blob_sha1,sha256:b.raw_sha256,bytes:b.bytes},triage:t,editorial_verdict:r.editorial_verdict},null,2))' "$dir/before.json" "$dir/after.json" "$dir/review.json"
+
       - name: IVR Flow Linter regression tests
         run: python -m unittest discover -s tools/ivr_flow_linter/tests -v
 
