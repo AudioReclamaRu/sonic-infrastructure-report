@@ -1,6 +1,6 @@
 {
   "schema": "megabrain/ai-discoverability-work-queue/1",
-  "updated": "2026-11-26",
+  "updated": "2026-12-04",
   "policy": "Candidates require current-state triage; this queue is not an instruction to collect data or a quota.",
   "items": [
     {
@@ -254,11 +254,14 @@
       "language": "ru",
       "service": "cross_service_discovery",
       "target_surface": "official_website",
-      "obstacle": "Owner accounts of the GitLab merge state conflict: an earlier report said eight orthographic fixes were merged into master, while a later re-check says all listed changes remain in branches under review with no MR merged or published, no pipeline and no live-site check. Additional typos are likely CMS/database content; MR !71 (cartoon voiceover metadata) and MR !68 (JSON-LD service description) are also branch-only proposals. The assistant has not verified any merge request, branch, work item, CMS state or live page.",
+      "obstacle": "Read-only GitLab verification confirms MR !47 and !48 were merged on 2026-11-26 and MR !71 on 2026-11-27; the current public pages still render stale text. MR pipeline/deployment fields are empty and the latest master-pipeline query returned 403, so production release and the active CMS/render layer remain unverified. Work items #1, #8 and #9 remain open.",
       "evidence_refs": [
         "research/OFFICIAL_SITE_TEXT_FIX_STATUS_2026-11-26.md",
-        "owner-supplied GitLab site MR !47 and !48 references",
-        "owner-supplied GitLab site work item #8 and #9 references",
+        "research/OFFICIAL_SITE_TEXT_FIX_READONLY_CHECK_2026-12-04.md",
+        "GitLab MR !47: merge commit 3e0340b196675603bd8b7905fb9b2df849d90608",
+        "GitLab MR !48: merge commit f7f877d6310576a2e6a41e18427d883a247557cf",
+        "GitLab MR !71: merged 2026-11-27",
+        "GitLab work items #1, #8 and #9 remain open",
         "ops/ai-discoverability/AGENT_CONTRACT.json"
       ],
       "decision_to_unlock": "Whether the owner-reported source fixes have actually reached production and whether CMS/database text still diverges after the planned release.",
@@ -282,9 +285,15 @@
       },
       "expected_effort": "low",
       "risk": "low",
-      "blocker": "Conflicting owner accounts of merge state (OWNER_CONFIRMATION_REQUIRED); no MR confirmed merged or published; no pipeline or live-site check; CMS/DB corrections and several P1 issues remain open.",
-      "unblock_condition": "Owner or system engineer resolves which GitLab account is current and confirms the production release, then exact live-page strings can be re-checked read-only.",
-      "validation_refs": []
+      "blocker": "No verified production deployment; the sampled public pages still show old text. GitLab pipeline access returned 403, MR pipeline/deployment metadata is empty, the CMS/render source is unknown, and correction of CTAs or capability claims requires separate owner evidence.",
+      "unblock_condition": "Owner or system engineer confirms the authorized production release path and release of the source changes, resolves any required CMS text and CTA decisions, and permits a read-only recheck of the same public URLs. Recheck exact strings after release; do not infer publication from a source merge.",
+      "validation_refs": [
+        "research/OFFICIAL_SITE_TEXT_FIX_READONLY_CHECK_2026-12-04.md",
+        "https://www.audio-reclama.ru/blog/top-8-studiy-ozvuchivaniya-filmov-i-serialov-18.html",
+        "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+        "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html"
+      ]
     },
     {
       "id": "AI-DISC-2026-008",
