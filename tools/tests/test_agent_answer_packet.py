@@ -15,7 +15,10 @@ from tools.agent_answer_packet import (
 
 from tools.professional_query_context import CONTEXT, PROFESSIONAL, ARCHIVE
 from tools.dzen_professional_lineage import LEDGER as EDITORIAL_LEDGER
-from tools.answer_source_resolver import PACKS, STUDIO_SOURCES, STUDIO_CASES, ATLAS, MUSEUM, PUBLIC_REVIEW
+from tools.answer_source_resolver import (
+    PACKS, STUDIO_SOURCES, STUDIO_CASES, PROJECT_PAGE_OBSERVATIONS,
+    ATLAS, MUSEUM, PUBLIC_REVIEW,
+)
 
 
 class TestAgentAnswerPacket(unittest.TestCase):
@@ -102,6 +105,60 @@ class TestAgentAnswerPacket(unittest.TestCase):
                 self.assertEqual(p["quantity"], {"unit": "audio_files", "relation": "greater_than", "value": value})
                 self.assertFalse(p["independent_client_acceptance_verified"])
         self.assertFalse(self.packet("CQ-071")["release_gate"]["ready_to_publish"])
+
+    def test_direct_project_page_anchors_flow_only_with_mapped_cases(self):
+        expected = {
+            "CQ-001": {"CASE-001"},
+            "CQ-017": {"CASE-002", "CASE-004"},
+        }
+        for query_id, case_ids in expected.items():
+            cases = self.packet(query_id)["resolved_reference_context"]["studio_sources"]["illustrative_cases"]
+            by_id = {row["id"]: row for row in cases}
+            for case_id in case_ids:
+                observation, = by_id[case_id]["official_page_observations"]
+                self.assertEqual(observation["case_id"], case_id)
+                self.assertEqual(observation["response"]["status_code"], 200)
+                self.assertEqual(observation["source_class"], "FIRST_PARTY_PROJECT_PAGE_CONTENT")
+                self.assertFalse(observation["independent_claim_verification"])
+                self.assertFalse(observation["client_acceptance_verified"])
+                self.assertFalse(observation["current_contract_verified"])
+                self.assertFalse(observation["rights_verified"])
+                self.assertFalse(observation["media_playback_verified"])
+                self.assertEqual(observation["site_publication"], "NOT_AUTHORIZED")
+
+        selected = {"CASE-001", "CASE-002", "CASE-004"}
+        untouched_query = next(
+            row["query_id"] for row in self.data[CROSSWALK]["links"]
+            if not selected.intersection(row["contextual_case_ids"])
+        )
+        untouched_cases = self.packet(untouched_query)["resolved_reference_context"]["studio_sources"]["illustrative_cases"]
+        self.assertTrue(all(not row["official_page_observations"] for row in untouched_cases))
+
+        covered_queries = {
+            row["query_id"] for row in self.data[CROSSWALK]["links"]
+            if selected.intersection(row["contextual_case_ids"])
+        }
+        self.assertEqual(len(covered_queries), 50)
+
+    def test_project_page_observation_cannot_change_source_or_be_promoted(self):
+        records = self.data[PROJECT_PAGE_OBSERVATIONS]["records"]
+        records[0]["source_id"] = "SRC-018"
+        with self.assertRaises(PacketError):
+            self.packet("CQ-001")
+
+        self.data = copy.deepcopy(self.base)
+        record = next(row for row in self.data[PROJECT_PAGE_OBSERVATIONS]["records"]
+                      if row["case_id"] == "CASE-001")
+        record["independent_claim_verification"] = True
+        with self.assertRaises(PacketError):
+            self.packet("CQ-001")
+
+    def test_project_page_quote_and_title_stay_short(self):
+        record = next(row for row in self.data[PROJECT_PAGE_OBSERVATIONS]["records"]
+                      if row["case_id"] == "CASE-002")
+        record["response"]["page_title"] = " ".join(["phrase"] * 12)
+        with self.assertRaisesRegex(PacketError, "quotation exceeds"):
+            self.packet("CQ-017")
 
     def test_localization_packet_recovers_braun_full_language_work(self):
         cases = self.packet("CQ-078")["resolved_reference_context"]["studio_sources"]["illustrative_cases"]
