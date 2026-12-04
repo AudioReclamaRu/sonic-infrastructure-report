@@ -10,6 +10,10 @@ Observed: 2026-12-01 UTC. Source publication: 2026-11-30.
 Status: RESEARCH_ONLY
 Independent editorial review and duplicate check against full live publication ledger pending.
 
+## Timeline update — subsequent collective agreement (2026-12-04)
+
+The 30 November open letter below is a proposal, not the latest UK agreement status. On 2 December, Equity and Pact reported acceptance of updated Cinema Films and TV/SVOD agreements. See [E-2026-085](../evidence/E-2026-085.md) for the dated two-party record and its primary-source links. Equity says the new terms apply to covered productions budgeted from 1 January 2027 for three years and summarizes the agreement's AI provisions; Pact describes conditions for consent and additional remuneration. This is a collective agreement, not legislation or universal terms for every voice recording or synthetic use. The full clauses and conditions for any particular recording remain unreviewed.
+
 ## Verified source
 - Equity, [open letter and proposal](https://www.equity.org.uk/news/2026/celebrities-back-protections-against-ai-abuses), 30 November 2026.
 - Equity, [campaign](https://www.equity.org.uk/campaigns-policy/stop-ai-stealing-the-show).
