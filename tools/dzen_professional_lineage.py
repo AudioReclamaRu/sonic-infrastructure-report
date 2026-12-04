@@ -14,7 +14,23 @@ DOMAINS = "knowledge/KBN_DOMAINS.v1.json"
 FILES = (LEDGER, BRIDGE, ROUTER, DOMAINS)
 SOURCE_REPO = "AudioReclamaRu/prime-lad-planetary-digital-twin"
 SOURCE_COMMIT = "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8"
-EXPECTED = ["W3VT4vGrfQCpt1LG","WoKxfiVtXMflp4Vm","WoLV0qgV8STgUf3W","WoLTCoyL42ijbsGW","WoLLiKhnMWD3x4nn","WoLL01eQaoZ9_k7f","XaAqLPc9nXn4_pwk","WoK4f3fQ5n7NVsk8","WoK5whqoDEhZTADj"]
+EXPECTED = ["W3VT4vGrfQCpt1LG","WoKxfiVtXMflp4Vm","WoLV0qgV8STgUf3W","WoLTCoyL42ijbsGW","WoLLiKhnMWD3x4nn","WoLL01eQaoZ9_k7f","XaAqLPc9nXn4_pwk","WoK4f3fQ5n7NVsk8","WoK5whqoDEhZTADj","W8mjbAqmMQCutQQm","WoLPE51cswAs1c5P","WoK5gf2WsWpW3qgz","WoK6jhaKke-vlT7k","WoK4M3mIXmOZ0Ihe","WoLOsOhqnrVPGeA-","WoLPU6hnMbB0bsoZ","WoK3BuhqntsJV8b9","WoKlsxqoDEhZS__L","Wrj4XkvxYTasbZn0","aeVAVdnrCGJ4MFTE","WoK5DahnMWD3x4i2","WoK3kFeQakVsJYVg","WoK7NHmdnYmSCV9I","WoK2m4MJBYw7EupE","WoKqnKgV8XRckSIA","WoKw0hqoDEhZTABn","WoLM3EvxYeZjHgj8","WoLUy_Axc_DnPTsE","WoKvk2EEkytXKsf2","WoLOOZtAPJWC3bp1","WoLWP3mdnUGOzLT5"]
+
+# Historical health and perception claims must not lose their reviewed boundary.
+REVIEWED_SAFETY_LIMITS = {
+    "EDK-039": "Не выдавать указанные в статье уровни фонового шума за измерения всех объектов. Не обещать нулевую ошибку, гарантированную разборчивость или подтверждённое внедрение PA, IoT и приложений.",
+    "EDK-040": "Не заявлять существующий CI/CD, эксплуатацию чужой системы, гарантированный откат или масштабируемость без журналов испытаний и договора. Концепция не является доказательством производственного внедрения.",
+    "EDK-046": "Не обобщать значения цветов и жестов на целые страны или народы; исторические примеры и правовые требования не проверены. Не заявлять, что права на исходник или все необходимые разрешения получены.",
+    "EDK-053": "Не считать формулу два слова в секунду универсальным нормативом. Не обещать, что звук всегда вторичен относительно изображения или что любая правка автоматически улучшит восприятие.",
+    "EDK-055": "Не переносить заявление об отсутствии технических требований на реальные АТС. Не считать одного диктора обязательным, не применять гендерные стереотипы и не обещать работающий маршрут только по записи.",
+    "EDK-056": "Не выдавать правильно названные файлы за успешное развёртывание IVR. Не обещать формат, конфигурацию, отсутствие ошибок или интеграцию без проверки на конкретной системе.",
+    "EDK-061": "Не переносить старые проценты роста продаж и оценки охвата как подтверждённые эффекты. Не считать невозможность выключить сообщение преимуществом, а развлечения гарантией отсутствия раздражения.",
+    "EDK-062": "Не устанавливать универсальный запрет на эффекты, единый уровень звука или гарантированный результат без обследования помещения. Историческая публикация не содержит измерений конкретного объекта.",
+    "EDK-034": "Не выводить из высоты голоса честность, надёжность, привлекательность или покупательское поведение. Не использовать гендерные, возрастные и отраслевые стереотипы как обязательные правила кастинга либо обещать подсознательное управление.",
+    "EDK-036": "Не обещать изменение голоса за заданный срок, универсальный рост уверенности или медицинский эффект. Не назначать режим упражнений и не превращать бытовые советы статьи в лечение или профилактику заболеваний.",
+    "EDK-037": "Не предписывать исключительно один тип дыхания, не считать длительность выдоха критерием профессионализма. Архив не подтверждает медицинскую безопасность или эффективность упражнений. Не воспроизводить упражнения с форсированным дыханием, напряжением, болью или дискомфортом.",
+    "EDK-038": "Блокировать перенос медицинских обещаний, представлений о влиянии отдельных звуков на органы, профилактике инфекций и опасных упражнений. Не назначать задержку дыхания, максимальную громкость, принудительное удлинение фразы или физическое воздействие. Исторический источник не является медицинским протоколом.",
+}
 
 POLICY = {
     "original_text_copied": False, "editor_dashboard_metrics_copied": False,
@@ -94,6 +110,9 @@ def validate(data, bridge, router, domains, root=ROOT):
         for u in row["units"]:
             require(isinstance(u, dict) and set(u) == UNIT_FIELDS, "unit fields changed")
             all_ids.append(u["id"])
+            if u["id"] in REVIEWED_SAFETY_LIMITS:
+                require(u["prohibited_transfer"] == REVIEWED_SAFETY_LIMITS[u["id"]],
+                        "reviewed safety boundary changed")
             require(u["source_kind"] == "HISTORICAL_EDITORIAL"
                     and u["method_status"] == "PROPOSED_NOT_EXECUTED"
                     and u["independent_evidence"] == "NOT_ESTABLISHED_BY_ARTICLE"
@@ -108,7 +127,7 @@ def validate(data, bridge, router, domains, root=ROOT):
                         and all(x in available for x in values), "unknown or duplicate " + key)
             require(safe_asset(root, u["method_asset"]), "missing or unsafe method asset")
             all_cqs.update(u["cq_ids"])
-    require(all_ids == [f"EDK-{i:03d}" for i in range(1, 19)], "unit IDs not exact")
+    require(all_ids == [f"EDK-{i:03d}" for i in range(1, 63)], "unit IDs not exact")
     require(data["counts"] == {
         "archive_articles": bridge["markdown_article_count"],
         "archive_videos_without_transcripts": bridge["metadata_only_video_count"],

@@ -11,7 +11,8 @@ class SectorBridgeTests(unittest.TestCase):
         cls.data = read(ROOT, BRIDGE)
         cls.catalog = load_catalog(ROOT)
         cls.refs = [read(ROOT, REFS[k]) for k in
-                    ("atlas", "cases", "questions", "tasks", "routes", "authority_dedup")]
+                    ("atlas", "cases", "questions", "tasks", "routes", "authority_dedup",
+                   "case_sources", "client_letters")]
         cls.historical = (ROOT / REFS["historical_sector_atlas"]).read_text(encoding="utf-8")
         cls.b = load()
 
@@ -27,6 +28,72 @@ class SectorBridgeTests(unittest.TestCase):
             self.assertTrue(result["lanes"])
         self.assertEqual(self.b.data["totals"]["assigned_sector_filter_objects"], 58)
 
+    def test_all_case_citations_resolve_public_source_records(self):
+        self.assertEqual(self.b.citation_coverage, {
+            "case_ids": 27,
+            "source_records": 14,
+            "distinct_public_urls": 13,
+            "case_source_links": 32,
+            "case_context_lanes": 19,
+            "case_linked_client_letters": 1,
+        })
+        source_records = {s["id"]: s for s in self.refs[6]["sources"]}
+        for lane in self.b.lanes.values():
+            packet = self.b.lane(lane["id"])
+            self.assertEqual([c["id"] for c in packet["cases"]], lane["case_ids"])
+            for c in packet["cases"]:
+                self.assertEqual([s["id"] for s in c["citation_sources"]], c["source_ids"])
+                self.assertFalse(c["publication_allowed"])
+                self.assertFalse(c["current_contract_verified"])
+                for s in c["citation_sources"]:
+                    self.assertEqual(s["url"], source_records[s["id"]]["url"])
+                    self.assertEqual(s["limitation"], source_records[s["id"]]["limitation"])
+                    self.assertFalse(s["live_verified"])
+                    self.assertFalse(s["independent_outcome_proof"])
+
+    def test_transport_letter_is_separate_from_studio_quantity(self):
+        c = self.b.lane("airport_announcements")["cases"][0]
+        self.assertEqual(c["id"], "CASE-004")
+        self.assertEqual(c["citation_sources"][0]["url"],
+                         "https://www.audio-reclama.ru/project/vnukovo.html")
+        letter, = c["client_attributed_testimony"]
+        self.assertEqual(letter["id"], "LETTER-001")
+        self.assertEqual(letter["document_date"], "2020-01-24")
+        self.assertEqual(letter["public_page"], "https://www.audio-reclama.ru/feedbacks.html")
+        self.assertFalse(letter["quantitative_outcome_verified"])
+        self.assertFalse(letter["contract_acceptance_verified"])
+        self.assertEqual(letter["issuer_authentication"], "NOT_INDEPENDENTLY_AUTHENTICATED")
+        for ident in self.b.lanes:
+            for case in self.b.lane(ident)["cases"]:
+                if case["id"] != "CASE-004":
+                    self.assertEqual(case["client_attributed_testimony"], [])
+        self.assertEqual(self.b.lane("smb_separate_product")["cases"], [])
+
+    def test_case_source_and_letter_mutations_rejected(self):
+        for field, value in (("url", "https://audio.plus/"),
+                             ("url", "https://www.audio-reclama.ru/audioplus/order/123"),
+                             ("url", "https://www.audio-reclama.ru/project/vnukovo.html?x=1"),
+                             ("limitation", ""), ("observation", "LIVE_VERIFIED")):
+            refs = copy.deepcopy(self.refs)
+            next(s for s in refs[6]["sources"] if s["id"] == "SRC-015")[field] = value
+            with self.subTest(field=field, value=value):
+                with self.assertRaisesRegex(ValueError, "unsafe case citation source"):
+                    Bridge(self.data, self.catalog, *refs, self.historical)
+        refs = copy.deepcopy(self.refs)
+        next(c for c in refs[1]["projects"] if c["id"] == "CASE-004")["source_ids"] = ["MISSING"]
+        with self.assertRaisesRegex(ValueError, "missing case citation source"):
+            Bridge(self.data, self.catalog, *refs, self.historical)
+        for letter_id, field, value in (
+                ("LETTER-001", "quantitative_outcome_verified", True),
+                ("LETTER-001", "issuer_authentication", "AUTHENTICATED"),
+                ("LETTER-004", "case_context_ids", ["CASE-008"]),
+                ("LETTER-001", "case_context_ids", [])):
+            refs = copy.deepcopy(self.refs)
+            next(l for l in refs[7]["records"] if l["id"] == letter_id)[field] = value
+            with self.subTest(letter=letter_id, field=field):
+                with self.assertRaisesRegex(ValueError, "client letter scope drift"):
+                    Bridge(self.data, self.catalog, *refs, self.historical)
+
     def test_finance_deliverables_are_distinct(self):
         ids = {x["id"] for x in self.b.sector("finance")["lanes"]}
         self.assertEqual(ids, {"bank_ivr", "finance_ads", "finance_explainer"})
@@ -38,6 +105,38 @@ class SectorBridgeTests(unittest.TestCase):
         self.assertIsNone(airport["route"])
         self.assertTrue(airport["proof_reference"]["not_an_order_route"])
         self.assertIsNone(self.b.lane("rail_messages")["route"])
+        for ident, task_id in (("airport_announcements", "airport_announcements"),
+                               ("rail_messages", "rail_announcements")):
+            packet = self.b.lane(ident)
+            brief = packet["brief_intake"]
+            self.assertEqual(brief["task_id"], task_id)
+            self.assertEqual(brief["id"], "general_voice_order_intake")
+            self.assertEqual(brief["url"], "https://www.audio-reclama.ru/online-zakaz.html")
+            self.assertTrue(brief["not_dedicated_checkout"])
+            self.assertFalse(brief["live_verified"])
+            self.assertFalse(packet["policy"]["ready_to_publish"])
+        self.assertIsNone(self.b.lane("smb_separate_product")["brief_intake"])
+        self.assertIsNone(self.b.lane("bank_ivr")["brief_intake"])
+        self.assertIsNone(self.b.lane("unknown")["brief_intake"])
+        self.assertNotIn("brief_intake", self.b.sector("airport"))
+
+    def test_brief_intake_wrong_or_missing_link_rejected(self):
+        for lane, task_id in (("airport_announcements", "rail_announcements"),
+                              ("airport_announcements", None),
+                              ("bank_ivr", "airport_announcements"),
+                              ("smb_separate_product", "airport_announcements")):
+            data = copy.deepcopy(self.data)
+            next(a for a in data["lanes"] if a["id"] == lane)["brief_intake_task_id"] = task_id
+            with self.subTest(lane=lane, task=task_id):
+                with self.assertRaisesRegex(ValueError, "brief intake link drift"):
+                    self.modified(data)
+
+    def test_brief_intake_cannot_be_redirected_to_product(self):
+        refs = copy.deepcopy(self.refs)
+        route = next(r for r in refs[4]["routes"] if r["id"] == "general_voice_order_intake")
+        route["destination_url"] = "https://audio.plus/"
+        with self.assertRaisesRegex(ValueError, "unsafe brief intake"):
+            Bridge(self.data, self.catalog, *refs, self.historical)
 
     def test_pharma_translation_not_proven_by_ads(self):
         self.assertEqual(len(self.b.lane("pharma_ad")["objects"]), 4)

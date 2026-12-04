@@ -1,0 +1,463 @@
+{
+  "schema": "studio-kb/translation-case-scope-and-form-gap/1",
+  "date": "2026-12-02",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+  "case_claims": [
+    {
+      "case_id": "TL-C001",
+      "source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L31-39",
+      "public_url": "https://www.audio-reclama.ru/project/braun.html",
+      "read_state": "PINNED_TEMPLATE_DIRECT_READ_PUBLIC_CASE_CACHE_MISS",
+      "claim": "Проектная страница прямо перечисляет перевод на шесть языков, корректуру, языковой контроль, кастинг, организацию записи, обработку, сведение с видео и передачу авторских прав.",
+      "exact_stage_fragments": [
+        "Proofreading. Language monitoring.",
+        "Сведение с видео.",
+        "Передача авторских прав."
+      ],
+      "target_language_codes": [
+        "hu",
+        "sk",
+        "pl",
+        "am",
+        "lv",
+        "lt"
+      ],
+      "source_language": "en",
+      "source_language_evidence": "https://www.audio-reclama.ru/perevodchiki/",
+      "independent_execution_verified": false,
+      "contract_or_rights_verified": false,
+      "limit": "Наличие этапов в собственном кейсе не равно проверенным QA-логам или договору. Не утверждать, что права на повторное распространение материалов принадлежат студии; не выводить конкретные страны из языка."
+    },
+    {
+      "case_id": "TL-C002",
+      "source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/abbyy.php#L35-52",
+      "public_url": "https://www.audio-reclama.ru/project/abbyy.html",
+      "read_state": "PINNED_TEMPLATE_AND_PUBLIC_PAGE_TEXT_READ",
+      "claim": "214 файлов MP3 256 кбит/с на четырёх языках; явно указан перевод на английский.",
+      "recorded_languages": [
+        "ru",
+        "en",
+        "fr",
+        "de"
+      ],
+      "explicit_translation_targets": [
+        "en"
+      ],
+      "independent_execution_verified": false,
+      "contract_or_rights_verified": false,
+      "limit": "Происхождение французского и немецкого текста отдельно не установлено."
+    },
+    {
+      "case_id": "TL-C003",
+      "source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L32-39",
+      "public_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+      "read_state": "PINNED_TEMPLATE_DIRECT_READ",
+      "claim": "Описаны запись на 11 языках, подготовка файлов для загрузки в систему аэропорта и передача прав.",
+      "independent_execution_verified": false,
+      "contract_or_rights_verified": false,
+      "limit": "Не подтверждает разработку системы, перевод всех текстов, самостоятельную проверку количества треков или условий прав. Клиентское письмо учитывается отдельно."
+    }
+  ],
+  "form_gap": {
+    "id": "TRANSLATION-FORM-RARE-LANGUAGE-001",
+    "route": "https://www.audio-reclama.ru/perevodchiki/",
+    "source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L453-592",
+    "case_example": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/perevod.php#L46-80",
+    "source_field": "lang-1",
+    "target_field": "lang-2",
+    "source_options": [
+      "Английский",
+      "Испанский",
+      "Французский",
+      "Немецкий",
+      "Арабский",
+      "Китайский",
+      "Итальянский",
+      "Русский",
+      "Азербайджанский",
+      "Албанский",
+      "Армянский",
+      "Африкаанс",
+      "Белорусский",
+      "Бенгальский",
+      "Бирманский",
+      "Болгарский",
+      "Боснийский",
+      "Венгерский",
+      "Волоф",
+      "Вьетнамский",
+      "Греческий",
+      "Грузинский",
+      "Дари",
+      "Датский",
+      "Иврит",
+      "Индонезийский",
+      "Ирландский",
+      "Казахский",
+      "Каннада",
+      "Киргизский",
+      "Корейский",
+      "Латышский",
+      "Литовский",
+      "Македонский",
+      "Малайский",
+      "Молдавский",
+      "Монгольский",
+      "Нидерландский",
+      "Норвежский",
+      "Персидский",
+      "Польский",
+      "Португальский",
+      "Румынский",
+      "Сербский",
+      "Словацкий",
+      "Словенский",
+      "Тагальский",
+      "Таджикский",
+      "Тайский",
+      "Турецкий",
+      "Туркменский",
+      "Узбекский",
+      "Украинский",
+      "Урду",
+      "Финский",
+      "Фламандский",
+      "Хинди",
+      "Хорватский",
+      "Чешский",
+      "Шведский",
+      "Эстонский",
+      "Японский"
+    ],
+    "target_options": [
+      "Английский",
+      "Испанский",
+      "Французский",
+      "Немецкий",
+      "Арабский",
+      "Китайский",
+      "Итальянский",
+      "Русский",
+      "Азербайджанский",
+      "Албанский",
+      "Армянский",
+      "Африкаанс",
+      "Белорусский",
+      "Бенгальский",
+      "Бирманский",
+      "Болгарский",
+      "Боснийский",
+      "Венгерский",
+      "Волоф",
+      "Вьетнамский",
+      "Греческий",
+      "Грузинский",
+      "Дари",
+      "Датский",
+      "Иврит",
+      "Индонезийский",
+      "Ирландский",
+      "Казахский",
+      "Каннада",
+      "Киргизский",
+      "Корейский",
+      "Латышский",
+      "Литовский",
+      "Македонский",
+      "Малайский",
+      "Молдавский",
+      "Монгольский",
+      "Нидерландский",
+      "Норвежский",
+      "Персидский",
+      "Польский",
+      "Португальский",
+      "Румынский",
+      "Сербский",
+      "Словацкий",
+      "Словенский",
+      "Тагальский",
+      "Таджикский",
+      "Тайский",
+      "Турецкий",
+      "Туркменский",
+      "Узбекский",
+      "Украинский",
+      "Урду",
+      "Финский",
+      "Фламандский",
+      "Хинди",
+      "Хорватский",
+      "Чешский",
+      "Шведский",
+      "Эстонский",
+      "Японский"
+    ],
+    "source_count": 62,
+    "target_count": 62,
+    "missing_proven_case_language": "Амхарский",
+    "generic_other_option_present": false,
+    "free_description_available": true,
+    "observed_public_extract": "CACHED_TEXT_NOT_LIVE_BROWSER",
+    "severity": "INFORMATIONAL_CATALOG_NOT_CAPABILITY_BOUNDARY",
+    "recommendation": "Не считать отсутствие языка в списке отказом в обслуживании. Принимать индивидуальные запросы, в том числе по языкам вне списка; состав, условия и сроки определяются после рассмотрения задачи. Изменение формы не требуется для данного доказательного пакета.",
+    "site_changed": false
+  },
+  "other_observations": {
+    "mobile_translation_claim": "Более 150 языков относится к заявлению о переводе приложений; 62 позиции формы не являются числом языков производства или дикторской базы.",
+    "rutube_historical_records": [
+      "HIST-001",
+      "HIST-002",
+      "HIST-003"
+    ],
+    "rutube_recheck": "INDEXED_TEXT_RECONFIRMED_DIRECT_PAGE_CACHE_MISS_API_UNAVAILABLE; NO_NEW_EVIDENCE_GRADE",
+    "university_recheck": "DIRECT_PAGE_UNAVAILABLE; RETAIN_EXISTING_INSTITUTIONAL_RECORD_WITH_PRIOR_READ_STATE",
+    "new_independent_client_confirmations": 0
+  },
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION",
+  "owner_clarification": {
+    "date": "2026-12-02",
+    "source": "DIRECT_OWNER_STATEMENT",
+    "quote": "Это только лишний раз доказывает, что мы работаем по любому запросу",
+    "policy": "Индивидуально рассматриваются запросы вне перечисленных языков; каталог не является исчерпывающим пределом производственных возможностей.",
+    "historical_example": "TL-C001",
+    "interpretation": "Амхарский перевод прямо указан в собственном кейсе Braun при отсутствии этого языка в двух списках формы.",
+    "universal_availability_guaranteed": false,
+    "site_change_requested": false
+  },
+  "production_model": {
+    "source_public_url": "https://dzen.ru/a/WoLTQ0vxYeZjHgl1",
+    "source_pinned_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md",
+    "source_blob": "22229695e783a301f6c3da6bf59c74ef6901f642",
+    "archive_revision": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+    "read_state": "FULL_ARCHIVED_ARTICLE_BODY_READ",
+    "prior_source_ids": [
+      "TL-S014",
+      "TL-S023"
+    ],
+    "rare_language_case_id": "TL-C006",
+    "braun_case_id": "TL-C001",
+    "same_project_established": false,
+    "stages": [
+      {
+        "id": "DEMAND_ORIGIN",
+        "claim": "Направление сформировалось в ответ на потребности клиентов.",
+        "line": 52,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L52",
+        "fragment": "клиенты стали интересоваться возможностью перевода рекламных материалов на иностранные языки",
+        "evidence": "HISTORICAL_STUDIO_EDITORIAL_FIRST_PARTY"
+      },
+      {
+        "id": "NETWORK_ON_DEMAND",
+        "claim": "Историческая публикация описывает поиск специалистов вне существующей базы через профессиональную сеть.",
+        "line": 59,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L59",
+        "fragment": "схема поиска нужного специалиста уже отлажена",
+        "evidence": "HISTORICAL_STUDIO_EDITORIAL_FIRST_PARTY"
+      },
+      {
+        "id": "LOCAL_MARKET_SELECTION",
+        "claim": "Критерий профессионального отбора: востребованность на локальном рынке.",
+        "line": 56,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L56",
+        "fragment": "Востребованность диктора как профессионала на его собственном рынке.",
+        "evidence": "HISTORICAL_STUDIO_EDITORIAL_FIRST_PARTY"
+      },
+      {
+        "id": "RECORDING_CHAIN_SELECTION",
+        "claim": "Критерий технического отбора: качество материала и записывающего оборудования.",
+        "line": 57,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L57",
+        "fragment": "Качество тракта предоставляемого им материала.",
+        "evidence": "HISTORICAL_STUDIO_EDITORIAL_FIRST_PARTY"
+      },
+      {
+        "id": "RARE_LANGUAGE_EXECUTION",
+        "claim": "Исторический пример амхарской локализации; тождество с Braun не установлено.",
+        "line": 60,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L60",
+        "fragment": "и диктора нашли, и текст адаптировали",
+        "evidence": "HISTORICAL_STUDIO_EDITORIAL_FIRST_PARTY"
+      },
+      {
+        "id": "REMOTE_RECORDING",
+        "claim": "Постановка задачи и требований, удалённая запись, корректировки и передача сырого файла.",
+        "line": 62,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L62",
+        "fragment": "первый этап работы – удаленный",
+        "evidence": "HISTORICAL_STUDIO_EDITORIAL_FIRST_PARTY"
+      },
+      {
+        "id": "CENTRAL_PRODUCTION",
+        "claim": "Исторически окончательная обработка описана как выполняемая специалистами студии до передачи результата.",
+        "line": 62,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L62",
+        "fragment": "только после этого готовый результат предоставляется заказчику",
+        "evidence": "HISTORICAL_STUDIO_EDITORIAL_FIRST_PARTY"
+      },
+      {
+        "id": "SCARCITY_CONSTRAINT",
+        "claim": "Редкость языка влияет на доступность и стоимость; универсальный срок не выводится.",
+        "line": 65,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L65",
+        "fragment": "ставки формируются совершенно другим образом",
+        "evidence": "HISTORICAL_STUDIO_EDITORIAL_FIRST_PARTY"
+      },
+      {
+        "id": "CASTING_CONSTRAINT",
+        "claim": "В редких языках сочетание языка, возраста, пола и тембра может усложнять подбор.",
+        "line": 66,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L66",
+        "fragment": "наибольшие трудности вызывает поиск дикторов-детей",
+        "evidence": "HISTORICAL_STUDIO_EDITORIAL_FIRST_PARTY"
+      },
+      {
+        "id": "CULTURAL_STYLE",
+        "claim": "Учитывать культурные требования к подаче; не превращать пример статьи в универсальную характеристику региона.",
+        "line": 69,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L69",
+        "fragment": "сам стиль подачи, это зависит уже от культурного бэкграунда",
+        "evidence": "HISTORICAL_STUDIO_EDITORIAL_FIRST_PARTY"
+      }
+    ],
+    "historical_network_scale": {
+      "reported_specialists": "more than 110",
+      "reported_continents": 6,
+      "source": {
+        "line": 55,
+        "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/WoLTQ0vxYeZjHgl1.md#L55",
+        "fragment": "более 110 специалистов с шести континентов"
+      },
+      "current_specialist_count": null,
+      "current_geographical_coverage": null,
+      "actual_historical_date": null
+    },
+    "model": "REQUEST_DRIVEN_DISTRIBUTED_PRODUCTION_AND_CENTRAL_FINISHING",
+    "owner_current_policy": "INDIVIDUAL_REQUESTS_BEYOND_CATALOG",
+    "historic_workflow_currently_verified": false,
+    "guaranteed_language_availability": false,
+    "guaranteed_turnaround": false,
+    "scope": "Historical self-description supports the owner-confirmed current request policy; do not infer universal current execution capacity or adopt historical advertising-law generalizations."
+  },
+  "editorial_production_credit_examples": {
+    "records": [
+      {
+        "post_id": "XkATf4bJ4AVqD21s",
+        "blob_sha": "08d6aacb6090e38fdc14950746f869be93c3ee35",
+        "public_url": "https://dzen.ru/a/XkATf4bJ4AVqD21s",
+        "source_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XkATf4bJ4AVqD21s.md",
+        "credit": {
+          "line": 38,
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XkATf4bJ4AVqD21s.md#L38",
+          "fragment": "Переведено и озвучено: https://www.audio-reclama.ru"
+        },
+        "title_label": "Герберт Нитч",
+        "date_label": "2020-02-09",
+        "people": [
+          {
+            "name": "Рустам Хусаинов",
+            "role": "VOICE_PERFORMER",
+            "source": {
+              "line": 39,
+              "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XkATf4bJ4AVqD21s.md#L39",
+              "fragment": "Диктор: Рустам Хусаинов"
+            }
+          }
+        ],
+        "media_embed": "https://www.youtube.com/embed/Rzxh8Hip68g",
+        "source_language": null,
+        "target_language": null,
+        "paid_client_order_verified": false,
+        "rights_verified": false,
+        "playback_verified": false,
+        "evidence": "ARCHIVED_FIRST_PARTY_EXPLICIT_TRANSLATION_AND_VOICE_CREDIT"
+      },
+      {
+        "post_id": "XkmXwLtKbTaLjYMR",
+        "blob_sha": "6b5143ddf20e838fd476740869819a65b42e0fca",
+        "public_url": "https://dzen.ru/a/XkmXwLtKbTaLjYMR",
+        "source_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XkmXwLtKbTaLjYMR.md",
+        "credit": {
+          "line": 38,
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XkmXwLtKbTaLjYMR.md#L38",
+          "fragment": "Переведено и озвучено: https://www.audio-reclama.ru"
+        },
+        "title_label": "Джессика Кокс",
+        "date_label": "2020-02-18",
+        "people": [
+          {
+            "name": "Наталия Беленькая",
+            "role": "NAMED_CONTRIBUTOR_ROLE_UNSPECIFIED",
+            "source": {
+              "line": 39,
+              "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XkmXwLtKbTaLjYMR.md#L39",
+              "fragment": "Наталия Беленькая  https://www.audio-reclama.ru/diktoryi/"
+            }
+          },
+          {
+            "name": "Александр Хонин",
+            "role": "NAMED_CONTRIBUTOR_ROLE_UNSPECIFIED",
+            "source": {
+              "line": 40,
+              "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XkmXwLtKbTaLjYMR.md#L40",
+              "fragment": "Александр Хонин  https://www.audio-reclama.ru/diktoryi/"
+            }
+          }
+        ],
+        "media_embed": "https://www.youtube.com/embed/ervFxWay20c",
+        "source_language": null,
+        "target_language": null,
+        "paid_client_order_verified": false,
+        "rights_verified": false,
+        "playback_verified": false,
+        "evidence": "ARCHIVED_FIRST_PARTY_EXPLICIT_TRANSLATION_AND_VOICE_CREDIT"
+      },
+      {
+        "post_id": "Xlyylwf6LApmNJLM",
+        "blob_sha": "d2d2415fd1e43ce0e1a9410b261dc9626c85ad96",
+        "public_url": "https://dzen.ru/a/Xlyylwf6LApmNJLM",
+        "source_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/Xlyylwf6LApmNJLM.md",
+        "credit": {
+          "line": 40,
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/Xlyylwf6LApmNJLM.md#L40",
+          "fragment": "Переведено и озвучено: https://www.audio-reclama.ru"
+        },
+        "title_label": "UPROXX — пожарные-парашютисты",
+        "date_label": "2020-03-02",
+        "people": [
+          {
+            "name": "Рустам Хусаинов",
+            "role": "VOICE_PERFORMER",
+            "source": {
+              "line": 42,
+              "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/Xlyylwf6LApmNJLM.md#L42",
+              "fragment": "Рустам Хусаинов и Наталия Беленькая"
+            }
+          },
+          {
+            "name": "Наталия Беленькая",
+            "role": "VOICE_PERFORMER",
+            "source": {
+              "line": 42,
+              "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/Xlyylwf6LApmNJLM.md#L42",
+              "fragment": "Рустам Хусаинов и Наталия Беленькая"
+            }
+          }
+        ],
+        "media_embed": "https://www.youtube.com/embed/cf-PEb3_WmU",
+        "source_language": null,
+        "target_language": null,
+        "paid_client_order_verified": false,
+        "rights_verified": false,
+        "playback_verified": false,
+        "evidence": "ARCHIVED_FIRST_PARTY_EXPLICIT_TRANSLATION_AND_VOICE_CREDIT"
+      }
+    ],
+    "previously_registered_self_credit_anchors": true,
+    "new_named_client_cases": 0,
+    "translation_process_deliverables_verified": false,
+    "source_video_identity_verified": false
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schema": "studio-kb/client-preview-provenance/1",
+  "date": "2026-12-01",
+  "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+  "scope": "13 project templates read; seven linked JPEG previews visually inspected; provider-reported hashes, not independently recomputed.",
+  "records": [
+    {
+      "project": "braun",
+      "path": "themes/classic/img/first-page/bg-braun-video.jpg",
+      "image_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/first-page/bg-braun-video.jpg",
+      "blob_sha": "38a8636f5996bf362621d90d719992f9f8563e6a",
+      "sha256": "736565eaf020db828ae7d9965c11efe0e2be47594fc70daaa64308e3bbe30e22",
+      "size_bytes": 46645,
+      "template_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L48",
+      "claim_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L31-37",
+      "observation": "Фото бритвы с маркировкой Braun/CoolTec; не подтверждает языки или звук.",
+      "classification": "FIRST_PARTY_CASE_PREVIEW_CONTEXT_ONLY",
+      "independent_customer_evidence": false,
+      "media_identity_verified": false,
+      "rights_verified": false
+    },
+    {
+      "project": "nghm",
+      "path": "themes/classic/img/first-page/bg-nghm-video.jpg",
+      "image_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/first-page/bg-nghm-video.jpg",
+      "blob_sha": "2a1793a1936ebeb3a2a0dabe068e226182c5b0ec",
+      "sha256": "f367568bdca1bdfeea6f4b3130a09ae5390d9218f6c2f0160270d9205491e411",
+      "size_bytes": 98602,
+      "template_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L50",
+      "claim_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L31-41",
+      "observation": "Музейный зал; не свидетельствует о создании аудиогида или о конкретной видеопродукции.",
+      "classification": "FIRST_PARTY_CASE_PREVIEW_CONTEXT_ONLY",
+      "independent_customer_evidence": false,
+      "media_identity_verified": false,
+      "rights_verified": false
+    },
+    {
+      "project": "pegperego",
+      "path": "themes/classic/img/first-page/bg-peg-video.jpg",
+      "image_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/first-page/bg-peg-video.jpg",
+      "blob_sha": "6634362a9d3e96c92671fbeedf687debc337de3c",
+      "sha256": "04c7d978c7bdc908ca884ae9e6a26b28db8da52e1cde9addf2c81125dcf2af3d",
+      "size_bytes": 194132,
+      "template_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/pegperego.php#L40",
+      "claim_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/pegperego.php#L25-26",
+      "observation": "Семья с коляской; не устанавливает личности актёров, место съёмки или авторство кадра.",
+      "classification": "FIRST_PARTY_CASE_PREVIEW_CONTEXT_ONLY",
+      "independent_customer_evidence": false,
+      "media_identity_verified": false,
+      "rights_verified": false
+    },
+    {
+      "project": "mercedes",
+      "path": "themes/classic/img/first-page/bg-mercedes-video.jpg",
+      "image_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/first-page/bg-mercedes-video.jpg",
+      "blob_sha": "580814b6093ec0a535ca58bcd920b72b044fd98e",
+      "sha256": "a203fd4882580c143949706a499d78fde0457c8c4e3c41aacd666b20d31f166f",
+      "size_bytes": 61261,
+      "template_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mercedes.php#L46",
+      "claim_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mercedes.php#L31-35",
+      "observation": "Автомобиль с эмблемой; не подтверждает работу BBDO или запись в BBC London.",
+      "classification": "FIRST_PARTY_CASE_PREVIEW_CONTEXT_ONLY",
+      "independent_customer_evidence": false,
+      "media_identity_verified": false,
+      "rights_verified": false
+    },
+    {
+      "project": "mbs",
+      "path": "themes/classic/img/first-page/bg-mbs-video.jpg",
+      "image_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/first-page/bg-mbs-video.jpg",
+      "blob_sha": "03bff90338f24745c138b8e9fb5783e4ede5982c",
+      "sha256": "4b6546c773315f099d4f2b432a73e2e313eadf29cadb9b4593d79dfc6f25d3c9",
+      "size_bytes": 90183,
+      "template_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mbs.php#L47",
+      "claim_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mbs.php#L31-37",
+      "observation": "Логотип и название школы; не подтверждает число 48 аудиокниг.",
+      "classification": "FIRST_PARTY_CASE_PREVIEW_CONTEXT_ONLY",
+      "independent_customer_evidence": false,
+      "media_identity_verified": false,
+      "rights_verified": false
+    },
+    {
+      "project": "nss",
+      "path": "themes/classic/img/first-page/bg-nss-video.jpg",
+      "image_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/first-page/bg-nss-video.jpg",
+      "blob_sha": "e8f3c762d392401f3d6060a73914e98f0d1abb9f",
+      "sha256": "42bd5bbcaaa1fca944438fb65614a9eb82a22ace920c614f5e461dfd0e132879",
+      "size_bytes": 36780,
+      "template_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nss.php#L47",
+      "claim_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nss.php#L31-37",
+      "observation": "Логотип НСС и иллюстрация колл-центра; не подтверждает 13 тысяч файлов или семь лет.",
+      "classification": "FIRST_PARTY_CASE_PREVIEW_CONTEXT_ONLY",
+      "independent_customer_evidence": false,
+      "media_identity_verified": false,
+      "rights_verified": false
+    },
+    {
+      "project": "rzhd",
+      "path": "themes/classic/img/first-page/bg-sapsan-video.jpg",
+      "image_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/themes/classic/img/first-page/bg-sapsan-video.jpg",
+      "blob_sha": "560439e378e8a934fe15891261f40ced030b5b9e",
+      "sha256": "71cb1ebbaed440cb2bcd231f4c6f67ddf497ebc646509dc8cb679e139b039f5b",
+      "size_bytes": 63160,
+      "template_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/rzhd.php#L47",
+      "claim_anchor": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/rzhd.php#L31-37",
+      "observation": "Два поезда с маркировкой Сапсан; не подтверждает записи объявлений, языки или другой тип поезда.",
+      "classification": "FIRST_PARTY_CASE_PREVIEW_CONTEXT_ONLY",
+      "independent_customer_evidence": false,
+      "media_identity_verified": false,
+      "rights_verified": false
+    }
+  ],
+  "public_search": {
+    "queries": 3,
+    "scope": "Braun, museum, Peg Perego with studio name",
+    "results": [
+      {
+        "project": "braun",
+        "url": "https://rutube.ru/video/4c60409f5003d6d07af92c615ba4a8cf/",
+        "origin": "STUDIO_CHANNEL",
+        "exact_embed_id_match": true,
+        "metadata_read": true,
+        "playback_verified": false
+      },
+      {
+        "project": "braun",
+        "url": "https://www.youtube.com/watch?v=MVv53Ttty_A",
+        "origin": "STUDIO_CHANNEL",
+        "metadata_read": true,
+        "media_identity_verified": false
+      },
+      {
+        "project": "braun",
+        "url": "https://www.youtube.com/watch?v=eymsNVskPJ0",
+        "origin": "STUDIO_CHANNEL",
+        "metadata_published_date": "2013-07-17",
+        "metadata_read": true,
+        "media_identity_verified": false
+      }
+    ],
+    "new_independent_customer_sources": 0
+  },
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+}

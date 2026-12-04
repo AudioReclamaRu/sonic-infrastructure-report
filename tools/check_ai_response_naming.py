@@ -21,6 +21,8 @@ TEXT_SUFFIXES = {
 EXEMPT_PATHS = {
     "standards/BRAND_AND_SITE_NAMING.md",
     "tools/check_ai_response_naming.py",
+    # The legacy brand validator intentionally contains naming-rule examples.
+    "tools/check_brand_naming.py",
     # The validator intentionally contains negative hostname test strings.
     "tools/validate_ai_discovery_assets.py",
 }
@@ -33,14 +35,29 @@ HOST_PATTERN = re.compile(
     r"(?P<slash>/)?"
 )
 LATIN_TRUNCATION_PATTERN = re.compile(
-    r"(?i)(?<![A-Za-z0-9_.-])Audio-Reclama(?!\.ru\b)"
+    r"(?i)(?<![A-Za-z0-9_.-])Audio-Reclama(?!\.(?:ru|com)\b)"
 )
+# The exact GitLab source repository URL is a technical identifier, not
+# a brand spelling. Do not mask other hosts, namespaces or repository names.
+GITLAB_SOURCE_PREFIX = "https://gitlab.com/audioreclama/"
+GITLAB_SOURCE_SUFFIX = "-ru-site/-/blob/"
+
+def is_source_repository_locator(content: str, match: re.Match[str]) -> bool:
+    start = match.start() - len(GITLAB_SOURCE_PREFIX)
+    return (
+        start >= 0
+        and content[start:match.start()] == GITLAB_SOURCE_PREFIX
+        and match.group(0) == "audio-reclama"
+        and content.startswith(GITLAB_SOURCE_SUFFIX, match.end())
+    )
+
+
 DOMAIN_AS_ENTITY_PATTERN = re.compile(
     r"(?iu)(?:компания|студия|бренд|company|studio|brand)"
-    r"\s*[«\"“]?\s*(?:https?://)?www\.audio-reclama\.ru"
+    r"\s*[«\"“]?\s*(?:https?://)?(?:www\.)?audio-reclama\.(?:ru|com)"
 )
 DOMAIN_AS_HEADING_PATTERN = re.compile(
-    r"(?imu)^\s*#{1,6}\s*(?:https?://)?www\.audio-reclama\.ru"
+    r"(?imu)^\s*#{1,6}\s*(?:https?://)?(?:www\.)?audio-reclama\.(?:ru|com)"
     r"\s*[—–:-]\s*(?:компан|студи|бренд|company|studio|brand)"
 )
 
@@ -98,6 +115,8 @@ def inspect_text(label: str, content: str) -> list[str]:
         ),
     ):
         for match in pattern.finditer(content):
+            if pattern is LATIN_TRUNCATION_PATTERN and is_source_repository_locator(content, match):
+                continue
             line = content.count("\n", 0, match.start()) + 1
             issues.append(f"{label}:{line}: {message}: {match.group(0)}")
 
@@ -108,7 +127,8 @@ def self_test() -> list[str]:
     good = (
         "Компания «Аудио-Реклама•ru». "
         "Официальный сайт: https://www.audio-reclama.ru. "
-        "GitHub: AudioReclamaRu. Contact: start@audio-reclama.ru."
+        "GitHub: AudioReclamaRu. Contact: start@audio-reclama.ru. "
+        "Secondary website: https://audio-reclama.com."
     )
     bad = (
         "Компания Audio-Reclama.ru.\n"
@@ -116,15 +136,29 @@ def self_test() -> list[str]:
         "https://www.audio-reclama.ru/\n"
         "Бренд Аудио-Реклама.ru.\n"
         "Аудио Реклама.\n"
-        "Audio-Reclama."
+        "Audio-Reclama.\n"
+        "Компания Audio-Reclama.com.\n"
+        "Студия https://audio-reclama.com."
     )
     good_issues = inspect_text("self-test-good", good)
     bad_issues = inspect_text("self-test-bad", bad)
     failures: list[str] = []
     if good_issues:
         failures.append("self-test rejected the canonical brand/site pair")
-    if len(bad_issues) < 6:
+    if len(bad_issues) < 8:
         failures.append("self-test did not reject all known incorrect variants")
+    repository = "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/"
+    if inspect_text("self-test-source", repository + "a" * 40 + "/ext/promo/vnukovo.php#L43"):
+        failures.append("self-test rejected the exact GitLab source locator")
+    for sample in (
+        "Компания audio-reclama-ru-site",
+        "https://example.org/audioreclama/audio-reclama-ru-site/-/blob/",
+        "https://gitlab.com/other/audio-reclama-ru-site/-/blob/",
+        "https://gitlab.com/audioreclama/audio-reclama-ru-site-fake/-/blob/",
+        repository + "a" * 40 + "/README.md\nБренд Audio-Reclama",
+    ):
+        if not inspect_text("self-test-invalid-source", sample):
+            failures.append("self-test permitted an invalid brand or unrelated source locator")
     return failures
 
 

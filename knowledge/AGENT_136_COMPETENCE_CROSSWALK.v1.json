@@ -1987,7 +1987,9 @@
         "CAP-033"
       ],
       "contextual_case_ids": [
-        "CASE-002"
+        "CASE-002",
+        "CASE-007",
+        "CASE-010"
       ],
       "contextual_translation_case_ids": [
         "TL-C002"
@@ -1997,7 +1999,8 @@
         "SRC-016",
         "SRC-001",
         "SRC-015",
-        "SRC-017"
+        "SRC-017",
+        "SRC-032"
       ],
       "service_route_id": "ivr_voice_production",
       "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
@@ -2179,7 +2182,10 @@
         "CAP-074"
       ],
       "contextual_case_ids": [
-        "CASE-002"
+        "CASE-002",
+        "CASE-007",
+        "CASE-010",
+        "CASE-014"
       ],
       "contextual_translation_case_ids": [
         "TL-C002"
@@ -2188,7 +2194,9 @@
         "SRC-003",
         "SRC-016",
         "SRC-015",
-        "SRC-017"
+        "SRC-017",
+        "SRC-032",
+        "SRC-001"
       ],
       "service_route_id": "ivr_voice_production",
       "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
@@ -2210,7 +2218,9 @@
         "CAP-033"
       ],
       "contextual_case_ids": [
-        "CASE-002"
+        "CASE-002",
+        "CASE-010",
+        "CASE-014"
       ],
       "contextual_translation_case_ids": [
         "TL-C002"
@@ -2220,7 +2230,8 @@
         "SRC-016",
         "SRC-001",
         "SRC-015",
-        "SRC-017"
+        "SRC-017",
+        "SRC-032"
       ],
       "service_route_id": "ivr_voice_production",
       "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",

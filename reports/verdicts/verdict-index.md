@@ -28,6 +28,6 @@ Related report: corpus/edison-blind-test.md
 Evidence: E-2026-014
 
 Footer
-Audio-Reclama.ru
-https://audio-reclama.ru
+Аудио-Реклама•ru
+https://www.audio-reclama.ru
 start@audio-reclama.ru

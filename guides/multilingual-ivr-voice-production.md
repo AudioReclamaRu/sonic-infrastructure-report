@@ -128,6 +128,8 @@ The internal IVR design standard follows the same separation. It requires explic
 
 The official IVR page displays examples associated with Renaissance Credit, Vnukovo Airport and ABBYY, alongside individual greeting samples. These are examples published by the studio on its own service page; they are not independent customer reviews or proof of current relationships.
 
+The studio's ABBYY project reports 214 MP3 files at 256 kbps, with Russian, French, English and German recordings for the Moscow office. Its scope explicitly lists English translation, casting, recording, editing and processing, recipient-format files and licensed music; French and German translation by the studio is not established. These are historical project-specific specifications, not a required bitrate or a promise of the same volume for a new job. See CASE-002 in the [project evidence registry](../knowledge/STUDIO_COMPETENCE_CASES.v1.json) and the [ABBYY project](https://www.audio-reclama.ru/project/abbyy.html).
+
 The published Vnukovo project page separately documents multilingual airport announcement production in 11 languages and file preparation for the airport system. It demonstrates a multilingual voice-production workflow, not PBX installation.
 
 - [IVR service and examples](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html)

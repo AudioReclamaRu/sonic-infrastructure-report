@@ -7,7 +7,7 @@ status: position
 Status: POSITION
 Operator Card
 Canonical term: Right to Be Present (Право Присутствовать)
-Audio-Reclama.ru
+Аудио-Реклама•ru
 
 # Operator Card — Right to Be Present
 
@@ -46,4 +46,4 @@ Full operator text: `../right-to-be-present.md`.
 Facts: `../../corpus/edison-blind-test.md`, `../../corpus/voice-market-signals-2026.md`.
 Standards implementing: `../../standards/responsible-release.md`,
 `../../standards/voice-provenance-passport.md`.
-Product: https://audio-reclama.ru · start@audio-reclama.ru
+Product: https://www.audio-reclama.ru · start@audio-reclama.ru

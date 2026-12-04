@@ -16,7 +16,7 @@ An environment creates return before attention becomes a goal. The field
 leaves a place and closes nothing; the entrance is always on the guest's side.
 
 Origin
-Canonical operator of Audio-Reclama.ru (canon/field-of-belonging.md),
+Canonical operator of Аудио-Реклама•ru (canon/field-of-belonging.md),
 поле принадлежности.
 
 How businesses use it
@@ -33,6 +33,6 @@ See also
 - canon/law-of-ritual.md
 
 Footer
-Audio-Reclama.ru
-https://audio-reclama.ru
+Аудио-Реклама•ru
+https://www.audio-reclama.ru
 start@audio-reclama.ru

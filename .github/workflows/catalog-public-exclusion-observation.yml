@@ -1,0 +1,25 @@
+name: catalogue-public-observation
+on:
+  pull_request:
+    paths:
+      - 'tools/catalog_public_exclusion_probe.py'
+      - 'tools/tests/test_catalog_public_exclusion_probe.py'
+      - '.github/workflows/catalog-public-exclusion-observation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  catalogue-public-observation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline catalogue marker tests
+        run: python -m unittest tools.tests.test_catalog_public_exclusion_probe -v
+      - name: One fixed public catalogue observation
+        run: python -m tools.catalog_public_exclusion_probe

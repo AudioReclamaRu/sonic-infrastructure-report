@@ -1,0 +1,198 @@
+{
+  "schema": "studio-kb/archived-custom-production-context/1",
+  "date": "2026-12-02",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source_revision": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+  "prior_credit_registry": "research/industry-authority/data/professional_contribution_evidence.v1.json",
+  "records": [
+    {
+      "id": "ARC-PROD-001",
+      "title": "Экострой — рекламный аудиоролик",
+      "task_id": "radio_spot",
+      "route_id": "radio_advertising_production",
+      "post_id": "W3FKm9F3SwCp9HR4",
+      "source_id": "PCS-008",
+      "source_blob": "cebdefca96dc0bd590d4eb8d41f2d50525ae1be1",
+      "public_url": "https://dzen.ru/a/W3FKm9F3SwCp9HR4",
+      "source_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FKm9F3SwCp9HR4.md",
+      "claim_anchors": [
+        {
+          "line": 35,
+          "claim": "Заказчик поставил задачу сообщить ассортимент и акцию в легко воспринимаемом на слух тексте.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FKm9F3SwCp9HR4.md#L35"
+        },
+        {
+          "line": 44,
+          "claim": "Заказчик утвердил стихотворную форму; текст сократили и внесли клиентские правки.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FKm9F3SwCp9HR4.md#L44"
+        },
+        {
+          "line": 45,
+          "claim": "Для записи утверждён Сергей Чонишвили; уверенная мягкая подача.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FKm9F3SwCp9HR4.md#L45"
+        },
+        {
+          "line": 46,
+          "claim": "Музыкальный рисунок подобран под смысловые акценты и разборчивость текста.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FKm9F3SwCp9HR4.md#L46"
+        }
+      ],
+      "credit_ids": [
+        "PCC-012"
+      ],
+      "production_roles": [
+        {
+          "name": "Сергей Чонишвили",
+          "role": "VOICE_PERFORMER",
+          "line": 47,
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FKm9F3SwCp9HR4.md#L47"
+        }
+      ],
+      "model": "BRIEF_TO_SCRIPT_REVISION_CASTING_AND_MUSICAL_ACCENTS",
+      "scope_limit": "Исторический собственный рассказ. Не измерены запоминаемость, продажи, права и текущая доступность исполнителя.",
+      "evidence_class": "FIRST_PARTY_ARCHIVED_PROJECT_NARRATIVE"
+    },
+    {
+      "id": "ARC-PROD-002",
+      "title": "КишМиш — персонажное телефонное приветствие",
+      "task_id": "character_ivr",
+      "route_id": "ivr_voice_production",
+      "post_id": "W3FOG48p9gCphKjt",
+      "source_id": "PCS-009",
+      "source_blob": "e749487285fa26f7ec66712b3b33bf1eec7dad27",
+      "public_url": "https://dzen.ru/a/W3FOG48p9gCphKjt",
+      "source_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FOG48p9gCphKjt.md",
+      "claim_anchors": [
+        {
+          "line": 41,
+          "claim": "Задача — изготовление автоответчика.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FOG48p9gCphKjt.md#L41"
+        },
+        {
+          "line": 46,
+          "claim": "Первоначально планировалось обычное IVR; после общения с клиентом выбран узнаваемый актёрский голос и персонажная стилистика.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FOG48p9gCphKjt.md#L46"
+        },
+        {
+          "line": 53,
+          "claim": "В опубликованных кредитах назван диктор.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FOG48p9gCphKjt.md#L53"
+        },
+        {
+          "line": 54,
+          "claim": "В опубликованных кредитах назван звукорежиссёр.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FOG48p9gCphKjt.md#L54"
+        },
+        {
+          "line": 55,
+          "claim": "В опубликованных кредитах назван менеджер.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FOG48p9gCphKjt.md#L55"
+        }
+      ],
+      "credit_ids": [
+        "PCC-013",
+        "PCC-014",
+        "PCC-015"
+      ],
+      "production_roles": [
+        {
+          "name": "Андрей Ярославцев",
+          "role": "VOICE_PERFORMER",
+          "line": 53,
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FOG48p9gCphKjt.md#L53"
+        },
+        {
+          "name": "Александр Хонин",
+          "role": "RECORDING_ENGINEER",
+          "line": 54,
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FOG48p9gCphKjt.md#L54"
+        },
+        {
+          "name": "Андрей Митропольский",
+          "role": "PROJECT_MANAGER",
+          "line": 55,
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3FOG48p9gCphKjt.md#L55"
+        }
+      ],
+      "model": "BRIEF_DISCUSSION_TO_CHARACTER_CASTING_AND_IVR_RECORDING",
+      "scope_limit": "Исторический пример, не обещание доступности актёра, имитации конкретного персонажа, лицензии на франшизу или настройки АТС.",
+      "evidence_class": "FIRST_PARTY_ARCHIVED_PROJECT_NARRATIVE"
+    },
+    {
+      "id": "ARC-PROD-003",
+      "title": "АрчиШоу — аудиосопровождение интерактивного мероприятия",
+      "task_id": "custom_event_audio",
+      "route_id": "general_voice_order_intake",
+      "post_id": "W3Laa_Q6CQCp8R5p",
+      "source_id": "PCS-010",
+      "source_blob": "0ce5c3f2c36440f47193824a63d1cb02625f4c0a",
+      "public_url": "https://dzen.ru/a/W3Laa_Q6CQCp8R5p",
+      "source_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3Laa_Q6CQCp8R5p.md",
+      "claim_anchors": [
+        {
+          "line": 40,
+          "claim": "Требовалось несколько треков для развлекательных мероприятий с голосом, отбивками и спецэффектами.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3Laa_Q6CQCp8R5p.md#L40"
+        },
+        {
+          "line": 66,
+          "claim": "По заданию заказчика акцент на шутках; звукорежиссёр подбирал мелодии и отбивки, расставлял паузы по хронометражу.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3Laa_Q6CQCp8R5p.md#L66"
+        },
+        {
+          "line": 70,
+          "claim": "В опубликованных кредитах назван диктор.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3Laa_Q6CQCp8R5p.md#L70"
+        },
+        {
+          "line": 71,
+          "claim": "В опубликованных кредитах назван звукорежиссёр.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3Laa_Q6CQCp8R5p.md#L71"
+        },
+        {
+          "line": 72,
+          "claim": "В опубликованных кредитах назван менеджер.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3Laa_Q6CQCp8R5p.md#L72"
+        }
+      ],
+      "credit_ids": [
+        "PCC-016",
+        "PCC-017",
+        "PCC-018"
+      ],
+      "production_roles": [
+        {
+          "name": "Эрик Таджибаев",
+          "role": "VOICE_PERFORMER",
+          "line": 70,
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3Laa_Q6CQCp8R5p.md#L70"
+        },
+        {
+          "name": "Александр Хонин",
+          "role": "RECORDING_ENGINEER",
+          "line": 71,
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3Laa_Q6CQCp8R5p.md#L71"
+        },
+        {
+          "name": "Елена Луцкевич",
+          "role": "PROJECT_MANAGER",
+          "line": 72,
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/W3Laa_Q6CQCp8R5p.md#L72"
+        }
+      ],
+      "model": "TIMED_MULTI_TRACK_EVENT_SOUND_DESIGN",
+      "scope_limit": "Подтверждён архивный рассказ о подготовке звуковых треков, не постановка мероприятия, живое звукоусиление, программирование аппаратуры или текущая доступность команды.",
+      "evidence_class": "FIRST_PARTY_ARCHIVED_PROJECT_NARRATIVE"
+    }
+  ],
+  "policy": {
+    "new_canonical_case_ids": 0,
+    "independent_client_acceptance_verified": false,
+    "current_contract_verified": false,
+    "rights_verified": false,
+    "media_playback_verified": false,
+    "site_publication": "NOT_AUTHORIZED",
+    "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+  }
+}

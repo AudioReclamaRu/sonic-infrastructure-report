@@ -40,7 +40,10 @@ EXPECTED_NAMES = {
     "PCP-011": "Андрей Митропольский",
     "PCP-012": "Ольга Жуланова",
     "PCP-013": "Silvia McClure",
-    "PCP-014": "Сергей Чонишвили"
+    "PCP-014": "Сергей Чонишвили",
+    "PCP-015": "Ольга Дадишкилиани",
+    "PCP-016": "Андрей Алексеев",
+    "PCP-017": "Александр Головчанский"
 }
 EXPECTED_SOURCES = {
     "PCS-001": [
@@ -126,6 +129,18 @@ EXPECTED_SOURCES = {
         "https://rutube.ru/video/0c8498b35e7761ea57c4eefbcbe5bcd7/",
         None,
         "INDEXED_DESCRIPTION_ONLY"
+    ],
+    "PCS-015": [
+        "PINNED_DZEN_ARTICLE",
+        "https://dzen.ru/a/aOZFOGFxXWhWoyTX",
+        "aOZFOGFxXWhWoyTX",
+        "ARCHIVE_BODY_AND_END_INSPECTED"
+    ],
+    "PCS-016": [
+        "PINNED_DZEN_ARTICLE",
+        "https://dzen.ru/a/XjlABqjSwTogZqS3",
+        "XjlABqjSwTogZqS3",
+        "ARCHIVE_BODY_AND_END_INSPECTED"
     ]
 }
 EXPECTED_ROLES = {
@@ -266,7 +281,16 @@ EXPECTED_ROLES = {
         "PCS-014",
         "RECORDING_ENGINEER",
         "EXPLICIT_OWNED_DESCRIPTION_CREDIT"
-    ]
+    ],
+    "PCC-024": [
+        "PCP-015",
+        "PCS-015",
+        "AUTHOR",
+        "EXPLICIT_ARCHIVED_BYLINE"
+    ],
+    "PCC-025": ["PCP-016", "PCS-016", "AUTHOR", "EXPLICIT_ARCHIVED_BYLINE"],
+    "PCC-026": ["PCP-017", "PCS-016", "VOICE_PERFORMER", "EXPLICIT_ARCHIVED_PROJECT_CREDIT"],
+    "PCC-027": ["PCP-010", "PCS-016", "VOICE_PERFORMER", "EXPLICIT_ARCHIVED_PROJECT_CREDIT"]
 }
 
 
@@ -300,9 +324,9 @@ def validate(data, bridge, domains):
         "commit": bridge["source_commit_sha"],
         "bridge": BRIDGE,
     }, "archive revision mismatch")
-    people = index(data["persons"], 14, "person")
-    sources = index(data["sources"], 14, "source")
-    credits = index(data["credits"], 23, "credit")
+    people = index(data["persons"], 17, "person")
+    sources = index(data["sources"], 16, "source")
+    credits = index(data["credits"], 27, "credit")
     require(set(people) == set(EXPECTED_NAMES) and set(sources) == set(EXPECTED_SOURCES)
             and set(credits) == set(EXPECTED_ROLES), "evidence IDs")
     for p in people.values():
@@ -345,6 +369,16 @@ def validate(data, bridge, domains):
                     for k in ("claim","locator")), "missing claim or locator")
         require(bool(c["domains"]) and set(c["domains"]).issubset(known_domains),
                 "domain reference")
+    require(credits["PCC-024"]["locator"] ==
+            "Markdown line 111 (intro line 79; role and casting context lines 89–110)",
+            "new author locator mismatch")
+    require(credits["PCC-025"]["locator"] == "Markdown line 79"
+            and credits["PCC-026"]["locator"] == "Markdown lines 63–64"
+            and credits["PCC-027"]["locator"] == "Markdown lines 67–68",
+            "ivr author or credit locator mismatch")
+    require("не новый проект" in credits["PCC-027"]["claim"]
+            and "не независимое подтверждение" in credits["PCC-027"]["claim"],
+            "repeated project credit inflated")
     c = data["indirect_author_candidate"]
     require(c["person_id"] == "PCP-001" and c["target_source_id"] == "PCS-006"
             and set(c["support_source_ids"]) == set(EXPECTED_SIGNED)
@@ -354,9 +388,9 @@ def validate(data, bridge, domains):
             and c["ready_to_publish"] is False, "indirect authorship promoted")
     require(not any(c["source_id"] == "PCS-006" for c in credits.values()),
             "unsigned article counted as direct")
-    require(data["counts"] == {"persons":14,"sources":14,"explicit_credits":23,
-                               "explicit_author_bylines":5,"indirect_author_candidates":1,
-                               "project_credit_edges":14}, "counts")
+    require(data["counts"] == {"persons":17,"sources":16,"explicit_credits":27,
+                               "explicit_author_bylines":7,"indirect_author_candidates":1,
+                               "project_credit_edges":16}, "counts")
     return people, sources, credits
 
 

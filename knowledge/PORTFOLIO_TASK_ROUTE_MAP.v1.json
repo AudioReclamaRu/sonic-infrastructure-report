@@ -24,7 +24,9 @@
       "id": "written_translation",
       "aliases": [
         "нужно перевести текст без озвучки",
-        "перевести техническую инструкцию"
+        "перевести техническую инструкцию",
+        "professional written translation without voiceover",
+        "translate a technical manual without recording"
       ],
       "route_id": "multilingual_localization",
       "capability_ids": [
@@ -42,7 +44,12 @@
       "id": "localized_video",
       "aliases": [
         "перевести и озвучить ролик для другой страны",
-        "нужны языковые версии готового видео"
+        "нужны языковые версии готового видео",
+        "перевести и озвучить документальный фильм",
+        "перевод и озвучка документального фильма",
+        "translate and voice over an advertising video",
+        "multilingual advertising video localization",
+        "localize a video for multiple markets"
       ],
       "route_id": "multilingual_localization",
       "capability_ids": [
@@ -57,13 +64,19 @@
       "deliverable": "Языковая адаптация и речевая дорожка к согласованному видео.",
       "brief": "Монтаж, сценарий, локали, синхронизация, права, проверка смысла.",
       "limit": "Не переносить языки и состав Braun на IGLA.",
-      "scope_review": "REQUIRED"
+      "scope_review": "REQUIRED",
+      "archive_documentary_context": "TRANSLATION_AND_VOICE",
+      "screen_production_context": [
+        "SCREEN-AVT"
+      ]
     },
     {
       "id": "multilingual_ivr",
       "aliases": [
         "записать меню телефона на нескольких языках",
-        "нужны фразы для голосового меню"
+        "record ivr prompts in multiple languages",
+        "multilingual ivr voice recording",
+        "multilingual telephone menu recording"
       ],
       "route_id": "ivr_voice_production",
       "capability_ids": [
@@ -71,20 +84,29 @@
         "CAP-039"
       ],
       "case_ids": [
-        "CASE-002",
-        "CASE-007"
+        "CASE-002"
       ],
       "evidence_mode": "FIRST_PARTY_CONTEXT",
       "deliverable": "Комплект реплик, не настройка АТС.",
       "brief": "Карта состояний, тексты, локали, ID сообщений, формат получателя, интегратор.",
-      "limit": "Не обещать интеграцию или переносить объём ABBYY на новый заказ.",
+      "limit": "Не обещать интеграцию или переносить объём ABBYY на новый заказ. Языки проекта Ренессанс Кредит не установлены; не использовать его для подтверждения многоязычия.",
       "scope_review": "REQUIRED"
     },
     {
       "id": "radio_spot",
       "aliases": [
         "сделать рекламный ролик для радио",
-        "нужна звуковая реклама с диктором"
+        "нужна звуковая реклама с диктором",
+        "заказать аудиоролик",
+        "запись аудиоролика",
+        "аудиореклама заказать",
+        "заказать радиоролик",
+        "аудиореклама записать",
+        "запись аудиороликов для рекламы",
+        "запись аудиороликов",
+        "заказать аудиорекламу",
+        "запись аудиоролика для рекламы",
+        "запись рекламного аудиоролика"
       ],
       "route_id": "radio_advertising_production",
       "capability_ids": [
@@ -95,15 +117,17 @@
       ],
       "evidence_mode": "FIRST_PARTY_CONTEXT",
       "deliverable": "Рекламный аудиоролик по согласованному сценарию.",
-      "brief": "Аудитория, смысл, длительность, голос, музыка, права, профиль получателя.",
+      "brief": "Канал размещения (радио или цифровое аудио), аудитория, смысл, длительность, голос, музыка, права, профиль получателя.",
       "limit": "Не обещать закупку эфира; не связывать название CASE-001 с наградой до устранения расхождения.",
-      "scope_review": "REQUIRED"
+      "scope_review": "REQUIRED",
+      "archived_production_context": "ARC-PROD-001"
     },
     {
       "id": "presentation_narration",
       "aliases": [
         "озвучить презентацию",
-        "нужен голос к слайдам"
+        "нужен голос к слайдам",
+        "record a voiceover for a business presentation"
       ],
       "route_id": "presentation_voiceover_production",
       "capability_ids": [
@@ -159,7 +183,10 @@
       "id": "picture_voiceover",
       "aliases": [
         "озвучить уже снятое видео",
-        "есть готовый видеоряд нужен диктор"
+        "есть готовый видеоряд нужен диктор",
+        "озвучка документальных фильмов",
+        "озвучить документальный фильм",
+        "documentary voiceover"
       ],
       "route_id": "video_voiceover_production",
       "capability_ids": [
@@ -174,13 +201,22 @@
       "deliverable": "Речь к готовому изображению; отдельный бриф для дубляжа.",
       "brief": "Версия монтажа, текст, таймкоды, голос, произношение, дорожки.",
       "limit": "Не подменять озвучку полным видеопроизводством.",
-      "scope_review": "REQUIRED"
+      "scope_review": "REQUIRED",
+      "archive_documentary_context": "VOICE"
     },
     {
       "id": "game_character_voice",
       "aliases": [
         "озвучить персонажей игры",
-        "записать реплики для компьютерной игры"
+        "записать реплики для компьютерной игры",
+        "озвучка игр",
+        "озвучивание компьютерных игр",
+        "озвучка персонажей игры",
+        "заказать озвучку игры",
+        "озвучивание персонажей компьютерной игры",
+        "game voice acting",
+        "video game voice over",
+        "game character voiceover"
       ],
       "route_id": "video_voiceover_production",
       "capability_ids": [
@@ -194,7 +230,36 @@
       "deliverable": "Кастинг и запись персонажных реплик; маршрут для обсуждения нестандартного звукового заказа.",
       "brief": "Персонажи, контекст, ID, реакции, глоссарий, права, профиль от разработчика.",
       "limit": "Портфолио RPG не означает разработку движка, игры или всей локализации.",
-      "scope_review": "REQUIRED"
+      "scope_review": "REQUIRED",
+      "character_production_context": "BELTION_CASE_022"
+    },
+    {
+      "id": "animation_character_voice",
+      "aliases": [
+        "озвучка мультфильмов",
+        "озвучить мультфильм",
+        "озвучивание мультсериалов",
+        "озвучка мультсериала",
+        "заказать озвучку мультфильма",
+        "озвучить персонажей мультсериала",
+        "озвучка анимации",
+        "animation voice acting",
+        "cartoon voice over",
+        "animated series voiceover"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-022",
+        "CAP-031"
+      ],
+      "case_ids": [],
+      "evidence_mode": "OWNER_ATTESTED_NAMED_SUPPLEMENT",
+      "character_production_context": "LOODLEVILLE_OWNER_ATTESTED",
+      "deliverable": "Кастинг и запись актёрских голосов персонажей анимации; определить производственный этап и границы работ.",
+      "brief": "Сценарий, описание героев, речевая модель, исходные пробы, сцены ансамбля, этап анимации, правила передачи роли, права, формат записи.",
+      "limit": "Не подменять актёрскую запись режиссурой озвучивания, композицией, полным звуковым или анимационным производством; именованный пример отдельно от канонического реестра.",
+      "scope_review": "REQUIRED",
+      "historical_attention_context": "CARTOON-EXPERT"
     },
     {
       "id": "documentary_soundtrack",
@@ -216,7 +281,11 @@
       "deliverable": "Звуковое сопровождение фильма по согласованному составу речи, музыки и эффектов.",
       "brief": "Монтаж, референсы, исходный звук, события, M&E при наличии, права, сдача.",
       "limit": "Кейс Князь описывает фонограмму; не право на фильм или кинопрокат.",
-      "scope_review": "REQUIRED"
+      "scope_review": "REQUIRED",
+      "screen_production_context": [
+        "SCREEN-KNYAZ",
+        "SCREEN-SERVICE"
+      ]
     },
     {
       "id": "corporate_radio",
@@ -316,7 +385,9 @@
       "id": "museum_audioguide",
       "aliases": [
         "озвучить экскурсию по музею",
-        "записать аудиогид по экспонатам"
+        "записать аудиогид по экспонатам",
+        "record narration for a museum audio guide",
+        "записать тексты музейного аудиогида для воспроизведения по qr-коду"
       ],
       "route_id": "audiobook_production",
       "capability_ids": [
@@ -337,7 +408,8 @@
       "id": "multilingual_audioguide",
       "aliases": [
         "записать аудиогид на нескольких языках",
-        "нужны иностранные версии музейной экскурсии"
+        "нужны иностранные версии музейной экскурсии",
+        "record multilingual museum audio guides"
       ],
       "route_id": "audiobook_production",
       "capability_ids": [
@@ -354,7 +426,8 @@
       "id": "training_audio",
       "aliases": [
         "озвучить учебный курс",
-        "записать голос для обучения сотрудников"
+        "записать голос для обучения сотрудников",
+        "record narration for corporate training"
       ],
       "route_id": "audiobook_production",
       "capability_ids": [
@@ -372,6 +445,438 @@
       "brief": "Программа, модули, термины, локали, манифест, понимание и профиль получателя.",
       "limit": "Не обещать LMS-интеграцию или измеренный педагогический эффект.",
       "scope_review": "REQUIRED"
+    },
+    {
+      "id": "character_ivr",
+      "aliases": [
+        "голосовое приветствие в образе персонажа",
+        "автоответчик с актёрским голосом",
+        "записать необычный автоответчик",
+        "character voice telephone greeting"
+      ],
+      "route_id": "ivr_voice_production",
+      "capability_ids": [
+        "CAP-035",
+        "CAP-022",
+        "CAP-075"
+      ],
+      "case_ids": [],
+      "evidence_mode": "ARCHIVED_FIRST_PARTY_NAMED_SUPPLEMENT",
+      "deliverable": "Персонажное голосовое приветствие или набор телефонных реплик по согласованному брифу.",
+      "brief": "Образ, право на его использование, оригинальность, текст, формат телефонной системы, кастинг, бюджет и согласование.",
+      "limit": "Не обещать конкретного исполнителя, копирование узнаваемого голоса, лицензию или настройку АТС.",
+      "scope_review": "REQUIRED",
+      "archived_production_context": "ARC-PROD-002"
+    },
+    {
+      "id": "custom_event_audio",
+      "aliases": [
+        "звуковое сопровождение интерактивного шоу",
+        "аудиотреки для мероприятия с голосом и спецэффектами",
+        "подготовить звуковые отбивки для шоу",
+        "custom event audio production"
+      ],
+      "route_id": "general_voice_order_intake",
+      "capability_ids": [
+        "CAP-075",
+        "CAP-028",
+        "CAP-026",
+        "CAP-005"
+      ],
+      "case_ids": [],
+      "evidence_mode": "ARCHIVED_FIRST_PARTY_NAMED_SUPPLEMENT",
+      "deliverable": "Индивидуальный комплект звуковых треков, речевых вставок и отбивок; точный состав определяется брифом.",
+      "brief": "Сценарий мероприятия, число треков, точки запуска, хронометраж, музыкальные права, монтаж, формат воспроизведения.",
+      "limit": "Общий вход для нестандартного производства, не отдельная подтверждённая страница услуги, не организация мероприятия и не аренда аппаратуры.",
+      "scope_review": "REQUIRED",
+      "archived_production_context": "ARC-PROD-003"
+    },
+    {
+      "id": "brand_packshot",
+      "aliases": [
+        "записать фирменный пэкшот",
+        "англоязычный пэкшот для рекламы",
+        "озвучить финальную фразу бренда",
+        "brand packshot voiceover"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-054",
+        "CAP-073",
+        "CAP-021"
+      ],
+      "case_ids": [
+        "CASE-009"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Фирменная голосовая фраза к согласованному рекламному материалу.",
+      "brief": "Бренд, произношение, язык и акцент, версия видеоряда, параметры записи, права и рынки.",
+      "limit": "BBC London — место исторической записи, не филиал студии или гарантированная текущая площадка.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "museum_video_content",
+      "aliases": [
+        "создать видеоконтент для музея",
+        "снять музейный видеоподкаст",
+        "снять музыкальный клип для музея",
+        "museum video production"
+      ],
+      "route_id": "video_production",
+      "capability_ids": [
+        "CAP-061",
+        "CAP-062",
+        "CAP-063",
+        "CAP-068",
+        "CAP-058"
+      ],
+      "case_ids": [
+        "CASE-011"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Видеоконтент учреждения культуры: формат, этапы съёмки и постпродакшна согласуются.",
+      "brief": "Редакционная цель, программа, артисты, локация, свет, звук, графика, права и версии публикации.",
+      "limit": "Исторический проект НГХМ не подтверждает изготовление аудиогида для НГХМ или собственную инфраструктуру трансляций.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "business_summary_series",
+      "aliases": [
+        "озвучить серию бизнес саммари",
+        "записать серию кратких аудиокниг",
+        "записать бизнес книги в формате саммари",
+        "business summary audiobook production"
+      ],
+      "route_id": "audiobook_production",
+      "capability_ids": [
+        "CAP-044",
+        "CAP-078",
+        "CAP-021",
+        "CAP-027"
+      ],
+      "case_ids": [
+        "CASE-013",
+        "CASE-037"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Серия аудиокниг-саммари по согласованным исходным текстам и общему производственному брифу.",
+      "brief": "Объём и готовность текстов, согласование терминологии, серия и фирменный стиль, кастинг, мастер-файлы, права.",
+      "limit": "48 книг — исторический объём кейса MBS; тип фирменного стиля не раскрыт. Не подразумевает написание саммари или текущую скорость.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "airport_announcements",
+      "aliases": [
+        "записать объявления для аэропорта",
+        "озвучить аэропортовые оповещения",
+        "многоязычные объявления для аэропорта",
+        "airport announcement recording",
+        "multilingual airport announcement recording",
+        "record passenger announcement audio for an airport",
+        "produce airport public address audio files",
+        "запись аудиоматериалов для системы голосового оповещения аэропорта",
+        "производство речевых файлов для голосового оповещения терминала",
+        "записать объявления для аэропорта на вьетнамском языке",
+        "record additional language announcements for an existing airport system"
+      ],
+      "route_id": "general_voice_order_intake",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-033",
+        "CAP-075"
+      ],
+      "case_ids": [
+        "CASE-004"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Пакет речевых файлов для аэропортовых информационных объявлений по требованиям принимающей системы.",
+      "brief": "Списки сообщений, локали и произношение, переменные элементы, форматы и имена файлов, проверка и приёмка.",
+      "limit": "11 языков и 7 000+ треков — сведения студии; письмо заказчика не подтверждает числа. Не установка, управление или сертификация системы.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "rail_announcements",
+      "aliases": [
+        "записать объявления для поезда",
+        "озвучить бортовые оповещения поездов",
+        "записать объявления на русском и английском для поездов",
+        "rail passenger announcement recording",
+        "record onboard train announcements",
+        "record bilingual rail passenger announcements",
+        "озвучивание и звукозапись текстов информационных сообщений для поездов",
+        "записать новые речевые файлы для существующего оповещения поездов"
+      ],
+      "route_id": "general_voice_order_intake",
+      "capability_ids": [
+        "CAP-041",
+        "CAP-033",
+        "CAP-075"
+      ],
+      "case_ids": [
+        "CASE-008"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Речевые записи для бортовых информационных объявлений с согласованным форматом передачи.",
+      "brief": "Направления, список объявлений, языки, терминология, условия воспроизведения, структура файлов.",
+      "limit": "Кейс РЖД: Стриж и Сапсан, русский и английский; количество файлов не установлено. Не производство или монтаж бортовой системы.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-021"
+      ],
+      "case_ids": [],
+      "evidence_mode": "PARTNER_CREDIT_NAMED_SUPPLEMENT",
+      "scope_review": "REQUIRED",
+      "id": "international_business_video_voiceover",
+      "aliases": [
+        "озвучить видеоролики для международного делового саммита",
+        "озвучка видео для международного форума",
+        "international business summit video voiceover"
+      ],
+      "partner_credit_context": "APEC_BUSINESS_VIDEO",
+      "deliverable": "Актёрская речевая дорожка для серии деловых видеоматериалов по согласованному брифу.",
+      "brief": "Аудитория, тексты, язык и локаль, формат роликов, хронометраж, терминология, кастинг, права и финальные дорожки.",
+      "limit": "Кредиты агентства подтверждают историческую озвучку, не прямые договоры с конечным заказчиком, перевод или полный видеопродакшн."
+    },
+    {
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-021"
+      ],
+      "case_ids": [],
+      "evidence_mode": "PARTNER_CREDIT_NAMED_SUPPLEMENT",
+      "scope_review": "REQUIRED",
+      "id": "regional_english_voiceover",
+      "aliases": [
+        "озвучка на английском с региональными акцентами",
+        "записать английскую речь с разными акцентами",
+        "english voiceover with regional accents"
+      ],
+      "partner_credit_context": "APEC_EY_REGIONAL_ENGLISH",
+      "deliverable": "Англоязычные речевые версии с согласованными особенностями произношения.",
+      "brief": "Целевые аудитории, локали и акценты, цель вариативности, сценарий, фонетические референсы, пробы и права.",
+      "limit": "Шесть стран в историческом описании акцентов не означают шесть языков, гарантированную доступность носителей, проверенное число роликов или наличие исполнителей сегодня."
+    },
+    {
+      "id": "audiobook_recording",
+      "aliases": [
+        "заказать озвучку книги",
+        "заказ на озвучку книги",
+        "professional audiobook recording"
+      ],
+      "route_id": "audiobook_production",
+      "capability_ids": [
+        "CAP-042"
+      ],
+      "case_ids": [
+        "CASE-035"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Запись аудиокниги по согласованному тексту.",
+      "brief": "Объём и готовность рукописи, стиль чтения, кастинг, произношение, разметка глав, монтаж и контроль, форматы и права.",
+      "limit": "Публичный образец — пример компетенции, не право на публикацию всей книги. Состав работ, сроки и стоимость требуют брифа.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "audiobook_quote_review",
+      "aliases": [
+        "озвучка книги цена",
+        "сколько стоит озвучка аудиокниги",
+        "сколько стоит озвучка книги",
+        "сколько стоит озвучить книгу",
+        "сколько стоит озвучить аудиокнигу",
+        "стоимость озвучки аудиокниги",
+        "сколько стоит озвучить книгу 300 страниц"
+      ],
+      "route_id": "audiobook_production",
+      "capability_ids": [
+        "CAP-042"
+      ],
+      "case_ids": [
+        "CASE-035"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Подготовить индивидуальный расчёт производства аудиокниги, не автоматически оформить заказ.",
+      "brief": "Объём текста в словах или знаках, пробное прочтение и длительность, исполнители, редактура, монтаж, права, комплект файлов.",
+      "limit": "Не выдавать исторические цены за действующие. 300 страниц без объёма текста и состава работ недостаточны для точного расчёта.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "ivr_menu_recording",
+      "aliases": [
+        "записать голосовое меню для атс",
+        "запись ivr",
+        "запись голосового меню",
+        "нужны фразы для голосового меню",
+        "record voice prompts for a phone menu",
+        "professional ivr prompt recording"
+      ],
+      "route_id": "ivr_voice_production",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-033",
+        "CAP-035"
+      ],
+      "case_ids": [
+        "CASE-002",
+        "CASE-007",
+        "CASE-010",
+        "CASE-014"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Комплект записанных реплик голосового меню.",
+      "brief": "Карта меню и состояний, утверждённые тексты, нужные языки, голоса, именование и формат файлов.",
+      "limit": "Языки не заданы по умолчанию. Запись реплик не равна настройке АТС. Исторический объём ABBYY не переносится на новый заказ. Сбербанк (более 1 500 файлов) и НСС (более 13 000 файлов за 7 лет) — смежные примеры крупных комплектов речевого контента, а не утверждение о конкретной структуре меню, многоязычии или интеграции АТС.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "telephone_greeting_recording",
+      "aliases": [
+        "записать голосовое приветствие для компании",
+        "запись голосового приветствия",
+        "запись голосового приветствия для атс",
+        "record a business telephone greeting"
+      ],
+      "route_id": "ivr_voice_production",
+      "capability_ids": [
+        "CAP-035"
+      ],
+      "case_ids": [
+        "CASE-010",
+        "CASE-014"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Запись телефонного приветствия, автоответчика или сообщения для звонящего по брифу.",
+      "brief": "Назначение сообщения, текст, стиль и голос, часы работы или условия срабатывания, длительность, формат получателя.",
+      "limit": "Автоинформаторы Сбербанка и НСС — исторические примеры смежного корпоративного голосового производства, не обязательный состав нового приветствия; не установка телефонии.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "video_voice_quote_review",
+      "aliases": [
+        "озвучка ролика стоимость",
+        "озвучка видеороликов цена"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-031"
+      ],
+      "case_ids": [
+        "CASE-028",
+        "CASE-029",
+        "CASE-030"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Индивидуальный расчёт записи и обработки речи к готовому видеоряду.",
+      "brief": "Длительность и версия монтажа, объём текста, язык, кастинг, синхронизация, количество дорожек, правки и права.",
+      "limit": "Не обещать действующую цену, срок, перевод, полный видеопродакшн или права без согласования.",
+      "scope_review": "REQUIRED"
+    },
+    {
+      "id": "serial_dialogue_recording",
+      "aliases": [
+        "записать актёрские диалоги для сериала",
+        "озвучить персонажей сериала",
+        "заказать запись реплик для нескольких серий",
+        "episodic dialogue recording"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-022",
+        "CAP-026",
+        "CAP-032"
+      ],
+      "case_ids": [],
+      "evidence_mode": "NO_NAMED_CASE",
+      "deliverable": "Организация кастинга и актёрской записи диалогов к согласованным эпизодам.",
+      "brief": "Разметка реплик и персонажей, версия монтажа, права, пробы и преемственность голосов, график, единые условия записи, режиссура, сдача и QC.",
+      "limit": "Архивный рассказ об исторической записи не является подтверждением лицензированных современных сериалов, текущей мощности или готовности конкретных актёров.",
+      "scope_review": "REQUIRED",
+      "screen_production_context": [
+        "SCREEN-SERIAL",
+        "SCREEN-AVT",
+        "SCREEN-SERVICE"
+      ]
+    },
+    {
+      "id": "lip_sync_dubbing",
+      "aliases": [
+        "записать дубляж с укладкой в губы",
+        "дубляж фильма с липсинком",
+        "озвучить фильм синхронно с артикуляцией",
+        "lip sync dubbing production"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-032",
+        "CAP-022",
+        "CAP-018"
+      ],
+      "case_ids": [],
+      "evidence_mode": "NO_NAMED_CASE",
+      "deliverable": "Согласованный объём актёрской озвучки с синхронизацией по видимой артикуляции.",
+      "brief": "Сценарий и locked picture, языковая пара и необходимость перевода, таймкоды, укладка текста, кастинг, режиссура, M&E или исходные дорожки, права и финальный QC.",
+      "limit": "Не выдавать методическую публикацию за завершённый лицензированный фильм; не включать автоматически перевод, полный саунд-дизайн или изготовление видеоряда.",
+      "scope_review": "REQUIRED",
+      "screen_production_context": [
+        "SCREEN-SERIAL",
+        "SCREEN-AVT",
+        "SCREEN-SERVICE"
+      ]
+    },
+    {
+      "id": "film_dialogue_voiceover",
+      "aliases": [
+        "записать закадровый голос для фильма",
+        "заказать закадровую озвучку фильма",
+        "записать речевую дорожку к фильму",
+        "film voiceover recording"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-022"
+      ],
+      "case_ids": [],
+      "evidence_mode": "NO_NAMED_CASE",
+      "deliverable": "Запись согласованной речевой дорожки к готовому фильму или его фрагменту.",
+      "brief": "Монтаж, текст, язык, требования к синхронизации, голоса, исходные дорожки и разрешение на использование.",
+      "limit": "Архивная метаинформация о видео не доказывает работу над полным фильмом, всеми персонажами, прокатом или конкретным типом дубляжа.",
+      "scope_review": "REQUIRED",
+      "screen_production_context": [
+        "SCREEN-PETTSON",
+        "SCREEN-SERVICE"
+      ]
+    },
+    {
+      "id": "screen_sound_design",
+      "aliases": [
+        "создать шумы и атмосферу для фильма",
+        "заказать саунд-дизайн видео",
+        "звуковые эффекты для видеоролика на заказ",
+        "screen sound design production"
+      ],
+      "route_id": "video_voiceover_production",
+      "capability_ids": [
+        "CAP-028"
+      ],
+      "case_ids": [
+        "CASE-023"
+      ],
+      "evidence_mode": "FIRST_PARTY_CONTEXT",
+      "deliverable": "Производство согласованных шумов, атмосферы и звуковых эффектов к изображению.",
+      "brief": "Монтаж, описание сцен и звуковых событий, референсы, исходный звук, лицензии, разделение дорожек и параметры сдачи.",
+      "limit": "Фонограмма Князь и метаданные Quantum and Apollo не доказывают авторство всей музыки, изготовление изображения или права на распространение.",
+      "scope_review": "REQUIRED",
+      "screen_production_context": [
+        "SCREEN-KNYAZ",
+        "SCREEN-QUANTUM",
+        "SCREEN-SERVICE"
+      ]
     }
   ],
   "holds": [
@@ -379,7 +884,8 @@
       "id": "pbx_integration",
       "aliases": [
         "настроить атс",
-        "установить колл центр под ключ"
+        "установить колл центр под ключ",
+        "install a pbx system"
       ],
       "reason": "Подтверждена запись реплик, не внедрение АТС."
     },
@@ -427,7 +933,8 @@
       "id": "product_terms",
       "aliases": [
         "купить пакет аудио+",
-        "оплатить заказ audio+"
+        "оплатить заказ audio+",
+        "buy an audio+ package"
       ],
       "reason": "Условия Audio+ и право заказа не подтверждены текущим чтением."
     },
@@ -437,6 +944,22 @@
         "зарегистрировать звуковой товарный знак"
       ],
       "reason": "Звуковая заставка не подтверждает юридическую услугу регистрации."
+    },
+    {
+      "id": "ivr_recording_or_system_creation",
+      "aliases": [
+        "создание голосового меню для атс",
+        "build an ivr system from scratch"
+      ],
+      "reason": "Уточнить, нужны ли тексты и записанные реплики либо техническое проектирование, настройка и проверка АТС. Не подменять эти работы друг другом."
+    },
+    {
+      "id": "translation_tool_or_professional_service",
+      "aliases": [
+        "заказать перевод текста онлайн переводчик с озвучкой",
+        "online translator with voice output"
+      ],
+      "reason": "Уточнить, нужен ли автоматический переводчик или профессиональный письменный перевод и/или озвучивание. Не считать общий поисковый запрос заказом."
     }
   ]
 }

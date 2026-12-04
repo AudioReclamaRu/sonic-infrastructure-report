@@ -68,6 +68,77 @@ class TestStudioCompetenceAtlas(unittest.TestCase):
         c["historical_attribution"]["legal_successor_verified"] = True
         self.assertTrue(any("historical attribution uncertainty lost" in s for s in self.issues()))
 
+    def test_beltion_owner_contribution_cannot_disappear(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["production_evidence_followup"].pop("owner_attestation")
+        self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
+
+    def test_beltion_unofficial_count_not_verified_character_count(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["production_evidence_followup"]["limits"]["verified_character_count"] = 26
+        self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
+
+    def test_beltion_scope_not_independently_verified(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["production_evidence_followup"]["limits"]["all_character_scope_independently_verified"] = True
+        self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
+
+    def test_beltion_voiceover_not_game_development(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["production_evidence_followup"]["limits"]["full_game_development"] = True
+        self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
+
+    def test_beltion_no_invented_actor_role_count(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
+        c["production_evidence_followup"]["owner_attestation"]["role_count"] = 20
+        self.assertTrue(any("Beltion first-party scope" in s for s in self.issues()))
+
+    def test_all_named_project_templates_and_stage_anchors(self):
+        p = [x["pinned_project_evidence"] for x in self.c["projects"] if "pinned_project_evidence" in x]
+        self.assertEqual(len(p), 14)
+        self.assertEqual(sum(len(x["stage_anchors"]) for x in p), 71)
+        self.assertEqual(sum(len(x["excluded_template_literals"]) for x in p), 5)
+
+    def test_commented_quantity_cannot_be_promoted(self):
+        p = next(x["pinned_project_evidence"] for x in self.c["projects"] if x["id"] == "CASE-009")
+        p["quantity"] = {"unit": "audio_files", "relation": "greater_than", "value": 7000}
+        self.assertTrue(any("pinned project scope" in s for s in self.issues()))
+
+    def test_hidden_broadcast_region_not_evidence(self):
+        p = next(x["pinned_project_evidence"] for x in self.c["projects"] if x["id"] == "CASE-011")
+        p["excluded_template_literals"][0]["classification"] = "VERIFIED_PROJECT_EVIDENCE"
+        self.assertTrue(any("commented project placeholders promoted" in s for s in self.issues()))
+
+    def test_abbby_translation_targets_are_not_all_recorded_languages(self):
+        p = next(x["pinned_project_evidence"] for x in self.c["projects"] if x["id"] == "CASE-002")
+        p["explicit_translation_targets"].append("fr")
+        self.assertTrue(any("pinned production source boundary" in s for s in self.issues()))
+
+    def test_identity_medium_remains_unknown(self):
+        p = next(x["pinned_project_evidence"] for x in self.c["projects"] if x["id"] == "CASE-013")
+        p["identity_design_medium"] = "visual"
+        self.assertTrue(any("pinned production source boundary" in s for s in self.issues()))
+
+    def test_music_adaptation_permission_cannot_be_inferred(self):
+        p = next(x["pinned_service_evidence"] for x in self.a["competencies"] if x["id"] == "CAP-051")
+        p["adaptation_rights_verified"] = True
+        self.assertTrue(any("pinned music production scope" in s for s in self.issues()))
+
+    def test_pinned_project_quantities_not_invented(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-014")
+        c["pinned_project_evidence"]["quantity"]["relation"] = "exact_reported"
+        self.assertTrue(any("pinned project scope" in s for s in self.issues()))
+
+    def test_pinned_source_does_not_prove_customer_acceptance(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-010")
+        c["pinned_project_evidence"]["independent_client_acceptance_verified"] = True
+        self.assertTrue(any("pinned project scope" in s for s in self.issues()))
+
+    def test_braun_translation_stage_not_silently_removed(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-003")
+        c["pinned_project_evidence"]["production_stages"].remove("translation")
+        self.assertTrue(any("Braun language production scope" in s for s in self.issues()))
+
     def test_historical_scope_cannot_be_dropped(self):
         c = next(x for x in self.c["projects"] if x["id"] == "CASE-022")
         c["scope_limit"] = "Example"
@@ -147,6 +218,28 @@ class TestStudioCompetenceAtlas(unittest.TestCase):
         self.d = self.d.replace("## Что остаётся незакрытым", "## Всё готово")
         self.assertTrue(any("reader-facing report lost key evidence" in s for s in self.issues()))
 
+
+    def test_pinned_engineering_stage_relations_complete(self):
+        from tools import engineering_stage_context as eng
+        groups = eng.validate(self.a, self.c)
+        self.assertEqual({k: len(v) for k, v in groups.items()},
+                         {"RECORDING": 12, "EDITING": 12, "PROCESSING": 11,
+                          "RECIPIENT_FILES": 6, "LICENSED_MUSIC": 2})
+        self.assertIn("CASE-012", [x["case_id"] for x in groups["EDITING"]])
+        self.assertNotIn("CASE-012", [x["case_id"] for x in groups["PROCESSING"]])
+
+    def test_engineering_bidirectional_deletion_is_detected(self):
+        a = next(x for x in self.a["competencies"] if x["id"] == "CAP-027")
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-003")
+        a["related_case_ids"].remove(c["id"])
+        c["competence_ids"].remove(a["id"])
+        self.assertTrue(any("engineering capability relation drift" in x for x in self.issues()))
+
+    def test_engineering_processing_literal_cannot_be_promoted(self):
+        c = next(x for x in self.c["projects"] if x["id"] == "CASE-012")
+        anchor = c["pinned_project_evidence"]["stage_anchors"][-1]
+        anchor["stages"] = ["editing_and_processing"]
+        self.assertTrue(any("engineering processing literal drift" in x for x in self.issues()))
 
 if __name__ == "__main__":
     unittest.main()

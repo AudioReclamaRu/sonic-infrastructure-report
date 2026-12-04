@@ -153,4 +153,4 @@ X14 устанавливает два независимых правила дл
 - [ ] Повод, адресат и утверждения в письме проверены.
 
 Footer  
-Audio-Reclama.ru · https://audio-reclama.ru · start@audio-reclama.ru
+Аудио-Реклама•ru · https://www.audio-reclama.ru · start@audio-reclama.ru

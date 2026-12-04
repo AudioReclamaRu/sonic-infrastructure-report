@@ -1,0 +1,40 @@
+{
+  "schema": "studio-caas-structure-transfer/1",
+  "archive_sha256": "07450879ace8a9fe1b8bf94effdafac8c8069f07d3164eb85ba604541f868cbe",
+  "exact_sources": [
+    {
+      "path": "tools/caas_structure_probe/caas_music_structure_probe.py",
+      "size": 16991,
+      "sha256": "a37c5d1dfe0360bf2b3c1f50f1d2f0dbc2da5b4575c725b314b9ace4d77ca35a",
+      "git_blob": "60404cd2d352e2d145c8cc613ea3343bb0eae5c2"
+    },
+    {
+      "path": "tools/caas_structure_probe/caas_music_structure_probe_v01.py",
+      "size": 14330,
+      "sha256": "376974ca3fdcdc16d30526b808d79dd21fff28ff9db52251663eb8c3abc4cae6",
+      "git_blob": "f7d1aa3d24743eebfff0cd362f2d74865649057f"
+    },
+    {
+      "path": "tools/caas_structure_probe/test_caas_music_structure_probe.py",
+      "size": 5949,
+      "sha256": "af96b1c2b2cac6425d1231a5094f0f9bda722cd3a83e0552139c670a6139af59",
+      "git_blob": "9e279446f643b33e7d2fddbb28eb5dfef401873d"
+    },
+    {
+      "path": "tools/caas_structure_probe/benchmark_structure.py",
+      "size": 5520,
+      "sha256": "8875db48569b0ab5622945a5d6b3707c5cea536e7ee882052c81d7a81d3272a4",
+      "git_blob": "8a6e72f4e0d764c35fb7040b1b1947489e3b5c31"
+    },
+    {
+      "path": "tools/caas_structure_probe/requirements.txt",
+      "size": 27,
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+      "git_blob": "871c966c09f89af68c058514f0f7ecce9f1578d3"
+    }
+  ],
+  "workflow_adaptation": "Only CI source binding, compact output and paired v01/v02 controls added; algorithm and tests transferred byte-identically.",
+  "local_tests": "17/17 PASS on 2026-12-02; synthetic only",
+  "source_snapshot_blob": "1ed3eaa7b18269ff9545e3ad860e75c5c880a94c",
+  "historical_blocked_fetch_not_current": true
+}

@@ -7,7 +7,7 @@ status: position
 Status: POSITION
 Operator Card
 Canonical term: Releasing Voice (Выпускающий голос)
-Audio-Reclama.ru
+Аудио-Реклама•ru
 
 # Operator Card — Releasing Voice
 
@@ -40,4 +40,4 @@ Full operator text: `../releasing-voice.md`.
 Corpus base: `../../corpus/kto-vypuskaet-golos.md` · `../../corpus/edison-blind-test.md`.
 Standard implemented: `../../standards/responsible-release.md` ·
 `../../standards/voice-provenance-passport.md`.
-Product: https://audio-reclama.ru · start@audio-reclama.ru
+Product: https://www.audio-reclama.ru · start@audio-reclama.ru

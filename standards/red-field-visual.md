@@ -149,7 +149,7 @@ RED FIELD — не «красивый стиль» и не пресет для �
 ---
 
 Footer
-Audio-Reclama.ru · https://www.audio-reclama.ru · start@audio-reclama.ru
+Аудио-Реклама•ru · https://www.audio-reclama.ru · start@audio-reclama.ru
 
 # -*- coding: utf-8 -*-
 # Version-aware asset-idempotency rule for the feed generator (RED FIELD channel).

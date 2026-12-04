@@ -1,6 +1,6 @@
 ---
 type: index
-date: 2026-11-26
+date: 2026-12-02
 lang: ru
 status: source_files_present
 site: https://audio.plus/
@@ -14,8 +14,8 @@ site: https://audio.plus/
 
 | Файл | Содержание | Статус |
 |---|---|---|
-| [llms.txt](llms.txt) | Live-снимок 26.11.2026, навигация по Audio+ и условия обнаружения публичного архива | UPDATED 2026-11-26 — архивный `public=true` требует проверки из-за checkbox по умолчанию |
-| [robots.txt](robots.txt) | Search/retrieval agents allowed across client-media route; training agents and default crawlers remain denied | REVIEW-ONLY — owner confirms server/storage ACL independently blocks NDA files; robots is not ACL |
+| [llms.txt](llms.txt) | Датированный снимок 26.11.2026, выбор продуктового или профессионального маршрута, границы автоматизации и согласия на публикацию | REVIEW-ONLY — обновление 02.12.2026; клиентский архив HOLD, текущие коммерческие условия не подтверждены |
+| [robots.txt](robots.txt) | Search/retrieval agents may crawl public demos; client-media remains excluded from every group | REVIEW-ONLY — owner states NDA files are independently protected; robots is not ACL |
 | [sitemap.xml](sitemap.xml) | Две URL-записи: главная страница и публичная страница оферты | REVIEW-ONLY — две записи были отмечены как HTTP 200 в аудите 2026-11-22; свежий live GET не подтверждён |
 
 ## Разделение сущностей
@@ -30,8 +30,8 @@ site: https://audio.plus/
 
 - Все три исходных файла находятся в этом каталоге в GitHub по состоянию на 2026-11-26.
 - Этот индекс фиксирует наличие файлов и их назначение. Он не приписывает им неподтверждённое происхождение и не подтверждает, что они установлены на production-сайте.
-- Содержимое исходных файлов сохранено отдельно; эта правка обновляет только индекс README.
-- Live-проверка 26.11.2026: главная показывает 165 demo-ссылок и пять client MP3-ссылок; каталог demo/client при открытии корня отвечает 403. Главная рендерит максимум 10 последних заказов и не подгружает архив. Backend MR !18 готовит динамический sitemap для завершённых MP3 с public=true и hidden=false; выпуск исторических записей заблокирован до проверки флага public, поскольку checkbox формы предварительно отмечен. Владелец подтвердил независимую server/storage ACL для NDA-файлов. Путь client-media разрешается search/retrieval агентам целиком, training/default группы остаются закрытыми. Live llms.txt, robots.txt и sitemap.xml пока отвечают 404; audio-samples.xml ещё не выпущен. Текущая цена, лимиты, правки и eligibility покупателей остаются NOT_VERIFIED до сверки интерфейса с действующей офертой.
+- 02.12.2026: уточнена консервативная политика клиентских записей; исходный комплект по-прежнему REVIEW-ONLY, не текущая конфигурация сервера.
+- Live-проверка 26.11.2026: главная показывает 165 demo-ссылок и пять client MP3-ссылок; каталог demo/client при открытии корня отвечает 403. Главная рендерит максимум 10 последних заказов и не подгружает архив. Выпуск архива исторических записей заблокирован до проверки отдельного разрешения, поскольку checkbox формы предварительно отмечен. Владелец сообщил о независимой server/storage ACL для NDA-файлов. Путь client-media исключён из всех групп в настоящем review-only комплекте; sitemap клиентского аудио не объявляется. По состоянию на снимок 26.11.2026 live llms.txt, robots.txt и sitemap.xml отвечали 404; новое live-состояние не измерено. Текущая цена, лимиты, правки и eligibility покупателей остаются NOT_VERIFIED до сверки интерфейса с действующей офертой.
 
 ## Граница публикации
 

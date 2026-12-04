@@ -30,6 +30,20 @@ This repository is the versioned knowledge base of «Аудио-Реклама�
 
 The knowledge model keeps source-backed facts, professional specifications, research proposals and authorial positions separate. A proposal or synthetic example is never presented as a completed studio test or client case.
 
+## Selected production evidence / Производственный опыт
+
+The studio's professional history is more than a voice catalogue or a set of technical tutorials. The [canonical evidence register](knowledge/STUDIO_COMPETENCE_CASES.v1.json) and [root evidence navigation](llms.txt#selected-production-evidence--ключевые-производственные-свидетельства) distinguish production roles and project scope from commercial promises.
+
+| Production area | Historical examples and source boundaries |
+|---|---|
+| Character voice recording | [Лудлвилль](knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json) — all 52 episodes according to the owner; independent per-episode verification pending. [Бельтион](research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md) — all RPG characters according to the historical portfolio (2009); original game credits and legal attribution unresolved. |
+| Large speech-file sets | [Внуково](https://www.audio-reclama.ru/project/vnukovo.html) — 7,000+ tracks and 11 languages according to the studio; [client-attributed letter](knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json) supports the announcement production, not the numbers. NSS, Sberbank and ABBYY — separately reported historical volumes in the [case register](knowledge/STUDIO_COMPETENCE_CASES.v1.json), not telephony infrastructure integration. |
+| International localization and voice | Braun CoolTec: six-language translation and voice production per CASE-003; [Mercedes-Benz](https://www.audio-reclama.ru/project/mercedes-benz.html): historical BBC London recording arrangement; [KSAN credits](knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json): Ernst & Young and PwC APEC 2012 productions from one participating agency, not direct end-client contracts. The [CAP/CQ bridge](knowledge/STUDIO_PARTNER_CREDIT_CAP_CASE_CQ_BRIDGE_2026-12-04.v1.json) maps them to CAP-031 and CQ-090 as context only; it adds no canonical case or answer proof. See the [evidence-closure report](knowledge/STUDIO_EVIDENCE_CLOSURE_2026-12-04.md) for remaining limits. |
+| Audio advertising | [WOW Awards 2018 evidence](knowledge/STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json) — Gold in radio advertising in the existing organizer record, not independently verified commercial effects. |
+| Museum and long-form production | [NGHM](https://www.audio-reclama.ru/project/nghm.html) — 29 episodes and related video production; [Moscow Business School](https://www.audio-reclama.ru/project/moscow-business-school.html) — 48 audio summaries. Historical first-party project descriptions, not present capacity. |
+
+[Full knowledge index](knowledge/llms.txt) · [Professional task-to-evidence map](knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json) · [Historical search observations](knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json) · [Evidence observer](tools/studio_evidence_observer.cjs). Current pricing, rights and delivery conditions require a separate project brief. These repository links do not establish live search indexing or AI citation gains.
+
 ## Priority expert knowledge
 
 [Canonical knowledge index](knowledge/README.md) connects translation and spoken localization, psychoacoustics, IVR, film and animation dubbing, and sonic branding to their source-backed answers, verification methods and limitations. The repository includes proposed workflows and synthetic diagnostics; these are not independently reviewed production results or current commercial terms.

@@ -23,13 +23,48 @@ class ProfessionalContributionTests(unittest.TestCase):
 
     def test_baseline(self):
         people, sources, credits = self.verify()
-        self.assertEqual((len(people), len(sources), len(credits)), (14,14,23))
+        self.assertEqual((len(people), len(sources), len(credits)), (17,16,27))
 
     def test_author_packet(self):
         p = packet(self.data, self.bridge, self.domains, "PCP-001")
         self.assertEqual(sum(c["role"] == "AUTHOR" for c in p["credits"]),5)
         self.assertFalse(p["indirect_author_candidate"]["direct_byline"])
         self.assertEqual(p["person"]["current_availability"],"NOT_ESTABLISHED")
+
+    def test_new_author_packet_is_bounded(self):
+        p = packet(self.data, self.bridge, self.domains, "PCP-015")
+        self.assertEqual(p["person"]["name"], "Ольга Дадишкилиани")
+        self.assertEqual(len(p["credits"]), 1)
+        c = p["credits"][0]
+        self.assertEqual(c["role"], "AUTHOR")
+        self.assertEqual(c["source"]["post_id"], "aOZFOGFxXWhWoyTX")
+        self.assertIn("Markdown line 111", c["locator"])
+        self.assertIsNone(p["indirect_author_candidate"])
+        self.assertEqual(p["person"]["current_studio_employment"], "NOT_ESTABLISHED")
+        self.assertFalse(p["person"]["endorsement_of_new_materials"])
+        self.assertFalse(c["ready_to_publish"])
+
+    def test_new_author_locator_cannot_drift(self):
+        next(c for c in self.data["credits"] if c["id"] == "PCC-024")["locator"] = "Unverified biography"
+        self.rejects("new author locator mismatch")
+
+    def test_ivr_author_and_performer_source_scope(self):
+        a = packet(self.data, self.bridge, self.domains, "PCP-016")
+        b = packet(self.data, self.bridge, self.domains, "PCP-017")
+        self.assertEqual([x["role"] for x in a["credits"]], ["AUTHOR"])
+        self.assertEqual([x["role"] for x in b["credits"]], ["VOICE_PERFORMER"])
+        self.assertEqual(a["credits"][0]["source"]["post_id"], "XjlABqjSwTogZqS3")
+        self.assertEqual(b["credits"][0]["source"]["post_id"], "XjlABqjSwTogZqS3")
+        self.assertFalse(a["person"]["endorsement_of_new_materials"])
+        self.assertFalse(b["credits"][0]["rights_verified"])
+
+    def test_repeated_project_is_not_new_case(self):
+        p = packet(self.data, self.bridge, self.domains, "PCP-010")
+        refs = {c["id"]: c for c in p["credits"]}
+        self.assertIn("не новый проект", refs["PCC-027"]["claim"])
+        self.assertNotEqual(refs["PCC-013"]["source_id"], refs["PCC-027"]["source_id"])
+        next(c for c in self.data["credits"] if c["id"] == "PCC-027")["claim"] = "Новый независимый проект."
+        self.rejects("repeated project credit inflated")
 
     def test_engineer_packet(self):
         p = packet(self.data,self.bridge,self.domains,"PCP-002")
