@@ -1,0 +1,286 @@
+{
+  "schema": "studio-kb/screen-production-context/1",
+  "date": "2026-12-02",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+  "archive_revision": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+  "policy": {
+    "ready_to_publish": false,
+    "rights_verified": false,
+    "independent_client_acceptance_verified": false,
+    "current_contract_verified": false,
+    "media_playback_verified": false,
+    "current_capacity_verified": false
+  },
+  "records": [
+    {
+      "id": "SCREEN-SERIAL",
+      "kind": "FIRST_PERSON_HISTORICAL_STUDIO_NARRATIVE_AUTHOR_UNRESOLVED",
+      "origin_group": "SERIAL_ARTICLE_SINGLE_ORIGIN",
+      "title": "Исторический опыт серийной актёрской записи",
+      "public_url": "https://www.audio-reclama.ru/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.html",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php",
+      "archive_post_id": "XMKysxXfYACzwfEb",
+      "archive_blob": "872628cc658a1ad6d018764734083c1f3f045094",
+      "archive_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/XMKysxXfYACzwfEb.md",
+      "author_name": null,
+      "projects": [
+        {
+          "title_as_published": "Once Upon A Time In Wonderland",
+          "title_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L35",
+          "scope": "REPORTED_ONE_WHOLE_SEASON",
+          "scope_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L54",
+          "reported_paid": false,
+          "reported_paid_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L38",
+          "episode_count": null,
+          "client_name": null,
+          "canonical_case_id": null,
+          "source_translation_origin": "EXISTING_SUBTITLES",
+          "translation_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L31"
+        },
+        {
+          "title_as_published": "Inside No. 9",
+          "title_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L59",
+          "scope": "REPORTED_LATER_SERIAL_VOICEOVER_ORDER",
+          "scope_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L55",
+          "reported_paid": true,
+          "reported_paid_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L63",
+          "episode_count": null,
+          "client_name": null,
+          "canonical_case_id": null,
+          "source_translation_origin": null,
+          "translation_source": null
+        }
+      ],
+      "anchors": [
+        {
+          "id": "PICTURE_MONITOR",
+          "line": 28,
+          "claim": "Доработка кабины для записи с изображением.",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L28"
+        },
+        {
+          "id": "ENSEMBLE_CAST",
+          "line": 38,
+          "claim": "Два театральных актёра для сложных персонажей, остальные из числа радиоведущих; автор также сообщает о небольшой роли.",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L38"
+        },
+        {
+          "id": "TIME_AND_PROMPT_MONITOR",
+          "line": 42,
+          "claim": "Видеомонитор с таймером и телесуфлёром.",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L42"
+        },
+        {
+          "id": "SCHEDULE_AND_ACOUSTIC_MATCH",
+          "line": 45,
+          "claim": "Раздельный график, единые условия записи, один микрофон, режиссура.",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L45"
+        },
+        {
+          "id": "PERFORMANCE_ADAPTATION",
+          "line": 46,
+          "claim": "Переформулировка существующего текста с учётом губ, интонации, темпа и ритма.",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L46"
+        },
+        {
+          "id": "CHARACTER_RECORDING",
+          "line": 50,
+          "claim": "Подпись связывает кадр с записью Кролика и Алисы; лица и имена не установлены.",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L50"
+        },
+        {
+          "id": "LONG_SESSION_CONSTRAINT",
+          "line": 53,
+          "claim": "Описана проблема вентиляции при многочасовой записи; не характеристика нынешней кабины.",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L53"
+        },
+        {
+          "id": "FIRST_PERFORMER_DIALOGUE",
+          "line": 54,
+          "claim": "Первый актёр записывает русские ответы на английские реплики, сохраняя характер персонажа.",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L54"
+        },
+        {
+          "id": "HISTORICAL_END",
+          "line": 64,
+          "claim": "Автор сообщает, что не стал продолжать работу в том же режиме.",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/blog/put-novichka-ili-kak-my-s-dimkoj-serialy-ozvuchivali.php#L64"
+        }
+      ],
+      "visual_sources": [
+        {
+          "path": "themes/classic/img/blog/kak-my-serialy-ozvuchivali-3.jpg",
+          "blob": "2788f08f39b333a53794d1f2619387e7d22ebccd"
+        },
+        {
+          "path": "themes/classic/img/blog/kak-my-serialy-ozvuchivali-4.jpg",
+          "blob": "95280aed806f96e064e4f697889410e0388006a9"
+        }
+      ],
+      "legal_entity_attribution_verified": false,
+      "licensing_verified": false,
+      "independent_delivery_verified": false,
+      "current_serial_operation_verified": false,
+      "scope_limit": "Один первичный рассказ в двух публикациях, с двумя ранее изученными фотографиями. Не доказательство текущей мощности, авторства перевода с нуля, лицензированных заказов, полных оригинальных титров, юридической принадлежности или доступности серий для просмотра."
+    },
+    {
+      "id": "SCREEN-AVT",
+      "kind": "SIGNED_STUDIO_PROFESSIONAL_METHOD",
+      "origin_group": "KALININ_SIGNED_EDITORIAL",
+      "title": "Кухня аудиовизуального перевода",
+      "author_name": "Кирилл Калинин",
+      "author_role_as_published": "Продюсер международных проектов",
+      "author_source": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md#L114",
+      "archive_post_id": "aL2AII5851n4tuoU",
+      "archive_blob": "6b408fe015880fee85f36f5ff2cdc30841f46621",
+      "public_url": "https://dzen.ru/a/aL2AII5851n4tuoU",
+      "source_url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md",
+      "anchors": [
+        {
+          "id": "MULTIMODAL_WORK",
+          "line": 65,
+          "claim": "Текст рассматривается вместе с изображением, музыкой, шумами и актёрским исполнением.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md#L65"
+        },
+        {
+          "id": "TIMECODE_HANDOFF",
+          "line": 82,
+          "claim": "Три колонки: таймкод, оригинал, перевод; привязка фрагмента нужна переводчику и звукорежиссёру.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md#L82"
+        },
+        {
+          "id": "SEMANTIC_COMPRESSION",
+          "line": 90,
+          "claim": "Компрессия или расширение формулировки без произвольного изменения смысла.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md#L90"
+        },
+        {
+          "id": "READ_ALOUD_QC",
+          "line": 96,
+          "claim": "Прочтение вслух после смысловой и языковой проверки помогает обнаруживать речевые артефакты.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md#L96"
+        },
+        {
+          "id": "LIP_SYNC",
+          "line": 98,
+          "claim": "Синхронизация речи актёра с видимой артикуляцией персонажа как дополнительное требование художественного дубляжа.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md#L98"
+        },
+        {
+          "id": "CHARACTER_AND_PRODUCT_CONTEXT",
+          "line": 111,
+          "claim": "Решение зависит от характера персонажа, продукта и задачи.",
+          "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md#L111"
+        }
+      ],
+      "scope_limit": "Подписанная методическая публикация, не эмпирическое исследование, не универсальная процентная норма длительности и не доказательство выполнения студией упоминаемых в статье чужих фильмов."
+    },
+    {
+      "id": "SCREEN-KNYAZ",
+      "kind": "FIRST_PARTY_ACTIVE_PORTFOLIO_LABEL",
+      "origin_group": "OWNED_PORTFOLIO_KNYAZ",
+      "title": "Князь — документально-публицистический фильм",
+      "case_id": "CASE-023",
+      "historical_record_id": "HIST-005",
+      "public_url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/zvuk-dlya-media.php",
+      "media_id": "MEDIA-SRCMEDIA-221",
+      "video_id": "8a8d974fc3eaf1fb642431ef6c17eb6e",
+      "media_locator": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/zvuk-dlya-media.php#L283",
+      "anchors": [
+        {
+          "id": "SOUNDTRACK_COMPONENTS",
+          "line": 288,
+          "claim": "Портфолио прямо указывает создание фонограммы, атмосферу, эффекты, музыкальное сопровождение и закадровый голос.",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/zvuk-dlya-media.php#L288"
+        }
+      ],
+      "reported_components": [
+        "atmosphere",
+        "effects",
+        "music_accompaniment",
+        "voiceover"
+      ],
+      "original_music_composition_verified": false,
+      "source_video_production_verified": false,
+      "full_film_rights_verified": false,
+      "scope_limit": "Одна существующая запись кейса; название фонограммы не подтверждает авторство всей музыки, изготовление изображения, формат сдачи, полный хронометраж, кинопрокат или права на фильм. Закомментированные имя и цена исключены."
+    },
+    {
+      "id": "SCREEN-PETTSON",
+      "kind": "STORED_FIRST_PARTY_MEDIA_METADATA",
+      "origin_group": "OWNED_RUTUBE_ARCHIVE",
+      "title": "Петсон и Финдус: Лучшее на свете Рождество — видео",
+      "credit_id": "RT-CREDIT-019",
+      "video_id": "c9b822d26444dd3c417d603bc9e01b6b",
+      "public_url": "https://rutube.ru/video/c9b822d26444dd3c417d603bc9e01b6b/",
+      "sample_duration_seconds": 123,
+      "full_work_scope_verified": false,
+      "case_id": null,
+      "scope_limit": "Архивная метаинформация об озвучивании видео. Не доказано озвучивание полного фильма, всех ролей, конкретная технология или права; просмотр не выполнен."
+    },
+    {
+      "id": "SCREEN-QUANTUM",
+      "kind": "STORED_FIRST_PARTY_MEDIA_METADATA",
+      "origin_group": "OWNED_RUTUBE_ARCHIVE",
+      "title": "Quantum and Apollo — саунд-дизайн",
+      "credit_id": "RT-CREDIT-030",
+      "video_id": "1933b59b42d5be8115397a7e9c33f589",
+      "public_url": "https://rutube.ru/video/1933b59b42d5be8115397a7e9c33f589/",
+      "sample_duration_seconds": 30,
+      "full_work_scope_verified": false,
+      "case_id": null,
+      "scope_limit": "Историческая метаинформация о саунд-дизайне; конкретные слои, автор музыки, исходный видеоряд и права не подтверждены просмотром."
+    },
+    {
+      "id": "SCREEN-SERVICE",
+      "kind": "FIRST_PARTY_SERVICE_TEMPLATE_DIRECT_READ",
+      "origin_group": "OWNED_VIDEO_SERVICE",
+      "title": "Производственные составляющие озвучивания видео",
+      "public_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ozvuchka-video-new.php",
+      "anchors": [
+        {
+          "id": "CASTING",
+          "line": 69,
+          "claim": "кастинг дикторов и актёров дубляжа",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ozvuchka-video-new.php#L69"
+        },
+        {
+          "id": "ATMOSPHERE_NOISE",
+          "line": 70,
+          "claim": "атмосфера и шумы",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ozvuchka-video-new.php#L70"
+        },
+        {
+          "id": "ORIGINAL_MUSIC",
+          "line": 71,
+          "claim": "авторская музыка",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ozvuchka-video-new.php#L71"
+        },
+        {
+          "id": "SOUND_DESIGN",
+          "line": 74,
+          "claim": "саунд-дизайн",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ozvuchka-video-new.php#L74"
+        },
+        {
+          "id": "VOICEOVER",
+          "line": 75,
+          "claim": "закадр",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ozvuchka-video-new.php#L75"
+        },
+        {
+          "id": "LIP_SYNC",
+          "line": 76,
+          "claim": "lipsync",
+          "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/ozvuchka-video-new.php#L76"
+        }
+      ],
+      "scope_limit": "Перечень производственных составляющих по исходнику; не каждый заказ включает все этапы. Авторская музыка в перечне услуг не доказывает авторство музыки в конкретном фильме."
+    }
+  ],
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+}

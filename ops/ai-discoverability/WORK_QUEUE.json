@@ -1,0 +1,380 @@
+{
+  "schema": "megabrain/ai-discoverability-work-queue/1",
+  "updated": "2026-12-04",
+  "policy": "Candidates require current-state triage; this queue is not an instruction to collect data or a quota.",
+  "items": [
+    {
+      "id": "AI-DISC-2026-001",
+      "title": "Add a first-class audiobook buyer route",
+      "work_type": "add_knowledge_asset",
+      "priority": "P0",
+      "status": "done",
+      "market": "RU",
+      "language": "ru",
+      "service": "audiobook_production",
+      "target_surface": "repository_knowledge",
+      "obstacle": "The four global commercial buyer routes omit a dedicated audiobook route, although the existing audiobook page had the strongest click and impression signal among the four measured commercial pages in the GSC slice.",
+      "evidence_refs": [
+        "research/AI_COMMERCIAL_PROMPT_COVERAGE_MAP_2026-11-20.md",
+        "research/AI_SERVICE_ANSWER_SURFACE_AUDIT_2026-11-20.md"
+      ],
+      "decision_to_unlock": "Whether and how to add a buyer-focused audiobook route that answers commercial questions and leads to the correct service page.",
+      "hypothesis": "A complete, source-grounded buyer route can close a known coverage gap and improve answer completeness and routing; it does not guarantee higher rankings, citations or leads.",
+      "success_criteria": [
+        "Audit current repository coverage and avoid a duplicate guide.",
+        "Explain workflow, buyer inputs, voice and casting choices, editing, quality acceptance, deliverables, rights and quote variables.",
+        "Link to the existing official audiobook service route using its exact verified URL.",
+        "Do not invent a fixed price, deadline, rights grant, client result or production capacity.",
+        "Keep Audio+ separate from corporate and individual-entrepreneur orders.",
+        "Update the appropriate index and pass repository integrity checks."
+      ],
+      "autonomy_class": "repository_only",
+      "requires_new_measurement": false,
+      "measurement_guard": null,
+      "expected_effort": "medium",
+      "risk": "low",
+      "blocker": null,
+      "unblock_condition": null,
+      "validation_refs": [
+        "PR:#69 (merged): AI Discoverability: add Russian audiobook buyer route",
+        "commit:4ea814d: Russian audiobook buyer route",
+        "commit:21d1932: index new Russia-first audiobook buyer route",
+        "commit:4841544: global buyer routes and ten-language localization",
+        "guides/audiobook-production.md",
+        "guides/audiobook-production.ru.md",
+        "guides/README.md:41"
+      ]
+    },
+    {
+      "id": "AI-DISC-2026-002",
+      "title": "Enable RU consumer-UI benchmark execution through the agent environment",
+      "work_type": "measurement_integration",
+      "priority": "P1",
+      "status": "blocked_until_region_attestation_available",
+      "market": "RU",
+      "language": "ru",
+      "service": "cross_service_discovery",
+      "target_surface": "consumer_ui",
+      "obstacle": "The protocol requires verified Russian region and eligible operator evidence; the current Netherlands-based session is not a valid RU vantage.",
+      "evidence_refs": [
+        "research/AI_VISIBILITY_BENCHMARK_PROTOCOL_2026-11-17.md",
+        "research/RU_AI_OBSERVATION_RUNBOOK_2026-11-17.md",
+        "research/AI_DISCOVERABILITY_MEASUREMENT_EXECUTION_BRIEF_2026-11-20.md"
+      ],
+      "decision_to_unlock": "Which generic discovery and commercial buyer tasks currently fail or succeed on eligible RU consumer interfaces.",
+      "hypothesis": "An authorized and attested agent-operated RU environment can execute the frozen first-wave baseline once; reruns are needed only after meaningful changes or a defined comparison interval.",
+      "success_criteria": [
+        "Use the frozen RU prompt sets without silently editing them.",
+        "Capture full answers, surface, time, exact prompt, account state, grounding mode and source evidence.",
+        "Pass the complete region and operator attestation before labelling any observation RU.",
+        "Store blocked or unavailable states explicitly and never score them as zero visibility.",
+        "Run existing evidence validators and produce a decision-oriented summary."
+      ],
+      "autonomy_class": "authorized_external_read_only",
+      "requires_new_measurement": true,
+      "measurement_guard": {
+        "decision_to_unlock": "Prioritize the next source or knowledge improvements from observed RU retrieval failures.",
+        "minimum_sufficient_sample": "The frozen first-wave Alice AI and GigaChat generic and commercial modules; no expansion until findings change a decision.",
+        "stop_rule": "Stop if region evidence fails, access is blocked, or the initial sample yields no unresolved decision. Do not ask the owner to collect or upload observations.",
+        "cost_or_access_class": "authorized_existing_access_only_no_paid_credits"
+      },
+      "expected_effort": "medium",
+      "risk": "medium",
+      "blocker": "No independently attested RU consumer-UI execution environment is currently available in this workflow.",
+      "unblock_condition": "Megabrain has an authorized environment that passes the existing RU region and operator attestation protocol.",
+      "validation_refs": []
+    },
+    {
+      "id": "AI-DISC-2026-003",
+      "title": "Connect native AI citation analytics when machine access is authorized",
+      "work_type": "analytics_integration",
+      "priority": "P2",
+      "status": "blocked_until_authorized_machine_access",
+      "market": "Global",
+      "language": "en",
+      "service": "cross_service_discovery",
+      "target_surface": "bing_ai_performance",
+      "obstacle": "Bing AI Performance may provide page-level citation signals, but no verified export or authorized machine connection exists in the current workflow.",
+      "evidence_refs": [
+        "research/AI_EXTERNAL_ENTITY_AND_CITATION_SURFACE_AUDIT_2026-11-20.md"
+      ],
+      "decision_to_unlock": "Which pages and grouped grounding queries are cited in Copilot and Bing AI answers, and which source improvements should follow.",
+      "hypothesis": "An authorized low-frequency export can complement, but not replace, RU consumer-UI testing and other citation evidence.",
+      "success_criteria": [
+        "Use only an authorized existing account session or connector; never request passwords or OTPs in chat.",
+        "Read the verified property without changing the official website.",
+        "Record reporting period, metric definitions and export date.",
+        "Preserve limitations of sampled citations and grouped queries.",
+        "Run only when results can prioritize a concrete repository change."
+      ],
+      "autonomy_class": "authorized_external_read_only",
+      "requires_new_measurement": true,
+      "measurement_guard": {
+        "decision_to_unlock": "Prioritize specific pages and source gaps for Copilot and Bing discovery.",
+        "minimum_sufficient_sample": "One initial 30-day report, then rechecks only after meaningful changes or a defined review interval.",
+        "stop_rule": "Stop on missing authorization or unavailable report; record the blocker and continue repository-only tasks.",
+        "cost_or_access_class": "free_existing_account_access_only"
+      },
+      "expected_effort": "low",
+      "risk": "low",
+      "blocker": "No authorized machine-readable Bing Webmaster Tools session or export is available in the current workflow.",
+      "unblock_condition": "An approved Megabrain connector or authenticated local browser session is available without new paid spend.",
+      "validation_refs": []
+    },
+    {
+      "id": "AI-DISC-2026-004",
+      "title": "Reconcile Audio+ product identity, buyer routing and offer/UI scope",
+      "work_type": "add_proof_or_relationship",
+      "priority": "P0",
+      "status": "done",
+      "market": "RU and Global",
+      "language": "ru",
+      "service": "audio_plus_short_order",
+      "target_surface": "repository_knowledge",
+      "obstacle": "The Audio+ self-service page and its dated offer expose different scope and revision signals; the repository previously lacked a fully linked provenance record for the 25-Nov indexed observations.",
+      "evidence_refs": [
+        "entity/audio-plus.ru.md",
+        "entity/audio-plus.jsonld",
+        "entity/audio-production-semantic-ontology.jsonld",
+        "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+        "ops/ai-discoverability/OFFER_SERVICE_BOUNDARIES.json",
+        "https://audio.plus/",
+        "https://audio.plus/offer.html"
+      ],
+      "decision_to_unlock": "How AI systems should distinguish the individual short-order product from professional project services and describe uncertain eligibility, deliverables, revisions and rights without making unsupported current promises.",
+      "hypothesis": "A connected entity/route/offer ontology that preserves source disagreements will improve semantic disambiguation and reduce incorrect B2B routing; it does not guarantee citations, ranking or sales.",
+      "success_criteria": [
+        "Preserve the separate Audio+ product node and direct product URL without making it the default professional-service route.",
+        "Connect observed UI fields and offer clauses to dated evidence sources with explicit freshness and conflict statuses.",
+        "Encode one-order/one-file, buyer eligibility, video-category mismatch, revision disagreement and rights boundary without presenting old values as current terms.",
+        "Keep prices, deadlines and edit options out of current Offer claims unless live-verified.",
+        "Link the product entity and ontology from the repository MAP and llms index.",
+        "Pass the naming gate, route registry validation, AI Discoverability contract tests and repository integrity workflow."
+      ],
+      "autonomy_class": "repository_only",
+      "requires_new_measurement": false,
+      "measurement_guard": null,
+      "expected_effort": "medium",
+      "risk": "low",
+      "blocker": null,
+      "unblock_condition": null,
+      "validation_refs": [
+        "https://github.com/AudioReclamaRu/sonic-infrastructure-report/pull/97",
+        "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/45701822082 — canonical-naming SUCCESS for final PR head  f2301369dd4df69d8f1cdaea40e739a42f48217d",
+        "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/45701821798 — repo-integrity SUCCESS for final PR head f2301369dd4df69d8f1cdaea40e739a42f48217d",
+        "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/45701960107 — repo-integrity SUCCESS on merged main commit 58c3eb4a907e985e7b86d07431ce2c339811aff9",
+        "Ontology JSON-LD internal graph check: 121 nodes and 0 unresolved object references."
+      ]
+    },
+    {
+      "id": "AI-DISC-2026-005",
+      "title": "Evaluate an Alice skill order channel for Audio+",
+      "work_type": "add_knowledge_asset",
+      "priority": "P1",
+      "status": "blocked_by_owner_approval",
+      "market": "RU",
+      "language": "ru",
+      "service": "audio_plus_short_order",
+      "target_surface": "alice_skill_catalog",
+      "obstacle": "The owner proposed a non-generative Alice skill that collects a short Audio+ order in dialogue and passes it to the existing backend. External publication to the Alice catalog, Yandex Dialogs or IndexNow distribution is outside the authorized contour: the 25-Nov-2026 owner order permits autonomous publication only in GitHub/GitLab repositories and forbids non-repository external surfaces. Brand rights, the execution path and order-backend access are unconfirmed.",
+      "evidence_refs": [
+        "research/ALICE_SKILL_ORDER_CHANNEL_TRIAGE_2026-11-26.md",
+        "ops/ai-discoverability/PUBLISHING_AUTHORITY_2026-11-25.md",
+        "ops/ai-discoverability/AGENT_CONTRACT.json"
+      ],
+      "decision_to_unlock": "Whether Audio+ may publish a useful dialog skill in the Alice catalog and deliver a confirmed order to the existing backend while payment stays on the existing checkout page.",
+      "hypothesis": "A non-generative dialog skill can collect an order inside the catalog without paid LLM tokens. This is an owner-supplied hypothesis, not a verified platform or commercial result; any order or revenue effect still requires attribution.",
+      "success_criteria": [
+        "Record an explicit owner decision naming the permitted external surface and the brand-rights basis before any external action.",
+        "Specify the dialog utility that helps the user inside the conversation instead of redirecting traffic to the website.",
+        "Define the safe adapter boundary toward the existing order backend; change no backend without authorized access.",
+        "Keep payment on the existing checkout page and do not invent an in-dialog payment flow.",
+        "Keep the Alice skill catalog surface separate from Alice AI SoV and from search markup."
+      ],
+      "autonomy_class": "requires_owner_approval",
+      "requires_new_measurement": false,
+      "measurement_guard": null,
+      "expected_effort": "medium",
+      "risk": "medium",
+      "blocker": "No owner authorization for the Alice skill catalog, Yandex Dialogs or IndexNow external surface; no confirmed brand rights; no authorized access to the order backend.",
+      "unblock_condition": "The owner issues a specific written authorization naming the external surface, brand-rights basis and execution path, and supplies an authorized adapter or backend contact; PUBLISHING_AUTHORITY and AGENT_CONTRACT are updated accordingly.",
+      "validation_refs": []
+    },
+    {
+      "id": "AI-DISC-2026-006",
+      "title": "Connect PR-CY MCP as a permanent read-only analytics source",
+      "work_type": "measurement_integration",
+      "priority": "P2",
+      "status": "done",
+      "market": "RU",
+      "language": "ru",
+      "service": "cross_service_discovery",
+      "target_surface": "analytics_connector",
+      "obstacle": "PR-CY was available as a tariffed external analytics account but was not a persistent read-only MCP source in the active OpenCode configuration, so its project metadata and report views could not be used with a fixed provenance record.",
+      "evidence_refs": [
+        "research/PR_CY_MCP_READONLY_CONNECTION_2026-11-26.md",
+        "ops/ai-discoverability/AGENT_CONTRACT.json",
+        "ops/ai-discoverability/PUBLISHING_AUTHORITY_2026-11-25.md"
+      ],
+      "decision_to_unlock": "Whether existing PR-CY project metadata and connected GSC/Metrica report views add a usable read-only signal without writes, paid checks or new AI requests.",
+      "hypothesis": "A persistent read-only MCP connection can add dated secondary analytics evidence, but empty views and traffic sessions must not be interpreted as AI visibility, leads or zero demand.",
+      "success_criteria": [
+        "Keep the remote MCP server in user-scope config with env-based authorization and no literal key.",
+        "Verify the server remains connected after a background-service restart.",
+        "Call only read tools; do not run position/prompt checks, mutations, exports or paid reports.",
+        "Record retrieval date, reporting period, source, engine, region and device for every dataset.",
+        "Record project, limits, keyword state, GSC views and Metrica views with explicit empty/not-verified states.",
+        "Keep AI/lead effects unknown and official-site state unchanged."
+      ],
+      "autonomy_class": "authorized_external_read_only",
+      "requires_new_measurement": true,
+      "measurement_guard": {
+        "decision_to_unlock": "Prioritize follow-up repository or owner-ready tasks from dated search and session evidence without conflating it with AI answer share.",
+        "minimum_sufficient_sample": "One initial snapshot of limits, project metadata, keyword state, connected GSC views and default Metrica report views.",
+        "stop_rule": "Stop before any paid, mutating or external-publication operation; record tariff or permission blockers instead of guessing.",
+        "cost_or_access_class": "free_existing_read_only_account_access_only"
+      },
+      "expected_effort": "medium",
+      "risk": "low",
+      "blocker": null,
+      "unblock_condition": null,
+      "validation_refs": [
+        "research/PR_CY_MCP_READONLY_CONNECTION_2026-11-26.md",
+        "opencode mcp list after restart: pr-cy connected",
+        "PR-CY MCP read tools only; checks.used_amount=0 at retrieval"
+      ]
+    },
+    {
+      "id": "AI-DISC-2026-007",
+      "title": "Track owner-reported source/CMS text fixes and production release gap",
+      "work_type": "add_knowledge_asset",
+      "priority": "P1",
+      "status": "waiting_for_public_update",
+      "market": "RU",
+      "language": "ru",
+      "service": "cross_service_discovery",
+      "target_surface": "official_website",
+      "obstacle": "Read-only GitLab verification confirms MR !47 and !48 were merged on 2026-11-26 and MR !71 on 2026-11-27; the current public pages still render stale text. MR pipeline/deployment fields are empty and the latest master-pipeline query returned 403, so production release and the active CMS/render layer remain unverified. Work items #1, #8 and #9 remain open.",
+      "evidence_refs": [
+        "research/OFFICIAL_SITE_TEXT_FIX_STATUS_2026-11-26.md",
+        "research/OFFICIAL_SITE_TEXT_FIX_READONLY_CHECK_2026-12-04.md",
+        "GitLab MR !47: merge commit 3e0340b196675603bd8b7905fb9b2df849d90608",
+        "GitLab MR !48: merge commit f7f877d6310576a2e6a41e18427d883a247557cf",
+        "GitLab MR !71: merged 2026-11-27",
+        "GitLab work items #1, #8 and #9 remain open",
+        "ops/ai-discoverability/AGENT_CONTRACT.json"
+      ],
+      "decision_to_unlock": "Whether the owner-reported source fixes have actually reached production and whether CMS/database text still diverges after the planned release.",
+      "hypothesis": "Separating source-level fixes from CMS/published text prevents a false claim that the official site has been corrected; user-visible effects require a production release and live re-check.",
+      "success_criteria": [
+        "Keep all owner-reported facts labelled OWNER_SUPPLIED / NOT_VERIFIED_BY_ASSISTANT until independently checked.",
+        "Do not treat the earlier merged-master claim as verified while the later owner account disputes it.",
+        "Do not perform or request unofficial CMS, DNS, CDN or WAF changes.",
+        "After the agreed release, re-check the exact corrected strings on live pages and record retrieval date, URLs and before/after status.",
+        "Investigate the audiobook source/production divergence without modifying production.",
+        "Verify name spellings against the biography source before changing the Chonishvili profile.",
+        "Keep CTA, GA4 and generative-AI permission issues open until separately closed."
+      ],
+      "autonomy_class": "repository_only",
+      "requires_new_measurement": true,
+      "measurement_guard": {
+        "decision_to_unlock": "Confirm whether high-traffic pages still expose stale or incorrect text after the production release.",
+        "minimum_sufficient_sample": "The pages named in the owner report: TOP-8 studios, IVR, video voiceover, audiobooks and Sergey Chonishvili profile.",
+        "stop_rule": "Stop at read-only public checks; no CMS edit, release action or external message without a new owner/system-engineer instruction.",
+        "cost_or_access_class": "authorized_existing_public_read_only"
+      },
+      "expected_effort": "low",
+      "risk": "low",
+      "blocker": "No verified production deployment; the sampled public pages still show old text. GitLab pipeline access returned 403, MR pipeline/deployment metadata is empty, the CMS/render source is unknown, and correction of CTAs or capability claims requires separate owner evidence.",
+      "unblock_condition": "Owner or system engineer confirms the authorized production release path and release of the source changes, resolves any required CMS text and CTA decisions, and permits a read-only recheck of the same public URLs. Recheck exact strings after release; do not infer publication from a source merge.",
+      "validation_refs": [
+        "research/OFFICIAL_SITE_TEXT_FIX_READONLY_CHECK_2026-12-04.md",
+        "https://www.audio-reclama.ru/blog/top-8-studiy-ozvuchivaniya-filmov-i-serialov-18.html",
+        "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+        "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html"
+      ]
+    },
+    {
+      "id": "AI-DISC-2026-008",
+      "title": "Track owner-reported Relay task for public Dzen corpus export",
+      "work_type": "add_knowledge_asset",
+      "priority": "P2",
+      "status": "waiting_for_public_update",
+      "market": "RU",
+      "language": "ru",
+      "service": "cross_service_discovery",
+      "target_surface": "repository_knowledge",
+      "obstacle": "Owner reports that a corpus-export task was published through the existing Relay and later re-checked Relay #504: 597 comments, all from the owner account, with no later ACK, executor result or archive SHA; Control Room #16 has no executor confirmation and no target branch, export README or task-ID commit was found. Assistant read-only Agent Mesh check found the owner directive message 13116 and coordinator task PL-C650D4EE41, but lineage says canonical_task=NONE, no eligible worker, review task PL-D9805126FE blocked and dispatcher waiting_for_verified_free_model; comment-to-message import is NOT_VERIFIED. A second read-only check found no message containing the later continuation comment 7192563995 at board time 2026-11-26T12:57:10+00:00, intake cursor 13161 with processed/created/continuations all 0; the Relay cursor is not exposed by these tools. No exported corpus has been supplied for verification or analysis.",
+      "evidence_refs": [
+        "research/RELAY_DZEN_CORPUS_TASK_STATUS_2026-11-26.md",
+        "https://github.com/AudioReclamaRu/opencode-bridge-control/issues/504",
+        "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/issues/16",
+        "prime-lad-mesh MCP read-only receipt 2026-11-26: mesh message 13116, coordinator task PL-C650D4EE41, blocked review task PL-D9805126FE",
+        "prime-lad-mesh MCP second read-only receipt 2026-11-26T12:57:10Z: no message with 7192563995, intake cursor 13161, dispatcher waiting_for_verified_free_model",
+        "research/OPENCODE_ADMISSION_AND_INDEPENDENT_REVIEW_2026-11-26.md",
+        "prime-lad-mesh MCP receipt 2026-11-26T13:05-13:07Z: opencode-free requalified ok/available, PL-D9805126FE unblocked/claimed/completed, decision 13176, ACK 13178, handoff 13180",
+        "ops/ai-discoverability/AGENT_CONTRACT.json"
+      ],
+      "decision_to_unlock": "Whether the existing agent has produced a complete, provenance-checked public corpus export suitable for owner reading and analysis.",
+      "hypothesis": "A Relay-exported repository corpus with completeness and provenance evidence would enable source analysis without placing ordinary copying work on the assistant; publication of the task alone is not such evidence.",
+      "success_criteria": [
+        "Record the task as OWNER_SUPPLIED / NOT_VERIFIED_BY_ASSISTANT until an executor response arrives.",
+        "Do not copy Dzen materials, bypass access restrictions, make paid requests or publish to the official site.",
+        "Wait for a commit SHA and completeness report before treating the export as delivered.",
+        "Verify archive completeness, provenance, checksums, indexes and unavailable-material manifest before any analysis.",
+        "Confirm the Relay comment-to-Mesh-message import before treating the task as imported; do not accept coordinator SUCCEEDED as worker execution or accepted result.",
+        "Keep the standing handoff rule: unavailable material → existing agent exports to repository → verify completeness and provenance → owner reads and analyses.",
+        "Create no second task, queue, bypass Relay or paid fallback; correct the existing route first and record BLOCKED if no exact-zero executor exists.",
+        "Keep the [REVIEW] verdict: the coordinator result is routing/decomposition only and PL-C650D4EE41 must be recorded as such; the export remains UNVERIFIED/BLOCKED until a real exact-zero admitted worker reports a commit SHA and completeness report."
+      ],
+      "autonomy_class": "repository_only",
+      "requires_new_measurement": false,
+      "measurement_guard": null,
+      "expected_effort": "low",
+      "risk": "low",
+      "blocker": "No Relay import proof for comment 7191878601; continuation comment 7192563995 not visible in Mesh history at 2026-11-26T12:57:10Z (NOT_VERIFIED_AT_RETRIEVAL, not proven failed); no canonical task resolution (canonical_task=NONE), no worker claim/execution, no commit SHA or completeness report. OpenCode was admitted to the Mesh claim gate 2026-11-26T13:05:32Z and the review lane PL-D9805126FE was unblocked, claimed and independently completed, but the separate dispatcher provider probe still reports waiting_for_verified_free_model (owner login remedy). Target branch, export README and task-ID commit confirmed absent by read-only checks. No paid fallback.",
+      "unblock_condition": "Existing Relay/Mesh receipt confirms import and canonical task binding; a live exact-zero admitted OpenCode session continues the SAME task and reports a commit SHA plus completeness report, then archive completeness/provenance/checksums are verified. No paid fallback.",
+      "validation_refs": []
+    },
+    {
+      "id": "AI-DISC-2026-009",
+      "title": "Record owner-checked informational demand to existing cartoon-voiceover service route",
+      "work_type": "add_knowledge_asset",
+      "priority": "P2",
+      "status": "done",
+      "market": "RU",
+      "language": "ru",
+      "service": "cross_service_discovery",
+      "target_surface": "official_website",
+      "obstacle": "An informational article about cartoon voiceover shows owner-reported Google demand, but without a documented routing check it could be misread as a reason to create a duplicate landing page or another link, even though the existing service page already covers animation.",
+      "evidence_refs": [
+        "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+        "owner-supplied Google reporting snapshot for 2026-08-23—2026-11-23",
+        "ops/ai-discoverability/AGENT_CONTRACT.json"
+      ],
+      "decision_to_unlock": "Whether the measured informational demand is already routed to a relevant existing service page without a new landing page or extra link.",
+      "hypothesis": "An article with contextual link to the video voiceover service page, where the target page already names animation, does not need a duplicate landing page solely because the article has search demand.",
+      "success_criteria": [
+        "Record impressions, clicks, average position, period and engine exactly as owner-supplied.",
+        "Keep the metrics labelled OWNER_SUPPLIED / NOT_VERIFIED_BY_ASSISTANT and do not mix periods, engines or devices.",
+        "Record the existing contextual link and the «Мультипликация» mention on the target page as owner-checked content.",
+        "Do not create a duplicate landing page or add another link on the basis of this snapshot.",
+        "Do not treat search clicks or average position as AI citations, leads, conversions or revenue.",
+        "Leave the official site UNCHANGED and AI/lead effects unknown."
+      ],
+      "autonomy_class": "repository_only",
+      "requires_new_measurement": false,
+      "measurement_guard": null,
+      "expected_effort": "low",
+      "risk": "low",
+      "blocker": null,
+      "unblock_condition": null,
+      "validation_refs": [
+        "research/GSC_CARTOON_VOICEOVER_SERVICE_ROUTE_2026-11-26.md",
+        "owner-checked Google snapshot: 14398 impressions, 347 clicks, average position 8.2, 2026-08-23—2026-11-23",
+        "assistant verification of Google metrics and live page content: NOT_PERFORMED"
+      ]
+    }
+  ]
+}

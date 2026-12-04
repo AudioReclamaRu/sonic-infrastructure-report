@@ -47,14 +47,287 @@ jobs:
             test "$status" -eq 1
           fi
 
+      - name: Multilingual IVR audio package manifest and synthetic byte regressions
+        run: python -m unittest tools.tests.test_ivr_localization_package -v
+      - name: Multilingual IVR audio package synthetic fixture
+        run: python tools/ivr_localization_package.py tools/ivr_localization_package/examples/synthetic-package
+
       - name: character-voice passport safeguards
         run: python tools/check_character_voice_passport.py
 
       - name: canonical brand and website naming
         run: python tools/check_brand_naming.py
 
+      - name: Internal website URL boundary safeguards
+        run: |
+          python -m unittest tools.tests.test_internal_url_format -v
+          python tools/check_internal_url_format.py
+
       - name: AI Discovery asset integrity
         run: python tools/validate_ai_discovery_assets.py
 
+      - name: AI service route registry
+        run: python tools/ai_service_route_registry.py validate
+
+      - name: AI service route registry regression tests
+        run: python -m unittest tools.tests.test_ai_service_route_registry -v
+
       - name: AI visibility benchmark and evidence regression tests
         run: python -m unittest tools.tests.test_ai_visibility_benchmark tools.tests.test_ai_visibility_evidence -v
+
+      - name: Megabrain AI Discoverability contract
+        run: python tools/ai_discoverability_contract.py validate
+
+      - name: Megabrain AI Discoverability regression tests
+        run: python -m unittest tools.tests.test_ai_discoverability_contract -v
+
+      - name: Industry authority topic dedup and negative regressions
+        run: |
+          python tools/check_authority_topic_dedup.py validate
+          python -m unittest tools.tests.test_authority_topic_dedup -v
+
+      - name: Synthetic E3 masking laboratory and anti-fabrication regression tests
+        run: |
+          python -m unittest tools.tests.test_psy_masking_ab_lab -v
+
+      - name: Synthetic E5 notification comprehension and missingness regressions
+        run: |
+          python tools/psy_e5_status_analysis.py tools/examples/psy_e5_status.synthetic.json
+          python -m unittest tools.tests.test_psy_e5_status_analysis -v
+
+      - name: Synthetic E3 unaided recall and brand attribution regressions
+        run: |
+          python tools/psy_e3_recall_scoring.py tools/examples/psy_e3_recall.synthetic.json
+          python -m unittest tools.tests.test_psy_e3_recall_scoring -v
+
+      - name: Read-only GSC source joins without invented per-CQ demand or AI citations
+        run: |
+          python tools/check_cq_search_evidence.py --check
+          python -m unittest tools.tests.test_cq_search_evidence -v
+
+      - name: Assemble complete 136-CQ evidence packets without false site release
+        run: |
+          python tools/agent_answer_packet.py --check
+          python -m unittest tools.tests.test_agent_answer_packet -v
+
+      - name: Explicit portfolio task routing and case evidence boundaries
+        run: |
+          python tools/portfolio_task_router.py --check
+          python -m unittest tools.tests.test_portfolio_task_router -v
+          python tools/portfolio_semantic_catalog.py --check
+          python -m unittest tools.tests.test_portfolio_semantic_catalog -v
+          python tools/sector_deliverable_bridge.py --check
+          python -m unittest tools.tests.test_sector_deliverable_bridge -v
+
+      - name: Source-bounded psychoacoustic evidence in 136-question buyer router
+        run: |
+          python tools/check_psy_buyer_query_bridge.py validate
+          python -m unittest tools.tests.test_psy_buyer_query_bridge -v
+
+      - name: Priority psychoacoustic source reading and counterevidence regressions
+        run: |
+          python tools/check_psy_priority_source_review.py validate
+          python -m unittest tools.tests.test_psy_priority_source_review -v
+
+      - name: Psychoacoustic source claims, negative findings and safety blockers
+        run: |
+          python tools/check_psy_source_claim_audit.py validate
+          python -m unittest tools.tests.test_psy_source_claim_audit -v
+
+      - name: Evidence-led authority coverage contract
+        run: |
+          python tools/check_expert_coverage.py
+          python -m unittest tools.tests.test_expert_coverage -v
+
+      - name: Studio canonical knowledge-base contract
+        run: |
+          python tools/knowledge_base_contract.py validate
+          python -m unittest tools.tests.test_knowledge_base_contract -v
+
+      - name: Studio translation and localization source-graph / anti-hallucination tests
+        run: |
+          python tools/check_translation_localization_kb.py validate
+          python -m unittest tools.tests.test_translation_localization_kb -v
+
+      - name: Translation intent evidence packets and conditional review plans
+        run: |
+          node tools/translation_intent_packet.mjs --check
+          node tools/tests/test_translation_intent_packet.mjs
+
+      - name: International translation discovery and locale drift guards
+        run: |
+          node tools/translation_international_discovery.mjs --check
+          node --test tools/tests/test_translation_international_discovery.mjs
+
+      - name: Translation artifact bytes, dependency and private-scope checks
+        run: |
+          node tools/translation_artifact_manifest.mjs --case-gaps
+          node --test tools/tests/test_translation_artifact_manifest.mjs
+
+      - name: Spoken localization semantic fidelity fixtures
+        run: node --test tools/tests/test_spoken_localization_numeric_fixtures.mjs
+
+      - name: Five-domain audio diagnostic counterexamples and knowledge navigation
+        run: node --test tools/tests/test_audio_diagnostic_counterexamples.mjs
+
+      - name: First-party November organic attention and anti-fabrication gate
+        run: |
+          python tools/check_attention_gsc_november.py validate
+          python -m unittest tools.tests.test_attention_gsc_november -v
+
+      - name: 136-question cross-domain coherence graph and negative anti-overclaim regressions
+        run: |
+          python tools/check_question_competence_crosswalk.py validate
+          python -m unittest tools.tests.test_question_competence_crosswalk -v
+
+      - name: Studio evidence-backed competence atlas and anti-overclaim regressions
+        run: |
+          python tools/check_studio_competence_atlas.py validate
+          python -m unittest tools.tests.test_studio_competence_atlas -v
+
+      - name: Direct partner-credit CAP/CQ bridge and query-scope regressions
+        run: |
+          python tools/check_studio_partner_credit_bridge.py validate
+          python -m unittest tools.tests.test_studio_partner_credit_bridge -v
+
+      - name: Editorial archive 40-article audit
+        run: |
+          python tools/check_dzen_40_archive_map.py validate
+          python -m unittest tools.tests.test_dzen_40_archive_map -v
+
+      - name: Intercycle knowledge integrity
+        run: |
+          python tools/check_knowledge_intercycle.py validate
+          python -m unittest tools.tests.test_knowledge_intercycle -v
+
+      - name: IVR knowledge answer pack
+        run: |
+          python tools/check_ivr_knowledge.py validate
+          python -m unittest tools.tests.test_ivr_knowledge -v
+
+      - name: Multilingual production knowledge
+        run: |
+          python tools/check_localization_knowledge.py validate
+          python -m unittest tools.tests.test_localization_knowledge -v
+
+      - name: Attention and translation evidence ledger
+        run: |
+          python tools/check_attention_translation.py validate
+          python -m unittest tools.tests.test_attention_translation -v
+
+      - name: Owner Dzen 116/172 discovery integrity
+        run: |
+          python tools/check_dzen_discovery_index.py validate
+          python -m unittest tools.tests.test_dzen_discovery_index -v
+
+      - name: Pinned Dzen v2 complete article source bridge
+        run: |
+          python tools/check_dzen_v2_source_bridge.py validate
+          python -m unittest tools.tests.test_dzen_v2_source_bridge -v
+
+      - name: Selected Dzen editorial method lineage and source-bound retrieval
+        run: |
+          python tools/dzen_professional_lineage.py --check
+          python -m unittest tools.tests.test_dzen_professional_lineage -v
+
+      - name: Professional contribution attribution and anti-overclaim regressions
+        run: |
+          python tools/professional_contribution.py --check
+          python -m unittest tools.tests.test_professional_contribution -v
+          python -m unittest tools.tests.test_archive_professional_graph -v
+
+      - name: Read-only editorial live source identities
+        run: |
+          python tools/check_editorial_live_sources.py validate
+          python -m unittest tools.tests.test_editorial_live_sources -v
+
+      - name: Audio advertising stratified outcomes and evidence safeguards
+        run: python -m unittest tools.tests.test_audio_ad_stratified_outcomes -v
+
+      - name: Music motif and E4 plan regressions at the exact source commit
+        env:
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          source_dir="$(mktemp -d)"
+          git worktree add --detach "$source_dir" "$SOURCE_SHA"
+          trap 'git worktree remove "$source_dir"' EXIT
+          test "$(git -C "$source_dir" rev-parse HEAD)" = "$SOURCE_SHA"
+          (cd "$source_dir" && PYTHONDONTWRITEBYTECODE=1 python -m unittest tools.tests.test_music_motif_compare tools.tests.test_e4_motif_plan -v)
+
+      - name: Buyer audiobook / radio / script knowledge
+        run: |
+          python tools/check_buyer_knowledge.py validate
+          python -m unittest tools.tests.test_buyer_knowledge -v
+
+      - name: Voice casting first exposure and missing-outcome regressions
+        run: python -m unittest tools.tests.test_voice_casting_first_exposure -v
+
+      - name: Synthetic same-performer direction review and revision guards
+        run: |
+          python tools/voice_direction_review.py --example > /tmp/voice_direction_demo.json
+          python tools/voice_direction_review.py --input /tmp/voice_direction_demo.json
+          python -m unittest tools.tests.test_voice_direction_review -v
+
+      - name: Casting and video buyer knowledge with GSC attention bridges
+        run: |
+          python tools/check_casting_video.py validate
+          python -m unittest tools.tests.test_casting_video -v
+
+
+      - name: Pinned Culture of Voice editorial lineage
+        run: |
+          python tools/check_high_attention_editorial_lineage.py validate
+          python -m unittest tools.tests.test_high_attention_editorial_lineage -v
+
+      - name: Film timing animation sonic expert graph
+        run: |
+          python tools/check_high_attention_deep.py validate
+          python -m unittest tools.tests.test_high_attention_deep -v
+
+      - name: Speech timing budget and out-of-envelope regressions
+        run: python -m unittest tools.tests.test_speech_timing_budget -v
+
+      - name: AVT revision impact and fail-closed review planning
+        run: python -m unittest tools.tests.test_avt_revision_impact -v
+
+      - name: Full video delivery matrix and revision regressions
+        run: |
+          python tools/video_delivery_matrix.py tools/examples/video_delivery_matrix.synthetic.json
+          python -m unittest tools.tests.test_video_delivery_matrix -v
+
+      - name: AV translation cue-sheet tool and synthetic regressions
+        run: |
+          python tools/avt_cue_sheet_lint.py tools/examples/avt_cue_sheet.synthetic.json
+          python -m unittest tools.tests.test_avt_cue_sheet -v
+
+      - name: 136-question agent answer router integrity
+        run: |
+          python tools/check_agent_answer_router.py validate
+          python tools/rebuild_agent_answer_router.py --check
+          python -m unittest tools.tests.test_agent_answer_router tools.tests.test_router_rebuild -v
+
+      - name: PCM WAVE byte-level inspection and synthetic regressions
+        run: python -m unittest tools.tests.test_pcm_wave_inspect -v
+
+      - name: Hash-bound PCM processing window diagnostics and synthetic regressions
+        run: |
+          python tools/pcm_window_compare.py --demo
+          python -m unittest tools.tests.test_pcm_window_compare -v
+
+      - name: Synthetic E4 delayed recognition and brand attribution
+        run: |
+          python -m tools.e4_delayed_recognition --demo
+          python -m unittest tools.tests.test_e4_delayed_recognition -v
+
+      - name: Voice capture and psychoacoustic masking knowledge
+        run: |
+          python tools/check_voice_masking.py validate
+          python -m unittest tools.tests.test_voice_masking -v
+
+      - name: Sonic music and voice-rights knowledge
+        run: |
+          python tools/check_sonic_music_rights.py validate
+          python -m unittest tools.tests.test_sonic_music_rights -v
+
+      - name: Pinned archive, portfolio, translation and citation evidence overlay
+        run: node tools/check_studio_evidence_closure.cjs

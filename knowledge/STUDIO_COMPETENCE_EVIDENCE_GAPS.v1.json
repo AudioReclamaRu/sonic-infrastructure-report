@@ -1,0 +1,237 @@
+{
+  "schema": "studio/competence-evidence-gap-register/1",
+  "as_of": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "scope": "knowledge_only",
+  "status": "DOCUMENTARY_GAPS_OPEN_NOT_FULL_CRAWL",
+  "compiled_from_main_sha": "f27feb0b9b2a71973fa7329683d83c536736a71b",
+  "metric_method": "Derived from the original atlas, case list, source ledger and main 136-question router. Data completeness is NOT inferred from these counts.",
+  "baseline": {
+    "competences": 80,
+    "case_and_demo_units": 37,
+    "full_project_pages": 8,
+    "public_audio_video_presentation_demos": 23,
+    "source_ledger_entries": 32,
+    "distinct_studio_site_urls": 26,
+    "competences_without_case": 27,
+    "competences_with_single_source": 38,
+    "competences_with_direct_verbatim_page_quote": 0,
+    "competences_with_verified_source_fragment_selector": 0,
+    "main_question_routes": 136,
+    "main_specific_answers": 112,
+    "main_anchor_only": 24,
+    "main_routes_with_capability_id": 0,
+    "main_routes_with_case_id": 0,
+    "registered_site_ready_answers": 0,
+    "translation_competences": 12,
+    "translation_with_case": 3
+  },
+  "issues": [
+    {
+      "id": "GAP-001",
+      "priority": "P0",
+      "kind": "INVENTORY_DENOMINATOR",
+      "status": "OPEN",
+      "finding": "Неизвестен знаменатель полноты: нет проверенного списка ВСЕХ действующих страниц, проектных карточек, демо, архивов и вложенных объектов сайта.",
+      "proposed_work": "Сделать read-only обход sitemap + внутренних ссылок + каталога медиа; составить полный список URL с типом, доступностью, датой среза и состоянием медиа; описать недоступные и дубль-URL.",
+      "exit_criteria": "Ни одна обнаруженная страница/ссылка не потеряна без явного статуса; количество найденных/проверенных/непроверенных URL подсчитывается воспроизводимо.",
+      "evidence_refs": [
+        "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
+        "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
+      ],
+      "reviewer_role": "TECHNICAL_INDEX",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-002",
+      "priority": "P0",
+      "kind": "CLAIM_PROVENANCE",
+      "status": "OPEN",
+      "finding": "Все компетенции привязаны к URL, но не к точной цитате, месту на странице, хешу текста или версии источника.",
+      "proposed_work": "Для каждого CAP и CASE хранить source_id, точную короткую цитату или структурированную выписку, путь/раздел, accessed_on, observed_crawl_age и устойчивый provenance hash при наличии законного материала.",
+      "exit_criteria": "Можно восстановить исходное предложение каждой внешне используемой формулировки; название проекта и число не выводятся из чужого проекта.",
+      "evidence_refs": [
+        "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+        "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json"
+      ],
+      "reviewer_role": "EVIDENCE_RECORD",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-003",
+      "priority": "P0",
+      "kind": "PRODUCTION_ASSET_TRACE",
+      "status": "OPEN",
+      "finding": "Не существует воспроизводимого связывания реального завершённого заказа с утверждёнными текстами, языками, версиями, файлами, правами и клиентской приёмкой.",
+      "proposed_work": "После правового отбора добавить приватный инвентарный экспорт реальных производственных карточек (без секретов) с case_id, service/capability_ids, ролями, языком, deliverables, согласованием, разрешением на публичный пример.",
+      "exit_criteria": "Каждая публичная демонстрация имеет проверенную связь с заказом/проектом или явно помечена как демо без имени заказчика; клиентские данные не раскрываются.",
+      "evidence_refs": [
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
+      ],
+      "reviewer_role": "PRODUCTION_TEAM_AND_RIGHTS",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-004",
+      "priority": "P0",
+      "kind": "ANSWER_CAPABILITY_CASE_GRAPH",
+      "status": "OPEN",
+      "finding": "Маршрутизатор 136 вопросов никак не связывает вопрос с CAP и CASE; экспертный ответ может оказаться без сильнейшего реального подтверждения.",
+      "proposed_work": "Добавить отдельный типизированный join-слой query_id -> cap_ids -> allowed case_ids -> source_ids -> проверенный existing destination_url. Не угадывать matching; human-review high-attention пары.",
+      "exit_criteria": "Все связи реализованы через неизменяемые ID, ссылки проверяются валидатором, неподтверждённое не поднимается до доказанного.",
+      "evidence_refs": [
+        "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+        "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
+        "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json"
+      ],
+      "reviewer_role": "KNOWLEDGE_ENGINEERING",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-005",
+      "priority": "P0",
+      "kind": "PRE_VOICE_TRANSLATION_EVIDENCE",
+      "status": "OPEN",
+      "finding": "В переводах и локализации много заявленных практик, но недостаточно привязанных реальных предметных примеров до дикторской стадии.",
+      "proposed_work": "Приоритетно собрать обезличенные и разрешённые цепочки original text → translation → adaptation → pronunciation glossary → recorded/localized voice → QA; отдельно письменный перевод без озвучки.",
+      "exit_criteria": "Подтверждена проверяемая языковая пара и производственные этапы, допуски и авторство; минимум по одному полному примеру для каждого реально предлагаемого класса, когда есть права.",
+      "evidence_refs": [
+        "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+        "https://www.audio-reclama.ru/perevodchiki/",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md"
+      ],
+      "reviewer_role": "TRANSLATION_EDITOR_AND_RIGHTS",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-006",
+      "priority": "P1",
+      "kind": "MEDIA_PROOF_AND_RIGHTS",
+      "status": "OPEN",
+      "finding": "Наличие 23 публичных медиа-демо в каталоге не равно тому, что они были проиграны, расшифрованы, привязаны к версии и разрешены для нового использования.",
+      "proposed_work": "Проверить URL и реальное воспроизведение каждой демонстрации; создать media manifest с форматом, lang/locale, длительностью, владельцем прав, разрешением, транскриптом только когда он получен.",
+      "exit_criteria": "Каждое медиа либо проверено в работе и с правом размещения, либо имеет честный статус UNKNOWN/UNVERIFIED; не копировать без прав.",
+      "evidence_refs": [
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json"
+      ],
+      "reviewer_role": "MEDIA_QA_AND_RIGHTS",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-007",
+      "priority": "P1",
+      "kind": "DZEN_AND_LONGTAIL",
+      "status": "OPEN",
+      "finding": "153 статьи доступны архивно, но все 153 не прочитаны и не связаны с компетенциями; 202 видео/shorts без полных публичных транскриптов.",
+      "proposed_work": "Сопоставить 355 записей с CAP/CASE, зафиксировать авторство и права на фрагменты; транскрибировать видео только из доступных и разрешённых исходных записей.",
+      "exit_criteria": "К каждой публикации есть решение use/no-use и список подтверждаемых смыслов; нет мнимых «прочитанных» видеотранскриптов.",
+      "evidence_refs": [
+        "knowledge/DZEN_V2_SOURCE_RECOVERY_2026-11-30.md",
+        "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
+      ],
+      "reviewer_role": "EDITORIAL_PROVENANCE",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-008",
+      "priority": "P1",
+      "kind": "SCIENTIFIC_PROOF",
+      "status": "OPEN",
+      "finding": "Психоакустическая экспертиза пока опирается на методы и исследовательские протоколы; собственные управляемые испытания не проведены.",
+      "proposed_work": "Выделить одну воспроизводимую слушательскую задачу (разборчивость речи, музыка/речь или IVR); pre-register гипотезу, метрику, контроль и условия, затем выполнить без коммерческих гипербол.",
+      "exit_criteria": "Существуют исходные данные, протокол, код анализа, результат, нулевые эффекты и ограничения; прошедшая проверку экспертиза не подменена графиками по догадке.",
+      "evidence_refs": [
+        "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
+      ],
+      "reviewer_role": "AUDIO_RESEARCH",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-009",
+      "priority": "P1",
+      "kind": "SITE_SERVICE_CONFLICTS",
+      "status": "OPEN",
+      "finding": "Сайт имеет динамические несовпадения числа дикторов, неодинаковые страницы условий, возможную неоднозначность передачи прав и архивные Audio+ ответы в FAQ.",
+      "proposed_work": "Отдельно исследовать по состоянию на дату: страницы, конфликтные слова, authoritative source, способ корректной интерпретации; предложить только scoped patch, без деплоя до регресса.",
+      "exit_criteria": "Каждый конфликт имеет решение, ссылку на его первоисточник, отдельно studio и Audio+; никакой правки production во время аудита.",
+      "evidence_refs": [
+        "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+        "https://www.audio-reclama.ru/faq.html",
+        "standards/AI_RESPONSE_RELEASE_GATE.md"
+      ],
+      "reviewer_role": "SITE_QA_AND_LEGAL",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-010",
+      "priority": "P1",
+      "kind": "KNOWLEDGE_MERGE_AND_REVIEW",
+      "status": "OPEN",
+      "finding": "В main ещё 112/136 самостоятельных черновиков; 24 подготовлены в открытом Draft PR #140 и не прошли независимую экспертную приёмку.",
+      "proposed_work": "После expert signoff и CI согласовать PR #140 с текущим main (не терять source_case_links), затем только репозиторное слияние в рамках policy; сайты не трогать.",
+      "exit_criteria": "136/136 согласованных черновых маршрутов, отсутствие ложных экспериментов, review evidence recorded; 0 публикаций до отдельного website релиза.",
+      "evidence_refs": [
+        "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
+        "https://github.com/AudioReclamaRu/sonic-infrastructure-report/pull/140"
+      ],
+      "reviewer_role": "EXPERT_REVIEW_AND_GIT",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-011",
+      "priority": "P2",
+      "kind": "FINDABILITY_AND_ATTENTION",
+      "status": "OPEN",
+      "finding": "Для базы знаний не измерено количество отраслевых пользователей, которые находят ответы, ссылаются на них или переходят к первичным кейсам; GitHub сам по себе не подтверждает внимания.",
+      "proposed_work": "Сформировать согласованный baseline поисковых запросов, AI citations и переходов к разрешённым canonical pages; использовать GSC и аналитические данные без подмены кликов выручкой.",
+      "exit_criteria": "Метрики date-window/source/landing/page/citation/time сохранены, известны ограничения и нулевые результаты; ни один релиз сайта не произведён до допуска.",
+      "evidence_refs": [
+        "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json",
+        "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json"
+      ],
+      "reviewer_role": "ANALYTICS",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    },
+    {
+      "id": "GAP-012",
+      "priority": "P2",
+      "kind": "PRODUCTION_RESILIENCE",
+      "status": "OPEN",
+      "finding": "Реальная способность исполнять услугу сегодня, заменить диктора, соблюсти дедлайн и масштабировать локали не выводится из исторического кейса.",
+      "proposed_work": "Отдельно от публичной карты составить актуальный частный capability/availability паспорт для работы команды и партнёров, с правами и зависимостями.",
+      "exit_criteria": "Операционное подтверждение каждой активной услуги с датой проверки, владельцем и fallback; не раскрывать персональные и договорные данные публично.",
+      "evidence_refs": [
+        "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+        "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json"
+      ],
+      "reviewer_role": "PRODUCTION_MANAGER",
+      "site_write_authorized": false,
+      "no_fabricated_evidence": true
+    }
+  ],
+  "release_policy": {
+    "websites_read_only": true,
+    "github_pages_not_authorized": true,
+    "main_site_publish_ready": false,
+    "source_provenance_required": true,
+    "real_experiments_not_to_be_fabricated": true,
+    "corrective_knowledge_research_only": true
+  },
+  "citation_policy": "Use primary website first-party claims as first-party evidence, never as third-party verification; owner statements are attributed as owner testimony; do not assume rights for new uploads."
+}

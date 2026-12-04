@@ -54,7 +54,7 @@ def main() -> int:
         for issue in issues:
             print(f" - {issue}")
         print(
-            "Use brand Аудио-Реклама•ru or website Audio-Reclama.ru. "
+            "Use brand Аудио-Реклама•ru or official website https://www.audio-reclama.ru. "
             "Keep the technical GitHub login AudioReclamaRu unchanged."
         )
         return 1

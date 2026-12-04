@@ -1,0 +1,452 @@
+{
+  "schema": "studio-faq-psychoacoustic-evidence/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source_candidate": {
+    "project_id": 29409891,
+    "mr": 167,
+    "ref": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "path": "ext/faq.php",
+    "provider_sha256": "adacbcb8c5dcdbcdd7f88505298a274957d7e9bd696f2a6cd93e81f37ba09cfa",
+    "provider_blob_id": "5d6e6464aeecf7c12ff908380cc740a41ffc2dfa",
+    "provider_bytes": 162412,
+    "decoded_bytes": 162412,
+    "method": "Single metadata plus base64 response; byte length verified, hash supplied by provider."
+  },
+  "previous_bridge": "research/attention/STUDIO_FAQ_EVIDENCE_BRIDGE_2026-11-30.v1.json",
+  "access_scope": "Official public indexes/summaries, manufacturer HTML guidance and indexed author abstracts; full paywalled standards and all full articles not reviewed.",
+  "sources": [
+    {
+      "id": "PE-S01",
+      "url": "https://www.itu.int/rec/T-REC-P.835/en",
+      "companion_url": "https://www.itu.int/itu-t/workprog/wp_item.aspx?isn=20844",
+      "kind": "OFFICIAL_STANDARD_STATUS_AND_SUMMARY",
+      "date": "2026-07-29",
+      "finding": "Новая действующая редакция ITU-T P.835: отдельные оценки речевого сигнала, фонового шума и общего качества (SIG/BAK/OVRL). Редакция 2003 года заменена.",
+      "limit": "Методика оценки речевых систем и шумоподавления, не стандарт художественной записи или конверсии рекламы; полный нормативный тест не проводился. Прямое открытие страницы summary дало cache miss, содержание проверено по официальному work programme и индексированному summary.",
+      "existing": []
+    },
+    {
+      "id": "PE-S02",
+      "url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+      "kind": "OFFICIAL_STANDARD_INDEX",
+      "date": "2023-11",
+      "finding": "BS.1770-5 — действующая рекомендация об алгоритмах измерения громкости программы и true peak.",
+      "limit": "Индекс рекомендации, не полный технический текст; LUFS не измеряет SPL у уха и не заменяет понимание речи.",
+      "existing": [
+        {
+          "path": "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json",
+          "id": "KBC-002"
+        },
+        {
+          "path": "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+          "id": "PSY-P03"
+        },
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "P-BS1770"
+        }
+      ]
+    },
+    {
+      "id": "PE-S03",
+      "url": "https://tech.ebu.ch/publications/r128",
+      "kind": "OFFICIAL_RECOMMENDATION_SUMMARY",
+      "date": "2023-11-21",
+      "finding": "R 128 v5.0 рекомендует среднюю громкость программы -23 LUFS и дескрипторы LRA и maximum true peak.",
+      "limit": "Не универсальная цель для любого рекламного, телефонного или веб-аудио.",
+      "existing": [
+        {
+          "path": "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json",
+          "id": "KBC-003"
+        }
+      ]
+    },
+    {
+      "id": "PE-S04",
+      "url": "https://tech.ebu.ch/publications/r128s1",
+      "kind": "OFFICIAL_RECOMMENDATION_SUMMARY",
+      "date": "2020-08-18",
+      "finding": "R 128 S1 v3.0 выделяет специальный профиль параметров для коротких форм; редакция 2023 добавила служебные разделы без изменения содержания 2020.",
+      "limit": "Проверено описание, а не все численные допуски полного документа. Применяется при соответствии спецификации получателя; численные пресеты не заимствуются вслепую.",
+      "existing": []
+    },
+    {
+      "id": "PE-S05",
+      "url": "https://www.iso.org/standard/36201.html",
+      "kind": "OFFICIAL_STANDARD_ABSTRACT",
+      "date": "2008-06",
+      "finding": "ISO 3382-2:2008 описывает измерение времени реверберации обычных помещений, оборудование, позиции и отчёт; подтверждён в 2022.",
+      "limit": "Не норматив для единственного правильного RT комнаты диктора; полный текст не приобретался.",
+      "existing": [
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "P-ISO3382"
+        }
+      ]
+    },
+    {
+      "id": "PE-S06",
+      "url": "https://www.shure.com/en-US/docs/education/Microphone-Techniques-for-Recording",
+      "kind": "MANUFACTURER_ENGINEERING_GUIDANCE",
+      "date": null,
+      "finding": "Руководство инженеров Shure описывает влияние положения микрофона и отражений, внеосевое размещение и поп-фильтр при взрывных согласных.",
+      "limit": "Техническая рекомендация производителя, не независимое сравнительное исследование брендов. Не переносить расстояние или настройки на все микрофоны; отдельно проверять сибилянты.",
+      "existing": []
+    },
+    {
+      "id": "PE-S07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36246453/",
+      "alternate_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562996/",
+      "kind": "JOURNAL_ARTICLE_INDEXED_ABSTRACT",
+      "date": "2022",
+      "finding": "В задаче распознавания предложений на фоне музыки при SNR -5 дБ целые песни мешали сильнее отдельных вокальных или инструментальных компонентов; знакомство с музыкой влияло на результат.",
+      "limit": "Один контролируемый эксперимент, не реальная реклама; -5 дБ — условие исследования, не рекомендуемый уровень микса. Прямой PubMed запрос блокирован CAPTCHA; прочитан индексированный abstract.",
+      "existing": []
+    },
+    {
+      "id": "PE-S08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36291252/",
+      "kind": "JOURNAL_ARTICLE_INDEXED_ABSTRACT",
+      "date": "2022",
+      "finding": "В другом исследовании понимание речи ухудшалось на фоне музыки по сравнению с тишиной, а некоторые показатели нейронного отслеживания речи зависели от вокала, знакомства с музыкой и музыкального опыта.",
+      "limit": "Различные нейронные и поведенческие метрики не взаимозаменяемы. Прямой PubMed запрос блокирован CAPTCHA; прочитан индексированный abstract.",
+      "existing": []
+    },
+    {
+      "id": "PE-S09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40286491/",
+      "companion_url": "https://www.sciencedirect.com/science/article/pii/S0093934X25000501",
+      "doi": "10.1016/j.bandl.2025.105581",
+      "kind": "JOURNAL_ARTICLE_METADATA_AND_PUBLISHER_ABSTRACT",
+      "date": "2025-07",
+      "finding": "Brown & Bidelman, Brain and Language 266:105581. Авторы изучали отслеживание речи при прослушивании аудиокниги с знакомой/незнакомой музыкой и разным направлением внимания. В highlights издателя более сильное корковое отслеживание речи отмечено при незнакомой музыке.",
+      "limit": "Нейронное отслеживание не равно пониманию оффера, памяти или конверсии. Прямой PubMed запрос блокирован CAPTCHA; подтверждены метаданные и фрагмент авторского abstract/highlights издателя.",
+      "existing": []
+    },
+    {
+      "id": "PE-S10",
+      "url": "https://www.itu.int/rec/T-REC-P.85/en",
+      "kind": "OFFICIAL_STANDARD_INDEX",
+      "date": "1994-06",
+      "finding": "P.85 — метод субъективной оценки качества устройств речевого вывода; действующее дополнение 2013-03 касается чтения аудиокниг.",
+      "limit": "Индекс рекомендации, не полный тестовый протокол; не автоматический бенчмарк современных TTS-моделей, не доказательство конкретного голоса.",
+      "existing": []
+    },
+    {
+      "id": "PE-S11",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+      "kind": "PUBLIC_HEALTH_GUIDANCE",
+      "date": "2026-03-06",
+      "finding": "Риск для слуха зависит от уровня, длительности и повторения звукового воздействия.",
+      "limit": "Не превращать рекомендации населению в пресет студийного файла, безопасный цифровой peak или разрешение проводить рискованные эксперименты.",
+      "existing": [
+        {
+          "path": "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json",
+          "id": "KBC-008"
+        },
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "P-WHO"
+        }
+      ]
+    },
+    {
+      "id": "PE-S12",
+      "url": "https://www.itu.int/rec/T-REC-P.800-199608-I/en",
+      "kind": "OFFICIAL_STANDARD_INDEX",
+      "date": "1996-08-30",
+      "finding": "P.800 описывает методы субъективной оценки качества передачи речи.",
+      "limit": "Не стандарт художественного кастинга. Использовать как отправную точку для различения субъективных оценок, не заявлять соответствие формальному P.800.",
+      "existing": []
+    }
+  ],
+  "rows": [
+    {
+      "anchor": "answer-voice-clean-processing",
+      "source_ids": [
+        "PE-S01",
+        "PE-S02"
+      ],
+      "related": [
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "VMK-CQ-032"
+        },
+        {
+          "path": "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+        }
+      ],
+      "addition": "Сдавайте необработанную дорожку и обработанный мастер как разные версии. При сравнении шумоподавления полезно оценивать отдельно сохранность речи, остаточный фон и общее впечатление; в июле 2026 эти три измерения закреплены в действующей редакции ITU-T P.835 для речевых систем. Сокращение слышимого шума не доказывает сохранность согласных.",
+      "check": "Исходник и обработанная версия с одинаковым текстом, контролем воспринимаемой громкости, отдельными оценками речи/фона/общего качества и журналом артефактов. Выходной файл проверяется по спецификации получателя.",
+      "limit": "Это адаптация принципа, не нормативный тест P.835 или гарантия улучшения.",
+      "title": "Чем отличается необработанная запись от готового к эфиру голоса?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-voice-clean-processing",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-voice-raw-qc",
+      "source_ids": [
+        "PE-S06",
+        "PE-S01",
+        "PE-S11"
+      ],
+      "related": [
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "VMK-CQ-025"
+        },
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "VMK-CQ-032"
+        },
+        {
+          "path": "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        }
+      ],
+      "addition": "Сначала сохранить неизменённый исходник. Сравнить захват обычной речи, ожидаемой динамической фразы и комнатного фона. При обработке различать шум, искажения самой речи и итоговую пригодность. Прослушивать при комфортном контролируемом уровне, а не увеличивать громкость для поиска всех дефектов.",
+      "check": "Зафиксировать тракт и позицию, версию файла, пики, шум и конкретные таймкоды; повторить сравнение с обработанной копией без подмены оригинала.",
+      "limit": "Нет универсального допустимого шумового порога для всех задач; LUFS/пики не определяют безопасность слуха.",
+      "title": "Как технически проверить исходную запись диктора до обработки?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-voice-raw-qc",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-lufs-truepeak",
+      "source_ids": [
+        "PE-S02",
+        "PE-S03",
+        "PE-S11"
+      ],
+      "related": [
+        {
+          "path": "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json",
+          "id": "KBC-002"
+        },
+        {
+          "path": "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+          "id": "PSY-P03"
+        }
+      ],
+      "addition": "Разделяйте интегральную громкость программы, максимальный уровень цифровых отсчётов, true peak и фактическую акустическую громкость возле слушателя. Первый показатель не равен остальным. Результат измерения по BS.1770 не является оценкой смысла или слухового риска.",
+      "check": "Измерить один и тот же экспорт согласованным измерителем, сохранить метод/версию и значения; проверить смысл и разборчивость прослушиванием.",
+      "limit": "Индекс стандарта не подтверждает конкретные параметры устройства; не выводить физический SPL из LUFS.",
+      "title": "Чем громкость LUFS отличается от пиков dBFS и почему это важно для рекламного ролика?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-lufs-truepeak",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-broadcast-loudness",
+      "source_ids": [
+        "PE-S03",
+        "PE-S04"
+      ],
+      "related": [
+        {
+          "path": "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json",
+          "id": "KBC-003"
+        },
+        {
+          "path": "research/AUDIO_RECIPIENT_TECHNICAL_PROFILES_2026-11-20.md"
+        }
+      ],
+      "addition": "Для коротких рекламных и промоматериалов существует специальное дополнение EBU R 128 S1. Если заказчик ссылается на R 128, уточняйте, распространяется ли S1 на его технический профиль, какие параметры и допуски проверяются. Не заменяйте регламент одного получателя регламентом другого.",
+      "check": "Получить актуальную версию спецификации, отдельно фиксировать интегральную громкость, требуемые кратковременные характеристики и true peak, если они заданы. Проверить итоговый экспорт.",
+      "limit": "Не универсальный пресет -23 LUFS. Полный текст S1 и числовые допуски в этом цикле не анализировались.",
+      "title": "Нужно ли сводить каждый рекламный ролик к −23 LUFS?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-broadcast-loudness",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-casting-ab",
+      "source_ids": [
+        "PE-S12",
+        "PE-S11"
+      ],
+      "related": [
+        {
+          "path": "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md"
+        },
+        {
+          "path": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+        }
+      ],
+      "addition": "Отдельно оценивать точность произношения, понятность ключевого смысла и художественную уместность. Предпочтение тембра не равно пониманию сообщения. Для сравнительной пробы использовать один утверждённый текст, сопоставимый уровень, переменный порядок и по возможности скрытые имена исполнителей.",
+      "check": "До прослушивания выбрать основной критерий, одинаковые условия и способ балльной оценки; сохранить результаты каждой пробы и расхождения, затем отдельно проверить стоимость и права.",
+      "limit": "Это студийный план сравнения, а не проведённое исследование или тест на соответствие P.800; не обещать рост доверия или продаж.",
+      "title": "Как провести честное сравнение нескольких дикторов?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-casting-ab",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-room-vs-microphone",
+      "source_ids": [
+        "PE-S05",
+        "PE-S06"
+      ],
+      "related": [
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "VMK-CQ-026"
+        },
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "VMK-CQ-031"
+        },
+        {
+          "path": "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        }
+      ],
+      "addition": "Стоимость микрофона не описывает долю отражённого звука, шум помещения или влияние положения. Время реверберации — измеряемая характеристика помещения, однако одна цифра RT не заменяет оценку конкретного тракта и артикуляции. Сначала сравнить запись одного источника при фиксированном тракте и разных условиях.",
+      "check": "Сохранить одинаковую фразу, положение/угол и дистанцию при тесте комнаты; при тесте микрофона менять только контролируемый фактор. Если нужен RT, применять подходящую процедуру и описывать условия измерения.",
+      "limit": "ISO 3382-2 не задаёт универсальное целевое RT для дикторской кабины; Shure — техническая рекомендация производителя.",
+      "title": "Что важнее для разборчивого голоса: дорогой микрофон или помещение?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-room-vs-microphone",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-plosives-sibilants",
+      "source_ids": [
+        "PE-S06",
+        "PE-S11"
+      ],
+      "related": [
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "VMK-CQ-028"
+        },
+        {
+          "path": "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md"
+        }
+      ],
+      "addition": "Взрывная согласная может создавать сильный поток воздуха у капсюля, тогда как сибилянты требуют отдельной оценки спектра и исполнения. Для первой проблемы сначала сравнить положение микрофона и поп-фильтр; для второй — исполнение, положение и аккуратное устранение чрезмерной резкости. Не назначать единую полосу деэссера всем голосам.",
+      "check": "Контрольная фраза с разными согласными, одинаковый уровень воспроизведения, сравнение исходника и обработки; проверка, не исчезли ли важные окончания и различия звуков.",
+      "limit": "Приведённый источник непосредственно подтверждает рекомендации для взрывных согласных. Проверка сибилянтов — предлагаемый производственный метод, не результат испытания.",
+      "title": "Почему в голосовой записи возникают взрывные согласные и свистящие звуки?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-plosives-sibilants",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-podcast-voice",
+      "source_ids": [
+        "PE-S01",
+        "PE-S07",
+        "PE-S08",
+        "PE-S09"
+      ],
+      "related": [
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "VMK-CQ-033"
+        },
+        {
+          "path": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+          "id": "VMK-CQ-035"
+        },
+        {
+          "path": "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+          "id": "PSY-P02"
+        }
+      ],
+      "addition": "При наличии музыки проверяйте не только баланс уровней, но и понимание слов: состав музыкального фона и направленность внимания могут влиять на распознавание. При шумоподавлении раздельно оценивать речь, фон и общую пригодность; при монтаже не удалять естественные паузы только ради плотности звучания.",
+      "check": "Сравнить один и тот же фрагмент с исходным и изменённым фоном, при контролируемой громкости и одинаковом устройстве. Первичный показатель — корректное воспроизведение ключевого смысла; субъективные оценки вторичны.",
+      "limit": "Исследования музыки не задают универсальную подложку или уровень. Изменения P.835 относятся к речевым системам, а не к нормативу подкаста.",
+      "title": "Что делает разговорный подкаст разборчивым и пригодным к публикации?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-podcast-voice",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-audio-education",
+      "source_ids": [
+        "PE-S07",
+        "PE-S08",
+        "PE-S09",
+        "PE-S10"
+      ],
+      "related": [
+        {
+          "path": "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md"
+        },
+        {
+          "path": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+        }
+      ],
+      "addition": "Не считать знакомую музыку автоматически помогающей обучению. Проверять понимание новой информации, навигацию по главам и комфорт отдельно от художественного предпочтения. Текстовую альтернативу и структуру урока проектировать по назначению; синтетическую речь проверять на терминах и длинных фрагментах.",
+      "check": "При одинаковом учебном тексте сравнить варианты с музыкой и без неё, зафиксировать правильность ответов и повторного поиска нужного фрагмента. Не требовать длительных повторных прослушиваний при дискомфорте.",
+      "limit": "Лабораторные задачи распознавания и нейронные показатели не равны педагогической эффективности. P.85 дополнение для аудиокниг не сертифицирует учебный курс.",
+      "title": "Почему учебное аудио нужно писать иначе, чем рекламный ролик?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-audio-education",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-synthetic-qc",
+      "source_ids": [
+        "PE-S10",
+        "PE-S12"
+      ],
+      "related": [
+        {
+          "path": "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+        },
+        {
+          "path": "standards/voice-provenance-passport.md"
+        }
+      ],
+      "addition": "Проверяйте речевой вывод на утверждённом тексте: числа, омографы, топонимы, терминология, длинные связные фразы. Субъективное качество звучания и точность смысла — отдельные результаты. P.85 имеет отдельное дополнение для чтения аудиокниг; это полезная опора для проектирования тестов, не автоматический критерий качества современной модели.",
+      "check": "Фиксировать версию движка, голос, словарь, текст и аудиохеш; сравнить повторный вывод после обновления и независимо оценить смысл, произношение и субъективную пригодность.",
+      "limit": "Не утверждать наличие собственной TTS-системы или соответствие стандартам; юридически и коммерчески значимые утверждения требуют отдельного согласования.",
+      "title": "Как проверять качество синтетического голоса для рекламного или справочного материала?",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-synthetic-qc",
+      "status": "REVIEW_DRAFT_NOT_PUBLISHED",
+      "live_verified": false
+    }
+  ],
+  "source_lineage_correction": {
+    "claim_id": "PSY-P02",
+    "path": "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+    "old_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10634879/",
+    "old_type": "PREPRINT",
+    "old_doi": "10.1101/2023.10.28.562773",
+    "published_source": "PE-S09",
+    "published_doi": "10.1016/j.bandl.2025.105581",
+    "status": "PROPOSED_SOURCE_LINEAGE_UPDATE",
+    "note": "Сохранить старый DOI как историю. Не учитывать препринт и журнальную версию как два независимых исследования. Исходная классификация A в реестре относится к общему эффекту маскировки; отдельная работа не доказывает весь класс утверждений и рекламные эффекты. Отдельно сопоставить PE-S07/08 с разными метриками, не усреднять знакомость музыки и нейронные показатели. Канонический исходный реестр не перезаписывался."
+  },
+  "experiment": {
+    "id": "PSY-E3-SPEECH-NOISE-QUALITY-DELTA",
+    "extends": "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md#E3",
+    "status": "PROPOSED_NOT_EXECUTED",
+    "primary": "Доля корректных ответов о ключевом смысле после одного добровольного прослушивания",
+    "secondary": [
+      "сохранность речи (адаптированная субъективная шкала)",
+      "навязчивость фона",
+      "общее качество",
+      "комфорт"
+    ],
+    "protocol": "Зафиксировать одинаковые речевые материалы, разрешённые версии фоновой дорожки, уровень и устройство; переменный порядок, без подсказок. Оценивать каждую шкалу отдельно; для одинаковых условий сохранять индивидуальные оценки и null effects. Не проводить тест при опасной громкости; прекращение по просьбе слушателя.",
+    "falsifier": "Нет выигрыша первичной метрики на новых материалах, либо нарушена разборчивость/комфорт; различия только в предпочтениях не подтверждают понимание.",
+    "claim_limit": "Не формальный ITU-T P.835 и не доказательство продаж. Не применять SNR из научных экспериментов как пресет."
+  },
+  "qa": {
+    "new_anchors": 10,
+    "cumulative_unique_anchors": 20,
+    "source_records": 12,
+    "distinct_anchors": true,
+    "no_overlap_with_previous_bridge": true,
+    "linked_repository_files_exist": true,
+    "referenced_record_ids_checked": true,
+    "semantic_review": "PENDING",
+    "live_verified": false
+  },
+  "release": "HOLD"
+}

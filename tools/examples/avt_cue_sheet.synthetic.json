@@ -1,0 +1,40 @@
+{
+  "schema": "studio-avt/cue-sheet/1",
+  "project_id": "demo-animation-01",
+  "video_revision": "picture-lock-v1",
+  "locale": "ru-RU",
+  "script_revision": "script-v1",
+  "video_duration_ms": 12000,
+  "cues": [
+    {
+      "cue_id": "SC01_L001",
+      "start_ms": 600,
+      "end_ms": 3100,
+      "speaker_id": "roleA",
+      "source_text": "Welcome to our little planet.",
+      "target_text": "Добро пожаловать на нашу маленькую планету.",
+      "approval_status": "APPROVED",
+      "approved_script_revision": "script-v1"
+    },
+    {
+      "cue_id": "SC01_L002",
+      "start_ms": 3250,
+      "end_ms": 6900,
+      "speaker_id": "roleB",
+      "source_text": "Is that the place we were looking for?",
+      "target_text": "Это то место, которое мы искали?",
+      "approval_status": "DRAFT",
+      "approved_script_revision": null
+    },
+    {
+      "cue_id": "SC01_L003",
+      "start_ms": 6550,
+      "end_ms": 10100,
+      "speaker_id": "roleA",
+      "source_text": "We will find out soon.",
+      "target_text": "Скоро узнаем.",
+      "approval_status": "NEEDS_REVIEW",
+      "approved_script_revision": null
+    }
+  ]
+}

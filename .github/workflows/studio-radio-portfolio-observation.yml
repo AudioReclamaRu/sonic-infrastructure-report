@@ -1,0 +1,31 @@
+name: studio-radio-portfolio-observation
+on:
+  pull_request:
+    paths:
+      - 'tools/radio_portfolio_probe.py'
+      - 'tools/tests/test_radio_portfolio_probe.py'
+      - '.github/workflows/studio-radio-portfolio-observation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Require existing media tools
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+      - name: Original transport regressions and frozen radio scope controls
+        run: python -m unittest tools.tests.test_public_music_probe tools.tests.test_radio_portfolio_probe -v
+      - name: Observe 65 distinct fixed radio portfolio references
+        run: python -m tools.radio_portfolio_probe

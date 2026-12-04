@@ -1,0 +1,140 @@
+# Аудио-Реклама•ru — индекс методик базы знаний
+
+> Навигация внутри репозитория. Статус каждой методики и пределы доказательств указаны в её документе.
+
+## Выбор производственной задачи и проверяемые компетенции студии
+
+Начинать с результата, который нужен заказчику, а не с общей категории аудио. Эти ссылки ведут к существующим знаниям и кандидатам на профессиональный маршрут; не являются подтверждением цены, доступности или приёмки конкретного заказа.
+
+- [Задача → услуга → доказательства](PORTFOLIO_TASK_ROUTE_MAP.v1.json) — 35 типов профессиональных задач, включая русские и английские формулировки; точное извлечение через [portfolio_task_router](../tools/portfolio_task_router.py). Неизвестные и смешанные запросы требуют уточнения.
+- [Отрасль → конкретный результат](../research/industry-authority/AUTH-005_SECTOR_DELIVERABLE_EVIDENCE_BRIDGE.md) — 18 отраслей, 36 сценариев; отрасль сама по себе не означает конкретную услугу. Для записей аэропорта или поезда предусмотрен общий профессиональный бриф, не поставка системы оповещения.
+- [Именные проекты и границы свидетельств](STUDIO_COMPETENCE_CASES.v1.json) — CASE-004 Внуково, CASE-008 РЖД, CASE-002 ABBYY, CASE-003 Braun. Проверять отдельно объём, языки, состав работ, подтверждение заказчика, права и текущие отношения; не переносить свойства одного проекта на другой.
+- [Производственные маршруты](../ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json) · [Аэропортовые объявления](../guides/airport-announcements.md) · [Многоязычные IVR](../guides/multilingual-ivr-voice-production.md) · [Перевод и локализация](../guides/translation-localization.md).
+
+## Audio+ — отдельный самостоятельный короткий заказ
+
+- [Сущность продукта и датированная оферта](../entity/audio-plus.ru.md) · [Service JSON-LD](../entity/audio-plus.jsonld) · [Каноническая карта продукта](../site-canon/audio%2Dreclama.ru/A%2B/llms.txt). Для сведений о продукте использовать https://audio.plus/ и https://audio.plus/offer.html; не переносить наблюдаемые цены, лимиты, лицензию и правила изменений на профессиональные проекты.
+- [История разработки](STUDIO_HISTORICAL_SCOPE_FOLLOWUP_2026-12-02.v1.json) — OBS8-F02, датированное свидетельство владельца об автоматизации выдачи продукта, не доказательство синтеза речи или текущего уровня автоматизации.
+
+## Музыкальное производство и аудиобрендинг
+
+- [Мотивы, версии и проверка узнавания](MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md) — производственная методика для логотипов, джинглов и гимнов. Нотная структура, контрольные варианты, раздельные слушательские исходы и границы портфолио.
+- [Отложенное узнавание и правильная атрибуция](../research/psychoacoustics/PSY_LAB_005_E4_DELAYED_SONIC_RECOGNITION.md) — синтетическая проверка E4, независимые группы и ложные срабатывания; без доказательства долговременного эффекта.
+- [Сравнение нотной структуры](../tools/music_motif_compare.py) — офлайн-проверка интервалов, контура и ритма.
+- [План предъявления E4](MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md#план-предъявления-для-e4) — проверка нотных контрастов, смена ролей цели и приманки между группами и шаблоны порядка теста.
+- [Аудиобрендинг, музыка и права](SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md) — существующие ответы о форматах, правах и выпуске.
+- [Карта базы знаний](README.md) — остальные разделы и правила источников.
+
+- [Корпоративный гимн и песня: от брифа до приёмки](CORPORATE_ANTHEM_SONG_BRIEF_AND_QC_2026-11-30.md) — выбор формата, оригинал и адаптация, проба с исполнителями, версии фонограмм и матрица прав. Точный маршрут задачи corporate_song, без приписывания именных карточек клиентским кейсам.
+
+## Перевод и локализация
+
+- [Именные архивные записи и дикторские профили](RUTUBE_PERFORMER_CROSSWALK_2026-12-01.md) · [машинное сопоставление](RUTUBE_PERFORMER_CROSSWALK.v1.json) — текстовые кандидаты, языковые префиксы, исторические кредиты и разрыв sitemap; не подтверждение личности или доступности.
+
+- [Архивные производственные кредиты Rutube](RUTUBE_PRODUCTION_CREDITS_2026-12-01.md) · [30 записей и 4 исторические карточки](RUTUBE_PRODUCTION_CREDITS.v1.json) — локализация, версии, синхрон, видеопроизводство; без приписывания полного цикла и клиентской приёмки.
+
+- [Доказательная цепочка технического перевода и голосовой поставки](TRANSLATION_ARTIFACT_EVIDENCE.md) — письменный режим без аудио, привязка файлов к редакциям, границы проверки.
+- [Локальный проверяющий инструмент](../tools/translation_artifact_manifest.mjs) — контроль состава и SHA-256, без сетевой отправки или приёмки.
+- [Пакеты 24 переводческих интентов](TRANSLATION_INTENT_EVIDENCE_PACKETS.md) — ранее созданные ответы и предложенные критерии QA.
+- [Международные маршруты письменного перевода и локализации](TRANSLATION_INTERNATIONAL_DISCOVERY_2026-11-30.md) — 11 языковых черновиков, 66 Q&A и точное подключение к шести существующим TL-I; редакторская проверка не выполнена.
+
+## Презентации и бизнес-видео
+
+- [Реестр публичного канала Rutube](RUTUBE_CHANNEL_ARCHIVE_2026-12-01.md) · [машинные метаданные](RUTUBE_CHANNEL_ARCHIVE.v1.json) — 422 ID, точные связи с портфолио, тематические кандидаты; не число заказов и не просмотр медиа.
+
+- [Доказательная атрибуция видеопортфолио](VIDEO_PORTFOLIO_ATTRIBUTION_2026-12-01.md) · [машинная карта 58 вхождений](VIDEO_PORTFOLIO_ATTRIBUTION.v1.json) — конкретный вклад, повторы ссылок, 36 карточек вне проверенной публичной страницы; не число заказов и не приёмка.
+
+- [Озвучивание презентаций: синхронизация и локализация](PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md) — от сценария и версии слайдов до проверенного экспорта; профильный маршрут CQ-089 и границы доказательств.
+- [Полное видеопроизводство: бриф и контроль выходных версий](FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md) — отдельно от озвучивания, съёмка и монтаж, звук, локализация, права и приёмка.
+- [Матрица версий видео](../tools/video_delivery_matrix.py) — проверка объявленных требований и результатов, не медиапроба.
+
+## Редакционное профессиональное наследие
+
+- [Именные источники в существующих клиентских вопросах](../research/industry-authority/AUTH-010_PROFESSIONAL_QUERY_CONTEXT_2026-12-01.md) — 15 вопросов, 46 контекстных связей, включая подписи Ольги Дадишкилиани и Андрея Алексеева; сборщик ответов возвращает роли, источники и ограничения без подтверждения текущей занятости, прав или результата.
+
+- [62 производственные единицы из 31 архивной статьи](DZEN_PROFESSIONAL_METHOD_LINEAGE_2026-11-30.md) — контекст кастинга, дикции, речевой режиссуры, сценариев, IVR, акустики, презентаций, локализации, музыки, прав, аудиобрендинга, видео, эфирного оформления, indoor и версионирования звуковых компонентов; современная проверка отдельно от старых обобщений.
+- [Машинный реестр](DZEN_PROFESSIONAL_METHOD_LINEAGE.v1.json) · [локальный поиск по CQ](../tools/dzen_professional_lineage.py).
+
+## Психоакустика и звуковые интерфейсы
+
+- [E5: понимание статусов, комфорт и ложная срочность](../research/psychoacoustics/PSY_LAB_003_E5_STATUS_COMPREHENSION.md) — синтетический стенд для проверки анализа, не эксперимент на людях и не допуск продукта.
+- [E3: запоминание оффера и связь с брендом](../research/psychoacoustics/PSY_LAB_004_E3_OFFER_BRAND_RECALL.md) — кодировочная методика и синтетический трёхвариантный анализ без измеренной рекламной эффективности.
+
+## Режиссура и смысловое исполнение
+
+- [Специализированный кастинг](SPECIALIZED_VOICE_CATALOGUE_2026-12-01.md) · [машинный реестр](SPECIALIZED_VOICE_CATALOGUE.v1.json) — детские, вокал, пародия, персонажные и известные голоса; критерии, маршруты, регрессии фильтра и неизвестная численность.
+
+- [Режиссура голоса: как выбрать дубль, не потеряв смысл](VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md) — независимые смысловые и художественные критерии, синтетическая проверка версий и ограничений.
+
+- [«Лудлвилль»: производственный кредит и голосовая идентичность](STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json) — титры записи звука из переданного владельцем кадра, восемь аспектов собственной методики, официальные публикации мультсериала; по подтверждению владельца студия выполнила всю актёрскую озвучку 52 серий (1–52). Независимая сверка титров каждого эпизода и измеренный культурный результат не установлены. [Методическая рамка](../standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md).
+
+## Звукорежиссура и локальная диагностика
+
+- [Сравнение исходника и обработанного аудио по размеченным участкам](AUDIO_PROCESSING_WINDOW_DIAGNOSTICS_2026-11-30.md) — локальные измерения PCM, защита от устаревших файлов и пределы автоматической проверки.
+
+## Адресная публичная источниковая опора
+
+- [AUTH-018/019 — 27 публичных источников, 42 дополнительных вопроса](PUBLIC_SOURCE_QUERY_REVIEW_2026-12-01.md) — 72 контекстные связи, отдельные границы для стандартов, исторических инструкций, кейсов и правовых рамок; не доказательство текущей правовой чистоты или всех утверждений ответа.
+- [Машинный реестр](PUBLIC_SOURCE_QUERY_REVIEW.v1.json) · извлечение через `tools/agent_answer_packet.py`.
+
+## Pinned evidence closure overlays (research only)
+
+- [Complete archived article triage](DZEN_FULL_ARTICLE_TRIAGE_2026-12-01.v1.json) — 153 full bodies machine scanned, not expert-reviewed; precise historical credit locators.
+- [Portfolio literal evidence](STUDIO_PORTFOLIO_LITERAL_EVIDENCE.v1.json) — 236 objects, 242 exact source occurrences, no media playback or new confirmed client cases.
+- [Nine translation capability gaps](TRANSLATION_NINE_CAPABILITY_EVIDENCE.v1.json) — exact service-scope evidence, not proof of completed standalone translation or localization deliveries.
+- [Evidence origin and citation audit](STUDIO_EVIDENCE_ORIGIN_CITATION_AUDIT.v1.json) — distinct claim origins versus external hosts; fresh AI citation rates unknown.
+- [Structural validator](../tools/check_studio_evidence_closure.cjs) — no network calls; does not establish substantive expert approval or rights.
+
+- [Client-origin recommendation letters](STUDIO_CLIENT_LETTER_EVIDENCE.v1.json) — five visually read public scans with pinned source and bounded testimony. Vnukovo 2020 confirms airport announcement production in the letter's wording, not track count or language count. Issuer authenticity and current relationships not independently established.
+
+- [Claim-level priority citation chains](STUDIO_PRIORITY_CITATION_CHAINS.v1.json) — bounded Vnukovo, museum production and spoken localization claims, exact source locators, 11 expert-query contexts, six unexecuted citation-accuracy probes. Never treat a client-attributed letter as numerical acceptance or a museum video case as an audioguide order.
+
+- [WOW Awards 2018 visual evidence](STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json) — pinned diploma photograph, script and written voice credits, historical campaign metric card. The three displayed metrics are not independently validated client outcomes or causal estimates. Existing organizer award origin remains one; unrelated event logo is not evidence of participation.
+
+- [Historical AV localization process photographs](STUDIO_ARCHIVE_AVT_VISUAL_PROCESS.v1.json) — two process photos and eleven illustration exclusions; historical first-person account, not licensed commercial delivery or current capacity.
+- [Client case preview provenance](STUDIO_CLIENT_PREVIEW_PROVENANCE.v1.json) — seven pinned context images with case locators; first-party Braun media metadata, not client acceptance, playback proof or independent outcomes.
+
+- [Direct recheck of historical partner credits](STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json) — supersedes candidate read states EXT-001 and EXT-002: KSAN directly names the studio for voice-over on two APEC 2012 productions (Ernst & Young and PwC), one agency origin, 16 embedded video locators, no playback or end-client acceptance verification. Museum-publisher context is separately bounded; a 2019 campaign is not evidence for the 2018 award.
+
+- [CAP/CASE/CQ bridge for partner credits](STUDIO_PARTNER_CREDIT_CAP_CASE_CQ_BRIDGE_2026-12-04.v1.json) — exact agency anchors join CAP-031 and CQ-090 as context only; no canonical CASE or answer proof. Runtime extraction excludes the unsupported CQ-019, CQ-078 and CQ-091 associations from the older candidate map.
+
+- [Evidence-closure report](STUDIO_EVIDENCE_CLOSURE_2026-12-04.md) — dated summary of this cycle, source limits, free read-only visibility checks, and residual evidence blockers. It does not certify completeness or state that external visibility is zero.
+
+- [«Бельтион: Свод равновесия» — CASE-022](STUDIO_COMPETENCE_CASES.v1.json) — игровая актёрская озвучка: собственное портфолио заявляет всех персонажей RPG (2009), личный вклад владельца подтверждён им самим, внешний список содержит 26 актёров. [Историческая атрибуция](../research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md): первоначальная студия, договоры и права проверяются отдельно.
+
+- [Маршрутизация персонажной озвучки](PORTFOLIO_TASK_ROUTE_MAP.v1.json) — раздельные запросы об игровой актёрской озвучке («Бельтион», CASE-022) и мультсериалах («Лудлвилль», 52 серии по подтверждению владельца); извлечение конкретных источников через `tools/portfolio_task_router.py`. Не доказательство текущих условий или разрешение на публикацию.
+
+- [Translation production scope and rare-language order-form gap](STUDIO_TRANSLATION_CASE_SCOPE_AND_FORM_GAP.v1.json) — direct pinned Braun, ABBYY and Vnukovo case stages; proofreading and language monitoring are first-party historical claims; Amharic absent from both 62-option translation selectors despite documented Braun translation: owner confirms requests are handled individually beyond listed languages. The catalogue is not a capability ceiling; exact scope is confirmed per request. No site change or independently verified new delivery.
+
+- The same [request-driven production evidence](STUDIO_TRANSLATION_CASE_SCOPE_AND_FORM_GAP.v1.json) reconstructs the historical distributed workflow (local-market and recording-chain selection, remote recording, central finishing) from the full archived article, with 10 exact source anchors and three explicitly credited editorial translation/voice examples. Historical network scale is not a current headcount. Do not equate the unnamed Amharic anecdote with Braun or editorial examples with paid client orders.
+
+- [Custom production beyond a ready-made catalogue](STUDIO_ARCHIVED_CUSTOM_PRODUCTION.v1.json) — three historical briefs: a client-revised verse advertising spot, character-led telephone greeting, and timed event audio tracks with stings and effects. Exact archived source lines and seven existing contributor credits; not three new independently verified contracts. The portfolio task router distinguishes the two specific service routes from general custom-production intake and does not imply equipment rental, event operation, franchise rights or current performer availability.
+
+- [Complete named project production stages](STUDIO_COMPETENCE_CASES.v1.json) — all 14 pinned project templates, 71 exact stage anchors, five commented placeholders excluded. Five distinct routes for packshot, museum video, audio-summary series and airport/rail announcement briefs in [portfolio task map](PORTFOLIO_TASK_ROUTE_MAP.v1.json). [Competence atlas](STUDIO_COMPETENCE_ATLAS.v1.json) includes five historical music-production configurations under CAP-051 and corrects the unspecified identity-design medium of the MBS case. No current prices, independent delivery acceptance, rights or installed infrastructure inferred.
+
+- [Наблюдатель расхождений источников](../tools/studio_evidence_observer.cjs) — повторно соединяет прямые производственные кредиты, методические статьи, контекст кейсов и сохранённую поисковую статистику; исходная категория статьи не исключает другой тип знания. [Исправленная архивная классификация](DZEN_FULL_ARTICLE_TRIAGE_2026-12-01.v1.json). `node tools/studio_evidence_observer.cjs --check`.
+
+- [Search-query grounding for production tasks](STUDIO_SEARCH_TASK_GROUNDING.v1.json) — all 82 retained historical GSC query samples classified with 18 explicit production-scope candidates, nine cost-review questions, two scope clarifications and 53 queries deliberately left unresolved. These are stored search observations, not qualified buyers, orders, AI citations or market volume. Exact routing distinguishes ordinary IVR and greeting recording from multilingual work, full audiobooks from summaries, and quote review from an order.
+
+- [Screen production context](STUDIO_SCREEN_PRODUCTION_CONTEXT.v1.json) — two reported historical serial projects from a single first-person narrative, 22 exact source anchors, two process photos, signed Kirill Kalinin AVT methodology, the Knyaz soundtrack components, two bounded stored media credits and six listed video-production components. Separate casting/dialogue, lip-sync dubbing, voiceover and sound design tasks; CQ-073/078/089/093 receive historical/method context, not independent technical proof. Serial client names, episode counts, licenses, original music attribution and current capacity remain unverified. No new canonical client cases or public release.
+
+- [Engineering production scope](AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md) — 12 named projects list recording and editing, 11 explicitly list spatial/dynamic/frequency processing, six recipient-format or system-file preparation, two licensed music. The existing competence and case graph is repaired bidirectionally and `tools/engineering_stage_context.py` retrieves exact source anchors for scoped production tasks and six relevant CQ questions. These are historical first-party stage descriptions, not measured acoustic performance, current equipment, installed systems, stem delivery or client acceptance.
+
+- [Observed public music recordings](STUDIO_MUSIC_MEDIA_OBSERVATION.v1.json) — completed 2026-12-01 23:29 UTC observation of 16 specific public MP3s, with complete byte and decode fingerprints, duration and input loudness estimates. Four CAAS files have distinct waveforms, not four verified orders; musical relation unknown. Positive estimated true peaks are not proof of clipping history or quality. [Method and limits](STUDIO_MUSIC_MEDIA_OBSERVATION.md). Historical observation, not present availability, authorship, listening, rights, or customer acceptance.
+
+- [CAAS actual waveform comparison](STUDIO_CAAS_WAVEFORM_COMPARISON.v1.json) — four hash-bound public recordings, all six pairs and 183 reference windows, zero threshold hits at |r| >= 0.95. No shared local waveform candidate under the fixed mono/lag model; melody identity is UNKNOWN, not different by proof. Measured context is routed separately to jingle, corporate song and corporate radio; no new client cases, copyright, brand recognition, or quality approval.
+
+- [Observed CAAS mixture structure](STUDIO_CAAS_STRUCTURE_OBSERVATION.v1.json) — four original hash-bound recordings, six pair comparisons and 114 shuffled controls on 2026-12-02, zero candidates under the frozen v0.2 screen, maximum score 0.876899. Rhythm-periodicity candidates, not verified BPM. Dominant-backing stress tests show false similarity and missed identical leads: lead melody relation remains UNKNOWN. The result is not a recognition, rights or quality finding; no additional cases or public release. [Method](STUDIO_CAAS_STRUCTURE_METHOD.md).
+
+- [Observed CAAS stereo mixture views](STUDIO_CAAS_SPATIAL_OBSERVATION.v1.json) — four original hash-bound stereo samples, six pairs in two fixed spatial views. One center-dominant ordered-chroma candidate for SRCMEDIA-213/216 (0.912307; prior mono 0.876899; side 0.669734). No other candidates; synthetic controls show co-location misses and panned-lead false matches. Source separation, lead location and lead melody identity UNKNOWN. [Method](STUDIO_CAAS_SPATIAL_METHOD.md).
+
+- [CAAS fixed-window register diagnostic](STUDIO_CAAS_REGISTER_OBSERVATION.v1.json) — follow-up to the selected 1/3 spatial candidate, two hash-bound recordings, three views and three absolute spectral registers, no alignment search. Low-register similarity is high but cyclic temporal controls are nearly as high (mono margin 0.000490, center mask 0.013233); center mid-register score -0.056761 on six eligible bins, without sufficient cyclic controls; upper center insufficient support. This weakens the temporal-order interpretation, not proof of common accompaniment or different lead melodies. Post-selection exploratory result. [Method](STUDIO_CAAS_REGISTER_METHOD.md).
+
+- [Loodleville / The Loodles — work identity and distribution](STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json) — eight retained work-level source observations, three directly reread: distributor format 52 × 7 minutes, producer-reported UAE and China distribution. Nominal programme duration is not studio recording duration; no English, Chinese or Arabic recording by the studio or distribution responsibility established. Only three directly reviewed records are routed with animation character production.
+- [Recovered historical scope observations](STUDIO_HISTORICAL_SCOPE_FOLLOWUP_2026-12-02.v1.json) — dated first-party historical account of foreign-to-foreign adaptation and Audio+ automation; Rolf, TEFI, Yandex Music and Gillette remain project-scope candidates. No new canonical client orders, contract or present commercial claim. Unverified review material is excluded.
+
+- [Observed temporal music corpus](STUDIO_MUSIC_TEMPORAL_OBSERVATION.v1.json) — 16/16 original SHA-256 matches and measurements, 9/9 controls, 15/16 combined whole-track periodicity candidates and 12 doubled-period pairs among retained top three peaks. 120/138 windows with candidates. Energy and spectral trajectories are descriptive; no verified BPM, artistic sections, recognition, rights or QC. Scoped to existing corporate song, jingle and corporate radio contexts. [Method](STUDIO_MUSIC_TEMPORAL_METHOD.md).
+
+- [Observed music recurrence and energy support](STUDIO_MUSIC_RECURRENCE_OBSERVATION.v1.json) — 16/16 original matches, 10/10 controls, 3357 fixed nonoverlap pairs, 21 candidates in two songs. Five retained aligned adjacent pairs in SRCMEDIA-001 span 40 s at an 80 s offset; descriptive post-selection chain only. Four short CAAS samples lack two eligible windows. Relative low-energy support is not verified silence; mixture recurrence is not a verified chorus, melody or significance result. [Method](STUDIO_MUSIC_RECURRENCE_METHOD.md).
+
+- [Selected song waveform recurrence diagnostic](STUDIO_MUSIC_RECURRENCE_WAVEFORM_OBSERVATION.v1.json) — two original hash matches, seven controls, ten previously selected pairs, 30 holdout windows and 180 offset controls; zero candidates at 0.95 in both channels with fixed fitted lag. Maximum weaker-channel holdout correlations 0.789798 and 0.467597. Coarse recurrence remains observed; identical or different recording, melody, stems and section identity are not established. Nested inside existing corporate-song recurrence context, not CAAS. [Method](STUDIO_MUSIC_RECURRENCE_WAVEFORM_METHOD.md).

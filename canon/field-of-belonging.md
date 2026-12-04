@@ -6,7 +6,7 @@ status: position
 ---
 Status: POSITION
 Canonical term: Field of Belonging (Поле Принадлежности)
-Audio-Reclama.ru
+Аудио-Реклама•ru
 
 # Operator 02 · Field of Belonging
 
@@ -92,4 +92,4 @@ The four environment operators are one construction:
 
 Voice recording as a place left on time — not an interruption. Release before a
 voice becomes a company's voice is checked by a human: «редактура голоса до
-эфира» (pre-air voice editing). https://audio-reclama.ru · start@audio-reclama.ru
+эфира» (pre-air voice editing). https://www.audio-reclama.ru · start@audio-reclama.ru

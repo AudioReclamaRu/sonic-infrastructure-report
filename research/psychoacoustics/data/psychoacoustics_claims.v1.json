@@ -1,0 +1,281 @@
+{
+  "schema": "psychoacoustics.claims.v1",
+  "generated_on": "2026-11-30",
+  "status": "RESEARCH_NOT_PUBLISHED",
+  "evidence_scale": {
+    "A": "standard_or_robust_base",
+    "B": "controlled_human_studies",
+    "C": "limited_or_contextual",
+    "D": "mixed_or_weak",
+    "X": "unsupported_universal",
+    "SAFETY_BLOCK": "unsafe_not_tested"
+  },
+  "claims": [
+    {
+      "id": "PSY-P01",
+      "topic": "equal_loudness",
+      "evidence": "A",
+      "statement": "Монотонные сигналы одинакового SPL не обязательно одинаково громки",
+      "limits": "ISO 226 не применяется автоматически к миксу и всем возрастам",
+      "experiment": "E2",
+      "sources": [
+        "https://www.iso.org/standard/83117.html"
+      ]
+    },
+    {
+      "id": "PSY-P02",
+      "topic": "speech_masking",
+      "evidence": "A",
+      "statement": "Музыка и шум могут маскировать речь",
+      "limits": "Эффект зависит от содержания, слушателя и внимания",
+      "experiment": "E3",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10634879/"
+      ]
+    },
+    {
+      "id": "PSY-P03",
+      "topic": "programme_loudness",
+      "evidence": "A",
+      "statement": "ITU-R BS.1770 предоставляет алгоритмы измерения громкости программы и true peak; требуемые целевые уровни определяет конкретный формат распространения.",
+      "limits": "LUFS не есть dB SPL у уха и не доказывает эффективность рекламы",
+      "experiment": "E3",
+      "sources": [
+        "https://www.itu.int/rec/R-REC-BS.1770/en"
+      ]
+    },
+    {
+      "id": "PSY-P04",
+      "topic": "speech_intelligibility",
+      "evidence": "A",
+      "statement": "Речь в канале связи можно оценивать STI в условиях применимости",
+      "limits": "STI не заменяет понимания коммерческого оффера",
+      "experiment": "E3",
+      "sources": [
+        "https://webstore.iec.ch/en/publication/26771"
+      ]
+    },
+    {
+      "id": "PSY-P05",
+      "topic": "roughness",
+      "evidence": "B",
+      "statement": "Шероховатость связана с обнаружением опасных сигналов",
+      "limits": "Не равна 120-герцовому EQ и не оправдывает причинение тревоги",
+      "experiment": "E5",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4562283/"
+      ]
+    },
+    {
+      "id": "PSY-P06",
+      "topic": "2_4khz_unpleasantness",
+      "evidence": "C",
+      "statement": "В пересказе конференционного сообщения для некоторых неприятных скрипов описано влияние полосы 2–4 кГц; независимое рецензирование и перенос на голос не подтверждены.",
+      "limits": "Это популярное резюме конференционного доклада, не проверенная полнотекстовая журнальная статья; не обещать снижение неприятности любой записи.",
+      "experiment": "E2",
+      "sources": [
+        "https://acoustics.org/pressroom/httpdocs/162nd/Oehler_4pPP6.html"
+      ]
+    },
+    {
+      "id": "PSY-P07",
+      "topic": "spectrotemporal_unpleasantness",
+      "evidence": "C",
+      "statement": "Спектрально-временные признаки помогают объяснять оценки раздражения",
+      "limits": "Не гарантия идентичной реакции на другие звуки",
+      "experiment": "E2",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19206807/"
+      ]
+    },
+    {
+      "id": "PSY-P08",
+      "topic": "auditory_looming",
+      "evidence": "B",
+      "statement": "Признаки приближения способны ускорять обнаружение",
+      "limits": "Не использовать для ложных сигналов опасности",
+      "experiment": "E5",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5594652/"
+      ]
+    },
+    {
+      "id": "PSY-P09",
+      "topic": "novelty_capture",
+      "evidence": "C",
+      "statement": "Обзор слухового внимания описывает приоритизацию и конкуренцию звуковых объектов; непосредственный коммерческий эффект внезапного onset данным обзором не установлен.",
+      "limits": "Обзор, а не прямое испытание конкретного звукового уведомления; дополнительная проверка нужна для новизны и реакции целевой аудитории.",
+      "experiment": "E3",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9712589/"
+      ]
+    },
+    {
+      "id": "PSY-P10",
+      "topic": "alarm_urgency",
+      "evidence": "B",
+      "statement": "Срочность оценивается по нескольким спектро-временным признакам",
+      "limits": "Не смешивать с правдивой важностью события",
+      "experiment": "E5",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/1860703/"
+      ]
+    },
+    {
+      "id": "PSY-P11",
+      "topic": "alarm_fatigue",
+      "evidence": "C",
+      "statement": "В клиническом pre-post исследовании более приятные сигналы сопровождались ухудшением распознавания низкого и среднего приоритета, но улучшением распознавания высокого приоритета.",
+      "limits": "77 участников, клинические тревоги: изменения неодинаковы по приоритету, не являются причинным доказательством коммерческой эффективности или универсальной безопасности.",
+      "experiment": "E5",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/41373249/"
+      ]
+    },
+    {
+      "id": "PSY-P12",
+      "topic": "sonic_logo_memory",
+      "evidence": "B",
+      "statement": "Аудиологотипы отличаются воспроизводимостью и узнаванием",
+      "limits": "Не означает автоматического роста продаж",
+      "experiment": "E4",
+      "sources": [
+        "https://www.repository.cam.ac.uk/items/903c50f3-6d66-4721-af94-7c037073b139"
+      ]
+    },
+    {
+      "id": "PSY-P13",
+      "topic": "vocal_attractiveness",
+      "evidence": "C",
+      "statement": "В трёх исследованиях усреднение голоса уменьшило воспринимаемую различимость, но значимого повышения привлекательности не выявлено; F0 коррелировала с оценками, а форманты не показали значимой связи.",
+      "limits": "Нулевая находка по усреднению ограничена условиями исследования; F0 не равна настройке EQ, корреляция не доказывает причинный эффект рекламной обработки.",
+      "experiment": "E1",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/38714709/"
+      ]
+    },
+    {
+      "id": "PSY-P14",
+      "topic": "whisper_100_120_140",
+      "evidence": "X",
+      "statement": "100/120/140 Гц не есть универсальная основная частота настоящего шёпота",
+      "limits": "Историческая студийная эвристика, а не научный факт",
+      "experiment": "E1",
+      "sources": [
+        "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5051627/"
+      ]
+    },
+    {
+      "id": "PSY-P15",
+      "topic": "universal_2400_scream",
+      "evidence": "X",
+      "statement": "Нет доказанной универсальной частоты женского крика 2400 Гц",
+      "limits": "Крик содержит спектральные и временные признаки",
+      "experiment": "E2",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4562283/"
+      ]
+    },
+    {
+      "id": "PSY-P16",
+      "topic": "age_15khz",
+      "evidence": "D",
+      "statement": "С возрастом в среднем снижается высокочастотный слух",
+      "limits": "15 кГц не гарантирует возрастную сегментацию",
+      "experiment": "E1",
+      "sources": [
+        "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+        "https://www.nidcd.nih.gov/health/age-related-hearing-loss"
+      ]
+    },
+    {
+      "id": "PSY-P17",
+      "topic": "asmr",
+      "evidence": "C",
+      "statement": "Существуют индивидуальные субъективные и физиологические ASMR-реакции",
+      "limits": "Нельзя гарантировать расслабление или лечение",
+      "experiment": "E5",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6010208/"
+      ]
+    },
+    {
+      "id": "PSY-P18",
+      "topic": "binaural_beats",
+      "evidence": "D",
+      "statement": "Некоторые небольшие исследования показали эффекты при отдельных условиях",
+      "limits": "Доказательств универсального управления мозгом нет",
+      "experiment": "NONE",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/41656644/"
+      ]
+    },
+    {
+      "id": "PSY-P19",
+      "topic": "infrasound_non_auditory",
+      "evidence": "D",
+      "statement": "Систематический обзор 2026 года нашёл умеренную определённость лишь для раздражения/чувствительности при инфразвуке и низкочастотном шуме; по остальным исходам определённость очень низкая.",
+      "limits": "Исследования различаются по экспозициям и дизайнам; один малый эксперимент с кортизолом (n=36) и один 72-часовой RCT с отрицательными результатами не дают универсального вывода и не разрешают испытания на слушателях.",
+      "experiment": "NONE",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42976015/"
+      ]
+    },
+    {
+      "id": "PSY-P20",
+      "topic": "airborne_ultrasound",
+      "evidence": "D",
+      "statement": "Экспозиция воздушного ультразвука изучена с пробелами",
+      "limits": "Не считать неслышимые сигналы безопасными и не использовать в пилоте",
+      "experiment": "NONE",
+      "sources": [
+        "https://doi.org/10.1097/hp.0000000000001800"
+      ]
+    },
+    {
+      "id": "PSY-P21",
+      "topic": "acoustic_hailing",
+      "evidence": "SAFETY_BLOCK",
+      "statement": "Высокоинтенсивные направленные звуковые устройства несут риск слуховой травмы",
+      "limits": "Никаких операционных приёмов, испытаний или продвижения",
+      "experiment": "NONE",
+      "sources": [
+        "https://acousticalsociety.org/asa-adopts-policy-on-acoustic-hailing-devices/"
+      ]
+    },
+    {
+      "id": "PSY-P22",
+      "topic": "voice_perceived_trust",
+      "evidence": "C",
+      "statement": "Суждение о доверительности голоса зависит от множества голосовых параметров и контекста",
+      "limits": "Ни одна частота EQ не гарантирует доверие; результаты систематического обзора неоднородны",
+      "experiment": "E1",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11931160/"
+      ]
+    },
+    {
+      "id": "PSY-P23",
+      "topic": "goal_contingent_masked_priming",
+      "evidence": "D",
+      "statement": "В двух экспериментах на студенческой выборке сообщались небольшие контекстные эффекты скрытого аудиопрайминга при специфической мотивации; увеличение повторов не дало значимого различия.",
+      "limits": "Полный текст не проверен; нет основания переносить результат на другие аудитории, объявлять управление поведением или использовать скрытые манипуляции в клиентском аудио.",
+      "experiment": "NONE",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/41930729/"
+      ]
+    },
+    {
+      "id": "PSY-P24",
+      "topic": "audiovisual_crossmodal",
+      "evidence": "C",
+      "statement": "В исследовании неоднозначной английской интонации визуальные изменения высоты положения и светлоты влияли на трактовку вопроса/утверждения, но изменение размера такого эффекта не показало.",
+      "limits": "Одна короткая фраза и отдельные визуальные параметры; не универсальная закономерность для всех аудиовизуальных сообщений, языков и эмоций.",
+      "experiment": "NONE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12568907/"
+      ]
+    }
+  ]
+}

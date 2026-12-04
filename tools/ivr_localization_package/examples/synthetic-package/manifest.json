@@ -1,0 +1,77 @@
+{
+  "schema": "studio-kb/ivr-localization-audio-package/1",
+  "classification": "SYNTHETIC",
+  "package_id": "SYN-IVR-001",
+  "scenario_revision": "SCN1",
+  "profile_id": "REC1",
+  "required_locales": [
+    "ru-RU",
+    "en-US"
+  ],
+  "prompts": [
+    {
+      "prompt_id": "P-WELCOME",
+      "text_revision": "TXT1"
+    },
+    {
+      "prompt_id": "P-ERROR",
+      "text_revision": "TXT1"
+    }
+  ],
+  "assets": [
+    {
+      "prompt_id": "P-WELCOME",
+      "locale": "ru-RU",
+      "text_revision": "TXT1",
+      "scenario_revision": "SCN1",
+      "profile_id": "REC1",
+      "path": "audio/ru/welcome.txt",
+      "size_bytes": 25,
+      "sha256": "e5372c059a84280f7bd49b003205bcb5396a9fa073482235649a17f71b8a4296"
+    },
+    {
+      "prompt_id": "P-WELCOME",
+      "locale": "en-US",
+      "text_revision": "TXT1",
+      "scenario_revision": "SCN1",
+      "profile_id": "REC1",
+      "path": "audio/en/welcome.txt",
+      "size_bytes": 25,
+      "sha256": "112694e6a224ffbef60aef3948af329cc15896176278f4ba04731b1bd62eef69"
+    },
+    {
+      "prompt_id": "P-ERROR",
+      "locale": "ru-RU",
+      "text_revision": "TXT1",
+      "scenario_revision": "SCN1",
+      "profile_id": "REC1",
+      "path": "audio/ru/error.txt",
+      "size_bytes": 23,
+      "sha256": "d86b3096d989d8667b32fbebd4ef9ff57b20d287da136266745429a438f714d3"
+    },
+    {
+      "prompt_id": "P-ERROR",
+      "locale": "en-US",
+      "text_revision": "TXT1",
+      "scenario_revision": "SCN1",
+      "profile_id": "REC1",
+      "path": "audio/en/error.txt",
+      "size_bytes": 23,
+      "sha256": "c62f3fd2b6f4fc5a148b9d8ad30325000f1c55d35a85576d73cdd96bee9056eb"
+    }
+  ],
+  "technical_profile": {
+    "container": "NOT_APPLICABLE_SYNTHETIC_TEXT",
+    "codec": "NOT_APPLICABLE",
+    "sample_rate_hz": 8000,
+    "channels": 1,
+    "bit_depth": null,
+    "profile_revision": "SYNTHETIC_ONLY"
+  },
+  "permissions": {
+    "operator_approved_content": true,
+    "recording_rights_checked": true,
+    "local_access_authorized": true,
+    "site_publication": "NOT_AUTHORIZED"
+  }
+}

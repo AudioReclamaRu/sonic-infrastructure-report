@@ -1,0 +1,328 @@
+{
+  "schema": "studio-translation/qa-before-during-after-voice/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "text_translation_localization_and_voice_workflows",
+  "source_policy": "Sources support the field and broad process; individual answers are new editorial drafts, not verbatim expert statements and not completed studio experiments",
+  "sources": [
+    {
+      "type": "FIRST_PARTY_STUDIO_EDITORIAL",
+      "url": "https://www.audio-reclama.ru/blog/osobennosti-perevoda-teksta-dlya-ozvuchki.html",
+      "scope": "Four-step approach: translation, native-speaker review, reader readthrough and listening"
+    },
+    {
+      "type": "PRIMARY_OFFICIAL_STANDARD_DESCRIPTION",
+      "url": "https://www.iso.org/standard/59149.html",
+      "scope": "ISO 17100 translation-process resource requirements; no company certification asserted"
+    },
+    {
+      "type": "PRIMARY_LANGUAGE_TAG_SPECIFICATION",
+      "url": "https://www.rfc-editor.org/rfc/rfc5646.html",
+      "scope": "Language tag syntax, not translation quality"
+    },
+    {
+      "type": "STUDIO_WORKING_DRAFT",
+      "url": "https://www.audio-reclama.ru/blog/translate/",
+      "scope": "Published set of translation topics and company context"
+    }
+  ],
+  "answers": [
+    {
+      "id": "TXT-CQ-001",
+      "question": "Перевод текста для сайта требует диктора?",
+      "answer": "Нет. Для сайта, интерфейса, технической документации и переписки достаточно письменного локализованного текста, если аудиоверсия не предусмотрена.",
+      "stage": "text",
+      "verification": "Проверить структуру URL, язык интерфейса, терминологию, формы/ошибки и соответствие целевой локали.",
+      "limits": "Не выдавать локализацию сайта за обязательную голосовую услугу.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_OFFICIAL_STANDARD_DESCRIPTION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-002",
+      "question": "Чем локализация интерфейса отличается от перевода отдельных слов?",
+      "answer": "Она учитывает назначение элементов, контекст действия, ограничения длины, формат даты и числа, именование разделов и ожидания пользователя.",
+      "stage": "text",
+      "verification": "Проверить перевод в работающем экране со всеми состояниями, включая ошибки и ограничения полей.",
+      "limits": "Без доступа к исходному интерфейсу нельзя гарантировать полноценную UX-проверку.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_OFFICIAL_STANDARD_DESCRIPTION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-003",
+      "question": "Зачем терминологический словарь до начала перевода?",
+      "answer": "Единый глоссарий согласует обозначения продуктов, технические сокращения, отраслевые понятия и запреты на смысловые подмены во всех версиях текста.",
+      "stage": "text",
+      "verification": "Вести term_id, исходный термин, целевой вариант, область, владельца согласования, дату и revision.",
+      "limits": "Глоссарий не заменяет профильного отраслевого редактора.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_OFFICIAL_STANDARD_DESCRIPTION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-004",
+      "question": "Может ли обычный переводчик гарантировать точность технической инструкции?",
+      "answer": "Одного владения языком недостаточно: единицы измерения, предупреждения, отрицания и специализированные термины должен проверить специалист предметной области.",
+      "stage": "text",
+      "verification": "Контроль обратной трассировки фактов, таблицы терминов, чисел и опасных неоднозначностей.",
+      "limits": "Не обещать инженерную или юридическую сертификацию переводом.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_OFFICIAL_STANDARD_DESCRIPTION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-005",
+      "question": "Когда рекламный текст необходимо адаптировать, а не переводить буквально?",
+      "answer": "Когда буквальный вариант не передаёт культурную функцию, действие, юмор, профессиональный регистр или нарушает фактическую/юридическую точность в новом рынке.",
+      "stage": "text",
+      "verification": "Сверить утверждённые must-keep-факты и желаемое действие на каждом рынке, зафиксировать разрешённые отклонения.",
+      "limits": "Адаптация не разрешает менять факты, цены и характеристики без согласования.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_OFFICIAL_STANDARD_DESCRIPTION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-006",
+      "question": "Кто отвечает за числа, даты, валюты и единицы в локализованном материале?",
+      "answer": "Нужны утверждённые исходные данные и ответственный за локальные эквиваленты; переводчик не должен сам менять коммерческие условия или единицы без фактической проверки.",
+      "stage": "text",
+      "verification": "Раздельные контрольные списки цифровых значений, оговорок и форматов каждого рынка.",
+      "limits": "Интернационализация чисел — не право изменять содержание договоров.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_OFFICIAL_STANDARD_DESCRIPTION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-007",
+      "question": "Стоит ли принимать машинный перевод как окончательную рекламную версию?",
+      "answer": "Он может служить черновиком, но точность товара, юридические ограничения, культурные ассоциации, жаргон и естественность последующей речи требуют человеческой экспертизы.",
+      "stage": "text",
+      "verification": "Заранее обозначить ответственного редактора, список критичных claim и выборку обратной сверки по исходнику.",
+      "limits": "Не утверждать, что любой машинный перевод плох или что эксперт не ошибается.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_OFFICIAL_STANDARD_DESCRIPTION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-008",
+      "question": "Как готовить текст к голосовой записи на другом языке?",
+      "answer": "После перевода создают spoken script: естественный порядок слов, понятные числа, произносительный словарь, паузы, смысловые ударения, таймкоды и допустимые альтернативы.",
+      "stage": "prevoice",
+      "verification": "Прогнать dry read в целевой локали и сверить смысл, хронометраж, ритм и письменный/устный вариант.",
+      "limits": "Spoken script — производственный объект, а не гарантия удачного исполнения.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-009",
+      "question": "Почему письменный перевод иногда звучит неестественно при чтении?",
+      "answer": "Письменный синтаксис допускает длинные вложенные конструкции и сложные отсылки; в речи слушатель не видит пунктуации и не может перечитать фразу.",
+      "stage": "prevoice",
+      "verification": "Послушать фразу без текста, отметить неоднозначности, разбить на смысловые дыхательные группы, затем согласовать изменения.",
+      "limits": "Сокращение не должно уничтожать критическое значение.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-010",
+      "question": "Как локализовать имя бренда, топоним или аббревиатуру для голоса?",
+      "answer": "Закрепить предпочтительный вариант произнесения для каждой локали и контекста: аудиореференс владельца, фонетическую запись, вариант имени и владельца решения.",
+      "stage": "prevoice",
+      "verification": "Привязать pronunciation_id к текстовой версии, записи и последующим исправлениям.",
+      "limits": "Не угадывать произношение по написанию и не подменять зарегистрированный бренд.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-011",
+      "question": "Как делать многоязычную запись из одного утверждённого оригинала?",
+      "answer": "Нужны неизменяемые идентификаторы смысловых блоков, локальные сценарии, редакционные согласования и реестр итоговых аудио, а не просто папки с названиями языков.",
+      "stage": "prevoice",
+      "verification": "Проверить каждый line_id × locale × revision × recording_id; выявить пропуски и остатки старого текста.",
+      "limits": "Разметка языков не доказывает правильность самого перевода.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-012",
+      "question": "Перевод не помещается в хронометраж: что менять первым?",
+      "answer": "Сначала адаптировать текст с сохранением смысловых опор; затем проверить дикторский темп, паузы и допустимые изменения монтажа. Техническое ускорение — не универсальное решение.",
+      "stage": "prevoice",
+      "verification": "Показать клиенту варианты с разной длиной, документировать согласованный компромисс.",
+      "limits": "Не обещать идеальную синхронизацию за счёт механического удаления слов.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-013",
+      "question": "Может ли диктор исправить перевод прямо во время записи?",
+      "answer": "Диктор способен обнаружить неудобный синтаксис, неестественное ударение и сбой смысла, но существенная правка требует одобрения ответственного языкового редактора/заказчика.",
+      "stage": "duringvoice",
+      "verification": "Фиксировать предложение, line_id, ошибку и approved spoken revision до записи чистового дубля.",
+      "limits": "Не заменять редактора неконтролируемой импровизацией исполнителя.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-014",
+      "question": "Зачем языковой редактор во время озвучивания рекламы?",
+      "answer": "Он помогает различать ошибку перевода, произношения, интонации и культурного регистра, пока правка ещё возможна без повторной сессии.",
+      "stage": "duringvoice",
+      "verification": "Проверять фразы из risk register в контексте всего кадра, а не изолированно по waveform.",
+      "limits": "Участие конкретного редактора зависит от согласованного проекта.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-015",
+      "question": "Нужно ли сохранять исходную речь в закадровом переводе?",
+      "answer": "Это определяется модальностью и творческим/техническим заданием: voice-over может сохранять исходный голос на фоне; дубляж обычно использует новую речевую дорожку как основную.",
+      "stage": "duringvoice",
+      "verification": "Сверить contract modality, референс микса, комфорт и разборчивость финальной версии.",
+      "limits": "Нет универсального правила уровня исходной речи для всех жанров.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-016",
+      "question": "Как убедиться, что интонация не изменила смысл переведённой реплики?",
+      "answer": "Оценить произнесённую фразу в контексте соседних реплик, изображения и рекламного действия: вопрос, отрицание, ирония или акцент могут измениться при сохранении слов.",
+      "stage": "duringvoice",
+      "verification": "Провести лингвистический просмотр отобранных дублей до окончательного монтажа.",
+      "limits": "Один дикторский дубль не эквивалентен корректуре текста.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-017",
+      "question": "Что проверять после записи иностранного диктора?",
+      "answer": "Сопоставить мастер с утверждённым spoken script и найти пропуски, перестановки, числительные, названия брендов, ударения, смешение языков и неправильно склеенные фразы.",
+      "stage": "postvoice",
+      "verification": "Указать revision, asset_id, line_id, замечание языкового ревью и повторную проверку после исправления.",
+      "limits": "Технический тест громкости не заменяет языковой QA.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    },
+    {
+      "id": "TXT-CQ-018",
+      "question": "Как избежать ситуации, когда перевели один сценарий, а озвучили другой?",
+      "answer": "Связать файл с точными версиями script_revision, locale, voice_take и checksum; при изменении исходника пересчитывать зависимые записи и экспортированные видеоверсии.",
+      "stage": "postvoice",
+      "verification": "Сравнить старую и новую матрицу line_id×locale и проверить каждую изменённую дорожку в целевом продукте.",
+      "limits": "Наличие истории файлов не доказывает исправления всех зависимых ассетов.",
+      "source_refs": [
+        "FIRST_PARTY_STUDIO_EDITORIAL",
+        "PRIMARY_LANGUAGE_TAG_SPECIFICATION"
+      ],
+      "claim_status": "PRACTICAL_EDITORIAL_DRAFT_NOT_HUMAN_REVIEWED",
+      "site_publication": "NOT_AUTHORIZED",
+      "expert_author": "NOT_ATTRIBUTED_TO_KALININ",
+      "service": "https://www.audio-reclama.ru/perevodchiki/"
+    }
+  ],
+  "checks": {
+    "stage_count": {
+      "text": 7,
+      "prevoice": 5,
+      "duringvoice": 4,
+      "postvoice": 2
+    },
+    "source_n": 4
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "schema": "studio-faq-route-handoff/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "source": {
+    "mr": 167,
+    "head": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "source_branch": "release/studio-master-candidate-20261129",
+    "draft": true,
+    "pipeline": 3130479443,
+    "pipeline_jobs_total": 8,
+    "pipeline_jobs_started": 0,
+    "pipeline_blocker": "ci_quota_exceeded",
+    "files": [
+      {
+        "path": "ext/faq.php",
+        "provider_content_sha256": "adacbcb8c5dcdbcdd7f88505298a274957d7e9bd696f2a6cd93e81f37ba09cfa"
+      },
+      {
+        "path": "ext/chronomer.php",
+        "provider_content_sha256": "9fdf006bbadacf37338d49102fdb1e471870143abf26a2d091b115635ba8ced3"
+      },
+      {
+        "path": "ext/perevod.php",
+        "provider_content_sha256": "c89f9b75ab401bc80462a54a5db6ea6e10c09ce1bdce3c5e758145b622b45d59"
+      },
+      {
+        "path": "ext/ivr.php",
+        "provider_content_sha256": "8e8c418cdb394b0ec29f5af2456dc3eef11b307011d57111930fbb7d3bacc1ba"
+      },
+      {
+        "path": "ext/radioroliki-zakaz.php",
+        "provider_content_sha256": "4f648f8f2d82a41fc832d408224dde7ca8b1becc75ccb73c2f02549b2d8b81a9"
+      },
+      {
+        "path": "ext/blog/top-8-studiy-ozvuchivaniya-filmov-i-serialov-18.php",
+        "provider_content_sha256": "d4a9b421330bbdde05aa344bf0a6459897217cae5722b7a70d6f20833b624262"
+      },
+      {
+        "path": "llms.txt",
+        "provider_content_sha256": "995b3a5297a3abdfaedb9fc5eca3ee908b8ed91f0f39572fbc8daafa36b47658"
+      },
+      {
+        "path": "ai-faq.md",
+        "provider_content_sha256": "d28413ccf7ad1441e3b1add0cd4394f2e7bc8f0ec81d4b41dc2d7594f73ef871"
+      }
+    ],
+    "method": "Read exact GitLab blobs; remove HTML comments; match literal href attributes and FAQ article ids/headings in templates. Not a PHP execution, HTML DOM parser, routing crawl or independently recomputed SHA256. Dynamic layout/header links, PHP-rendered hrefs and locale branches not resolved.",
+    "project_id": 29409891
+  },
+  "observations": {
+    "faq_article_count": 70,
+    "unique_faq_article_ids": 70,
+    "unique_literal_ids": 125,
+    "duplicate_literal_ids": 0,
+    "chronomer_truthfulness_fix_present": true,
+    "chronomer_translation_link_present": true,
+    "standalone_written_translation_form_present": true,
+    "standalone_written_translation_anchor": "translation",
+    "literal_deep_faq_links_by_template": [
+      {
+        "path": "ext/chronomer.php",
+        "count": 0
+      },
+      {
+        "path": "ext/perevod.php",
+        "count": 0
+      },
+      {
+        "path": "ext/ivr.php",
+        "count": 0
+      },
+      {
+        "path": "ext/radioroliki-zakaz.php",
+        "count": 0
+      }
+    ],
+    "top8_followup": {
+      "mr": 175,
+      "head": "35581a690c161db817b1cfba2318c10c0852bc52",
+      "target_branch": "release/studio-master-candidate-20261129",
+      "status": "DRAFT_NOT_IN_CANONICAL_HEAD",
+      "pipeline_status": "failed",
+      "existing_scope": "rights-safe catalogue labels and link to localization; do not duplicate"
+    }
+  },
+  "routes": [
+    {
+      "id": "R01",
+      "source_url": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "source_template": "ext/chronomer.php",
+      "faq_url": "https://www.audio-reclama.ru/faq.html#answer-fifteen-seconds",
+      "faq_article_id": "answer-fifteen-seconds",
+      "question": "Сколько слов помещается в 15-секундный радиоролик?",
+      "source_page_observation": {
+        "period": "2026-11-01/2026-11-27",
+        "impressions": 13164,
+        "clicks": 16
+      },
+      "literal_forward_count": 0,
+      "literal_reverse_count": 0,
+      "faq_id_count": 1,
+      "placement": "После существующего пояснения об ориентире 2 слова в секунду",
+      "action": "Добавить ссылку на FAQ; в самом ответе уместен обратный переход к хрономеру как приблизительному инструменту.",
+      "proposal": "PROPOSE_FORWARD_AND_REVERSE",
+      "status": "PROPOSED_SOURCE_ONLY_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "R02",
+      "source_url": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "source_template": "ext/chronomer.php",
+      "faq_url": "https://www.audio-reclama.ru/faq.html#answer-timing-localization",
+      "faq_article_id": "answer-timing-localization",
+      "question": "Почему перевод на другой язык может не поместиться в исходный хронометраж?",
+      "source_page_observation": {
+        "period": "2026-11-01/2026-11-27",
+        "impressions": 13164,
+        "clicks": 16
+      },
+      "literal_forward_count": 0,
+      "literal_reverse_count": 0,
+      "faq_id_count": 1,
+      "placement": "Рядом с уже существующей ссылкой на перевод и речевую адаптацию",
+      "action": "Сослаться на ответ только если не перегружает абзац; существующий переход к услуге сохранить.",
+      "proposal": "PROPOSE_FORWARD_ONLY",
+      "status": "PROPOSED_SOURCE_ONLY_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "R03",
+      "source_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "source_template": "ext/perevod.php",
+      "faq_url": "https://www.audio-reclama.ru/faq.html#answer-multi-lang-qc",
+      "faq_article_id": "answer-multi-lang-qc",
+      "question": "Как организовать профессиональную проверку локализации аудиоролика?",
+      "source_page_observation": {
+        "period": "2026-11-01/2026-11-27",
+        "impressions": 48,
+        "clicks": 0
+      },
+      "literal_forward_count": 0,
+      "literal_reverse_count": 0,
+      "faq_id_count": 1,
+      "placement": "В пояснении к мультимедийной локализации, вне полей формы",
+      "action": "Ссылка относится к голосовому направлению, не является обязательным этапом письменного перевода; добавить обратный путь к услуге.",
+      "proposal": "PROPOSE_FORWARD_AND_REVERSE",
+      "status": "PROPOSED_SOURCE_ONLY_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "R04",
+      "source_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "source_template": "ext/perevod.php",
+      "faq_url": "https://www.audio-reclama.ru/faq.html#answer-timing-localization",
+      "faq_article_id": "answer-timing-localization",
+      "question": "Почему перевод на другой язык может не поместиться в исходный хронометраж?",
+      "source_page_observation": {
+        "period": "2026-11-01/2026-11-27",
+        "impressions": 48,
+        "clicks": 0
+      },
+      "literal_forward_count": 0,
+      "literal_reverse_count": 0,
+      "faq_id_count": 1,
+      "placement": "В пояснении к озвучиванию на другом языке",
+      "action": "Связать с существующим ответом и услугой перевода; не создавать ещё один ответ с тем же смыслом.",
+      "proposal": "PROPOSE_FORWARD_AND_REVERSE",
+      "status": "PROPOSED_SOURCE_ONLY_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "R05",
+      "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "source_template": "ext/ivr.php",
+      "faq_url": "https://www.audio-reclama.ru/faq.html#answer-ivr-structure",
+      "faq_article_id": "answer-ivr-structure",
+      "question": "Как подготовить сценарий голосового меню IVR?",
+      "source_page_observation": {
+        "period": "2026-11-01/2026-11-27",
+        "impressions": 414,
+        "clicks": 4
+      },
+      "literal_forward_count": 0,
+      "literal_reverse_count": 1,
+      "faq_id_count": 1,
+      "placement": "Рядом с блоком популярных шаблонов приветствий",
+      "action": "Сохранить RU/EN шаблоны и существующий обратный переход; не вмешиваться в плеер.",
+      "proposal": "PROPOSE_FORWARD_REVERSE_EXISTS",
+      "status": "PROPOSED_SOURCE_ONLY_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "R06",
+      "source_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "source_template": "ext/ivr.php",
+      "faq_url": "https://www.audio-reclama.ru/faq.html#answer-ivr-file",
+      "faq_article_id": "answer-ivr-file",
+      "question": "Какой аудиоформат подходит для АТС?",
+      "source_page_observation": {
+        "period": "2026-11-01/2026-11-27",
+        "impressions": 414,
+        "clicks": 4
+      },
+      "literal_forward_count": 0,
+      "literal_reverse_count": 0,
+      "faq_id_count": 1,
+      "placement": "Рядом с техническим пояснением к заказу IVR, вне формы",
+      "action": "Не обещать универсальный формат. Существующую ссылку на задание сохранить; профильная обратная ссылка необязательна.",
+      "proposal": "PROPOSE_FORWARD_ONLY",
+      "status": "PROPOSED_SOURCE_ONLY_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "R07",
+      "source_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "source_template": "ext/radioroliki-zakaz.php",
+      "faq_url": "https://www.audio-reclama.ru/faq.html#answer-radio-process",
+      "faq_article_id": "answer-radio-process",
+      "question": "Из каких этапов состоит создание радиоролика?",
+      "source_page_observation": {
+        "period": "2026-11-01/2026-11-27",
+        "impressions": 269,
+        "clicks": 3
+      },
+      "literal_forward_count": 0,
+      "literal_reverse_count": 1,
+      "faq_id_count": 1,
+      "placement": "Рядом с существующим описанием этапов производства",
+      "action": "Не менять состав формы, цену или портфолио; существующая обратная ссылка достаточна.",
+      "proposal": "PROPOSE_FORWARD_REVERSE_EXISTS",
+      "status": "PROPOSED_SOURCE_ONLY_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "R08",
+      "source_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "source_template": "ext/radioroliki-zakaz.php",
+      "faq_url": "https://www.audio-reclama.ru/faq.html#answer-radio-first-seconds",
+      "faq_article_id": "answer-radio-first-seconds",
+      "question": "Как удержать внимание слушателя в первые секунды аудиорекламы?",
+      "source_page_observation": {
+        "period": "2026-11-01/2026-11-27",
+        "impressions": 269,
+        "clicks": 3
+      },
+      "literal_forward_count": 0,
+      "literal_reverse_count": 0,
+      "faq_id_count": 1,
+      "placement": "В редакционном пояснении к сценарной работе",
+      "action": "Ссылка на методику, не обещание удержания внимания или роста продаж.",
+      "proposal": "PROPOSE_FORWARD_ONLY",
+      "status": "PROPOSED_SOURCE_ONLY_NOT_IMPLEMENTED"
+    }
+  ],
+  "release": {
+    "site_source_modified": false,
+    "site_deployed": false,
+    "comparator": "PENDING",
+    "production": "HOLD",
+    "ai_effect": "NOT_MEASURED",
+    "user_navigation": "NOT_MEASURED",
+    "browser_qa": "NOT_EXECUTED",
+    "php_lint": "NOT_EXECUTED"
+  }
+}

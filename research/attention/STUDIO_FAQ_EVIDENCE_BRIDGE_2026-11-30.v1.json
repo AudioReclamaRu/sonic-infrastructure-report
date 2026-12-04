@@ -1,0 +1,445 @@
+{
+  "schema": "studio-faq-evidence-bridge/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source_candidate": {
+    "project_id": 29409891,
+    "mr": 167,
+    "ref": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "path": "ext/faq.php",
+    "provider_sha256": "adacbcb8c5dcdbcdd7f88505298a274957d7e9bd696f2a6cd93e81f37ba09cfa",
+    "provider_blob_id": "5d6e6464aeecf7c12ff908380cc740a41ffc2dfa",
+    "provider_bytes": 162412,
+    "decoded_bytes": 162412,
+    "method": "Single metadata plus base64 response; byte length verified, hash supplied by provider."
+  },
+  "baseline_crosswalk": "research/attention/STUDIO_FAQ_ANCHOR_CROSSWALK_2026-11-30.v1.json",
+  "source_access": {
+    "date": "2026-11-30",
+    "mode": "public source descriptions, author abstract, cached first-party pages",
+    "full_paid_standards_read": false
+  },
+  "sources": [
+    {
+      "id": "FE-S01",
+      "url": "https://www.iso.org/standard/59149.html",
+      "type": "STANDARD_PUBLIC_ABSTRACT",
+      "locator": "Abstract / exclusions, Edition 1, 2015",
+      "existing": [
+        "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json#TL-S037"
+      ],
+      "supports": "Требования к основным процессам и ресурсам письменного перевода по применимой спецификации.",
+      "limit": "Не подтверждает сертификацию студии или качество конкретного дубляжа; устный перевод и постредактирование сырого машинного перевода исключены из области этой редакции."
+    },
+    {
+      "id": "FE-S02",
+      "url": "https://www.rfc-editor.org/rfc/rfc5646.html",
+      "type": "PRIMARY_TECHNICAL_STANDARD",
+      "locator": "Abstract / section 2.1",
+      "existing": [
+        "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json#TL-S040"
+      ],
+      "supports": "Структура идентификаторов языков и их уточнений.",
+      "limit": "Тег языка не удостоверяет качество перевода, произношение или полноту библиотеки."
+    },
+    {
+      "id": "FE-S03",
+      "url": "https://www.w3.org/International/questions/qa-html-language-declarations",
+      "type": "PRIMARY_IMPLEMENTATION_GUIDANCE",
+      "locator": "Quick answer",
+      "existing": [
+        "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json#TL-S043"
+      ],
+      "supports": "Язык текста объявляют в html lang и уточняют у фрагментов другого языка.",
+      "limit": "Это не доказательство индексации, реализации hreflang, перевода всего сайта или качества локализации."
+    },
+    {
+      "id": "FE-S04",
+      "url": "https://webstore.iec.ch/en/publication/26771",
+      "type": "STANDARD_PUBLIC_ABSTRACT",
+      "locator": "IEC 60268-16:2020; corrected 2025-07; description",
+      "existing": [
+        "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json#KBC-004",
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json#LPA-S3"
+      ],
+      "supports": "Модель STI, сигналы и методы измерения/прогноза разборчивости.",
+      "limit": "Не задаёт критерии сертификации речевого оповещения; переменный шум не охвачен полностью. Полный текст стандарта не покупался."
+    },
+    {
+      "id": "FE-S05",
+      "url": "https://www.itu.int/rec/T-REC-G.711/en",
+      "type": "STANDARD_PUBLIC_INDEX",
+      "locator": "Title and in-force components",
+      "existing": [
+        "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json#KBC-005"
+      ],
+      "supports": "G.711 — рекомендация по кодированию речевых частот методом PCM.",
+      "limit": "Не подтверждает профиль принимающей АТС; публичный индекс не использован как доказательство всех численных параметров кодека."
+    },
+    {
+      "id": "FE-S06",
+      "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000001.shtml",
+      "type": "INSTITUTIONAL_FORMAT_REFERENCE",
+      "locator": "Identification and description / relationship to other formats",
+      "existing": [],
+      "supports": "WAVE — контейнер; способен содержать LPCM и другие способы кодирования.",
+      "limit": "Не доказывает, что произвольный WAV принят телефонией, и не задаёт единственный профиль доставки."
+    },
+    {
+      "id": "FE-S07",
+      "url": "https://www.loc.gov/preservation/resources/rfs/audio.html",
+      "type": "INSTITUTIONAL_PRESERVATION_GUIDANCE",
+      "locator": "IV. Audio Works, ii. Audio - Media-independent",
+      "existing": [],
+      "supports": "Для цифрового сохранения учреждение предпочитает финальную версию, исходное разрешение и WAVE с метаданными.",
+      "limit": "Политика библиотеки не обязывает каждый коммерческий проект сохранять один формат и не является основанием для искусственного апсемплинга."
+    },
+    {
+      "id": "FE-S08",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html",
+      "type": "PRIMARY_ACCESSIBILITY_GUIDANCE",
+      "locator": "SC 1.2.2, A; criterion and intent",
+      "existing": [
+        "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json#TL-S042",
+        "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json#KBC-007"
+      ],
+      "supports": "Субтитры к заранее записанному синхронизированному медиа охватывают речь и значимые неречевые звуки.",
+      "limit": "Есть исключение для ясно маркированной медиаальтернативы тексту; субтитры сами по себе не доказывают полную доступность."
+    },
+    {
+      "id": "FE-S09",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html",
+      "type": "PRIMARY_ACCESSIBILITY_GUIDANCE",
+      "locator": "SC 1.4.2, A; criterion and intent",
+      "existing": [
+        "knowledge/CORE_PRIMARY_SOURCE_CLAIMS.v1.json#KBC-006"
+      ],
+      "supports": "Автозапуск звука дольше трёх секунд требует независимого управления либо остановки; пользовательский запуск предпочтителен.",
+      "limit": "Отсутствие автозапуска не означает соответствия всем критериям доступности."
+    },
+    {
+      "id": "FE-S10",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-only-and-video-only-prerecorded.html",
+      "type": "PRIMARY_ACCESSIBILITY_GUIDANCE",
+      "locator": "SC 1.2.1, A; prerecorded audio-only",
+      "existing": [],
+      "supports": "Для применимого заранее записанного audio-only нужен эквивалент информации, в том числе текстовая альтернатива.",
+      "limit": "Исключение для явно обозначенной медиаальтернативы уже представленного текста; не публиковать защищённые клиентские сценарии без прав."
+    },
+    {
+      "id": "FE-S11",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/low-or-no-background-audio.html",
+      "type": "PRIMARY_ACCESSIBILITY_GUIDANCE",
+      "locator": "SC 1.4.7, AAA; criterion",
+      "existing": [],
+      "supports": "Для определённого заранее записанного речевого audio-only предусмотрены варианты отсутствия/отключения фона либо разницы уровней не менее 20 дБ (за исключением коротких звуков).",
+      "limit": "Уровень AAA, исключены аудиологотипы, CAPTCHA, преимущественно музыкальный вокал; не универсальная норма сведения рекламы или обязательная цель AA."
+    },
+    {
+      "id": "FE-S12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32047854/",
+      "doi": "10.1126/sciadv.aaw2594",
+      "type": "PRIMARY_RESEARCH_AUTHOR_ABSTRACT",
+      "locator": "Coupé et al., Science Advances 5(9), 2019-09-04, abstract",
+      "existing": [],
+      "supports": "В корпусе 17 языков темп речи и информационная плотность слога существенно различались; скорости передачи информации были ближе друг к другу.",
+      "limit": "Проверен авторский abstract, полный текст в доступном просмотре заблокирован; не переносить результат на норму секунд, слов, универсальный темп диктора или коммерческий эффект."
+    },
+    {
+      "id": "FE-S13",
+      "url": "https://www.audio-reclama.ru/blog/osobennosti-perevoda-teksta-dlya-ozvuchki.html",
+      "type": "FIRST_PARTY_EDITORIAL_CACHED",
+      "locator": "Этапы перевода текста для озвучки",
+      "existing": [
+        "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json#TL-S013"
+      ],
+      "supports": "Студийная статья описывает перевод, языковую проверку, вычитку исполнителем и проверку восприятия на слух.",
+      "limit": "Поисковая копия примерно восьмимесячной давности; не доказательство выполнения этапов во всех заказах, актуальных условий или авторства конкретного специалиста."
+    },
+    {
+      "id": "FE-S14",
+      "url": "https://www.audio-reclama.ru/project/abbyy.html",
+      "type": "FIRST_PARTY_CASE_CACHED",
+      "locator": "О проекте / Реализация",
+      "existing": [
+        "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json#TL-S002"
+      ],
+      "supports": "В портфолио описано IVR на четырёх языках и 214 MP3-файлов; в перечне работ явно указан перевод на английский.",
+      "limit": "Поисковая копия примерно пятимесячной давности; не доказывает перевод студией на все четыре языка, универсальность MP3 или внедрение АТС."
+    },
+    {
+      "id": "FE-S15",
+      "url": "https://www.audio-reclama.ru/project/vnukovo.html",
+      "type": "FIRST_PARTY_CASE_CACHED",
+      "locator": "Заголовок / О проекте / Реализация",
+      "existing": [
+        "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json#TL-S003"
+      ],
+      "supports": "В портфолио описаны объявления на 11 языках, более 7000 треков, кастинг, запись, обработка и подготовка файлов.",
+      "limit": "Поисковая копия примерно восьмимесячной давности; не доказывает перевод всех языков, проектирование PA, сертификацию или результат измерения STI."
+    }
+  ],
+  "rows": [
+    {
+      "anchor": "answer-ivr-file",
+      "sources": [
+        "FE-S05",
+        "FE-S06",
+        "FE-S14"
+      ],
+      "knowledge": [
+        "knowledge/CORE_PRIMARY_SOURCE_ANSWERS.md",
+        "research/AUDIO_RECIPIENT_TECHNICAL_PROFILES_2026-11-20.md"
+      ],
+      "supported": "Кодек и контейнер — разные характеристики. Сдача определяется принимающей системой.",
+      "editorial_delta": "В WAV могут находиться разные варианты аудиокодирования. Запрашивайте контейнер, кодек, частоту дискретизации, каналы, допустимые уровни и имена файлов; разрядность указывайте там, где она относится к согласованному кодированию. Кейс ABBYY с MP3 — пример конкретной поставки, не норматив для АТС.",
+      "check": "Декодировать фактический файл; сверить параметры с письменным профилем получателя; провести пробный импорт на разрешённой АТС.",
+      "limit": "Не заявлять, что студия настраивает телефонию или что любой G.711/WAV подходит.",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-ivr-file",
+      "title": "Какой аудиоформат подходит для АТС?",
+      "original_external_source_field": false,
+      "status": "EVIDENCE_BRIDGE_DRAFT_NO_SITE_WRITE",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-file-delivery",
+      "sources": [
+        "FE-S06",
+        "FE-S07"
+      ],
+      "knowledge": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "supported": "Контейнер не тождествен кодеку; для сохранения исходное разрешение предпочтительнее искусственного повышения.",
+      "editorial_delta": "Сначала различайте монтажный мастер, архив и файл доставки. Сохраняйте исходную запись в родном разрешении; экспортируйте согласованный формат получателю отдельно. Битрейт сжатого MP3 и разрядность исходного PCM — разные параметры.",
+      "check": "Сопоставить декодируемый файл, контрольную сумму, метаданные, спецификацию получателя; проверить воспроизводимость.",
+      "limit": "Не обещать один обязательный формат, уровень или объём файла для всех задач.",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-file-delivery",
+      "title": "В каком формате заказывать готовый звук?",
+      "original_external_source_field": false,
+      "status": "EVIDENCE_BRIDGE_DRAFT_NO_SITE_WRITE",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-multi-lang-qc",
+      "sources": [
+        "FE-S01",
+        "FE-S13",
+        "FE-S14"
+      ],
+      "knowledge": [
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "supported": "Документированная методика перевода и голосовой проверки согласуется с процессным подходом к качеству.",
+      "editorial_delta": "Утверждение смысла и терминов относится к переводу текста; пробное чтение и контроль произношения — к подготовке исполнения; финальная сверка сценария с записью — к языковой приёмке. Назначьте ответственного на каждом этапе. Для технического или правового текста одного носителя языка недостаточно.",
+      "check": "Сверить двуязычные смысловые единицы, числа, обязательные оговорки, утверждённые версии и финальный звук.",
+      "limit": "ISO 17100 не доказывает сертификацию и не является нормой дубляжа. Роли и чек-лист — предложенный метод, не факт каждого проекта.",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-multi-lang-qc",
+      "title": "Как организовать профессиональную проверку локализации аудиоролика?",
+      "original_external_source_field": false,
+      "status": "EVIDENCE_BRIDGE_DRAFT_NO_SITE_WRITE",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-timing-localization",
+      "sources": [
+        "FE-S12",
+        "FE-S13"
+      ],
+      "knowledge": [
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "guides/chronomer-timing.md"
+      ],
+      "supported": "В межъязыковом исследовании выявлены различия темпа и плотности информации; из этого нельзя вывести точную длительность перевода.",
+      "editorial_delta": "Хрономер даёт предварительную оценку. При переводе фиксируйте обязательные смыслы и ограничения времени, затем записывайте контрольное прочтение каждой языковой версии. Если она длиннее окна, меняйте согласованную формулировку или монтаж, а не механически ускоряйте голос.",
+      "check": "Записать один и тот же утверждённый смысл в двух локалях, измерить длительность и проверить понимание обязательных деталей независимо от темпа.",
+      "limit": "17 языков — выборка исследования, не все языки; не превращать приблизительную информационную скорость в норматив слов/сек или доказательство лучшей рекламы.",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-timing-localization",
+      "title": "Почему перевод на другой язык может не поместиться в исходный хронометраж?",
+      "original_external_source_field": false,
+      "status": "EVIDENCE_BRIDGE_DRAFT_NO_SITE_WRITE",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-ivr-multilang",
+      "sources": [
+        "FE-S02",
+        "FE-S14"
+      ],
+      "knowledge": [
+        "knowledge/IVR_REFERENCE_PACK_2026-11-30.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
+      ],
+      "supported": "Языковые идентификаторы помогают связать записи; собственный кейс иллюстрирует многолокальную поставку.",
+      "editorial_delta": "Отделите стабильный ID пункта меню от языкового тега, версии сценария и имени файла. Проверка полного набора фраз не заменяет проверку маршрутов вызова. В качестве примера производства можно ссылаться на кейс ABBYY.",
+      "check": "Матрица обязательных веток и локалей, уникальность ключа ID+локаль+версия, тестовые вызовы уполномоченным интегратором.",
+      "limit": "Наличие файла не доказывает работающий IVR; не утверждать настройки АТС со стороны студии.",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-ivr-multilang",
+      "title": "Как организовать IVR на нескольких языках без путаницы в меню?",
+      "original_external_source_field": false,
+      "status": "EVIDENCE_BRIDGE_DRAFT_NO_SITE_WRITE",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-public-announcement",
+      "sources": [
+        "FE-S04",
+        "FE-S15"
+      ],
+      "knowledge": [
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/CORE_PRIMARY_SOURCE_ANSWERS.md"
+      ],
+      "supported": "Разборчивость системы требует измерения и оценки условий; портфолио подтверждает отдельный пример производства.",
+      "editorial_delta": "Громкость не гарантирует понимания. Индекс передачи речи STI применим для оценки канала при установленных условиях, а проверка понятности содержания — отдельная задача. На действующем объекте измерение и оценку выполняют уполномоченные специалисты; подготовку записи можно рассмотреть на примере Внуково.",
+      "check": "Проверить применимость STI и отдельно понимание обязательного действия слушателем на разрешённой площадке при безопасных условиях.",
+      "limit": "IEC 60268-16 не сертифицирует систему оповещения; в портфолио нет измерений STI или доказательства проектирования акустики.",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-public-announcement",
+      "title": "Каким должен быть голос объявления в шумном общественном пространстве?",
+      "original_external_source_field": false,
+      "status": "EVIDENCE_BRIDGE_DRAFT_NO_SITE_WRITE",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-multi-language-announcements",
+      "sources": [
+        "FE-S02",
+        "FE-S15"
+      ],
+      "knowledge": [
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md"
+      ],
+      "supported": "Теги языков дают стандартизированную маркировку, а портфолио содержит масштабный пример многоязычной библиотеки.",
+      "editorial_delta": "Используйте идентификатор сообщения, тег языка, редакцию текста и отдельный ID аудиофайла. При обновлении проверяйте полноту локалей и зависимых фраз. Внуково — описанный студией пример многолокального производства, не универсальная схема работы всех аэропортов.",
+      "check": "Сравнить старый и новый манифест по ключу message_id+language+revision; проверить пропуски и дубли; проверить последовательность на стенде.",
+      "limit": "Не приписывать кейсу конкретный внутренний формат манифеста: он предложен как метод.",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-multi-language-announcements",
+      "title": "Как устроить библиотеку объявлений сразу на многих языках?",
+      "original_external_source_field": false,
+      "status": "EVIDENCE_BRIDGE_DRAFT_NO_SITE_WRITE",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-voice-ui-accessibility",
+      "sources": [
+        "FE-S08",
+        "FE-S09",
+        "FE-S10",
+        "FE-S11"
+      ],
+      "knowledge": [
+        "knowledge/CORE_PRIMARY_SOURCE_ANSWERS.md",
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md"
+      ],
+      "supported": "У веб-медиа существуют раздельные критерии эквивалентного текста, субтитров, управления автозвуком и фоновой речи.",
+      "editorial_delta": "Для веб-аудио отличайте эквивалентную текстовую информацию от субтитров для видео. Не начинайте воспроизведение без действия посетителя. При наличии цели AAA для подходящего речевого audio-only отдельно оцените допустимый фон по WCAG 1.4.7. Не применяйте эти требования механически к телефонному IVR.",
+      "check": "На согласованных RU/EN страницах проверить эквивалентность информации, клавиатуру, озвучку экранным диктором, начало и остановку оригинального аудио; отдельно проверить применимость каждого критерия.",
+      "limit": "Не обещать соответствие WCAG сайта без полного аудита; не выдавать 20 дБ за универсальную норму рекламного микса.",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-voice-ui-accessibility",
+      "title": "Как сделать голосовой интерфейс понятным людям с разными особенностями восприятия?",
+      "original_external_source_field": false,
+      "status": "EVIDENCE_BRIDGE_DRAFT_NO_SITE_WRITE",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-video-localization",
+      "sources": [
+        "FE-S01",
+        "FE-S08",
+        "FE-S13"
+      ],
+      "knowledge": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md"
+      ],
+      "supported": "Смысловая проверка текста и доступные субтитры — самостоятельные операции, которые могут понадобиться наряду с записью.",
+      "editorial_delta": "Разведите исходный сценарий, утверждённый перевод, текст для произнесения и доступные субтитры. Для синхронного медиа при необходимости добавьте в субтитры значимые звуковые события. M&E, таймкоды и контрольный фрагмент — согласуемая производственная спецификация, а не требование ISO/WCAG ко всем проектам.",
+      "check": "Сверить смысл, cue/timing, финальную дорожку и применимые субтитры на готовом видео; контролировать права на исходник.",
+      "limit": "Не утверждать наличие всех исходников или обязательное включение субтитров в каждый заказ.",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-video-localization",
+      "title": "Что нужно отдать студии для точной локализации видеоролика?",
+      "original_external_source_field": false,
+      "status": "EVIDENCE_BRIDGE_DRAFT_NO_SITE_WRITE",
+      "live_verified": false
+    },
+    {
+      "anchor": "answer-audio-archive",
+      "sources": [
+        "FE-S06",
+        "FE-S07"
+      ],
+      "knowledge": [
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "supported": "Институциональные рекомендации поддерживают сохранение исходного разрешения, финальной версии и метаданных.",
+      "editorial_delta": "Архивируйте родной мастер и согласованный финальный результат отдельно от производных копий. Сохраняйте идентификаторы версий, права и сведения о формате; для пригодных задач используйте WAVE/BWF с метаданными. Повышение разрешения не восстанавливает утраченную информацию.",
+      "check": "Вычислить контрольные суммы, открыть резервную копию и сверить метаданные и длительность; сохранить версию исходника.",
+      "limit": "Политика хранения, сроки и права зависят от договора; рекомендации Library of Congress не являются универсальным обязательством студии.",
+      "candidate_url": "https://www.audio-reclama.ru/faq.html#answer-audio-archive",
+      "title": "В каких форматах стоит хранить исходники, чтобы не потерять качество?",
+      "original_external_source_field": false,
+      "status": "EVIDENCE_BRIDGE_DRAFT_NO_SITE_WRITE",
+      "live_verified": false
+    }
+  ],
+  "candidate_correction": {
+    "candidate_ref": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+    "candidate_blob": "5d6e6464aeecf7c12ff908380cc740a41ffc2dfa",
+    "candidate_sha256": "adacbcb8c5dcdbcdd7f88505298a274957d7e9bd696f2a6cd93e81f37ba09cfa",
+    "exact_legacy_tokens_absent": [
+      "mp3-файл (16 bit, 44100 Hz",
+      "PCM 11025 khz",
+      "На данный момент мы принимаем деньги через платежную систему Яндекс.Касса"
+    ],
+    "status": "EXACT_OLD_TOKENS_ABSENT_FROM_CANDIDATE_NOT_LIVE_PROOF",
+    "related_prior_observations": [
+      "OBS-02",
+      "OBS-03",
+      "OBS-06"
+    ],
+    "limit": "Проверка точного текста не гарантирует отсутствие всех похожих ошибок, актуальность коммерческих условий или публикацию исправления. Не повторять эти три правки вслепую."
+  },
+  "cross_site_experiments": [
+    {
+      "id": "MEDIA-A11Y-01",
+      "entities": [
+        "studio",
+        "audio_plus"
+      ],
+      "sources": [
+        "FE-S09",
+        "FE-S10"
+      ],
+      "hypothesis": "Добавление разрешённой эквивалентной текстовой информации к существующим аудиообразцам улучшает доступность контента для читателей и техническую извлекаемость без автозапуска и дублирования страниц.",
+      "test": "Выбрать только образцы с подтверждёнными правами на текст и размещение; сравнить исходный HTML, rendered DOM, чтение без звука, управление оригинальным звуком, объём до клика и click-to-playing; контролировать совпадение смысла.",
+      "stop": "При нарушении прав, расхождении смысла или ухудшении воспроизведения не публиковать. Не заявлять рост позиций или цитирования.",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "id": "MEDIA-A11Y-02",
+      "entities": [
+        "studio",
+        "audio_plus"
+      ],
+      "sources": [
+        "FE-S11"
+      ],
+      "hypothesis": "Для подходящего речевого audio-only с выбранной целью AAA отдельный тест фона может выявить улучшения понятности без универсального пресета.",
+      "test": "Проверить применимость критерия; сравнить допустимые версии с согласованным уровнем и добровольным прослушиванием на типовом устройстве. Не подменять проверку понимания разницей уровней.",
+      "stop": "Не применять автоматически к рекламе, аудиологотипам, музыкальным произведениям, видео и к непредусмотренным критерием сценариям.",
+      "status": "PROPOSED_NOT_EXECUTED"
+    }
+  ],
+  "checks": {
+    "anchor_count": 10,
+    "unique_anchors": true,
+    "unique_source_urls": true,
+    "source_ids_resolved": true,
+    "knowledge_paths_exist_in_head": true,
+    "semantic_review": "PENDING",
+    "live_verified": false
+  },
+  "release": "HOLD"
+}

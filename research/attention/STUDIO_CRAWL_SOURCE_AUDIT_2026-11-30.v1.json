@@ -1,0 +1,354 @@
+{
+  "schema": "studio-crawl-source-audit/1",
+  "date": "2026-11-30",
+  "status": "SOURCE_ONLY_VERIFIED_LIVE_UNKNOWN",
+  "origin": "https://www.audio-reclama.ru",
+  "source_project_id": 29409891,
+  "source_mr": 167,
+  "source_mr_pipeline_status": "failed",
+  "source_mr_pipeline_id": 3130479443,
+  "snapshots": [
+    {
+      "ref": "0467824f2c22dc8068d84abc3e2ca0d19ec1c7cd",
+      "role": "master_source",
+      "files": [
+        {
+          "path": "robots.txt",
+          "provider_reported_sha256": "32e2f0b757fb41d99de261dd459581e5f0e4a50c3d9b7fe5b96fb248907474bc"
+        },
+        {
+          "path": "sitemap.xml",
+          "provider_reported_sha256": "2684c609b1610b90fad8601520e97076881d47d557130ac45c9fe7493868b6b8"
+        },
+        {
+          "path": "llms.txt",
+          "provider_reported_sha256": "dbb3d41a8b34dbab0ad20d8650823adefb7852a54b053eaf0fc8346d24a5784e"
+        },
+        {
+          "path": "robots_ru.default",
+          "provider_reported_sha256": "959fbea26367e0d645117eb7849c078a09c542ceb8c9fdcf1a5120a0579f22b4"
+        },
+        {
+          "path": "sitemap_ru.default",
+          "provider_reported_sha256": "a42cb7f556b66d530518d087a22e124e34089a1339cfe7e57f53342650ddf6f0"
+        }
+      ],
+      "entries": 874,
+      "unique": 874,
+      "unmatched_origin": 0,
+      "english_paths": [
+        "/en/"
+      ],
+      "googlebot_blocked": [],
+      "oai_searchbot_blocked_under_same_model": [],
+      "legacy_entries": 78,
+      "targets": [
+        {
+          "path": "/",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/en/",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/en/project/abbyy.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": false,
+          "llms_url_literal_present": false
+        },
+        {
+          "path": "/en/project/braun.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": false,
+          "llms_url_literal_present": false
+        },
+        {
+          "path": "/en/project/vnukovo.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": false,
+          "llms_url_literal_present": false
+        },
+        {
+          "path": "/en/project/renessans-credit.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": false,
+          "llms_url_literal_present": false
+        },
+        {
+          "path": "/en/online-zakaz.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": false,
+          "llms_url_literal_present": false
+        },
+        {
+          "path": "/faq.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/perevodchiki/",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/chronomer-stranitcemer.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/audio/golosovoe-privetstvie-menu-ivr.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/audio/sozdanie-audioknig.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        }
+      ],
+      "retired_paths": [
+        {
+          "path": "/oplata-all.html",
+          "googlebot_allowed": false,
+          "in_sitemap": false,
+          "in_legacy_sitemap": false
+        },
+        {
+          "path": "/kalkulyator-tsen.html",
+          "googlebot_allowed": false,
+          "in_sitemap": false,
+          "in_legacy_sitemap": true
+        }
+      ]
+    },
+    {
+      "ref": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "role": "MR_167_candidate_source",
+      "files": [
+        {
+          "path": "robots.txt",
+          "provider_reported_sha256": "1a0172efaac60f8a156a73930fdb75523e88da0545549ad72f4c2185ca2a1c19"
+        },
+        {
+          "path": "sitemap.xml",
+          "provider_reported_sha256": "2684c609b1610b90fad8601520e97076881d47d557130ac45c9fe7493868b6b8"
+        },
+        {
+          "path": "llms.txt",
+          "provider_reported_sha256": "995b3a5297a3abdfaedb9fc5eca3ee908b8ed91f0f39572fbc8daafa36b47658"
+        },
+        {
+          "path": "robots_ru.default",
+          "provider_reported_sha256": "959fbea26367e0d645117eb7849c078a09c542ceb8c9fdcf1a5120a0579f22b4"
+        },
+        {
+          "path": "sitemap_ru.default",
+          "provider_reported_sha256": "301a63a65f08a7ab93a8626d475eb33b7430570fe4cc26f41e17cbd2c6103856"
+        }
+      ],
+      "entries": 874,
+      "unique": 874,
+      "unmatched_origin": 0,
+      "english_paths": [
+        "/en/"
+      ],
+      "googlebot_blocked": [],
+      "oai_searchbot_blocked_under_same_model": [],
+      "legacy_entries": 77,
+      "targets": [
+        {
+          "path": "/",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/en/",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/en/project/abbyy.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": false,
+          "llms_url_literal_present": false
+        },
+        {
+          "path": "/en/project/braun.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": false,
+          "llms_url_literal_present": false
+        },
+        {
+          "path": "/en/project/vnukovo.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": false,
+          "llms_url_literal_present": false
+        },
+        {
+          "path": "/en/project/renessans-credit.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": false,
+          "llms_url_literal_present": false
+        },
+        {
+          "path": "/en/online-zakaz.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": false,
+          "llms_url_literal_present": false
+        },
+        {
+          "path": "/faq.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/perevodchiki/",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/chronomer-stranitcemer.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/audio/golosovoe-privetstvie-menu-ivr.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        },
+        {
+          "path": "/audio/sozdanie-audioknig.html",
+          "googlebot_allowed": true,
+          "legacy_googlebot_allowed": true,
+          "in_sitemap": true,
+          "llms_url_literal_present": true
+        }
+      ],
+      "retired_paths": [
+        {
+          "path": "/oplata-all.html",
+          "googlebot_allowed": true,
+          "in_sitemap": false,
+          "in_legacy_sitemap": false
+        },
+        {
+          "path": "/kalkulyator-tsen.html",
+          "googlebot_allowed": true,
+          "in_sitemap": false,
+          "in_legacy_sitemap": false
+        }
+      ]
+    }
+  ],
+  "sitemap_contents_identical": true,
+  "fixtures": [
+    {
+      "id": 1,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": 2,
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": 3,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": 4,
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": 5,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": 6,
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": 7,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": 8,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": 9,
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "method_scope": "Literal loc extraction from known plain urlset and ASCII path rule model: exact agent group (or wildcard), longest matching rule, Allow on tie, wildcard and terminal anchor. llms literal checks, not a markdown parser. Not full XML/REP validator or actual crawler implementation. SHA256 metadata supplied by GitLab; not independently hashed in this environment.",
+  "live_checks": {
+    "status": "UNAVAILABLE_IN_WEB_READER",
+    "routes": [
+      "/robots.txt",
+      "/sitemap.xml",
+      "/en/project/abbyy.html",
+      "/en/project/braun.html"
+    ],
+    "http_status": null,
+    "indexation": null
+  },
+  "references": [
+    "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+    "https://developers.google.com/search/docs/specialty/international/localized-versions"
+  ],
+  "conclusions": [
+    "Neither stored robots source blocks the five selected English routes under the limited model. This does not resolve historical GSC robots coverage or prove the live file is identical.",
+    "Both root sitemaps have exactly one English path and omit the five selected English routes. Absence from sitemap or llms does not prove a URL is unindexed.",
+    "Candidate removes two root robots restrictions for routes described in comments as retired; actual HTTP 410 must be verified before release.",
+    "Do not add English routes until actual HTTP 200, canonical, intended language, indexability and internal linkage are confirmed; add reciprocal hreflang only for real counterparts."
+  ],
+  "release": "HOLD"
+}

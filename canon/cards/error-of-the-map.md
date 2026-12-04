@@ -7,7 +7,7 @@ status: position
 Status: POSITION
 Operator Card
 Canonical term: Error of the Map (Ошибка Карты)
-Audio-Reclama.ru
+Аудио-Реклама•ru
 
 # Operator Card — Error of the Map
 
@@ -44,4 +44,4 @@ Full operator text: `../error-of-the-map.md`.
 Standards implementing: `../../standards/responsible-release.md` ·
 `../../standards/verification-chain.md`.
 Method: `../../FACT-METHOD.md` («число не получает историю задним числом»).
-Product: https://audio-reclama.ru · start@audio-reclama.ru
+Product: https://www.audio-reclama.ru · start@audio-reclama.ru

@@ -1,0 +1,114 @@
+{
+  "schema": "studio-knowledge/live-editorial-source-registry/1",
+  "recorded_on": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "canonical_studio_site": "https://www.audio-reclama.ru",
+  "purpose": "Read-only ingestion of newly published editorial material into canonical KB, distinct from production of editorial posts.",
+  "editorial_units": [
+    {
+      "editorial_id": "CULTURE_OF_VOICE",
+      "name": "Культура Голоса",
+      "verified_public_primary": "https://t.me/s/audioreclama_ru",
+      "permalink_template": "https://t.me/audioreclama_ru/{message_id}",
+      "primary_access": "PUBLIC_PREVIEW_VERIFIED_2026-11-30",
+      "account_subscription": "NOT_PERFORMED",
+      "secondary_mirrors": [
+        {
+          "url": "https://dzen.ru/id/5a7af3763dceb70c6f475c95",
+          "role": "TELEGRAM_TO_DZEN_MIRROR",
+          "route": "zen_sync_bot",
+          "access": "TIMEOUT_2026-11-30",
+          "mirror_delivery": "CONFIGURED_HISTORICALLY_NOT_LIVE_VERIFIED"
+        },
+        {
+          "url": "https://dzen.ru/audioreclamaru",
+          "role": "EDITORIAL_ARCHIVE_CHANNEL_URL",
+          "access": "TIMEOUT_2026-11-30",
+          "mirror_delivery": "UNKNOWN"
+        }
+      ],
+      "operational_files": [
+        "feed/README.md",
+        "feed/items.csv",
+        "feed/concepts.json",
+        "publisher.py",
+        "state/dzen-linked.ok"
+      ],
+      "published_item_rule": "Count only actual Telegram permalink as published; feed rows and Dzen pairing flag do not prove delivery.",
+      "reading_policy": "Read full public post and source, deduplicate by channel+message_id and crosspost IDs; preserve publication and discovery timestamps separately.",
+      "baseline_last_seen_message_id": 119,
+      "baseline_status": "MAX_PUBLIC_PREVIEW_PERMALINK_OBSERVED_NOT_COMPLETE_ARCHIVE",
+      "next_action": "On each scheduled read, compare stable per-message URLs against this sample; backfill missing earlier posts independently, never infer deletions from gaps.",
+      "observed_public_permalink_ids": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        103,
+        107,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "observation_method": "TinyFish public Telegram preview link extraction, 2026-11-30; 20 visible unique message permalinks"
+    },
+    {
+      "editorial_id": "PRIMARY_SOURCE_N52",
+      "name": "Первоисточник(52)",
+      "editorial_convention": "N52",
+      "verified_public_primary": "https://t.me/Nizhny_N52",
+      "permalink_template": "https://t.me/Nizhny_N52/{message_id}",
+      "primary_access": "OWNER_CONFIRMED_LINK_PUBLIC_CHANNEL_PAGE_FETCHED_2026-11-30",
+      "account_subscription": "NOT_PERFORMED",
+      "secondary_mirrors": [],
+      "operational_files": [],
+      "editorial_gate": "Independent N52 process: WIN/AVOID/SEE/SILENCE; automatic publication of WIN not allowed; do not override editorial consent.",
+      "reading_policy": "Owner confirmed this exact channel URL; fetch public posts when available, record real permalink/message ID and original dates. Do not equate public title Рай with any other channel. If preview redirects to landing page or posts are missing, mark ACCESS_INCOMPLETE, not NO_NEW_POSTS.",
+      "baseline_last_seen_message_id": null,
+      "baseline_status": "CHANNEL_LANDING_PAGE_ONLY_NO_POSTS_VERIFIED",
+      "next_action": "On scheduled checks visit owner-confirmed https://t.me/Nizhny_N52 and public preview https://t.me/s/Nizhny_N52, record posts only when actual content and IDs are visible. Keep separate N52 cursor and editorial WIN/AVOID/SEE/SILENCE publication gate.",
+      "public_displayed_title": "Рай",
+      "public_description": "Без шума: деньги, права, сроки — и всё, что мир скажет завтра.",
+      "public_preview_url": "https://t.me/s/Nizhny_N52",
+      "public_preview_observation": "Telegram public page fetched on 2026-11-30. It shows channel identity/description but did not expose post texts or message IDs. /s/ URL redirected to channel landing page.",
+      "observed_public_permalink_ids": [],
+      "owner_confirmation": "OWNER_PROVIDED_EXACT_URL_2026-11-30"
+    }
+  ],
+  "additional_sources": [
+    {
+      "url": "https://www.audio-reclama.ru/blog/",
+      "role": "HISTORICAL_STUDIO_BLOG",
+      "checked": "PUBLIC_READABLE_BUT_NOT_CONFIRMED_AS_KG_TG_MIRROR"
+    },
+    {
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report",
+      "role": "INTERNAL_EDITORIAL_SOURCE_AND_KNOWLEDGE_RECORD",
+      "checked": "AVAILABLE"
+    },
+    {
+      "url": "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/commit/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+      "role": "PINNED_DZEN_FULL_ARTICLE_HISTORICAL_ARCHIVE",
+      "checked": "AVAILABLE"
+    }
+  ],
+  "read_only": true,
+  "auto_publishing": false,
+  "web_deploy": false,
+  "identity_rule": "Never conflate primary publisher, mirror, archived article, or first-party research source.",
+  "completeness_rule": "A public Telegram preview may show only recent posts; detect gaps in message IDs and do not claim a complete archive unless reconciled.",
+  "publication_policy": "GitHub knowledge-only PR with source evidence and CI; website release remains HOLD until independent comparator.",
+  "deduplication_key": "editorial_id + canonical permalink or stable message_id; normalized content hash only for mirror equivalence",
+  "update_conditions": "A user-provided exact channel URL verifies ownership of the routing choice, not historical post content; any NEW_POSTS status requires independently retrieved message URLs and text."
+}

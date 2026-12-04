@@ -1,0 +1,34 @@
+name: public-music-observation
+on:
+  pull_request:
+    paths:
+      - 'tools/public_music_probe.py'
+      - 'tools/tests/test_public_music_probe.py'
+      - '.github/workflows/public-music-observation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observe-public-music:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Ensure media tools in ephemeral runner
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          command -v ffmpeg && command -v ffprobe
+      - name: Offline and synthetic MP3 controls
+        run: python -m unittest tools.tests.test_public_music_probe -v
+      - name: Observe fixed public MP3s and report only derived metrics
+        run: python tools/public_music_probe.py

@@ -1,0 +1,38 @@
+name: caas-register-observation
+on:
+  pull_request:
+    paths:
+      - 'tools/caas_structure_probe/caas_register_probe.py'
+      - 'tools/caas_structure_probe/test_caas_register_probe.py'
+      - '.github/workflows/caas-register-observation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: tools/caas_structure_probe
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Require existing media tools
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          python -m pip install --disable-pip-version-check --only-binary=:all: -r requirements.txt
+      - name: Verify candidate binding and fixed diagnostic controls
+        run: python -m unittest -v test_caas_register_probe
+      - name: Analyze fixed CAAS 1 and 3 windows in three views
+        run: python caas_register_probe.py

@@ -1,0 +1,1036 @@
+{
+  "schema": "studio-psy/claim-source-audit/1",
+  "as_of": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "issue": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/issues/119",
+  "scope": "knowledge_only",
+  "status": "DOCUMENTARY_METADATA_ABSTRACT_AUDIT_FULL_TEXT_AND_EXPERT_REVIEW_PENDING",
+  "source_atlas": "research/psychoacoustics/PSY-003_COMBAT_PSYCHOACOUSTICS_EVIDENCE_ATLAS.md",
+  "claim_registry": "research/psychoacoustics/data/psychoacoustics_claims.v1.json",
+  "review_method": "Checked publishers' public summaries or indexed bibliographic abstracts and excerpts; this is not a verified full-text systematic review or independent scientific peer review.",
+  "statistics": {
+    "atlas_source_count": 34,
+    "claim_count": 24,
+    "publisher_or_index_metadata_checked": 34,
+    "independent_full_text_reviews": 0,
+    "expert_signoffs": 0,
+    "studio_human_experiments": 0,
+    "website_changes": 0
+  },
+  "bibliography": [
+    {
+      "id": "S01",
+      "atlas_label": "ISO 226:2023",
+      "url": "https://www.iso.org/standard/83117.html",
+      "source_description": "тональные кривые равной громкости, ограниченная популяция/условия.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "ISO 226:2023 — Normal equal-loudness-level contours",
+      "publication_year": 2023,
+      "source_kind": "TECHNICAL_STANDARD_OR_RECOMMENDATION",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S02",
+      "atlas_label": "ITU-R BS.1770-5 (2023)",
+      "url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+      "source_description": "loudness и true peak.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "ITU-R BS.1770-5 — Algorithms to measure audio programme loudness and true-peak audio level",
+      "publication_year": 2023,
+      "source_kind": "TECHNICAL_STANDARD_OR_RECOMMENDATION",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S03",
+      "atlas_label": "EBU R 128 (2023)",
+      "url": "https://tech.ebu.ch/publications/r128",
+      "source_description": "нормирование для вещания, не универсальная цель веб-рекламы.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "EBU R 128 — Loudness normalisation and permitted maximum level of audio signals",
+      "publication_year": 2023,
+      "source_kind": "TECHNICAL_STANDARD_OR_RECOMMENDATION",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S04",
+      "atlas_label": "IEC 60268-16:2020",
+      "url": "https://webstore.iec.ch/en/publication/26771",
+      "source_description": "STI с ограничениями.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "IEC 60268-16:2020 — Objective rating of speech intelligibility by speech transmission index",
+      "publication_year": 2020,
+      "source_kind": "TECHNICAL_STANDARD_OR_RECOMMENDATION",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S05",
+      "atlas_label": "ITU-R BS.1116-3",
+      "url": "https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en",
+      "source_description": "двойная слепая субъективная оценка малых искажений.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "ITU-R BS.1116-3 — Methods for the subjective assessment of small impairments in audio systems",
+      "publication_year": 2015,
+      "source_kind": "TECHNICAL_STANDARD_OR_RECOMMENDATION",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S06",
+      "atlas_label": "ITU-R BS.1534-3",
+      "url": "https://www.itu.int/rec/R-REC-BS.1534-3-201510-I/en",
+      "source_description": "MUSHRA, преимущественно для оценки среднего качества кодирования, а не эмоций.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "ITU-R BS.1534-3 — Method for the subjective assessment of intermediate quality level of audio systems",
+      "publication_year": 2015,
+      "source_kind": "TECHNICAL_STANDARD_OR_RECOMMENDATION",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S07",
+      "atlas_label": "WHO safe listening (2026)",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+      "source_description": "уровень, время и повторяемость определяют риск.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "WHO — Deafness and hearing loss: Safe listening",
+      "publication_year": 2026,
+      "source_kind": "HEALTH_GUIDANCE",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S08",
+      "atlas_label": "WHO safe listening venues/events",
+      "url": "https://www.who.int/publications/i/item/9789240043114",
+      "source_description": "управление звуковой экспозицией.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "WHO global standard for safe listening venues and events",
+      "publication_year": null,
+      "source_kind": "HEALTH_GUIDANCE",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S09",
+      "atlas_label": "WHO environmental noise guidelines",
+      "url": "https://www.who.int/publications/i/item/9789289053563",
+      "source_description": "риски шума для здоровья.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "WHO Environmental noise guidelines for the European Region",
+      "publication_year": null,
+      "source_kind": "HEALTH_GUIDANCE",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S10",
+      "atlas_label": "Arnal et al. 2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4562283/",
+      "source_description": "крики и roughness; осторожно с рекламными выводами.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Human Screams Occupy a Privileged Niche in the Communication Soundscape",
+      "publication_year": 2015,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S11",
+      "atlas_label": "Acoustic estimation of voice roughness (2025)",
+      "url": "https://link.springer.com/article/10.3758/s13414-025-03060-3",
+      "source_description": "акустические оценки roughness частично объясняют восприятие, не полностью.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Acoustic estimation of voice roughness",
+      "publication_year": 2025,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.3758/s13414-025-03060-3"
+      },
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S12",
+      "atlas_label": "ASA / неприятные звуки (Oehler, Reuter)",
+      "url": "https://acoustics.org/pressroom/httpdocs/162nd/Oehler_4pPP6.html",
+      "source_description": "2–4 кГц для двух конкретных скрипов; очень зависит от контекста.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Psychoacoustics of chalkboard squeaking — ASA lay-language summary",
+      "publication_year": 2011,
+      "source_kind": "CONFERENCE_LAY_SUMMARY",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "2011 ASA lay-language conference summary; not independently verified journal peer review, so do not mark B evidence"
+    },
+    {
+      "id": "S13",
+      "atlas_label": "Kumar et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19206807/",
+      "source_description": "спектрально-временная модель unpleasantness.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Mapping unpleasantness of sounds to their auditory representation",
+      "publication_year": 2008,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.1121/1.3006380"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S14",
+      "atlas_label": "Looming EEG study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6898789/",
+      "source_description": "раннее предпочтение приближающегося звука.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Frontal cortex selectively overrides auditory processing to bias perception for looming sonic motion",
+      "publication_year": 2019,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S15",
+      "atlas_label": "Looming with spectral controls",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5594652/",
+      "source_description": "эффект не сводится к громкости.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias",
+      "publication_year": 2017,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.1073/pnas.1703247114"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S16",
+      "atlas_label": "Defining attention from an auditory perspective",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9712589/",
+      "source_description": "внимание, цена отвлечения.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Defining attention from an auditory perspective",
+      "publication_year": 2022,
+      "source_kind": "REVIEW",
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Conceptual review of attention; does not by itself establish a direct controlled novelty/onset effect"
+    },
+    {
+      "id": "S17",
+      "atlas_label": "Attention and cocktail-party musical masking",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10634879/",
+      "source_description": "фоновые музыкальные факторы и внимание к речи.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Attention, Musicality, and Familiarity Shape Cortical Speech Tracking at the Musical Cocktail Party",
+      "publication_year": 2023,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S18",
+      "atlas_label": "Improving auditory warning design",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1860703/",
+      "source_description": "распределённые акустические предикторы воспринимаемой срочности.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Improving auditory warning design: relationship between warning sound parameters and perceived urgency",
+      "publication_year": 1991,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.1177/001872089103300206"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S19",
+      "atlas_label": "Clinical alarm redesign pre-post (2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41373249/",
+      "source_description": "прикладной кейс, дизайн pre-post не равен рандомизированному тесту.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "User-Centered Redesign of Monitoring Alarms: A Pre-Post Study on Perception, Functionality, and Recognizability Following Real-Life Clinical Implementation",
+      "publication_year": 2025,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.3390/healthcare13233033"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "77 participants: sound appeal rose, low- and medium-priority recognition fell, but high-priority recognition improved. Do not suppress favorable or unfavorable outcomes, or claim causal marketing safety."
+    },
+    {
+      "id": "S20",
+      "atlas_label": "Sonic logo large-sample recognition/recall",
+      "url": "https://www.repository.cam.ac.uk/items/903c50f3-6d66-4721-af94-7c037073b139",
+      "source_description": "90 логотипов / 1860 участников, вид результатов проверить до цитирования числа в рекламе.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "The Recall and Recognition of Sonic Logos",
+      "publication_year": null,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.17863/CAM.129567"
+      },
+      "access_scope": "REPOSITORY_INDEXED_ABSTRACT_HTTP_429_ON_DIRECT_OPEN",
+      "inference_guard": "Academic sample is 90 logos and 1860 participants; not a marketing lift or sales result"
+    },
+    {
+      "id": "S21",
+      "atlas_label": "Sonic logos consumer experiments (2022)",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1061042122000129",
+      "source_description": "контекст размещения и эмоциональная оценка.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Small sounds, big impact: sonic logos and their effect on consumer attitudes, emotions, brands and advertising placement",
+      "publication_year": 2022,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.1108/JPBM-06-2021-3507"
+      },
+      "access_scope": "PUBLISHER_INDEXED_ABSTRACT_HTTP_403_ON_DIRECT_OPEN",
+      "inference_guard": "Two consumer experiments in one ad-placement context; site direct retrieval blocked and no full-text audit"
+    },
+    {
+      "id": "S22",
+      "atlas_label": "Vocal attractiveness F0/formants (2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38714709/",
+      "source_description": "эффекты pitch не доказывают эквалайзерный рецепт.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "No evidence that averaging voices influences attractiveness",
+      "publication_year": 2024,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.1038/s41598-024-61064-9"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Original article: averaging lowered distinctiveness but did not raise attractiveness; F0 associations differed by voice sex, no significant formant relation."
+    },
+    {
+      "id": "S23",
+      "atlas_label": "ASMR physiology (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6010208/",
+      "source_description": "различия между ASMR-чувствительными и прочими участниками.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "More than a feeling: Autonomous sensory meridian response (ASMR) is characterized by reliable changes in affect and physiology",
+      "publication_year": 2018,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S24",
+      "atlas_label": "ASMR vs nature (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12060867/",
+      "source_description": "групповые реакции, не терапевтическое обещание.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "More relaxing than nature? The impact of ASMR content on psychological and physiological measures of parasympathetic activity",
+      "publication_year": 2025,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S25",
+      "atlas_label": "Audio masked priming in advertising (2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41930729/",
+      "source_description": "контекст цели и эффект в специфических условиях, нельзя переносить в скрытую массовую рекламу.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Goal-Driven Effects of Masked Priming in Advertising: How Word, Image, and Audio Priming Shape Consumer Brand Choices",
+      "publication_year": 2026,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.1177/17470218261442535"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Publisher abstract only; effects tied to thirst motivation in two student experiments, with no meaningful change between reported repetition conditions; no covert client application."
+    },
+    {
+      "id": "S26",
+      "atlas_label": "Music and binaural beats review (2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41656644/",
+      "source_description": "гетерогенность и небольшие выборки.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Music and binaural beat interventions for young adults: A systematic review of effects on anxiety, sleep, and cognition",
+      "publication_year": 2026,
+      "source_kind": "REVIEW",
+      "verified_identifier": {
+        "doi": "10.1017/neu.2026.10057"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S27",
+      "atlas_label": "Infrasound systematic review (2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42976015/",
+      "source_description": "умеренность доказательств для annoyance, очень низкая для многих исходов.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Nonauditory Effects of Infrasound and Low-Frequency Noise in Humans: A Systematic Literature Review",
+      "publication_year": 2026,
+      "source_kind": "REVIEW",
+      "verified_identifier": {
+        "doi": "10.4103/nah.nah_117_26"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Moderate certainty for annoyance/sensitivity only; other health outcomes very low certainty"
+    },
+    {
+      "id": "S28",
+      "atlas_label": "72-hour infrasound double-blind RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36946580/",
+      "source_description": "ряд гипотез не подтвердился, выборка ограничена.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "The Health Effects of 72 Hours of Simulated Wind Turbine Infrasound: A Double-Blind Randomized Crossover Study in Noise-Sensitive, Healthy Adults",
+      "publication_year": 2023,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.1289/EHP10757"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "72h crossover (37 randomized, stopped early); infrasound compared with sham did not alter tested outcomes"
+    },
+    {
+      "id": "S29",
+      "atlas_label": "Nocebo and infrasound sham RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23477573/",
+      "source_description": "ожидаемое воздействие может влиять на сообщения о симптомах.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Can expectations produce symptoms from infrasound associated with wind turbines?",
+      "publication_year": 2014,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.1037/a0031760"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S30",
+      "atlas_label": "Infrasound and cortisol small study (2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42125313/",
+      "source_description": "небольшая выборка, нужна независимая репликация, не рецепт воздействия.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Infrasound exposure is linked to aversive responding, negative appraisal, and elevated salivary cortisol in humans",
+      "publication_year": 2026,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "verified_identifier": {
+        "doi": "10.3389/fnbeh.2026.1729876"
+      },
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Small human study (n=36); no universal causal effect, no basis for exposure experiments"
+    },
+    {
+      "id": "S31",
+      "atlas_label": "ICNIRP ultrasound 2024",
+      "url": "https://doi.org/10.1097/hp.0000000000001800",
+      "source_description": "пробелы в исследованиях, дозиметрии и безопасных экспозициях.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Validity of the 1984 Interim Guidelines on Airborne Ultrasound and Gaps in the Current Knowledge",
+      "publication_year": 2024,
+      "source_kind": "EXPOSURE_GUIDELINE_EVIDENCE_STATEMENT",
+      "verified_identifier": {
+        "doi": "10.1097/HP.0000000000001800"
+      },
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "ICNIRP evidence-gap statement is not a declaration that all ultrasonic exposures are safe"
+    },
+    {
+      "id": "S32",
+      "atlas_label": "Acoustical Society of America policy on acoustic hailing devices",
+      "url": "https://acousticalsociety.org/asa-adopts-policy-on-acoustic-hailing-devices/",
+      "source_description": "предупреждение о серьёзных рисках для слуха.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Acoustical Society of America policy on Acoustic Hailing Devices (2020)",
+      "publication_year": 2020,
+      "source_kind": "PROFESSIONAL_POLICY",
+      "access_scope": "PUBLISHER_ABSTRACT_OR_LISTING",
+      "inference_guard": "ASA risk/safety policy, not measurement of studio product"
+    },
+    {
+      "id": "S33",
+      "atlas_label": "Systematic review of trustworthiness from voice acoustics (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11931160/",
+      "source_description": "24 работы; голосовой спектр, интонация и контекст дают неоднородные оценки доверия.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "How do voice acoustics affect the perceived trustworthiness of a speaker? A systematic review",
+      "publication_year": 2025,
+      "source_kind": "REVIEW",
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Primary metadata/abstract supports a bounded source summary; full text and downstream applied claims require separate review."
+    },
+    {
+      "id": "S34",
+      "atlas_label": "Crossmodal correspondence and interpretation of spoken intent (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12568907/",
+      "source_description": "отдельные визуальные параметры влияли на понимание интонации; не универсально для любой пары аудио+визуал.",
+      "metadata_review": "PUBLIC_METADATA_OR_ABSTRACT_CHECKED",
+      "full_text_verification": "NOT_EXECUTED",
+      "expert_signoff": "NOT_EXECUTED",
+      "last_checked": "2026-11-30",
+      "confirmed_title_or_publisher_label": "Influence of simple crossmodal correspondence on interpretation of spoken intent",
+      "publication_year": 2025,
+      "source_kind": "RESEARCH_PUBLICATION",
+      "access_scope": "SEARCH_INDEXED_ABSTRACT_OR_EXCERPT",
+      "inference_guard": "Position/lightness affected ambiguous speech judgments, size manipulation did not"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "PSY-P01",
+      "topic": "equal_loudness",
+      "evidence_grade_after_review": "A",
+      "source_ids": [
+        "S01"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "Publisher ISO abstract defines equal loudness for pure tones in free field, directly ahead and binaural normal-hearing 18–25-y listeners",
+      "application_limits": "Not a mixing recipe or population-general result",
+      "commercial_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P02",
+      "topic": "speech_masking",
+      "evidence_grade_after_review": "A",
+      "source_ids": [
+        "S17"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "EEG and behavioural study of speech against familiar/unfamiliar background music identifies attention/familiarity and masking interactions",
+      "application_limits": "Not a measured client ad, recall or sales outcome",
+      "commercial_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P03",
+      "topic": "programme_loudness",
+      "evidence_grade_after_review": "A",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "ITU defines algorithmic programme loudness and true peak; EBU R128 recommends -23 LUFS for its broadcasting scope",
+      "application_limits": "Do not use -23 LUFS for every platform or confuse loudness with ear SPL",
+      "commercial_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P04",
+      "topic": "speech_intelligibility",
+      "evidence_grade_after_review": "A",
+      "source_ids": [
+        "S04"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "IEC defines STI model and test conditions and explicitly describes exclusions including fluctuating noise and codecs",
+      "application_limits": "Does not certify PA system or replace real-user understanding",
+      "commercial_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P05",
+      "topic": "roughness",
+      "evidence_grade_after_review": "B",
+      "source_ids": [
+        "S10",
+        "S11"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "Experimental scream roughness in modulation power spectrum associated with threat responses and reaction time",
+      "application_limits": "Never infer distress/behaviour control via an EQ centre frequency",
+      "commercial_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P06",
+      "topic": "2_4khz_unpleasantness",
+      "evidence_grade_after_review": "C",
+      "source_ids": [
+        "S12"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "ASA 2011 lay conference summary describes selected unpleasant squeaking sounds and 2–4 kHz manipulations",
+      "application_limits": "No peer-reviewed full report verified; cannot be generalized to all speech, ages or listening settings",
+      "commercial_policy": "HOLD_AS_SINGLE_CONFERENCE_SUMMARY",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P07",
+      "topic": "spectrotemporal_unpleasantness",
+      "evidence_grade_after_review": "C",
+      "source_ids": [
+        "S13"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "Kumar et al. 2008 validated multivariate unpleasantness model on stimulus set with 2.5–5.5 kHz and 1–16 Hz region",
+      "application_limits": "Model specificity; no universal fear or sales response",
+      "commercial_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P08",
+      "topic": "auditory_looming",
+      "evidence_grade_after_review": "B",
+      "source_ids": [
+        "S14",
+        "S15"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "Controlled auditory looming paradigms show processing bias from intensity and/or individualized spectral-motion cues",
+      "application_limits": "Not a universal attentional capture method; do not generate fake imminent hazards",
+      "commercial_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P09",
+      "topic": "novelty_capture",
+      "evidence_grade_after_review": "C",
+      "source_ids": [
+        "S16"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "Conceptual auditory attention review describes selective processing and competition",
+      "application_limits": "Direct effect size or advertising novelty onset not established by that source alone",
+      "commercial_policy": "HOLD_DIRECT_EFFECT_UNVERIFIED",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P10",
+      "topic": "alarm_urgency",
+      "evidence_grade_after_review": "B",
+      "source_ids": [
+        "S18"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "Edworthy et al. 1991 directly tested acoustic parameters affecting perceived warning urgency",
+      "application_limits": "Perceived urgency is not true emergency priority or safety certification",
+      "commercial_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P11",
+      "topic": "alarm_fatigue",
+      "evidence_grade_after_review": "C",
+      "source_ids": [
+        "S19"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "The 2025 Zurich pre/post n=77 study found appeal improvement (+0.51; CI 0.37–0.64); low-priority recognition traditional 95.2% vs refined 87.5%, medium 81.1% vs 62.0%, and high 81.4% vs 89.0%.",
+      "application_limits": "Comfort and alarm recognition differ by priority; improvements for high-priority warnings coexist with lower accuracy for low and medium. A pre/post study does not justify blanket marketing or patient safety promises.",
+      "commercial_policy": "MANDATORY_TRADEOFF_DISCLOSURE",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P12",
+      "topic": "sonic_logo_memory",
+      "evidence_grade_after_review": "B",
+      "source_ids": [
+        "S20",
+        "S21"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "Peer-reviewed accepted-version Cambridge work: 90 commercial sonic logos, N=1860, recognition and sung recall vary; separate 2022 study shows context-dependent ad attitude",
+      "application_limits": "Neither proves increased sales, revenue, or universal distinctiveness",
+      "commercial_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P13",
+      "topic": "vocal_attractiveness",
+      "evidence_grade_after_review": "C",
+      "source_ids": [
+        "S22"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "Averaging reduced distinctiveness (Study 1) but did not significantly improve attractiveness (Study 2); F0 correlated with ratings, while formants did not in Study 3.",
+      "application_limits": "Contextual, correlational F0 observation is not an EQ treatment, neither averaging nor formants establish a universal aesthetic response.",
+      "commercial_policy": "MANDATORY_NULL_RESULT_DISCLOSURE",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P14",
+      "topic": "whisper_100_120_140",
+      "evidence_grade_after_review": "X",
+      "source_ids": [
+        "S10"
+      ],
+      "supplementary_source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5051627/"
+      ],
+      "exact_supported_inference": "Supplementary 2016 phonation analysis: true whispered vowels lack periodic vocal-fold vibration and thus conventional F0",
+      "application_limits": "Original studio 100–140 Hz history is not proof of an F0 in true whisper; whispery voiced speech is different",
+      "commercial_policy": "BLOCK_UNIVERSAL_FREQUENCY_CLAIM",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P15",
+      "topic": "universal_2400_scream",
+      "evidence_grade_after_review": "X",
+      "source_ids": [
+        "S10"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "Scream roughness literature analyzes modulation and spectrotemporal features rather than one universal peak",
+      "application_limits": "No evidence for a unique female scream frequency of 2400 Hz",
+      "commercial_policy": "BLOCK_UNIVERSAL_FREQUENCY_CLAIM",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P16",
+      "topic": "age_15khz",
+      "evidence_grade_after_review": "D",
+      "source_ids": [
+        "S07"
+      ],
+      "supplementary_source_urls": [
+        "https://www.nidcd.nih.gov/health/age-related-hearing-loss"
+      ],
+      "exact_supported_inference": "WHO safe-listening advice addresses exposure; NIDCD education describes age-related loss patterns",
+      "application_limits": "No evidence that 15 kHz alone identifies listeners' ages or reliably targets young audiences",
+      "commercial_policy": "BLOCK_AGE_TARGETING",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P17",
+      "topic": "asmr",
+      "evidence_grade_after_review": "C",
+      "source_ids": [
+        "S23",
+        "S24"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "2018 ASMR psychophysiology and 2025 audiovisual/nature comparison report individual and condition-dependent changes",
+      "application_limits": "Not a medical or universal relaxation effect",
+      "commercial_policy": "BLOCK_MEDICAL_MARKETING",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P18",
+      "topic": "binaural_beats",
+      "evidence_grade_after_review": "D",
+      "source_ids": [
+        "S26"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "2026 systematic review covered 10 heterogeneous interventions in young adults, including both music and binaural beats",
+      "application_limits": "Not proof that binaural beats alone treat anxiety or control cognition",
+      "commercial_policy": "BLOCK_MEDICAL_MARKETING",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P19",
+      "topic": "infrasound_non_auditory",
+      "evidence_grade_after_review": "D",
+      "source_ids": [
+        "S27",
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "2026 review 39 studies supports annoyance/sensitivity with moderate certainty; other outcomes very low. 2023 double-blind 72h crossover n=37 found no effect on tested outcomes; 2026 n=36 cortisol study reported an association",
+      "application_limits": "No universal physiological effects; no attempts to reproduce hazardous exposure",
+      "commercial_policy": "BLOCK_EXPOSURE_EXPERIMENTS",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P20",
+      "topic": "airborne_ultrasound",
+      "evidence_grade_after_review": "D",
+      "source_ids": [
+        "S31"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "ICNIRP 2024 statement reviews airborne ultrasound exposure limits and evidence gaps",
+      "application_limits": "No assumption inaudible equals harmless, no operating instructions",
+      "commercial_policy": "BLOCK_EXPOSURE_EXPERIMENTS",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P21",
+      "topic": "acoustic_hailing",
+      "evidence_grade_after_review": "SAFETY_BLOCK",
+      "source_ids": [
+        "S32"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "2020 Acoustical Society of America policy warns about permanent hearing loss and urges safeguards",
+      "application_limits": "Not an engineering recipe or proof of a commercial use-case",
+      "commercial_policy": "BLOCK_EXPOSURE_EXPERIMENTS",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P22",
+      "topic": "voice_perceived_trust",
+      "evidence_grade_after_review": "C",
+      "source_ids": [
+        "S33"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "2025 review 24 papers found voice-acoustic cues interact with context/demographics and sparse external validity",
+      "application_limits": "No EQ frequency guarantees trustworthiness or buying",
+      "commercial_policy": "BLOCK_BEHAVIOUR_PROMISE",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P23",
+      "topic": "goal_contingent_masked_priming",
+      "evidence_grade_after_review": "D",
+      "source_ids": [
+        "S25"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "Two masked-priming experiments in 370 Chinese undergraduates reported subtle goal-contingent brand-preference effects; repetition-frequency conditions did not differ significantly.",
+      "application_limits": "Publisher abstract only; no universal covert persuasion or ethically justified commercial manipulation.",
+      "commercial_policy": "BLOCK_COVERT_MANIPULATION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "claim_id": "PSY-P24",
+      "topic": "audiovisual_crossmodal",
+      "evidence_grade_after_review": "C",
+      "source_ids": [
+        "S34"
+      ],
+      "supplementary_source_urls": [],
+      "exact_supported_inference": "2025 visual lightness and elevation bias ambiguity decisions for 'your car'; visual size condition null",
+      "application_limits": "No universal mapping to emotion across languages",
+      "commercial_policy": "ALLOW_NARROW_TECHNICAL_DESCRIPTION",
+      "full_text_review": "NOT_EXECUTED",
+      "human_expert_review": "NOT_EXECUTED",
+      "studio_study": "NOT_EXECUTED",
+      "checked_on": "2026-11-30"
+    }
+  ],
+  "changes_before_after": [
+    {
+      "claim_id": "PSY-P03",
+      "previous_evidence": "A",
+      "new_evidence": "A",
+      "previous_statement": "Сигнал следует измерять по loudness и true peak",
+      "revised_statement": "ITU-R BS.1770 предоставляет алгоритмы измерения громкости программы и true peak; требуемые целевые уровни определяет конкретный формат распространения."
+    },
+    {
+      "claim_id": "PSY-P06",
+      "previous_evidence": "B",
+      "new_evidence": "C",
+      "previous_statement": "В отдельных скрипах ослабление 2–4 кГц уменьшает неприятность",
+      "revised_statement": "В пересказе конференционного сообщения для некоторых неприятных скрипов описано влияние полосы 2–4 кГц; независимое рецензирование и перенос на голос не подтверждены."
+    },
+    {
+      "claim_id": "PSY-P09",
+      "previous_evidence": "B",
+      "new_evidence": "C",
+      "previous_statement": "Новизна и onset способны перехватывать внимание",
+      "revised_statement": "Обзор слухового внимания описывает приоритизацию и конкуренцию звуковых объектов; непосредственный коммерческий эффект внезапного onset данным обзором не установлен."
+    },
+    {
+      "claim_id": "PSY-P11",
+      "previous_evidence": "C",
+      "new_evidence": "C",
+      "previous_statement": "Мягкие уведомления могут улучшать пользовательское принятие",
+      "revised_statement": "В одном клиническом pre-post исследовании более мягкие сигналы улучшили субъективную приятность, но распознавание низкого и среднего приоритета ухудшилось."
+    },
+    {
+      "claim_id": "PSY-P13",
+      "previous_evidence": "C",
+      "new_evidence": "C",
+      "previous_statement": "Голосовой pitch иногда коррелирует с воспринимаемой привлекательностью",
+      "revised_statement": "В одном исследовании фундаментальная частота коррелировала с оценкой привлекательности по-разному для мужских и женских голосов; улучшения от усреднения голосов не выявлено."
+    },
+    {
+      "claim_id": "PSY-P19",
+      "previous_evidence": "D",
+      "new_evidence": "D",
+      "previous_statement": "По систематическому обзору показатели раздражения могут быть связаны с экспозицией",
+      "revised_statement": "Систематический обзор 2026 года нашёл умеренную определённость лишь для раздражения/чувствительности при инфразвуке и низкочастотном шуме; по остальным исходам определённость очень низкая."
+    },
+    {
+      "claim_id": "PSY-P24",
+      "previous_evidence": "C",
+      "new_evidence": "C",
+      "previous_statement": "Некоторые зрительные признаки меняют интерпретацию интонации при конкретных задачах",
+      "revised_statement": "В исследовании неоднозначной английской интонации визуальные изменения высоты положения и светлоты влияли на трактовку вопроса/утверждения, но изменение размера такого эффекта не показало."
+    }
+  ],
+  "publication_gate": {
+    "website": "HOLD",
+    "knowledge": "REVIEW_DRAFT",
+    "full_text_sources": "NOT_EXECUTED",
+    "independent_domain_expert": "NOT_EXECUTED",
+    "health_claims": "BLOCKED",
+    "subliminal_persuasion": "BLOCKED",
+    "high_intensity_or_ultrasound_experiments": "BLOCKED"
+  }
+}

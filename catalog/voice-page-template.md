@@ -65,6 +65,6 @@ taxonomy.md). Verify: entity, date, consent, rights volume, final digest.
 - ar-notes/AR-0002-releasing-voice.md
 
 Footer
-Audio-Reclama.ru
-https://audio-reclama.ru
+Аудио-Реклама•ru
+https://www.audio-reclama.ru
 start@audio-reclama.ru

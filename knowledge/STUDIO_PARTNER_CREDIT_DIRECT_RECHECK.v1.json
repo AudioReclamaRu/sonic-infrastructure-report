@@ -1,0 +1,137 @@
+{
+  "schema": "studio-kb/partner-credit-direct-recheck/1",
+  "date": "2026-12-02",
+  "scope": "Follow-up to prior historical candidates EXT-001/EXT-002 and museum project-existence evidence; no client acceptance or media playback verification.",
+  "supersedes_candidate_read_state_for": [
+    "EXT-001",
+    "EXT-002"
+  ],
+  "records": [
+    {
+      "id": "EXT-001",
+      "origin_group": "KSAN_APEC_2012",
+      "claim_group": "APEC_EY_VOICEOVER",
+      "url": "https://ksan.ru/cases/621/all",
+      "publisher": "КСАН",
+      "publication_date": "2012-10-05",
+      "date_source": "publisher case listing",
+      "read_state": "DIRECT_TEXT_AND_IFRAME_LINKS_RETRIEVED",
+      "credit_locator": "Команда проекта / Озвучка роликов",
+      "evidence_class": "PARTICIPATING_AGENCY_EXPLICIT_HISTORICAL_CREDIT",
+      "project_context": "Серия видеороликов для Ernst & Young к деловому саммиту АТЭС-2012; английская речь с акцентами России, США, Новой Зеландии, Китая, Японии и Австралии по тексту агентства.",
+      "embedded_video_ids": [
+        "lUlyhL1XY4w",
+        "NcNoglQIIKA",
+        "bsAn3_WrhpM",
+        "pOpESPe15CA",
+        "BTmZ9KRO9QA",
+        "_tdzvgZ9D5U",
+        "4SsN0xBq4_I",
+        "hO44cya_klw",
+        "mG9vXjNpE08",
+        "Oiyr4xD5lMc",
+        "6RspEP9UnMA",
+        "UibduT_SXkI",
+        "Wy7_dz-Inm8",
+        "2helj9tNKEE"
+      ],
+      "embedded_video_count": 14,
+      "verified_individual_voiceover_count": null,
+      "client_acceptance_verified": false,
+      "direct_client_contract_verified": false,
+      "rights_verified": false,
+      "translation_delivery_verified": false,
+      "media_playback_verified": false,
+      "credit_literal_tokens": [
+        "Студия ",
+        "audio",
+        "-",
+        "reclama",
+        ".",
+        "ru"
+      ],
+      "canonical_credit_display": "Студия Аудио-Реклама•ru"
+    },
+    {
+      "id": "EXT-002",
+      "origin_group": "KSAN_APEC_2012",
+      "claim_group": "APEC_PWC_VOICEOVER",
+      "url": "https://ksan.ru/cases/620/all",
+      "publisher": "КСАН",
+      "publication_date": "2012-10-01",
+      "date_source": "publisher case listing",
+      "read_state": "DIRECT_TEXT_AND_IFRAME_LINKS_RETRIEVED",
+      "credit_locator": "Команда проекта / Озвучка роликов",
+      "evidence_class": "PARTICIPATING_AGENCY_EXPLICIT_HISTORICAL_CREDIT",
+      "project_context": "Два видео для PwC к саммиту АТЭС-2012, экономическая интеграция и логистические цепочки.",
+      "embedded_video_ids": [
+        "NLj2lhc4slo",
+        "-ohnjxt3xQA"
+      ],
+      "embedded_video_count": 2,
+      "verified_individual_voiceover_count": null,
+      "client_acceptance_verified": false,
+      "direct_client_contract_verified": false,
+      "rights_verified": false,
+      "translation_delivery_verified": false,
+      "media_playback_verified": false,
+      "credit_literal_tokens": [
+        "Студия ",
+        "audio",
+        "-",
+        "reclama",
+        ".",
+        "ru"
+      ],
+      "canonical_credit_display": "Студия Аудио-Реклама•ru"
+    }
+  ],
+  "museum": {
+    "studio_source": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L31",
+    "sources": [
+      {
+        "url": "https://artmuseumnn.ru/artonline-790/po-sledam-872/",
+        "origin": "NGHM_PUBLISHER",
+        "read_state": "DIRECT_TEXT_RETRIEVED",
+        "scope": "Существование цикла и указанное авторство художественного содержания."
+      },
+      {
+        "url": "https://artmuseumnn.ru/artonline-790/art-please-819/russkoe-iskusstvo-977/baba-v-geltom-935/",
+        "origin": "NGHM_PUBLISHER",
+        "read_state": "INDEXED_TEXT_DIRECT_404",
+        "scope": "Индексированный текст о десятом выпуске; текущая доступность не подтверждена."
+      },
+      {
+        "url": "https://pravda-nn.ru/news/nizhegorodskij-gosudarstvennyj-hudozhestvennyj-muzej-voshel-v-trojku-luchshih-muzeev-rossii/",
+        "origin": "PRAVDA_NN",
+        "read_state": "INDEXED_TEXT_DIRECT_CACHE_MISS",
+        "date": "2020-04-14",
+        "scope": "Публичное существование онлайн-рубрики в апреле 2020."
+      },
+      {
+        "url": "https://rutube.ru/video/8b3d7f0c85e266ab5f935c0ba46967b1/",
+        "origin": "STUDIO_CHANNEL",
+        "read_state": "INDEXED_METADATA",
+        "scope": "Публикация студии; не независимая атрибуция."
+      }
+    ],
+    "studio_named_by_museum_in_checked_text": false,
+    "studio_role_independently_verified": false,
+    "media_identity_verified": false
+  },
+  "negative_control": {
+    "url": "https://www.sostav.ru/publication/den-svyatogo-valentina-35690.html",
+    "publication_date": "2019-02-14",
+    "read_state": "DIRECT_TEXT_RETRIEVED",
+    "scope": "Отдельная кампания Глобус Групп и Ampersand с менеджером-купидоном; не привязывать к WOW Awards 2018 без тождества работ.",
+    "accepted_as_wow_2018_source": false
+  },
+  "counts": {
+    "agency_credit_claim_groups": 2,
+    "agency_credit_origin_groups": 1,
+    "embedded_video_ids": 16,
+    "verified_playback_count": 0,
+    "new_independent_end_customer_acceptances": 0
+  },
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+}

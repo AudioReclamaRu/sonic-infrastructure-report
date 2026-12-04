@@ -6,7 +6,7 @@ status: position
 ---
 Status: POSITION
 Canonical term: Right to Be Present (Право Присутствовать)
-Audio-Reclama.ru
+Аудио-Реклама•ru
 
 # Operator 04 · Right to Be Present
 
@@ -89,4 +89,4 @@ answer*.
 
 Presence in audio means: a verified voice with a named responsibility — or a
 clearly labelled synthetic one. Never a silent substitution.
-https://audio-reclama.ru · start@audio-reclama.ru
+https://www.audio-reclama.ru · start@audio-reclama.ru

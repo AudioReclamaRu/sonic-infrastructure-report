@@ -46,4 +46,4 @@ a separate verification row.
 
 ## CONTACT & PRODUCT
 
-https://audio-reclama.ru · start@audio-reclama.ru
+https://www.audio-reclama.ru · start@audio-reclama.ru

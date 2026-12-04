@@ -1,0 +1,466 @@
+{
+  "schema": "studio-kb/translation-international-discovery/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "source_intents": "knowledge/TRANSLATION_LOCALIZATION_INTENT_ROUTER.v1.json",
+  "source_wave": "research/AI_DISCOVERY_COMMERCIAL_QUERY_MAP_2026-11-19.json",
+  "intent_ids": [
+    "TL-I001",
+    "TL-I002",
+    "TL-I004",
+    "TL-I014",
+    "TL-I017",
+    "TL-I019"
+  ],
+  "policy": {
+    "native_review": "NOT_EXECUTED",
+    "semantic_equivalence_review": "NOT_EXECUTED",
+    "demand": "NOT_MEASURED",
+    "ai_visibility": "NOT_RUN",
+    "website_publication": "NOT_AUTHORIZED",
+    "automatic_client_reply_permitted": false
+  },
+  "locales": [
+    {
+      "locale": "en",
+      "locale_note": "International English",
+      "title": "Translation and localization: from written text to recorded speech",
+      "intro": "Written translation is an independent deliverable. Voice recording, audiovisual adaptation and application implementation are distinct scopes. These are first-pass editorial questions and answers, not certified translations, current offers or measured search demand. Confirm the target locale, source version, deliverables and rights for each project.",
+      "hold_query": "translator",
+      "guide_path": "guides/translation-localization.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "How do I commission a written technical translation without voice-over?",
+          "answer": "Specify the source file, language pair, subject, intended use, terminology and version. Agree on a reviewed target text as the deliverable; an audio recording is not required."
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "How is advertising localization different from literal translation?",
+          "answer": "Preserve the facts, offer conditions and intended action. Adapt register and cultural references to the audience, and agree on changes; do not introduce new promises. The documented Braun CoolTec project is an example of translation, proofreading, language monitoring and voice production for Hungarian, Slovak, Polish, Amharic, Latvian and Lithuanian versions; see CASE-003 in the source ledger. The historical scope is not an independent client acceptance, a standard package or an availability guarantee."
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "Why adapt a translation for speech before recording?",
+          "answer": "Prepare a speakable script with approved terms, names and numbers. Read it aloud in the intended timing and check meaning against the image before final recording."
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "What is the difference between dubbing and voice-over translation?",
+          "answer": "Dubbing replaces dialogue and may require lip synchronization and acting adaptation; voice-over may retain the audible original. Agree on timing, source tracks, music and effects, rights and output."
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "Can you localize written app interface strings without recording audio?",
+          "answer": "Agree on the source build, string IDs, placeholders, dates, numbers and target locale. Review the text on target screens; text translation alone does not include app development or deployment."
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "How do I localize spoken training content or an audio guide?",
+          "answer": "Agree on the approved source, audience, locale, terminology and pronunciation. Adapt the script for listening and timing; review the target language and final recordings separately. A published demo alone does not establish its translation provenance."
+        }
+      ]
+    },
+    {
+      "locale": "ru",
+      "locale_note": "Русский, рабочая редакция ru-RU",
+      "title": "Письменный перевод, локализация и дикторская речь",
+      "intro": "Письменный перевод — самостоятельный результат. Запись голоса, аудиовизуальная адаптация и внедрение приложения согласуются отдельно. Это редакционные черновики вопросов и ответов, а не сертифицированный перевод, действующее предложение или измеренный спрос. Для проекта уточняются локаль, исходник, состав поставки и права.",
+      "hold_query": "переводчик",
+      "guide_path": "guides/translation-localization.ru.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "Как заказать письменный технический перевод без озвучки?",
+          "answer": "Согласуйте исходник, языковую пару, предмет, назначение, терминологию и редакцию. Результат — проверенный целевой текст; аудиозапись не требуется."
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "Чем локализация рекламы отличается от дословного перевода?",
+          "answer": "Сохраняются факты, условия предложения и целевое действие. Регистр и культурные ассоциации адаптируются под аудиторию с согласованием изменений, без новых обещаний."
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "Зачем адаптировать перевод для дикторской речи до записи?",
+          "answer": "Подготовьте произносимый сценарий с согласованными терминами, именами и числами. Проверьте чтение вслух в заданном времени и смысл относительно изображения до финальной записи."
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "Чем дубляж отличается от закадрового перевода?",
+          "answer": "Дубляж заменяет реплики и может требовать синхронизации артикуляции и актёрской адаптации; закадр может сохранять слышимый оригинал. Согласуйте тайминг, исходные дорожки, музыку и эффекты, права и результат."
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "Можно ли локализовать текст интерфейса приложения без озвучки?",
+          "answer": "Согласуйте версию сборки, ID строк, переменные, даты, числа и целевую локаль. Проверьте текст на целевых экранах; перевод сам по себе не включает разработку или выпуск приложения."
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "Как локализовать озвученный учебный материал или аудиогид?",
+          "answer": "Согласуйте исходник, аудиторию, локаль, терминологию и произношение. Адаптируйте текст для восприятия на слух и времени; язык и готовые записи проверяйте отдельно. Одно демо не доказывает происхождение перевода."
+        }
+      ]
+    },
+    {
+      "locale": "es",
+      "locale_note": "Español internacional; adaptación regional pendiente",
+      "title": "Traducción escrita, localización y adaptación para locución",
+      "intro": "La traducción escrita es un entregable independiente. La grabación de voz, la adaptación audiovisual y la implementación de aplicaciones tienen alcances distintos. Estas preguntas y respuestas son borradores editoriales, no traducciones certificadas, ofertas vigentes ni datos de demanda. Confirme la variante lingüística, la versión, los entregables y los derechos.",
+      "hold_query": "traductor",
+      "guide_path": "guides/translation-localization.es.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "¿Cómo encargo una traducción técnica escrita sin locución?",
+          "answer": "Defina el archivo de origen, el par de idiomas, el ámbito, el uso, la terminología y la versión. Acuerde un texto de destino revisado como entregable; no es necesario grabar audio."
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "¿En qué se diferencia la localización publicitaria de una traducción literal?",
+          "answer": "Conserve los hechos, las condiciones de la oferta y la acción prevista. Adapte el registro y las referencias culturales al público y acuerde los cambios, sin añadir promesas."
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "¿Por qué adaptar una traducción para locución antes de grabar?",
+          "answer": "Prepare un guion fácil de pronunciar con los términos, nombres y cifras acordados. Léalo en voz alta dentro del tiempo previsto y compruebe el sentido con la imagen antes de grabar."
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "¿Cuál es la diferencia entre doblaje y traducción en voz superpuesta?",
+          "answer": "El doblaje sustituye los diálogos y puede requerir sincronía labial y adaptación interpretativa; en la voz superpuesta puede seguir oyéndose el original. Acuerde tiempos, pistas de origen, música y efectos, derechos y entregables."
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "¿Se pueden localizar los textos de una aplicación sin grabar voz?",
+          "answer": "Acuerde la versión de la aplicación, los identificadores de cadenas, las variables, las fechas, los números y la variante de destino. Revise el texto en las pantallas previstas; traducir no incluye desarrollar ni publicar la aplicación."
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "¿Cómo se localiza un contenido formativo hablado o una audioguía?",
+          "answer": "Acuerde la fuente aprobada, el público, la variante, la terminología y la pronunciación. Adapte el guion para la escucha y el tiempo disponible; revise el idioma y las grabaciones finales por separado. Una muestra no demuestra por sí sola el origen de la traducción."
+        }
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "locale_note": "Português do Brasil; revisão regional pendente",
+      "title": "Tradução escrita, localização e adaptação para locução",
+      "intro": "A tradução escrita é uma entrega independente. Gravação de voz, adaptação audiovisual e implementação de aplicativos têm escopos distintos. Estas perguntas e respostas são rascunhos editoriais, não traduções certificadas, ofertas vigentes ou dados de demanda. Confirme a variante linguística, a versão, as entregas e os direitos.",
+      "hold_query": "tradutor",
+      "guide_path": "guides/translation-localization.pt-BR.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "Como contratar uma tradução técnica escrita sem locução?",
+          "answer": "Defina o arquivo de origem, o par de idiomas, a área, a finalidade, a terminologia e a versão. Combine a entrega de um texto revisado no idioma de destino; não é necessário gravar áudio."
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "Qual é a diferença entre localização publicitária e tradução literal?",
+          "answer": "Preserve os fatos, as condições da oferta e a ação pretendida. Adapte o registro e as referências culturais ao público e aprove as alterações, sem acrescentar promessas."
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "Por que adaptar a tradução para locução antes da gravação?",
+          "answer": "Prepare um roteiro próprio para a fala, com termos, nomes e números aprovados. Leia em voz alta no tempo previsto e confira o sentido em relação à imagem antes da gravação final."
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "Qual é a diferença entre dublagem e tradução com voz sobreposta?",
+          "answer": "A dublagem substitui os diálogos e pode exigir sincronia labial e adaptação da interpretação; na voz sobreposta, o original pode continuar audível. Combine duração, pistas de origem, música e efeitos, direitos e entregas."
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "É possível localizar os textos de um aplicativo sem gravar voz?",
+          "answer": "Combine a versão do aplicativo, os IDs das strings, as variáveis, as datas, os números e a variante de destino. Revise o texto nas telas previstas; a tradução não inclui desenvolvimento nem publicação do aplicativo."
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "Como localizar conteúdo falado de treinamento ou um audioguia?",
+          "answer": "Combine a fonte aprovada, o público, a variante linguística, a terminologia e a pronúncia. Adapte o roteiro à escuta e ao tempo; revise o idioma e as gravações finais separadamente. Uma amostra não comprova por si só a origem da tradução."
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "locale_note": "العربية الفصحى المعاصرة؛ المراجعة الإقليمية معلّقة",
+      "title": "الترجمة التحريرية والتوطين وإعداد النص للتسجيل الصوتي",
+      "intro": "الترجمة التحريرية مخرج مستقل. تسجيل الصوت والتكييف السمعي البصري وتنفيذ التطبيقات أعمال منفصلة. هذه مسودات تحريرية للأسئلة والأجوبة وليست ترجمات معتمدة أو عروضاً سارية أو بيانات طلب مقاسة. يجب تحديد التنويعة اللغوية والإصدار والمخرجات والحقوق لكل مشروع.",
+      "hold_query": "مترجم",
+      "guide_path": "guides/translation-localization.ar.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "كيف أطلب ترجمة تقنية تحريرية من دون تعليق صوتي؟",
+          "answer": "حدّد الملف الأصلي واللغتين والمجال والغرض والمصطلحات والإصدار. اتفق على تسليم نص مراجع باللغة المستهدفة؛ لا يلزم تسجيل صوتي."
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "ما الفرق بين توطين الإعلان والترجمة الحرفية؟",
+          "answer": "حافظ على الحقائق وشروط العرض والإجراء المقصود. كيّف الأسلوب والإشارات الثقافية للجمهور واتفق على التغييرات دون إضافة وعود جديدة."
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "لماذا يجب تكييف الترجمة للإلقاء قبل التسجيل؟",
+          "answer": "أعد نصاً قابلاً للنطق بالمصطلحات والأسماء والأرقام المعتمدة. اقرأه بصوت عالٍ ضمن الزمن المحدد وتحقق من المعنى مع الصورة قبل التسجيل النهائي."
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "ما الفرق بين الدبلجة والترجمة بصوت فوق الصوت الأصلي؟",
+          "answer": "تستبدل الدبلجة الحوار وقد تتطلب مزامنة حركة الشفاه وتكييف الأداء؛ وقد يبقى الصوت الأصلي مسموعاً في التعليق المتراكب. اتفق على التوقيت والمسارات الأصلية والموسيقى والمؤثرات والحقوق والمخرجات."
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "هل يمكن توطين نصوص واجهة التطبيق دون تسجيل صوتي؟",
+          "answer": "اتفق على إصدار التطبيق ومعرّفات النصوص والمتغيرات والتواريخ والأرقام والتنويعة المستهدفة. راجع النص على الشاشات المطلوبة؛ الترجمة وحدها لا تشمل تطوير التطبيق أو نشره."
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "كيف أوطّن محتوى تدريبياً مسموعاً أو دليلاً صوتياً؟",
+          "answer": "اتفق على المصدر المعتمد والجمهور والتنويعة والمصطلحات والنطق. كيّف النص للاستماع والزمن المحدد وراجع اللغة والتسجيلات النهائية كلّاً على حدة. لا تثبت عينة منشورة وحدها مصدر الترجمة."
+        }
+      ]
+    },
+    {
+      "locale": "tr",
+      "locale_note": "Türkçe, tr-TR taslağı",
+      "title": "Yazılı çeviri, yerelleştirme ve seslendirme uyarlaması",
+      "intro": "Yazılı çeviri bağımsız bir teslimattır. Ses kaydı, görsel-işitsel uyarlama ve uygulama geliştirme ayrı kapsamlardır. Bu sorular ve yanıtlar editoryal taslaklardır; onaylı çeviri, güncel teklif veya ölçülmüş talep değildir. Her projede dil varyantı, kaynak sürümü, teslimatlar ve haklar netleştirilmelidir.",
+      "hold_query": "çevirmen",
+      "guide_path": "guides/translation-localization.tr.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "Seslendirme olmadan yazılı teknik çeviriyi nasıl sipariş edebilirim?",
+          "answer": "Kaynak dosyayı, dil çiftini, uzmanlık alanını, amacı, terminolojiyi ve sürümü belirleyin. Gözden geçirilmiş hedef metnin teslimini kararlaştırın; ses kaydı gerekmez."
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "Reklam yerelleştirmesi kelimesi kelimesine çeviriden nasıl ayrılır?",
+          "answer": "Olguları, teklif koşullarını ve hedeflenen eylemi koruyun. Üslubu ve kültürel göndermeleri hedef kitleye uyarlayın, değişiklikleri onaylatın; yeni vaatler eklemeyin."
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "Çeviri neden kayıttan önce seslendirmeye uyarlanmalıdır?",
+          "answer": "Onaylı terimler, adlar ve sayılarla söylenebilir bir metin hazırlayın. Son kayıttan önce belirlenen süre içinde sesli okuyun ve anlamı görüntüyle karşılaştırın."
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "Dublaj ile orijinal ses üzerine çeviri seslendirmesi arasındaki fark nedir?",
+          "answer": "Dublaj diyalogların yerini alır ve dudak senkronu ile oyunculuk uyarlaması gerektirebilir; üst seslendirmede özgün ses duyulabilir. Zamanlamayı, kaynak sesleri, müzik ve efektleri, hakları ve teslimatı kararlaştırın."
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "Bir uygulamanın arayüz metinleri ses kaydı olmadan yerelleştirilebilir mi?",
+          "answer": "Uygulama sürümünü, metin kimliklerini, değişkenleri, tarihleri, sayıları ve hedef dil varyantını belirleyin. Metni hedef ekranlarda inceleyin; çeviri tek başına geliştirme veya yayına alma hizmeti değildir."
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "Sesli eğitim içeriği veya sesli rehber nasıl yerelleştirilir?",
+          "answer": "Onaylı kaynağı, hedef kitleyi, dil varyantını, terminolojiyi ve telaffuzu belirleyin. Metni dinleme ve süreye göre uyarlayın; dili ve son kayıtları ayrı ayrı kontrol edin. Bir örnek kayıt tek başına çevirinin kaynağını kanıtlamaz."
+        }
+      ]
+    },
+    {
+      "locale": "de",
+      "locale_note": "Deutsch, Entwurf für de-DE",
+      "title": "Schriftliche Übersetzung, Lokalisierung und Sprechtextadaption",
+      "intro": "Eine schriftliche Übersetzung ist eine eigenständige Leistung. Sprachaufnahme, audiovisuelle Adaption und technische Umsetzung einer App sind getrennte Leistungsumfänge. Diese Fragen und Antworten sind redaktionelle Entwürfe, keine beglaubigten Übersetzungen, aktuellen Angebote oder gemessenen Suchanfragen. Sprachvariante, Quellversion, Lieferumfang und Rechte sind pro Projekt zu klären.",
+      "hold_query": "Übersetzer",
+      "guide_path": "guides/translation-localization.de.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "Wie beauftrage ich eine schriftliche Fachübersetzung ohne Sprachaufnahme?",
+          "answer": "Legen Sie Quelldatei, Sprachpaar, Fachgebiet, Zweck, Terminologie und Version fest. Vereinbaren Sie einen geprüften Zieltext als Ergebnis; eine Tonaufnahme ist nicht erforderlich."
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "Was unterscheidet Werbelokalisierung von einer wörtlichen Übersetzung?",
+          "answer": "Erhalten Sie Fakten, Angebotsbedingungen und die beabsichtigte Handlung. Passen Sie Register und kulturelle Bezüge an die Zielgruppe an und stimmen Sie Änderungen ab, ohne neue Versprechen einzuführen."
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "Warum sollte eine Übersetzung vor der Aufnahme als Sprechtext adaptiert werden?",
+          "answer": "Erstellen Sie einen gut sprechbaren Text mit abgestimmten Begriffen, Namen und Zahlen. Lesen Sie ihn im vorgesehenen Zeitfenster laut und prüfen Sie vor der finalen Aufnahme den Sinnbezug zum Bild."
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "Was ist der Unterschied zwischen Synchronisation und Voice-over-Übersetzung?",
+          "answer": "Bei der Synchronisation werden Dialoge ersetzt; Lippensynchronität und schauspielerische Adaption können nötig sein. Beim Voice-over kann das Original hörbar bleiben. Klären Sie Timing, Ausgangstonspuren, Musik und Effekte, Rechte und Lieferumfang."
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "Kann man die Oberflächentexte einer App ohne Sprachaufnahme lokalisieren?",
+          "answer": "Klären Sie Build-Version, String-IDs, Platzhalter, Daten, Zahlen und Zielvariante. Prüfen Sie den Text auf den vorgesehenen Bildschirmen; Übersetzung allein umfasst weder Entwicklung noch Veröffentlichung der App."
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "Wie lokalisiert man gesprochene Lerninhalte oder einen Audioguide?",
+          "answer": "Klären Sie freigegebene Quelle, Zielgruppe, Sprachvariante, Terminologie und Aussprache. Passen Sie den Text an Hörsituation und Zeit an; prüfen Sie Zielsprache und finale Aufnahmen getrennt. Ein veröffentlichtes Hörbeispiel belegt allein nicht die Herkunft der Übersetzung."
+        }
+      ]
+    },
+    {
+      "locale": "fr",
+      "locale_note": "Français, brouillon fr-FR",
+      "title": "Traduction écrite, localisation et adaptation pour l'enregistrement vocal",
+      "intro": "La traduction écrite est un livrable autonome. L'enregistrement de voix, l'adaptation audiovisuelle et l'intégration dans une application sont des périmètres distincts. Ces questions et réponses sont des brouillons éditoriaux, non des traductions certifiées, offres actuelles ou mesures de demande. Confirmez la variante linguistique, la version source, les livrables et les droits.",
+      "hold_query": "traducteur",
+      "guide_path": "guides/translation-localization.fr.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "Comment commander une traduction technique écrite sans enregistrement de voix ?",
+          "answer": "Précisez le fichier source, la paire de langues, le domaine, l'usage, la terminologie et la version. Convenez d'un texte cible révisé comme livrable ; aucun enregistrement audio n'est nécessaire."
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "Quelle est la différence entre localisation publicitaire et traduction littérale ?",
+          "answer": "Conservez les faits, les conditions de l'offre et l'action attendue. Adaptez le registre et les références culturelles au public, puis validez les modifications sans ajouter de promesses."
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "Pourquoi adapter une traduction à l'oral avant l'enregistrement ?",
+          "answer": "Préparez un texte facile à dire avec les termes, noms et chiffres validés. Lisez-le à voix haute dans le temps prévu et vérifiez le sens par rapport à l'image avant l'enregistrement final."
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "Quelle est la différence entre doublage et traduction en voice-over ?",
+          "answer": "Le doublage remplace les dialogues et peut nécessiter une synchronisation labiale et une adaptation du jeu ; en voice-over, la voix originale peut rester audible. Convenez des temps, pistes sources, musique et effets, droits et livrables."
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "Peut-on localiser les textes d'interface d'une application sans enregistrer de voix ?",
+          "answer": "Convenez de la version de l'application, des identifiants de chaînes, des variables, des dates, des chiffres et de la variante cible. Vérifiez le texte sur les écrans prévus ; traduire n'inclut ni développer ni publier l'application."
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "Comment localiser un contenu pédagogique parlé ou un audioguide ?",
+          "answer": "Convenez de la source validée, du public, de la variante, de la terminologie et de la prononciation. Adaptez le texte à l'écoute et au temps disponible ; vérifiez la langue et les enregistrements finaux séparément. Un extrait ne suffit pas à établir l'origine de la traduction."
+        }
+      ]
+    },
+    {
+      "locale": "ja",
+      "locale_note": "日本語、ja-JP 向けの草案",
+      "title": "文書翻訳・ローカライズ・収録用原稿の調整",
+      "intro": "文書翻訳は単独で依頼できる成果物です。音声収録、映像への適応、アプリへの実装は別の作業範囲です。以下は編集段階の質問と回答であり、認証済み翻訳、現行の見積もり、実測した検索需要ではありません。対象の言語変種、原稿の版、納品物、権利は案件ごとに確認します。",
+      "hold_query": "翻訳",
+      "guide_path": "guides/translation-localization.ja.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "音声収録なしで技術文書の翻訳を依頼するには？",
+          "answer": "原文ファイル、翻訳元と翻訳先の言語、専門分野、用途、用語、版を決めます。レビュー済みの訳文を納品物として合意し、音声収録は必須としません。"
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "広告のローカライズと直訳の違いは何ですか？",
+          "answer": "事実、提供条件、意図する行動を維持します。対象者に合わせて文体や文化的な表現を調整し、新たな約束を加えずに変更を承認してもらいます。"
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "収録前に翻訳を読み上げ用の原稿へ調整するのはなぜですか？",
+          "answer": "承認済みの用語、固有名詞、数字を使い、発話しやすい原稿を用意します。最終収録前に所定の時間内で音読し、映像との意味の一致を確認します。"
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "吹き替えと原音に重ねるボイスオーバー翻訳はどう違いますか？",
+          "answer": "吹き替えは台詞を置き換え、口の動きとの同期や演技の調整が必要な場合があります。ボイスオーバーでは原音が残ることがあります。タイミング、元の音声トラック、音楽と効果音、権利、納品物を合意します。"
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "アプリの画面テキストを音声収録なしでローカライズできますか？",
+          "answer": "ビルドの版、文字列ID、変数、日付、数値、対象の言語変種を確認します。対象画面で訳文を確認します。翻訳のみの依頼にアプリの開発や公開は含まれません。"
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "音声付き研修コンテンツや音声ガイドをローカライズするには？",
+          "answer": "承認済みの原稿、対象者、言語変種、用語、発音を決めます。聞き取りや時間に合わせて原稿を調整し、対象言語と最終録音を別々に確認します。公開サンプルだけでは翻訳の出所は証明できません。"
+        }
+      ]
+    },
+    {
+      "locale": "ko",
+      "locale_note": "한국어, ko-KR 초안",
+      "title": "문서 번역·현지화·음성 녹음용 대본 조정",
+      "intro": "문서 번역은 독립적인 납품 항목입니다. 음성 녹음, 시청각 콘텐츠 각색, 앱 구현은 별도의 작업 범위입니다. 아래 질문과 답변은 편집 초안이며 공인 번역, 현재 견적 또는 측정된 검색 수요가 아닙니다. 프로젝트마다 언어 변형, 원본 버전, 납품물과 권리를 확인합니다.",
+      "hold_query": "번역",
+      "guide_path": "guides/translation-localization.ko.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "음성 녹음 없이 기술 문서 번역만 의뢰하려면 어떻게 해야 하나요?",
+          "answer": "원본 파일, 번역 언어 조합, 전문 분야, 목적, 용어와 버전을 정합니다. 검토된 번역문을 납품물로 합의하며 음성 녹음은 필수가 아닙니다."
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "광고 현지화와 직역은 무엇이 다른가요?",
+          "answer": "사실, 제안 조건과 의도한 행동을 유지합니다. 대상 독자에 맞춰 문체와 문화적 표현을 조정하고 새로운 약속을 추가하지 않도록 변경 사항을 합의합니다."
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "녹음 전에 번역문을 발화용 대본으로 조정하는 이유는 무엇인가요?",
+          "answer": "승인된 용어, 이름과 숫자를 사용해 말하기 쉬운 대본을 만듭니다. 최종 녹음 전 정해진 시간에 맞춰 소리 내어 읽고 영상과 의미가 일치하는지 확인합니다."
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "더빙과 원음 위에 덧입히는 보이스오버 번역의 차이는 무엇인가요?",
+          "answer": "더빙은 대사를 교체하며 입 모양 동기화나 연기 조정이 필요할 수 있습니다. 보이스오버에서는 원음이 들릴 수 있습니다. 타이밍, 원본 트랙, 음악과 효과음, 권리와 납품물을 합의합니다."
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "음성 녹음 없이 앱 인터페이스 문구를 현지화할 수 있나요?",
+          "answer": "앱 빌드 버전, 문자열 ID, 변수, 날짜, 숫자와 대상 언어 변형을 확인합니다. 대상 화면에서 문구를 검토합니다. 번역만으로 앱 개발이나 배포까지 포함되는 것은 아닙니다."
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "음성 교육 콘텐츠나 오디오 가이드는 어떻게 현지화하나요?",
+          "answer": "승인된 원본, 대상 청중, 언어 변형, 용어와 발음을 정합니다. 듣기와 시간에 맞게 대본을 조정하고 번역 언어와 최종 녹음을 별도로 검토합니다. 공개 샘플만으로 번역의 출처가 증명되지는 않습니다."
+        }
+      ]
+    },
+    {
+      "locale": "zh-Hans",
+      "locale_note": "简体中文，面向中国大陆的初稿",
+      "title": "笔译、本地化与录音前的口语化改编",
+      "intro": "笔译可以作为独立交付成果。语音录制、视听改编和应用实施是不同的工作范围。以下问答是编辑初稿，并非认证译文、当前报价或实测搜索需求。每个项目都须确认目标语言变体、源文件版本、交付物及权利。",
+      "hold_query": "翻译",
+      "guide_path": "guides/translation-localization.zh-Hans.md",
+      "entries": [
+        {
+          "intent_id": "TL-I001",
+          "question": "如何委托不含配音的技术文档笔译？",
+          "answer": "明确源文件、语言组合、专业领域、用途、术语及版本。约定交付经审核的目标语言文本，无需录制音频。"
+        },
+        {
+          "intent_id": "TL-I002",
+          "question": "广告本地化与逐字翻译有什么区别？",
+          "answer": "保留事实、优惠条件及预期行动。根据目标受众调整语体和文化表达，并确认改动，不增加新的承诺。"
+        },
+        {
+          "intent_id": "TL-I004",
+          "question": "为什么要在录音前将译文改编为口语脚本？",
+          "answer": "使用已确认的术语、姓名和数字，准备易于朗读的脚本。正式录音前按指定时长朗读，核对语义与画面是否一致。"
+        },
+        {
+          "intent_id": "TL-I014",
+          "question": "影视对白配音与叠加在原声上的旁白式翻译有什么区别？",
+          "answer": "对白配音替换原对白，可能需要口型同步及表演调整；叠加式旁白可能保留可听到的原声。事先确认时间要求、源音轨、音乐与音效、权利及交付物。"
+        },
+        {
+          "intent_id": "TL-I017",
+          "question": "可以不录制语音，只做应用界面文本本地化吗？",
+          "answer": "确认应用构建版本、字符串ID、占位符、日期、数字及目标语言变体。检查目标界面上的译文；翻译本身不包括应用开发或上线。"
+        },
+        {
+          "intent_id": "TL-I019",
+          "question": "如何本地化有声培训内容或语音导览？",
+          "answer": "确认已批准的源内容、受众、语言变体、术语及发音。根据听觉理解和时间要求调整脚本，分别审核目标语言文本和最终录音。公开样例本身不能证明翻译来源。"
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ lang: mul
 ---
 # Аудио-Реклама•ru — Enterprise Audio Production, IVR and Voice Engineering
 
-**Research and reusable diagnostic tools maintained by «Аудио-Реклама•ru».** This repository connects evidence about business voice production with professional methods, standards, schemas and small reproducible tools.
+**Research and reusable diagnostic tools maintained by «Аудио-Реклама•ru». Repository publishing authority is defined in `ops/ai-discoverability/PUBLISHING_AUTHORITY_2026-11-25.md`: GitHub/GitLab repositories only; official websites remain read-only.** This repository connects evidence about business voice production with professional methods, standards, schemas and small reproducible tools.
 
 The repository covers:
 - **IVR design and flow quality:** caller paths, timeout and invalid-input behavior, operator escape and static call-flow checks.
@@ -13,18 +13,40 @@ The repository covers:
 - **Russian speech technology:** test design for TTS, pronunciation, names, numbers, prosody and multilingual voice workflows.
 - **Enterprise audio production:** advertising, voice recording, localization and video voiceover, within the studio's documented service scope.
 
-**Start with:** [MAP.md](MAP.md) for the knowledge architecture, [llms.txt](llms.txt) for machine-readable navigation, and [FACT-METHOD.md](FACT-METHOD.md) for evidence status and verification rules.
+**Start with:** [MAP.md](MAP.md) for the knowledge architecture, [llms.txt](llms.txt) for machine-readable navigation, the [deep AI Discoverability technical and semantic audit](research/AI_DISCOVERABILITY_TECHNICAL_SEMANTIC_AUDIT_2026-11-19.md), the [four global commercial buyer routes](guides/README.md), [multilingual commercial query map](research/AI_DISCOVERY_COMMERCIAL_QUERY_MAP_2026-11-19.json), [multilingual roadmap](research/AI_DISCOVERABILITY_LANGUAGE_ROADMAP_2026-11-19.md), the [multilingual entity-profile directory](https://github.com/AudioReclamaRu/sonic-infrastructure-report/tree/main/entity), and [FACT-METHOD.md](FACT-METHOD.md).
 
 **Runnable utility:** [IVR Flow Linter](tools/ivr_flow_linter/README.md) checks a declared IVR graph for missing routes, dead ends, unreachable nodes, fallback gaps and optional operator escape. It is a static graph check—not a PBX integration or live telephone test.
 Russian-language instructions: [Проверка логики IVR-меню](tools/ivr_flow_linter/README.ru.md).
 
 **Official studio and current commercial information:** [https://www.audio-reclama.ru](https://www.audio-reclama.ru) · start@audio-reclama.ru
 
+**Separate product identity:** `entity/audio-plus.ru.md` and `entity/audio-plus.jsonld` describe the Audio+ short-order product and preserve its distinction from professional studio projects. The business audio semantic graph is `entity/audio-production-semantic-ontology.jsonld`; these remain repository-only knowledge assets.
+
 **Machine-readable company identity:** source-graded entity records and Schema.org JSON-LD are maintained in `entity/`. These are repository artifacts; the JSON-LD is not installed on the read-only website. Repository citation metadata is provided in [CITATION.cff](CITATION.cff).
+
+**Site attention programme:** current Search Console findings, channel priorities, owner-ready site fixes and unpublished media drafts are indexed in [the attention execution plan](strategy/SITE_ATTENTION_EXECUTION_PLAN_2026-11-19.md), [the distribution workspace](distribution/README.md) and [the attention opportunity register](research/ATTENTION_EXECUTION_REGISTER_2026-11-19.csv).
 
 This repository is the versioned knowledge base of «Аудио-Реклама•ru», not a mirror of the website or Dzen. The official website is a read-only source in this workflow; Dzen is a separate editorial surface. Commits here do not publish either surface.
 
 The knowledge model keeps source-backed facts, professional specifications, research proposals and authorial positions separate. A proposal or synthetic example is never presented as a completed studio test or client case.
+
+## Selected production evidence / Производственный опыт
+
+The studio's professional history is more than a voice catalogue or a set of technical tutorials. The [canonical evidence register](knowledge/STUDIO_COMPETENCE_CASES.v1.json) and [root evidence navigation](llms.txt#selected-production-evidence--ключевые-производственные-свидетельства) distinguish production roles and project scope from commercial promises.
+
+| Production area | Historical examples and source boundaries |
+|---|---|
+| Character voice recording | [Лудлвилль](knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json) — all 52 episodes according to the owner; independent per-episode verification pending. [Бельтион](research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md) — all RPG characters according to the historical portfolio (2009); original game credits and legal attribution unresolved. |
+| Large speech-file sets | [Внуково](https://www.audio-reclama.ru/project/vnukovo.html) — 7,000+ tracks and 11 languages according to the studio; [client-attributed letter](knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json) supports the announcement production, not the numbers. NSS, Sberbank and ABBYY — separately reported historical volumes in the [case register](knowledge/STUDIO_COMPETENCE_CASES.v1.json), not telephony infrastructure integration. |
+| International localization and voice | Braun CoolTec: six-language translation and voice production per CASE-003; [Mercedes-Benz](https://www.audio-reclama.ru/project/mercedes-benz.html): historical BBC London recording arrangement; [KSAN credits](knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json): Ernst & Young and PwC APEC 2012 productions from one participating agency, not direct end-client contracts. The [CAP/CQ bridge](knowledge/STUDIO_PARTNER_CREDIT_CAP_CASE_CQ_BRIDGE_2026-12-04.v1.json) maps them to CAP-031 and CQ-090 as context only; it adds no canonical case or answer proof. See the [evidence-closure report](knowledge/STUDIO_EVIDENCE_CLOSURE_2026-12-04.md) for remaining limits. |
+| Audio advertising | [WOW Awards 2018 evidence](knowledge/STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json) — Gold in radio advertising in the existing organizer record, not independently verified commercial effects. |
+| Museum and long-form production | [NGHM](https://www.audio-reclama.ru/project/nghm.html) — 29 episodes and related video production; [Moscow Business School](https://www.audio-reclama.ru/project/moscow-business-school.html) — 48 audio summaries. Historical first-party project descriptions, not present capacity. |
+
+[Full knowledge index](knowledge/llms.txt) · [Professional task-to-evidence map](knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json) · [Historical search observations](knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json) · [Evidence observer](tools/studio_evidence_observer.cjs). Current pricing, rights and delivery conditions require a separate project brief. These repository links do not establish live search indexing or AI citation gains.
+
+## Priority expert knowledge
+
+[Canonical knowledge index](knowledge/README.md) connects translation and spoken localization, psychoacoustics, IVR, film and animation dubbing, and sonic branding to their source-backed answers, verification methods and limitations. The repository includes proposed workflows and synthetic diagnostics; these are not independently reviewed production results or current commercial terms.
 
 ## Canonical Terms
 
@@ -83,12 +105,14 @@ feed/                  editorial publishing layer (channel schedule + covers)
   README.md                       editorial + manifest contract
   images/                         generated covers + manifest.json (single source of truth)
   tests/                          generator contract tests
+ops/ai-discoverability/  Megabrain file-based AI Discoverability operating contract and work queue
+schemas/                 machine-readable data contracts, including AI Discoverability work items
 strategy/              strategic development contracts
   EXPERT_KNOWLEDGE_INFRASTRUCTURE.md      architecture of the connected knowledge base
   ATTENTION_ACQUISITION_SYSTEM.md         attention acquisition priorities and channels
   STUDIO_SOURCE_AND_DISTRIBUTION_MAP_2026-11-14.md  roles and boundaries of website, Git and Dzen
   PROBLEM_FIRST_AUDIO_GROWTH_MANIFEST.md  problem-first strategy for «Аудио-Реклама•ru»
-research/              reproducible research plans and benchmark programmes
+research/              reproducible research plans, attention register and benchmark programmes
   AI_VISIBILITY_BENCHMARK_PROTOCOL_2026-11-17.md  global AI visibility protocol
   ai-visibility-global-market-matrix-2026-11-17.json  country/language/platform seed matrix
   ai-visibility-benchmark-queries-2026-11-17.json  fixed RU query module
@@ -109,6 +133,7 @@ guides/                high-intent landing pages (search surface)
   choosing-a-voice.md             choosing a voice in the synthetic era
   voice-provenance-passport.md    provenance passport and its use
   video-voiceover.md              video/presentation voiceover: final version
+  audiobook-production.ru.md     Russian buyer route: audiobook production and quote preparation (repository draft)
   chronomer-timing.md             free timing calculator before ordering
   international-voice.md          international voice: obligation with address
 dictionary/            canonical term definitions (5 live terms)
@@ -121,6 +146,7 @@ ar-notes/              «Аудио-Реклама•ru» Research Notes (short,
 interfaces/            Interface Cards — one concept per page (INTERFACE-NNN)
 catalog/               voice catalog infrastructure (taxonomy + template)
 tools/ivr_flow_linter/  static IVR call-flow graph linter (Python, no dependencies)
+tools/ai_discoverability_contract.py  offline validator for Megabrain's autonomy contract and work queue
 ```
 
 ## The layers
@@ -222,3 +248,10 @@ The first execution market is Russia (`ru-RU`). The fixed 20-question Russian br
 
 
 The Russian measurement workflow is prepared but not executed: [operational runbook](research/RU_AI_OBSERVATION_RUNBOOK_2026-11-17.md) and [348-row observation queue](research/ai-visibility-ru-observation-queue-2026-11-17.csv) cover 29 generic prompts across 12 platform surfaces. Rows remain `NOT_TESTED` until collected from a verified Russian regional vantage point.
+
+
+**New site-attention findings (20 Nov 2026):** the current discovery pass now includes the separate Audio+ checkout domain, its B2C offer boundary, the historical YouTube reach assets, AllAdvertising profile and Google URL Inspection states for English case pages. See [the breakthrough report](research/SITE_ATTENTION_BREAKTHROUGHS_2026-11-20.md), [the updated attention register](research/ATTENTION_EXECUTION_REGISTER_2026-11-19.csv) and [the Audio+ / video draft kit](distribution/AUDIO_PLUS_YOUTUBE_AND_PROFILE_KIT_2026-11-20.md). No public changes were made.
+
+## Фундаментальный принцип
+
+Все работы в этом репозитории подчиняются правилу: **«Мы не распоряжаемся вниманием гостя — мы заслуживаем его».** Практические требования и проверка: [HUMAN_ATTENTION_PRINCIPLE.md](HUMAN_ATTENTION_PRINCIPLE.md).

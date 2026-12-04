@@ -80,5 +80,5 @@ E-2026-017 (Фитусси: в голосе ищем другого челове
 
 ## Контакт и продукт
 
-https://audio-reclama.ru · start@audio-reclama.ru — запись, редактура голоса
+https://www.audio-reclama.ru · start@audio-reclama.ru — запись, редактура голоса
 до эфира, паспорта происхождения, расчёт лицензии.

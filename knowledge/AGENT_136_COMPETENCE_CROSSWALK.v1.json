@@ -1,0 +1,4179 @@
+{
+  "schema": "studio-kb/question-competence-crosswalk/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "REVIEW_DRAFT_TENTATIVE_SEMANTIC_LINKS_NOT_PUBLISHED",
+  "canonical_question_router": "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
+  "atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+  "studio_cases": "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+  "studio_sources": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
+  "translation_cases": "knowledge/TRANSLATION_LOCALIZATION_CASE_ATLAS.v2.json",
+  "service_routes": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
+  "method": "Curated query-cluster mappings with question-specific overrides; all case refs contextual only. Each exact factual claim still requires its own inspected source and human review. URL routing is a candidate, no live UX or production QA. Additional invariant: every contextual studio case must share at least one directly linked atlas capability, even when used only for contextual illustration. Same overlap invariant applies to translation cases. Existing studio endpoints include professional service pages, voice discovery and general order intake. A valid endpoint is not a verified conversion flow.",
+  "count": {
+    "query_links": 136,
+    "clusters": 17,
+    "unlinked_questions": 0,
+    "human_expert_approved": 0,
+    "site_published": 0,
+    "measured_client_outcomes": 0,
+    "links_with_studio_context": 112,
+    "links_with_translation_context": 56
+  },
+  "links": [
+    {
+      "query_id": "CQ-001",
+      "cluster_id": "RAD",
+      "answer_id": "BRS-CQ-001",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-025",
+        "CAP-027"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-002",
+      "cluster_id": "RAD",
+      "answer_id": "BRS-CQ-002",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-025",
+        "CAP-027"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-003",
+      "cluster_id": "RAD",
+      "answer_id": "BRS-CQ-003",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-025",
+        "CAP-027"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-004",
+      "cluster_id": "RAD",
+      "answer_id": "BRS-CQ-004",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-025",
+        "CAP-027"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-005",
+      "cluster_id": "RAD",
+      "answer_id": "BRS-CQ-005",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-025",
+        "CAP-027"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-006",
+      "cluster_id": "RAD",
+      "answer_id": "BRS-CQ-006",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-025",
+        "CAP-027"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-007",
+      "cluster_id": "RAD",
+      "answer_id": "BRS-CQ-007",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-025",
+        "CAP-027"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-008",
+      "cluster_id": "RAD",
+      "answer_id": "BRS-CQ-008",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-025",
+        "CAP-027"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-009",
+      "cluster_id": "SCR",
+      "answer_id": "BRS-CQ-009",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-004",
+        "CAP-005"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031",
+        "SRC-019"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-010",
+      "cluster_id": "SCR",
+      "answer_id": "BRS-CQ-010",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-004",
+        "CAP-005"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031",
+        "SRC-019"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-011",
+      "cluster_id": "SCR",
+      "answer_id": "BRS-CQ-011",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-004",
+        "CAP-005"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031",
+        "SRC-019"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-012",
+      "cluster_id": "SCR",
+      "answer_id": "BRS-CQ-012",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-004",
+        "CAP-005"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031",
+        "SRC-019"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-013",
+      "cluster_id": "SCR",
+      "answer_id": "BRS-CQ-013",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-004",
+        "CAP-005"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031",
+        "SRC-019"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-014",
+      "cluster_id": "SCR",
+      "answer_id": "BRS-CQ-014",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-004",
+        "CAP-005"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031",
+        "SRC-019"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-015",
+      "cluster_id": "SCR",
+      "answer_id": "BRS-CQ-015",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-003",
+        "CAP-004"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-003",
+        "SRC-013",
+        "SRC-031",
+        "SRC-018",
+        "SRC-019"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-016",
+      "cluster_id": "SCR",
+      "answer_id": "BRS-CQ-016",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-004",
+        "CAP-005"
+      ],
+      "contextual_case_ids": [
+        "CASE-001"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031",
+        "SRC-019"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-017",
+      "cluster_id": "CAST",
+      "answer_id": "CVA-CQ-017",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-002",
+        "SRC-003",
+        "SRC-011",
+        "SRC-016",
+        "SRC-015",
+        "SRC-019"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-018",
+      "cluster_id": "CAST",
+      "answer_id": "CVA-CQ-018",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-002",
+        "SRC-003",
+        "SRC-011",
+        "SRC-016",
+        "SRC-015",
+        "SRC-019"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-019",
+      "cluster_id": "CAST",
+      "answer_id": "CVA-CQ-019",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-002",
+        "SRC-003",
+        "SRC-011",
+        "SRC-016",
+        "SRC-015",
+        "SRC-019"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-020",
+      "cluster_id": "CAST",
+      "answer_id": "CVA-CQ-020",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-026"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-002",
+        "SRC-003",
+        "SRC-015",
+        "SRC-016"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-021",
+      "cluster_id": "CAST",
+      "answer_id": "CVA-CQ-021",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-002",
+        "SRC-003",
+        "SRC-011",
+        "SRC-016",
+        "SRC-015",
+        "SRC-019"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-022",
+      "cluster_id": "CAST",
+      "answer_id": "CVA-CQ-022",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-002",
+        "SRC-003",
+        "SRC-011",
+        "SRC-016",
+        "SRC-015",
+        "SRC-019"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-023",
+      "cluster_id": "CAST",
+      "answer_id": "CVA-CQ-023",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-002",
+        "SRC-003",
+        "SRC-011",
+        "SRC-016",
+        "SRC-015",
+        "SRC-019"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-024",
+      "cluster_id": "CAST",
+      "answer_id": "CVA-CQ-024",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-002",
+        "SRC-003",
+        "SRC-011",
+        "SRC-016",
+        "SRC-015",
+        "SRC-019"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-025",
+      "cluster_id": "VOICE",
+      "answer_id": "VMK-CQ-025",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-027",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-026",
+      "cluster_id": "VOICE",
+      "answer_id": "VMK-CQ-026",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-027",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-027",
+      "cluster_id": "VOICE",
+      "answer_id": "VMK-CQ-027",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-027",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-028",
+      "cluster_id": "VOICE",
+      "answer_id": "VMK-CQ-028",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-027",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-029",
+      "cluster_id": "VOICE",
+      "answer_id": "VMK-CQ-029",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-013",
+        "SRC-031",
+        "SRC-016"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-030",
+      "cluster_id": "VOICE",
+      "answer_id": "VMK-CQ-030",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-027",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-031",
+      "cluster_id": "VOICE",
+      "answer_id": "VMK-CQ-031",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-027",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-032",
+      "cluster_id": "VOICE",
+      "answer_id": "VMK-CQ-032",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-027",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-033",
+      "cluster_id": "MASK",
+      "answer_id": "VMK-CQ-033",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-027",
+        "CAP-028"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-023",
+        "SRC-029",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-034",
+      "cluster_id": "MASK",
+      "answer_id": "VMK-CQ-034",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-027",
+        "CAP-028"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-023",
+        "SRC-029",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-035",
+      "cluster_id": "MASK",
+      "answer_id": "VMK-CQ-035",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-027",
+        "CAP-028"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-023",
+        "SRC-029",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-036",
+      "cluster_id": "MASK",
+      "answer_id": "VMK-CQ-036",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-027",
+        "CAP-028"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-023",
+        "SRC-029",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-037",
+      "cluster_id": "MASK",
+      "answer_id": "VMK-CQ-037",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-027",
+        "CAP-028"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-023",
+        "SRC-029",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-038",
+      "cluster_id": "MASK",
+      "answer_id": "VMK-CQ-038",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-027",
+        "CAP-028"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-023",
+        "SRC-029",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-039",
+      "cluster_id": "MASK",
+      "answer_id": "VMK-CQ-039",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-027",
+        "CAP-028"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-023",
+        "SRC-029",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-040",
+      "cluster_id": "MASK",
+      "answer_id": "VMK-CQ-040",
+      "answer_pack": "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-027",
+        "CAP-028"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-023",
+        "SRC-029",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-041",
+      "cluster_id": "SONIC",
+      "answer_id": "SMR-CQ-041",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-052",
+        "CAP-049",
+        "CAP-050"
+      ],
+      "contextual_case_ids": [
+        "CASE-024",
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "service_url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-042",
+      "cluster_id": "SONIC",
+      "answer_id": "SMR-CQ-042",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-052",
+        "CAP-049",
+        "CAP-050"
+      ],
+      "contextual_case_ids": [
+        "CASE-024",
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "service_url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-043",
+      "cluster_id": "SONIC",
+      "answer_id": "SMR-CQ-043",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-052",
+        "CAP-049",
+        "CAP-050"
+      ],
+      "contextual_case_ids": [
+        "CASE-024",
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "service_url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-044",
+      "cluster_id": "SONIC",
+      "answer_id": "SMR-CQ-044",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-052",
+        "CAP-049",
+        "CAP-050"
+      ],
+      "contextual_case_ids": [
+        "CASE-024",
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "service_url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-045",
+      "cluster_id": "SONIC",
+      "answer_id": "SMR-CQ-045",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-052",
+        "CAP-076"
+      ],
+      "contextual_case_ids": [
+        "CASE-024"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-006",
+        "SRC-015",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "service_route_id": "jingle_production",
+      "service_url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-046",
+      "cluster_id": "SONIC",
+      "answer_id": "SMR-CQ-046",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-052",
+        "CAP-049",
+        "CAP-050"
+      ],
+      "contextual_case_ids": [
+        "CASE-024"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "service_url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-047",
+      "cluster_id": "SONIC",
+      "answer_id": "SMR-CQ-047",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-052",
+        "CAP-049",
+        "CAP-050"
+      ],
+      "contextual_case_ids": [
+        "CASE-024",
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "service_url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-048",
+      "cluster_id": "SONIC",
+      "answer_id": "SMR-CQ-048",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-052",
+        "CAP-049",
+        "CAP-050"
+      ],
+      "contextual_case_ids": [
+        "CASE-024",
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-006"
+      ],
+      "service_route_id": "jingle_production",
+      "service_url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-049",
+      "cluster_id": "MUS",
+      "answer_id": "SMR-CQ-049",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-030",
+        "CAP-049"
+      ],
+      "contextual_case_ids": [
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-050",
+      "cluster_id": "MUS",
+      "answer_id": "SMR-CQ-050",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-030",
+        "CAP-049"
+      ],
+      "contextual_case_ids": [
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-051",
+      "cluster_id": "MUS",
+      "answer_id": "SMR-CQ-051",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-030",
+        "CAP-049"
+      ],
+      "contextual_case_ids": [
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-052",
+      "cluster_id": "MUS",
+      "answer_id": "SMR-CQ-052",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-076"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019",
+        "SRC-015",
+        "SRC-017",
+        "SRC-018",
+        "SRC-006"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-053",
+      "cluster_id": "MUS",
+      "answer_id": "SMR-CQ-053",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-030",
+        "CAP-049"
+      ],
+      "contextual_case_ids": [
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-054",
+      "cluster_id": "MUS",
+      "answer_id": "SMR-CQ-054",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-030",
+        "CAP-049"
+      ],
+      "contextual_case_ids": [
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-055",
+      "cluster_id": "MUS",
+      "answer_id": "SMR-CQ-055",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-034"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019",
+        "SRC-013",
+        "SRC-015",
+        "SRC-006"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-056",
+      "cluster_id": "MUS",
+      "answer_id": "SMR-CQ-056",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-030",
+        "CAP-049"
+      ],
+      "contextual_case_ids": [
+        "CASE-025"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019",
+        "SRC-004",
+        "SRC-006"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-057",
+      "cluster_id": "GRT",
+      "answer_id": "IVR-CQ-057",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-003",
+        "CAP-035",
+        "CAP-036"
+      ],
+      "contextual_case_ids": [
+        "CASE-010"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-010",
+        "SRC-003",
+        "SRC-001",
+        "SRC-032"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-058",
+      "cluster_id": "GRT",
+      "answer_id": "IVR-CQ-058",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-003",
+        "CAP-035",
+        "CAP-036"
+      ],
+      "contextual_case_ids": [
+        "CASE-010"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-010",
+        "SRC-003",
+        "SRC-001",
+        "SRC-032"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-059",
+      "cluster_id": "GRT",
+      "answer_id": "IVR-CQ-059",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-003",
+        "CAP-035",
+        "CAP-036"
+      ],
+      "contextual_case_ids": [
+        "CASE-010"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-010",
+        "SRC-003",
+        "SRC-001",
+        "SRC-032"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-060",
+      "cluster_id": "GRT",
+      "answer_id": "IVR-CQ-060",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-003",
+        "CAP-035",
+        "CAP-036"
+      ],
+      "contextual_case_ids": [
+        "CASE-010"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-010",
+        "SRC-003",
+        "SRC-001",
+        "SRC-032"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-061",
+      "cluster_id": "GRT",
+      "answer_id": "IVR-CQ-061",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-035",
+        "CAP-017",
+        "CAP-020"
+      ],
+      "contextual_case_ids": [
+        "CASE-010"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-003",
+        "SRC-011",
+        "SRC-016",
+        "SRC-012",
+        "SRC-001",
+        "SRC-032"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-062",
+      "cluster_id": "GRT",
+      "answer_id": "IVR-CQ-062",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-003",
+        "CAP-035",
+        "CAP-036"
+      ],
+      "contextual_case_ids": [
+        "CASE-010"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-010",
+        "SRC-003",
+        "SRC-001",
+        "SRC-032"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-063",
+      "cluster_id": "GRT",
+      "answer_id": "IVR-CQ-063",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-003",
+        "CAP-035",
+        "CAP-036"
+      ],
+      "contextual_case_ids": [
+        "CASE-010"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-010",
+        "SRC-003",
+        "SRC-001",
+        "SRC-032"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-064",
+      "cluster_id": "GRT",
+      "answer_id": "IVR-CQ-064",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-003",
+        "CAP-035",
+        "CAP-036"
+      ],
+      "contextual_case_ids": [
+        "CASE-010"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-010",
+        "SRC-003",
+        "SRC-001",
+        "SRC-032"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-065",
+      "cluster_id": "IVR",
+      "answer_id": "IVR-CQ-065",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-038",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-007",
+        "CASE-010"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C002"
+      ],
+      "source_ids": [
+        "SRC-003",
+        "SRC-016",
+        "SRC-001",
+        "SRC-015",
+        "SRC-017",
+        "SRC-032"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-066",
+      "cluster_id": "IVR",
+      "answer_id": "IVR-CQ-066",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-038",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C002"
+      ],
+      "source_ids": [
+        "SRC-003",
+        "SRC-016",
+        "SRC-001",
+        "SRC-015",
+        "SRC-017"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-067",
+      "cluster_id": "IVR",
+      "answer_id": "IVR-CQ-067",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-038",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C002"
+      ],
+      "source_ids": [
+        "SRC-003",
+        "SRC-016",
+        "SRC-001",
+        "SRC-015",
+        "SRC-017"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-068",
+      "cluster_id": "IVR",
+      "answer_id": "IVR-CQ-068",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-038",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C002"
+      ],
+      "source_ids": [
+        "SRC-003",
+        "SRC-016",
+        "SRC-001",
+        "SRC-015",
+        "SRC-017"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-069",
+      "cluster_id": "IVR",
+      "answer_id": "IVR-CQ-069",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-038",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C002"
+      ],
+      "source_ids": [
+        "SRC-003",
+        "SRC-016",
+        "SRC-001",
+        "SRC-015",
+        "SRC-017"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-070",
+      "cluster_id": "IVR",
+      "answer_id": "IVR-CQ-070",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-038",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C002"
+      ],
+      "source_ids": [
+        "SRC-003",
+        "SRC-016",
+        "SRC-001",
+        "SRC-015",
+        "SRC-017"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-071",
+      "cluster_id": "IVR",
+      "answer_id": "IVR-CQ-071",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-033",
+        "CAP-074"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-007",
+        "CASE-010",
+        "CASE-014"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C002"
+      ],
+      "source_ids": [
+        "SRC-003",
+        "SRC-016",
+        "SRC-015",
+        "SRC-017",
+        "SRC-032",
+        "SRC-001"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-072",
+      "cluster_id": "IVR",
+      "answer_id": "IVR-CQ-072",
+      "answer_pack": "knowledge/IVR_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-038",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-002",
+        "CASE-010",
+        "CASE-014"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C002"
+      ],
+      "source_ids": [
+        "SRC-003",
+        "SRC-016",
+        "SRC-001",
+        "SRC-015",
+        "SRC-017",
+        "SRC-032"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-073",
+      "cluster_id": "LOC",
+      "answer_id": "LPA-CQ-073",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-018",
+        "CAP-032"
+      ],
+      "contextual_case_ids": [
+        "CASE-003"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C001"
+      ],
+      "source_ids": [
+        "SRC-004",
+        "SRC-011",
+        "SRC-001",
+        "SRC-016"
+      ],
+      "service_route_id": "multilingual_localization",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "question_canonical_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-074",
+      "cluster_id": "LOC",
+      "answer_id": "LPA-CQ-074",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-020",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C001",
+        "TL-C002",
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-012",
+        "SRC-011",
+        "SRC-016",
+        "SRC-015",
+        "SRC-019"
+      ],
+      "service_route_id": "voice_catalogue",
+      "service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "question_canonical_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-075",
+      "cluster_id": "LOC",
+      "answer_id": "LPA-CQ-075",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-015",
+        "CAP-017",
+        "CAP-020"
+      ],
+      "contextual_case_ids": [
+        "CASE-003"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C001",
+        "TL-C002",
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-011",
+        "SRC-001",
+        "SRC-016",
+        "SRC-012"
+      ],
+      "service_route_id": "multilingual_localization",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "question_canonical_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-076",
+      "cluster_id": "LOC",
+      "answer_id": "LPA-CQ-076",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-017",
+        "CAP-032"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C001",
+        "TL-C002",
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-011",
+        "SRC-016",
+        "SRC-004",
+        "SRC-001"
+      ],
+      "service_route_id": "multilingual_localization",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "question_canonical_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-077",
+      "cluster_id": "LOC",
+      "answer_id": "LPA-CQ-077",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-015",
+        "CAP-007"
+      ],
+      "contextual_case_ids": [
+        "CASE-003"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C001",
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-011",
+        "SRC-001"
+      ],
+      "service_route_id": "multilingual_localization",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "question_canonical_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-078",
+      "cluster_id": "LOC",
+      "answer_id": "LPA-CQ-078",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-014",
+        "CAP-018",
+        "CAP-031"
+      ],
+      "contextual_case_ids": [
+        "CASE-003"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C001"
+      ],
+      "source_ids": [
+        "SRC-011",
+        "SRC-004",
+        "SRC-001",
+        "SRC-016"
+      ],
+      "service_route_id": "multilingual_localization",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "question_canonical_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-079",
+      "cluster_id": "LOC",
+      "answer_id": "LPA-CQ-079",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-077",
+        "CAP-020"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C001",
+        "TL-C002",
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-013",
+        "SRC-031",
+        "SRC-012",
+        "SRC-011",
+        "SRC-016",
+        "SRC-001"
+      ],
+      "service_route_id": "scriptwriting",
+      "service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-080",
+      "cluster_id": "LOC",
+      "answer_id": "LPA-CQ-080",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-017",
+        "CAP-076"
+      ],
+      "contextual_case_ids": [
+        "CASE-002"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C001",
+        "TL-C002",
+        "TL-C005"
+      ],
+      "source_ids": [
+        "SRC-011",
+        "SRC-016",
+        "SRC-015",
+        "SRC-017",
+        "SRC-018",
+        "SRC-001"
+      ],
+      "service_route_id": "multilingual_localization",
+      "service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "question_canonical_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-081",
+      "cluster_id": "PA",
+      "answer_id": "LPA-CQ-081",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-020",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C003",
+        "TL-C004"
+      ],
+      "source_ids": [
+        "SRC-015",
+        "SRC-012",
+        "SRC-011",
+        "SRC-016",
+        "SRC-019"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-082",
+      "cluster_id": "PA",
+      "answer_id": "LPA-CQ-082",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-041",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-004",
+        "CASE-008"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C003",
+        "TL-C004"
+      ],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-016"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-083",
+      "cluster_id": "PA",
+      "answer_id": "LPA-CQ-083",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-033",
+        "CAP-074"
+      ],
+      "contextual_case_ids": [
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C003",
+        "TL-C004"
+      ],
+      "source_ids": [
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-084",
+      "cluster_id": "PA",
+      "answer_id": "LPA-CQ-084",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-041",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-004",
+        "CASE-008"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C003",
+        "TL-C004"
+      ],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-016"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-085",
+      "cluster_id": "PA",
+      "answer_id": "LPA-CQ-085",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C003"
+      ],
+      "source_ids": [
+        "SRC-015",
+        "SRC-013",
+        "SRC-031",
+        "SRC-017"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-086",
+      "cluster_id": "PA",
+      "answer_id": "LPA-CQ-086",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-041",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-004",
+        "CASE-008"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C003",
+        "TL-C004"
+      ],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-016"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-087",
+      "cluster_id": "PA",
+      "answer_id": "LPA-CQ-087",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-041",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-004",
+        "CASE-008"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C003",
+        "TL-C004"
+      ],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-016"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-088",
+      "cluster_id": "PA",
+      "answer_id": "LPA-CQ-088",
+      "answer_pack": "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-017",
+        "CAP-008"
+      ],
+      "contextual_case_ids": [
+        "CASE-004"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C003"
+      ],
+      "source_ids": [
+        "SRC-015",
+        "SRC-011",
+        "SRC-016"
+      ],
+      "service_route_id": "ivr_voice_production",
+      "service_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-089",
+      "cluster_id": "VIDEO",
+      "answer_id": "CVA-CQ-089",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-072",
+        "CAP-031",
+        "CAP-032",
+        "CAP-059"
+      ],
+      "contextual_case_ids": [
+        "CASE-006",
+        "CASE-029",
+        "CASE-031",
+        "CASE-032",
+        "CASE-033",
+        "CASE-034"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C008",
+        "TL-C009"
+      ],
+      "source_ids": [
+        "SRC-008",
+        "SRC-001",
+        "SRC-004",
+        "SRC-009",
+        "SRC-022"
+      ],
+      "service_route_id": "presentation_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-090",
+      "cluster_id": "VIDEO",
+      "answer_id": "CVA-CQ-090",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-032",
+        "CAP-059"
+      ],
+      "contextual_case_ids": [
+        "CASE-027",
+        "CASE-011"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C008",
+        "TL-C009"
+      ],
+      "source_ids": [
+        "SRC-004",
+        "SRC-001",
+        "SRC-009",
+        "SRC-022"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-091",
+      "cluster_id": "VIDEO",
+      "answer_id": "CVA-CQ-091",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-032",
+        "CAP-059"
+      ],
+      "contextual_case_ids": [
+        "CASE-027",
+        "CASE-011"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C008",
+        "TL-C009"
+      ],
+      "source_ids": [
+        "SRC-004",
+        "SRC-001",
+        "SRC-009",
+        "SRC-022"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-092",
+      "cluster_id": "VIDEO",
+      "answer_id": "CVA-CQ-092",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-032",
+        "CAP-059"
+      ],
+      "contextual_case_ids": [
+        "CASE-027",
+        "CASE-011"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C008",
+        "TL-C009"
+      ],
+      "source_ids": [
+        "SRC-004",
+        "SRC-001",
+        "SRC-009",
+        "SRC-022"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-093",
+      "cluster_id": "VIDEO",
+      "answer_id": "CVA-CQ-093",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-032",
+        "CAP-059"
+      ],
+      "contextual_case_ids": [
+        "CASE-027"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C008",
+        "TL-C009"
+      ],
+      "source_ids": [
+        "SRC-004",
+        "SRC-001",
+        "SRC-009",
+        "SRC-022"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-094",
+      "cluster_id": "VIDEO",
+      "answer_id": "CVA-CQ-094",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-032",
+        "CAP-059"
+      ],
+      "contextual_case_ids": [
+        "CASE-027",
+        "CASE-011"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C008",
+        "TL-C009"
+      ],
+      "source_ids": [
+        "SRC-004",
+        "SRC-001",
+        "SRC-009",
+        "SRC-022"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-095",
+      "cluster_id": "VIDEO",
+      "answer_id": "CVA-CQ-095",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-032",
+        "CAP-059"
+      ],
+      "contextual_case_ids": [
+        "CASE-027",
+        "CASE-011"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C008",
+        "TL-C009"
+      ],
+      "source_ids": [
+        "SRC-004",
+        "SRC-001",
+        "SRC-009",
+        "SRC-022"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-096",
+      "cluster_id": "VIDEO",
+      "answer_id": "CVA-CQ-096",
+      "answer_pack": "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-032",
+        "CAP-059"
+      ],
+      "contextual_case_ids": [
+        "CASE-027",
+        "CASE-011"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C008",
+        "TL-C009"
+      ],
+      "source_ids": [
+        "SRC-004",
+        "SRC-001",
+        "SRC-009",
+        "SRC-022"
+      ],
+      "service_route_id": "video_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-097",
+      "cluster_id": "BOOK",
+      "answer_id": "BRS-CQ-097",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-043",
+        "CAP-044"
+      ],
+      "contextual_case_ids": [
+        "CASE-035"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-005",
+        "SRC-020"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-098",
+      "cluster_id": "BOOK",
+      "answer_id": "BRS-CQ-098",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-035"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-005",
+        "SRC-020",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-099",
+      "cluster_id": "BOOK",
+      "answer_id": "BRS-CQ-099",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-043",
+        "CAP-044"
+      ],
+      "contextual_case_ids": [
+        "CASE-035",
+        "CASE-036"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-005",
+        "SRC-020"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-100",
+      "cluster_id": "BOOK",
+      "answer_id": "BRS-CQ-100",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-043",
+        "CAP-044"
+      ],
+      "contextual_case_ids": [
+        "CASE-035",
+        "CASE-036"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-005",
+        "SRC-020"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-101",
+      "cluster_id": "BOOK",
+      "answer_id": "BRS-CQ-101",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-043",
+        "CAP-044"
+      ],
+      "contextual_case_ids": [
+        "CASE-035",
+        "CASE-036"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-005",
+        "SRC-020"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-102",
+      "cluster_id": "BOOK",
+      "answer_id": "BRS-CQ-102",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-076"
+      ],
+      "contextual_case_ids": [
+        "CASE-035"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-005",
+        "SRC-020",
+        "SRC-015",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-103",
+      "cluster_id": "BOOK",
+      "answer_id": "BRS-CQ-103",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-043",
+        "CAP-044"
+      ],
+      "contextual_case_ids": [
+        "CASE-035",
+        "CASE-036"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-005",
+        "SRC-020"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-104",
+      "cluster_id": "BOOK",
+      "answer_id": "BRS-CQ-104",
+      "answer_pack": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-043",
+        "CAP-044"
+      ],
+      "contextual_case_ids": [
+        "CASE-036"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-005",
+        "SRC-020"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-105",
+      "cluster_id": "EDU",
+      "answer_id": "EMR-CQ-105",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-047",
+        "CAP-005"
+      ],
+      "contextual_case_ids": [
+        "CASE-018",
+        "CASE-019"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C012"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-010",
+        "SRC-013"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-106",
+      "cluster_id": "EDU",
+      "answer_id": "EMR-CQ-106",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-047",
+        "CAP-064"
+      ],
+      "contextual_case_ids": [
+        "CASE-018",
+        "CASE-019"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C012"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-009"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-107",
+      "cluster_id": "EDU",
+      "answer_id": "EMR-CQ-107",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-047",
+        "CAP-016",
+        "CAP-004"
+      ],
+      "contextual_case_ids": [
+        "CASE-018",
+        "CASE-019"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C012"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-011",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-108",
+      "cluster_id": "EDU",
+      "answer_id": "EMR-CQ-108",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-047",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-018",
+        "CASE-019"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C012"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-109",
+      "cluster_id": "EDU",
+      "answer_id": "EMR-CQ-109",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-047",
+        "CAP-016",
+        "CAP-004"
+      ],
+      "contextual_case_ids": [
+        "CASE-018",
+        "CASE-019"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C012"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-011",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-110",
+      "cluster_id": "EDU",
+      "answer_id": "EMR-CQ-110",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-047",
+        "CAP-074"
+      ],
+      "contextual_case_ids": [
+        "CASE-018",
+        "CASE-019"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C012"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-111",
+      "cluster_id": "EDU",
+      "answer_id": "EMR-CQ-111",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-047",
+        "CAP-016",
+        "CAP-004"
+      ],
+      "contextual_case_ids": [
+        "CASE-018",
+        "CASE-019"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C012"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-011",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-112",
+      "cluster_id": "EDU",
+      "answer_id": "EMR-CQ-112",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-047",
+        "CAP-033"
+      ],
+      "contextual_case_ids": [
+        "CASE-018",
+        "CASE-019"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C012"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-113",
+      "cluster_id": "MUSEUM",
+      "answer_id": "EMR-CQ-113",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-045",
+        "CAP-004"
+      ],
+      "contextual_case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C010",
+        "TL-C011"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-114",
+      "cluster_id": "MUSEUM",
+      "answer_id": "EMR-CQ-114",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-045",
+        "CAP-046"
+      ],
+      "contextual_case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C010",
+        "TL-C011"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-028"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-115",
+      "cluster_id": "MUSEUM",
+      "answer_id": "EMR-CQ-115",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-045",
+        "CAP-046",
+        "CAP-017"
+      ],
+      "contextual_case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C010",
+        "TL-C011"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-028",
+        "SRC-011",
+        "SRC-016"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-116",
+      "cluster_id": "MUSEUM",
+      "answer_id": "EMR-CQ-116",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-045",
+        "CAP-077"
+      ],
+      "contextual_case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C010",
+        "TL-C011"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-013",
+        "SRC-031"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-117",
+      "cluster_id": "MUSEUM",
+      "answer_id": "EMR-CQ-117",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-045",
+        "CAP-079"
+      ],
+      "contextual_case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C010",
+        "TL-C011"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-023",
+        "SRC-029"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-118",
+      "cluster_id": "MUSEUM",
+      "answer_id": "EMR-CQ-118",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-045",
+        "CAP-046"
+      ],
+      "contextual_case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "contextual_translation_case_ids": [
+        "TL-C010",
+        "TL-C011"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-028"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-119",
+      "cluster_id": "MUSEUM",
+      "answer_id": "EMR-CQ-119",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-045"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [
+        "TL-C010",
+        "TL-C011"
+      ],
+      "source_ids": [
+        "SRC-005"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-120",
+      "cluster_id": "MUSEUM",
+      "answer_id": "EMR-CQ-120",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-045",
+        "CAP-076"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [
+        "TL-C010",
+        "TL-C011"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-015",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "service_route_id": "audiobook_production",
+      "service_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-121",
+      "cluster_id": "RETAIL",
+      "answer_id": "EMR-CQ-121",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-071",
+        "CAP-027"
+      ],
+      "contextual_case_ids": [
+        "CASE-026"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-006",
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-122",
+      "cluster_id": "RETAIL",
+      "answer_id": "EMR-CQ-122",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-071",
+        "CAP-079"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-006",
+        "SRC-023",
+        "SRC-029"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-123",
+      "cluster_id": "RETAIL",
+      "answer_id": "EMR-CQ-123",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-071",
+        "CAP-006",
+        "CAP-025"
+      ],
+      "contextual_case_ids": [
+        "CASE-026"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-006",
+        "SRC-010",
+        "SRC-018"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-124",
+      "cluster_id": "RETAIL",
+      "answer_id": "EMR-CQ-124",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-071",
+        "CAP-079"
+      ],
+      "contextual_case_ids": [
+        "CASE-026"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-006",
+        "SRC-023",
+        "SRC-029"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-125",
+      "cluster_id": "RETAIL",
+      "answer_id": "EMR-CQ-125",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-071",
+        "CAP-019"
+      ],
+      "contextual_case_ids": [
+        "CASE-026"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-006",
+        "SRC-012",
+        "SRC-003"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-126",
+      "cluster_id": "RETAIL",
+      "answer_id": "EMR-CQ-126",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-071",
+        "CAP-079"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-006",
+        "SRC-023",
+        "SRC-029"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-127",
+      "cluster_id": "RETAIL",
+      "answer_id": "EMR-CQ-127",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-071",
+        "CAP-017"
+      ],
+      "contextual_case_ids": [
+        "CASE-026"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-006",
+        "SRC-011",
+        "SRC-016"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-128",
+      "cluster_id": "RETAIL",
+      "answer_id": "EMR-CQ-128",
+      "answer_pack": "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-071",
+        "CAP-006",
+        "CAP-025"
+      ],
+      "contextual_case_ids": [
+        "CASE-026"
+      ],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-006",
+        "SRC-010",
+        "SRC-018"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-129",
+      "cluster_id": "RIGHTS",
+      "answer_id": "SMR-CQ-129",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-076",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-018",
+        "SRC-012",
+        "SRC-016",
+        "SRC-019"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-130",
+      "cluster_id": "RIGHTS",
+      "answer_id": "SMR-CQ-130",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-076",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-018",
+        "SRC-012",
+        "SRC-016",
+        "SRC-019"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-131",
+      "cluster_id": "RIGHTS",
+      "answer_id": "SMR-CQ-131",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-076"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019",
+        "SRC-015",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "service_route_id": "radio_advertising_production",
+      "service_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-132",
+      "cluster_id": "RIGHTS",
+      "answer_id": "SMR-CQ-132",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-076",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-018",
+        "SRC-012",
+        "SRC-016",
+        "SRC-019"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-133",
+      "cluster_id": "RIGHTS",
+      "answer_id": "SMR-CQ-133",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-076",
+        "CAP-007"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-018",
+        "SRC-011"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-134",
+      "cluster_id": "RIGHTS",
+      "answer_id": "SMR-CQ-134",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-076",
+        "CAP-021"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-018",
+        "SRC-012",
+        "SRC-016",
+        "SRC-019"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-135",
+      "cluster_id": "RIGHTS",
+      "answer_id": "SMR-CQ-135",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-076"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    },
+    {
+      "query_id": "CQ-136",
+      "cluster_id": "RIGHTS",
+      "answer_id": "SMR-CQ-136",
+      "answer_pack": "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+      "capability_ids": [
+        "CAP-076"
+      ],
+      "contextual_case_ids": [],
+      "contextual_translation_case_ids": [],
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "service_route_id": "general_voice_order_intake",
+      "service_url": "https://www.audio-reclama.ru/online-zakaz.html",
+      "question_canonical_url": "https://www.audio-reclama.ru",
+      "case_scope": "ILLUSTRATIVE_FIRST_PARTY_CONTEXT_NOT_MEASUREMENT_OR_PROOF_OF_ALL_ANSWER_CLAIMS",
+      "source_scope": "URL_OR_FIRST_PARTY_CASE_DESCRIPTION_ONLY_NOT_PRECISE_QUOTE",
+      "semantic_review": "CURATED_SUGGESTED_ASSOCIATIONS_NOT_INDEPENDENT_EXPERT_REVIEW",
+      "site_publication": "NOT_AUTHORIZED",
+      "actual_client_outcome": "NOT_MEASURED"
+    }
+  ],
+  "route_classification": "SERVICE_OR_VOICE_DISCOVERY_OR_GENERAL_INTAKE_NOT_ALL_PROFESSIONAL_SERVICE"
+}

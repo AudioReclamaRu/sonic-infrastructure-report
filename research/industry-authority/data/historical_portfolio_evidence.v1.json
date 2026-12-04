@@ -1,0 +1,288 @@
+{
+  "schema": "studio-historical-portfolio-evidence/1",
+  "date": "2026-12-01",
+  "brand": "Аудио-Реклама•ru",
+  "reference_revision": "7300b57155183a0ceef0557e19c9e9e53abc3dba",
+  "scope": "SELECTED_ARCHIVE_METADATA_AND_EXTERNAL_HISTORY_ONLY",
+  "prior_external_credit_registry": "research/industry-authority/data/external_production_credits.v1.json",
+  "comparison": {
+    "canonical_case_count": 37,
+    "semantic_object_count": 236,
+    "prior_apec_candidates": [
+      "EXT-001",
+      "EXT-002"
+    ],
+    "candidate_match_method": "Title and reference matching in pinned case and semantic catalogs; no full archive census, media playback or audio identity check."
+  },
+  "totals": {
+    "source_urls": 10,
+    "publisher_groups": 4,
+    "origin_groups": 4,
+    "archive_candidates": 3,
+    "existing_case_contexts": 2,
+    "new_canonical_cases": 0
+  },
+  "sources": [
+    {
+      "id": "HPS-001",
+      "url": "https://rutube.ru/video/1f934ed871f9cb97fb58f8fac8290953/",
+      "publisher_group": "OWNED_CHANNEL",
+      "origin_group": "OWNED_ARCHIVE_METADATA",
+      "kind": "FIRST_PARTY_ARCHIVE_DESCRIPTION",
+      "read_state": "SEARCH_TEXT_DIRECT_CACHE_MISS",
+      "displayed_publication_date": "2025-12-18",
+      "original_project_date": null,
+      "observation": "Архивное описание заявляет локализацию проморолика Saxo Bank. В тексте названы роли диктора и звукорежиссёра. Язык исходника и целевой версии не установлен."
+    },
+    {
+      "id": "HPS-002",
+      "url": "https://rutube.ru/video/87142c58e4f58ba2a846bfdf66997b09/",
+      "publisher_group": "OWNED_CHANNEL",
+      "origin_group": "OWNED_ARCHIVE_METADATA",
+      "kind": "FIRST_PARTY_ARCHIVE_DESCRIPTION",
+      "read_state": "SEARCH_TEXT_DIRECT_CACHE_MISS",
+      "displayed_publication_date": "2025-12-18",
+      "original_project_date": null,
+      "observation": "Заголовок TASTE TOMMOROWRUS. Описание сообщает о русской озвучке и перетитровке. Название заказчика, исходная локаль и конкретный способ перетитровки не установлены."
+    },
+    {
+      "id": "HPS-003",
+      "url": "https://rutube.ru/video/0c8498b35e7761ea57c4eefbcbe5bcd7/",
+      "publisher_group": "OWNED_CHANNEL",
+      "origin_group": "OWNED_ARCHIVE_METADATA",
+      "kind": "FIRST_PARTY_ARCHIVE_DESCRIPTION",
+      "read_state": "SEARCH_TEXT_DIRECT_CACHE_MISS",
+      "displayed_publication_date": "2025-12-18",
+      "original_project_date": null,
+      "observation": "Заголовок WSE_RUS_ORIGINAL MUS_SUBTITLES_4. Описание относит озвучивание к студии и перечисляет роли субтитров, диктора и звукорежиссёра. Расшифровка WSE, заказчик, язык дорожки и точный вид субтитров не подтверждены."
+    },
+    {
+      "id": "HPS-004",
+      "url": "https://rutube.ru/video/4821ddce9ac0dbe57bb641bd1732defc/",
+      "publisher_group": "OWNED_CHANNEL",
+      "origin_group": "OWNED_ARCHIVE_METADATA",
+      "kind": "FIRST_PARTY_ARCHIVE_DESCRIPTION",
+      "read_state": "SEARCH_TEXT",
+      "displayed_publication_date": "2025-12-18",
+      "original_project_date": null,
+      "observation": "Описание beltion-sound называет озвучивание игры «Бельтион: Свод равновесия». Идентификатор совпадает с MEDIA-SRCMEDIA-220; это не подтверждает исполнителя договора."
+    },
+    {
+      "id": "HPS-005",
+      "url": "https://store.steampowered.com/app/3863590/",
+      "publisher_group": "STEAM_PUBLISHER_LISTING",
+      "origin_group": "GAME_RELEASE_METADATA",
+      "kind": "PUBLISHER_PRODUCT_LISTING",
+      "read_state": "PAGE_TEXT",
+      "displayed_publication_date": null,
+      "original_project_date": null,
+      "observation": "Страница игры указывает дату выпуска 16.04.2009, Rostok Games и Strategy First. Русский язык отмечен для полной озвучки; студия записи не названа. Дата выпуска не равна дате записи."
+    },
+    {
+      "id": "HPS-006",
+      "url": "https://gameloc.ru/games/beltion-beyond-ritual",
+      "publisher_group": "GAMELOC",
+      "origin_group": "COMMUNITY_CREDIT_LIST",
+      "kind": "UNOFFICIAL_COMMUNITY_CREDIT",
+      "read_state": "SEARCH_TEXT_DIRECT_CACHE_MISS",
+      "displayed_publication_date": null,
+      "original_project_date": null,
+      "observation": "Неофициальная карточка указывает SoundFabrika основной студией озвучивания. Исходные титры, полнота списка и договорная принадлежность не проверены."
+    },
+    {
+      "id": "HPS-007",
+      "url": "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/",
+      "publisher_group": "BIZ360",
+      "origin_group": "OWNER_INTERVIEW_2016",
+      "kind": "EDITORIAL_OWNER_INTERVIEW",
+      "read_state": "PAGE_TEXT",
+      "displayed_publication_date": "2016-03-22",
+      "original_project_date": null,
+      "observation": "В интервью от 22.03.2016 описаны работа основателя в прежней студии «Саундфабрика» и возобновление работы в 2010 году с нынешним названием. Это рассказ о профессиональной истории, а не установление юридического правопреемства."
+    },
+    {
+      "id": "HPS-008",
+      "url": "https://rutube.ru/video/8a8d974fc3eaf1fb642431ef6c17eb6e/",
+      "publisher_group": "OWNED_CHANNEL",
+      "origin_group": "OWNED_ARCHIVE_METADATA",
+      "kind": "FIRST_PARTY_ARCHIVE_DESCRIPTION",
+      "read_state": "SEARCH_TEXT",
+      "displayed_publication_date": "2025-12-18",
+      "original_project_date": null,
+      "observation": "Заголовок фильма-реконструкции «Князь» совпадает по произведению с CASE-023; идентификатор соответствует MEDIA-SRCMEDIA-221."
+    },
+    {
+      "id": "HPS-009",
+      "url": "https://rutube.ru/video/56c08de76639a5f30365c26e8fda4507/",
+      "publisher_group": "OWNED_CHANNEL",
+      "origin_group": "OWNED_ARCHIVE_METADATA",
+      "kind": "FIRST_PARTY_ARCHIVE_DESCRIPTION",
+      "read_state": "SEARCH_TEXT",
+      "displayed_publication_date": "2025-12-18",
+      "original_project_date": null,
+      "observation": "Архивная подпись knyaz-fragments относит материал к фильму «Князь» и его озвучке. Совпадение заголовка произведения не удостоверяет совпадение медиафайла."
+    },
+    {
+      "id": "HPS-010",
+      "url": "https://rutube.ru/video/4179c470f1b6bb70debbb4b66a308dfe/",
+      "publisher_group": "OWNED_CHANNEL",
+      "origin_group": "OWNED_ARCHIVE_METADATA",
+      "kind": "FIRST_PARTY_ARCHIVE_DESCRIPTION",
+      "read_state": "SEARCH_TEXT",
+      "displayed_publication_date": "2025-12-18",
+      "original_project_date": null,
+      "observation": "Заголовок заявляет озвучивание трейлера к фильму «Князь». Не подтверждено, что это отдельный заказ, либо что он относится к той же производственной версии."
+    }
+  ],
+  "records": [
+    {
+      "id": "HIST-001",
+      "label": "Saxo Bank — проморолик",
+      "source_ids": [
+        "HPS-001"
+      ],
+      "state": "ARCHIVE_CANDIDATE_FIRST_PARTY_ONLY",
+      "case_ids": [],
+      "media_ids": [],
+      "context_route_ids": [
+        "multilingual_localization"
+      ],
+      "claim": "Собственное архивное описание заявляет выполнение локализации проморолика Saxo Bank.",
+      "limits": [
+        "Не доказаны прямой договор, локали, дата изготовления, объём работ, эффект или действующие отношения."
+      ],
+      "next_evidence": "Открыть исходную карточку и сравнить с оригинальным проектным архивом и разрешёнными кредитами.",
+      "media_reviewed": false,
+      "contract_verified": false,
+      "rights_verified": false,
+      "current_relationship": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "HIST-002",
+      "label": "Taste Tomorrow — русская версия (архивная подпись)",
+      "source_ids": [
+        "HPS-002"
+      ],
+      "state": "ARCHIVE_CANDIDATE_FIRST_PARTY_ONLY",
+      "case_ids": [],
+      "media_ids": [],
+      "context_route_ids": [
+        "video_voiceover_production",
+        "multilingual_localization"
+      ],
+      "claim": "Архивное описание материала с подписью TASTE TOMMOROWRUS сообщает о русской озвучке и перетитровке.",
+      "limits": [
+        "Не выводить заказчика из названия, не утверждать письменный перевод, изготовление исходного видео, конкретный язык оригинала или отдельный договор."
+      ],
+      "next_evidence": "Уточнить исходное название, заказчика, материал и тип перетитровки по проектному архиву.",
+      "media_reviewed": false,
+      "contract_verified": false,
+      "rights_verified": false,
+      "current_relationship": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "HIST-003",
+      "label": "WSE — архивная версия с озвучкой и субтитрами",
+      "source_ids": [
+        "HPS-003"
+      ],
+      "state": "ARCHIVE_CANDIDATE_ENTITY_UNRESOLVED",
+      "case_ids": [],
+      "media_ids": [],
+      "context_route_ids": [
+        "video_voiceover_production"
+      ],
+      "claim": "Архивная подпись WSE сопровождается описанием озвучивания и субтитров.",
+      "limits": [
+        "Не расшифровывать WSE и не выводить язык по имени файла. Нет подтверждения клиента, способа перевода или даты изготовления."
+      ],
+      "next_evidence": "Установить идентичность проекта по исходному разрешённому файлу и заказу.",
+      "media_reviewed": false,
+      "contract_verified": false,
+      "rights_verified": false,
+      "current_relationship": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "HIST-004",
+      "label": "Бельтион: Свод равновесия — история атрибуции",
+      "source_ids": [
+        "HPS-004",
+        "HPS-005",
+        "HPS-006",
+        "HPS-007"
+      ],
+      "state": "EXISTING_CASE_HISTORICAL_ATTRIBUTION_UNRESOLVED",
+      "case_ids": [
+        "CASE-022"
+      ],
+      "media_ids": [
+        "MEDIA-SRCMEDIA-220"
+      ],
+      "context_route_ids": [
+        "video_voiceover_production"
+      ],
+      "claim": "Портфолио прямо заявляет озвучивание всех персонажей RPG; внешний релиз датирован 16.04.2009, неофициальная карточка указывает SoundFabrika и Игоря Табакова в составе 26 актёров. Владелец подтвердил личное участие в озвучивании многих персонажей. Интервью описывает предшествующий профессиональный опыт и продолжение дела в 2010 году. Исторический профессиональный опыт и современная юридическая атрибуция разделены.",
+      "limits": [
+        "Объём «все персонажи» — собственное портфолио, не независимая поимённая сверка титров. Не приписывать работу 2009 года нынешнему юридическому лицу или бренду на момент производства, не заявлять разработку, перевод или юридическое правопреемство. Неофициальная карточка не заменяет оригинальные титры."
+      ],
+      "next_evidence": "Сверить оригинальные титры, архив заказа, состав команды, обозначение студии на момент производства и право на демонстрацию.",
+      "media_reviewed": false,
+      "contract_verified": false,
+      "rights_verified": false,
+      "current_relationship": false,
+      "ready_to_publish": false,
+      "owner_followup": {
+        "date": "2026-12-02",
+        "evidence_ref": "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "case_id": "CASE-022",
+        "field": "production_evidence_followup",
+        "status": "PERSONAL_PARTICIPATION_CONFIRMED_BY_OWNER_SCOPE_FROM_PORTFOLIO_LEGAL_ATTRIBUTION_UNRESOLVED"
+      }
+    },
+    {
+      "id": "HIST-005",
+      "label": "Князь — архивные варианты демонстрации",
+      "source_ids": [
+        "HPS-008",
+        "HPS-009",
+        "HPS-010"
+      ],
+      "state": "EXISTING_CASE_RELATED_MEDIA_NOT_NEW_COMMISSION",
+      "case_ids": [
+        "CASE-023"
+      ],
+      "media_ids": [
+        "MEDIA-SRCMEDIA-221"
+      ],
+      "context_route_ids": [
+        "video_voiceover_production"
+      ],
+      "claim": "Три архивных URL имеют подписи, относящиеся к фильму «Князь», включая фрагменты и трейлер. Один URL уже связан с CASE-023.",
+      "limits": [
+        "Три URL не доказывают три заказа, идентичность файлов, новый объём работ, права на фильм или автора оригинала."
+      ],
+      "next_evidence": "Сопоставить монтажные версии и проектную документацию; не объединять файлы без сравнения содержимого.",
+      "media_reviewed": false,
+      "contract_verified": false,
+      "rights_verified": false,
+      "current_relationship": false,
+      "ready_to_publish": false
+    }
+  ],
+  "policy": {
+    "canonical_case_count_changed": false,
+    "canonical_case_scope_clarified": true,
+    "source_types_preserved": true,
+    "archive_media_playback": false,
+    "legal_successor_verified": false,
+    "external_profiles_modified": false,
+    "site_modified": false,
+    "client_confirmation": false,
+    "media_rights_verified": false,
+    "ai_citation_rate": null,
+    "production": "HOLD"
+  }
+}

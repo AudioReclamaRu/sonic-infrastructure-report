@@ -1,0 +1,35 @@
+name: studio-music-active-recurrence
+on:
+  pull_request:
+    paths:
+      - 'tools/music_recurrence_probe.py'
+      - 'tools/tests/test_music_recurrence_probe.py'
+      - '.github/workflows/studio-music-active-recurrence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Require existing media tools and pinned numerical dependencies
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          python -m pip install --disable-pip-version-check --only-binary=:all: -r tools/caas_structure_probe/requirements.txt
+      - name: Fixed-window recurrence and energy support controls
+        run: python -m unittest tools.tests.test_music_recurrence_probe -v
+      - name: Observe all 16 hash-bound originals
+        run: python -m tools.music_recurrence_probe

@@ -1,0 +1,781 @@
+{
+  "schema": "studio-attention/gsc-source-snapshot/1",
+  "observed_on": "2026-11-30",
+  "property": "https://www.audio-reclama.ru/",
+  "source_system": "Google Search Console via connected OpenSEO; free read only",
+  "window": {
+    "start": "2026-08-27",
+    "end": "2026-11-27",
+    "time_zone": "Pacific Time",
+    "data_state": "final",
+    "search_type": "web"
+  },
+  "scope": "12 selected pages, exact page metrics; query examples filtered per page, not totals",
+  "limitations": [
+    "Selected pages are not the total property; rows are not AI assistant prompts, brand citations, leads or purchases.",
+    "GSC may anonymize/suppress long-tail query data. Query rows cannot be summed to obtain the complete page impressions.",
+    "The 250-row per-page query cap truncates some results; query samples are deliberately selected by impressions.",
+    "The named editorial film/dubbing page may draw entertainment rather than buying searches; high impressions are not high purchase intent.",
+    "B2B studio service eligibility, actor rights and current prices must be checked before public claims."
+  ],
+  "page_metrics": [
+    {
+      "route_id": "FILM-EDITORIAL",
+      "attention_role": "attention",
+      "observed_url": "https://www.audio-reclama.ru/blog/top-8-studiy-ozvuchivaniya-filmov-i-serialov-18.html",
+      "impressions": 82817,
+      "clicks": 1334,
+      "ctr": 0.0161,
+      "average_position": 5.4,
+      "commercial_intent_inferred": false,
+      "content_rights_scope": "Expert commentary on dubbing studios, scope/history; never claim availability of films or cast",
+      "query_sample": {
+        "rows": [
+          {
+            "query": "озвучка фильмов",
+            "impressions": 19140,
+            "clicks": 88,
+            "ctr": 0.0046,
+            "average_position": 6.6
+          },
+          {
+            "query": "озвучка сериалов",
+            "impressions": 773,
+            "clicks": 32,
+            "ctr": 0.0414,
+            "average_position": 2.2
+          },
+          {
+            "query": "озвучка фильма",
+            "impressions": 758,
+            "clicks": 2,
+            "ctr": 0.0026,
+            "average_position": 6.1
+          },
+          {
+            "query": "какая озвучка лучше",
+            "impressions": 427,
+            "clicks": 8,
+            "ctr": 0.0187,
+            "average_position": 1.8
+          },
+          {
+            "query": "озвучки фильмов",
+            "impressions": 360,
+            "clicks": 24,
+            "ctr": 0.0667,
+            "average_position": 3.4
+          },
+          {
+            "query": "студия озвучки",
+            "impressions": 360,
+            "clicks": 10,
+            "ctr": 0.0278,
+            "average_position": 6.4
+          },
+          {
+            "query": "студии озвучки",
+            "impressions": 356,
+            "clicks": 25,
+            "ctr": 0.0702,
+            "average_position": 2.4
+          },
+          {
+            "query": "озвучка сериала",
+            "impressions": 304,
+            "clicks": 5,
+            "ctr": 0.0164,
+            "average_position": 4.5
+          },
+          {
+            "query": "лучшая озвучка",
+            "impressions": 283,
+            "clicks": 8,
+            "ctr": 0.0283,
+            "average_position": 1.9
+          },
+          {
+            "query": "jpdexrf abkmvjd",
+            "impressions": 200,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 5.9
+          },
+          {
+            "query": "да",
+            "impressions": 170,
+            "clicks": 1,
+            "ctr": 0.0059,
+            "average_position": 3.7
+          },
+          {
+            "query": "озвучка фильмов и сериалов",
+            "impressions": 138,
+            "clicks": 4,
+            "ctr": 0.029,
+            "average_position": 3.5
+          }
+        ],
+        "returned": 250,
+        "query_rows_truncated": true
+      }
+    },
+    {
+      "route_id": "CHRONOMER",
+      "attention_role": "utility",
+      "observed_url": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "impressions": 46838,
+      "clicks": 63,
+      "ctr": 0.0013,
+      "average_position": 7.6,
+      "commercial_intent_inferred": false,
+      "content_rights_scope": "Text timing, script planning and word count; no guarantee of final voice duration",
+      "query_sample": {
+        "rows": [
+          {
+            "query": "хрономер",
+            "impressions": 38813,
+            "clicks": 41,
+            "ctr": 0.0011,
+            "average_position": 7.5
+          },
+          {
+            "query": "хрономер ру",
+            "impressions": 2903,
+            "clicks": 1,
+            "ctr": 0.0003,
+            "average_position": 7.4
+          },
+          {
+            "query": "hronomer",
+            "impressions": 749,
+            "clicks": 3,
+            "ctr": 0.004,
+            "average_position": 7
+          },
+          {
+            "query": "[hjyjvth",
+            "impressions": 625,
+            "clicks": 1,
+            "ctr": 0.0016,
+            "average_position": 7.6
+          },
+          {
+            "query": "хрономер онлайн",
+            "impressions": 452,
+            "clicks": 1,
+            "ctr": 0.0022,
+            "average_position": 9.9
+          },
+          {
+            "query": "хрономер текста",
+            "impressions": 222,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 9.6
+          },
+          {
+            "query": "страницемер",
+            "impressions": 153,
+            "clicks": 7,
+            "ctr": 0.0458,
+            "average_position": 4.4
+          },
+          {
+            "query": "хрономер.ру",
+            "impressions": 97,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 8
+          },
+          {
+            "query": "хронмер",
+            "impressions": 93,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 7.7
+          },
+          {
+            "query": "хрономер определение хронометража текста",
+            "impressions": 84,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 7.5
+          },
+          {
+            "query": "хрономер это",
+            "impressions": 67,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 5.4
+          },
+          {
+            "query": "зрономер",
+            "impressions": 59,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 7.7
+          }
+        ],
+        "returned": 57,
+        "query_rows_truncated": false
+      }
+    },
+    {
+      "route_id": "CAST-FAMOUS",
+      "attention_role": "casting",
+      "observed_url": "https://www.audio-reclama.ru/diktoryi/filter/izvestnye-golosa.html",
+      "impressions": 17314,
+      "clicks": 169,
+      "ctr": 0.0098,
+      "average_position": 7.7,
+      "commercial_intent_inferred": true,
+      "content_rights_scope": "Voice choice, legitimate rights and availability; do not imply endorsement of every actor",
+      "query_sample": null
+    },
+    {
+      "route_id": "VIDEO-HOWTO",
+      "attention_role": "howto",
+      "observed_url": "https://www.audio-reclama.ru/blog/kak-ozvuchit-videorolik-sovety-dlya-novichkov.html",
+      "impressions": 13883,
+      "clicks": 368,
+      "ctr": 0.0265,
+      "average_position": 5.9,
+      "commercial_intent_inferred": true,
+      "content_rights_scope": "Self-production guide; distinguish recording vs commissioned video voiceover",
+      "query_sample": {
+        "rows": [
+          {
+            "query": "как озвучить видео",
+            "impressions": 756,
+            "clicks": 44,
+            "ctr": 0.0582,
+            "average_position": 1.9
+          },
+          {
+            "query": "как сделать озвучку видео",
+            "impressions": 455,
+            "clicks": 20,
+            "ctr": 0.044,
+            "average_position": 2.1
+          },
+          {
+            "query": "озвучить видео",
+            "impressions": 323,
+            "clicks": 1,
+            "ctr": 0.0031,
+            "average_position": 9.1
+          },
+          {
+            "query": "озвучивать видео",
+            "impressions": 287,
+            "clicks": 4,
+            "ctr": 0.0139,
+            "average_position": 8.3
+          },
+          {
+            "query": "как озвучивать видео",
+            "impressions": 266,
+            "clicks": 42,
+            "ctr": 0.1579,
+            "average_position": 1.9
+          },
+          {
+            "query": "как наложить голос на видео",
+            "impressions": 189,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 7.6
+          },
+          {
+            "query": "озвучка видео",
+            "impressions": 169,
+            "clicks": 2,
+            "ctr": 0.0118,
+            "average_position": 14.6
+          },
+          {
+            "query": "как озвучить",
+            "impressions": 121,
+            "clicks": 2,
+            "ctr": 0.0165,
+            "average_position": 6.3
+          },
+          {
+            "query": "как сделать озвучку на видео",
+            "impressions": 116,
+            "clicks": 3,
+            "ctr": 0.0259,
+            "average_position": 2.1
+          },
+          {
+            "query": "как сделать озвучку для видео",
+            "impressions": 92,
+            "clicks": 3,
+            "ctr": 0.0326,
+            "average_position": 2.4
+          },
+          {
+            "query": "как переозвучить видео",
+            "impressions": 80,
+            "clicks": 1,
+            "ctr": 0.0125,
+            "average_position": 4.1
+          },
+          {
+            "query": "как наложить озвучку на видео",
+            "impressions": 75,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 4.1
+          }
+        ],
+        "returned": 192,
+        "query_rows_truncated": false
+      }
+    },
+    {
+      "route_id": "CARTOON-EXPERT",
+      "attention_role": "howto",
+      "observed_url": "https://www.audio-reclama.ru/blog/osobennosti-ozvuchki-muljtfiljmov.html",
+      "impressions": 12592,
+      "clicks": 302,
+      "ctr": 0.024,
+      "average_position": 8.4,
+      "commercial_intent_inferred": true,
+      "content_rights_scope": "Animation voice production, performance and rights; no unlicensed character cloning",
+      "query_sample": null
+    },
+    {
+      "route_id": "VOICES-CATALOG",
+      "attention_role": "casting",
+      "observed_url": "https://www.audio-reclama.ru/diktoryi/",
+      "impressions": 6247,
+      "clicks": 130,
+      "ctr": 0.0208,
+      "average_position": 9.5,
+      "commercial_intent_inferred": true,
+      "content_rights_scope": "Professional casting with current catalog availability verified",
+      "query_sample": null
+    },
+    {
+      "route_id": "AUDIOBOOK",
+      "attention_role": "buyer",
+      "observed_url": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+      "impressions": 1163,
+      "clicks": 33,
+      "ctr": 0.0284,
+      "average_position": 26.8,
+      "commercial_intent_inferred": true,
+      "content_rights_scope": "Cost determinants, sample contract, quote not an invented fixed price",
+      "query_sample": {
+        "rows": [
+          {
+            "query": "озвучка книги цена",
+            "impressions": 142,
+            "clicks": 5,
+            "ctr": 0.0352,
+            "average_position": 16.3
+          },
+          {
+            "query": "сколько стоит озвучка аудиокниги",
+            "impressions": 140,
+            "clicks": 5,
+            "ctr": 0.0357,
+            "average_position": 19.7
+          },
+          {
+            "query": "сколько стоит озвучка книги",
+            "impressions": 134,
+            "clicks": 1,
+            "ctr": 0.0075,
+            "average_position": 26.2
+          },
+          {
+            "query": "заказать озвучку книги",
+            "impressions": 128,
+            "clicks": 4,
+            "ctr": 0.0313,
+            "average_position": 30.3
+          },
+          {
+            "query": "сколько стоит озвучить книгу",
+            "impressions": 124,
+            "clicks": 1,
+            "ctr": 0.0081,
+            "average_position": 45.1
+          },
+          {
+            "query": "сколько стоит озвучить аудиокнигу",
+            "impressions": 121,
+            "clicks": 3,
+            "ctr": 0.0248,
+            "average_position": 35.7
+          },
+          {
+            "query": "стоимость озвучки аудиокниги",
+            "impressions": 119,
+            "clicks": 3,
+            "ctr": 0.0252,
+            "average_position": 22.5
+          },
+          {
+            "query": "заказ на озвучку книги",
+            "impressions": 43,
+            "clicks": 3,
+            "ctr": 0.0698,
+            "average_position": 54.7
+          },
+          {
+            "query": "сколько стоит озвучить книгу 300 страниц",
+            "impressions": 39,
+            "clicks": 5,
+            "ctr": 0.1282,
+            "average_position": 44.3
+          }
+        ],
+        "returned": 19,
+        "query_rows_truncated": false
+      }
+    },
+    {
+      "route_id": "IVR",
+      "attention_role": "buyer",
+      "observed_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "impressions": 1325,
+      "clicks": 7,
+      "ctr": 0.0053,
+      "average_position": 30.1,
+      "commercial_intent_inferred": true,
+      "content_rights_scope": "Voice prompt recording and scripts; PBX integration is separate unless scoped",
+      "query_sample": {
+        "rows": [
+          {
+            "query": "голосовое приветствие для атс",
+            "impressions": 101,
+            "clicks": 1,
+            "ctr": 0.0099,
+            "average_position": 23
+          },
+          {
+            "query": "записать голосовое меню для атс",
+            "impressions": 71,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 46
+          },
+          {
+            "query": "создание голосового меню для атс",
+            "impressions": 66,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 71.2
+          },
+          {
+            "query": "запись ivr",
+            "impressions": 51,
+            "clicks": 1,
+            "ctr": 0.0196,
+            "average_position": 45.3
+          },
+          {
+            "query": "ivr автоответчик",
+            "impressions": 46,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 30.2
+          },
+          {
+            "query": "записать голосовое приветствие для компании",
+            "impressions": 41,
+            "clicks": 2,
+            "ctr": 0.0488,
+            "average_position": 23.3
+          },
+          {
+            "query": "текст для голосового меню",
+            "impressions": 39,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 57.6
+          },
+          {
+            "query": "голосовое сообщение для атс",
+            "impressions": 38,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 16.1
+          },
+          {
+            "query": "запись голосового меню",
+            "impressions": 34,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 32.6
+          },
+          {
+            "query": "запись голосового приветствия",
+            "impressions": 30,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 36.6
+          },
+          {
+            "query": "запись голосового приветствия для атс",
+            "impressions": 24,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 44.8
+          },
+          {
+            "query": "ivr примеры",
+            "impressions": 22,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 19.7
+          }
+        ],
+        "returned": 65,
+        "query_rows_truncated": false
+      }
+    },
+    {
+      "route_id": "RADIO",
+      "attention_role": "buyer",
+      "observed_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "impressions": 1352,
+      "clicks": 14,
+      "ctr": 0.0104,
+      "average_position": 9.8,
+      "commercial_intent_inferred": true,
+      "content_rights_scope": "Radio/audio spot production; airtime buying, licences and price not presumed",
+      "query_sample": {
+        "rows": [
+          {
+            "query": "заказать аудиоролик",
+            "impressions": 129,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 6.2
+          },
+          {
+            "query": "запись аудиоролика",
+            "impressions": 97,
+            "clicks": 1,
+            "ctr": 0.0103,
+            "average_position": 6.9
+          },
+          {
+            "query": "аудиореклама заказать",
+            "impressions": 83,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 7.7
+          },
+          {
+            "query": "заказать радиоролик",
+            "impressions": 52,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 5.4
+          },
+          {
+            "query": "аудиореклама записать",
+            "impressions": 47,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 7
+          },
+          {
+            "query": "радиоролик",
+            "impressions": 47,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 22.1
+          },
+          {
+            "query": "запись аудиороликов для рекламы",
+            "impressions": 44,
+            "clicks": 1,
+            "ctr": 0.0227,
+            "average_position": 7.8
+          },
+          {
+            "query": "аудиоролик",
+            "impressions": 40,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 25.9
+          },
+          {
+            "query": "запись аудиороликов",
+            "impressions": 26,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 4.3
+          },
+          {
+            "query": "заказать аудиорекламу",
+            "impressions": 24,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 28.8
+          },
+          {
+            "query": "запись аудиоролика для рекламы",
+            "impressions": 22,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 6.4
+          },
+          {
+            "query": "запись рекламного аудиоролика",
+            "impressions": 22,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 5.5
+          }
+        ],
+        "returned": 43,
+        "query_rows_truncated": false
+      }
+    },
+    {
+      "route_id": "LOCALIZATION",
+      "attention_role": "buyer_mixed",
+      "observed_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "impressions": 1120,
+      "clicks": 22,
+      "ctr": 0.0196,
+      "average_position": 9.3,
+      "commercial_intent_inferred": true,
+      "content_rights_scope": "Professional multilingual localization and voice recording; online translator requests may be mismatched",
+      "query_sample": {
+        "rows": [
+          {
+            "query": "переводчик с озвучкой",
+            "impressions": 362,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 10.7
+          },
+          {
+            "query": "переводчик с озвучкой текста",
+            "impressions": 280,
+            "clicks": 7,
+            "ctr": 0.025,
+            "average_position": 8.5
+          },
+          {
+            "query": "переводчик озвучка",
+            "impressions": 67,
+            "clicks": 1,
+            "ctr": 0.0149,
+            "average_position": 9.3
+          },
+          {
+            "query": "перевод с озвучкой текста",
+            "impressions": 41,
+            "clicks": 3,
+            "ctr": 0.0732,
+            "average_position": 8.5
+          },
+          {
+            "query": "заказать перевод текста онлайн переводчик с озвучкой",
+            "impressions": 20,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 8.4
+          },
+          {
+            "query": "переводчик озвучка текста",
+            "impressions": 19,
+            "clicks": 1,
+            "ctr": 0.0526,
+            "average_position": 10.8
+          },
+          {
+            "query": "переводчик с озвучиванием",
+            "impressions": 16,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 8.5
+          },
+          {
+            "query": "перевести с озвучкой",
+            "impressions": 15,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 10.2
+          },
+          {
+            "query": "перевочик озвучка",
+            "impressions": 13,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 10.1
+          },
+          {
+            "query": "озвучка перевод",
+            "impressions": 9,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 10
+          }
+        ],
+        "returned": 20,
+        "query_rows_truncated": false
+      }
+    },
+    {
+      "route_id": "VIDEO-SERVICE",
+      "attention_role": "buyer",
+      "observed_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "impressions": 223,
+      "clicks": 2,
+      "ctr": 0.009,
+      "average_position": 31.8,
+      "commercial_intent_inferred": true,
+      "content_rights_scope": "Voiceover and dubbing for video; distinguish translation and full video production",
+      "query_sample": {
+        "rows": [
+          {
+            "query": "озвучка ролика стоимость",
+            "impressions": 103,
+            "clicks": 2,
+            "ctr": 0.0194,
+            "average_position": 51.2
+          },
+          {
+            "query": "озвучка видеороликов цена",
+            "impressions": 20,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 19.7
+          },
+          {
+            "query": "озвучка видео мск",
+            "impressions": 10,
+            "clicks": 0,
+            "ctr": 0,
+            "average_position": 18.7
+          }
+        ],
+        "returned": 15,
+        "query_rows_truncated": false
+      }
+    },
+    {
+      "route_id": "PSYCH-ARCHIVE",
+      "attention_role": "research",
+      "observed_url": "https://www.audio-reclama.ru/blog/psihoakustika-v-audioreclame.html",
+      "impressions": 751,
+      "clicks": 2,
+      "ctr": 0.0027,
+      "average_position": 8.1,
+      "commercial_intent_inferred": false,
+      "content_rights_scope": "Retain historical studio theory but flag magical-frequency hypotheses not proven",
+      "query_sample": null
+    }
+  ]
+}

@@ -64,4 +64,4 @@ standards/   how to work — profession standards, checklists
 Canon terms become products and services sold by the studio: the provenance
 passport, pre-air voice editing (редактура голоса до эфира), release
 responsibility, the living voice standard.
-https://audio-reclama.ru · start@audio-reclama.ru
+https://www.audio-reclama.ru · start@audio-reclama.ru

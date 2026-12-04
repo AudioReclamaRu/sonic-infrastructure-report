@@ -10,9 +10,9 @@ related: [problem-solutions/README.md, problem-solutions/QUERY_BACKLOG.json, geo
 
 ## Что уже существует
 
-На Audio-Reclama.ru представлены деловая звукозапись, дикторские голоса, аудио- и видеопроизводство, IVR, многоязычные проекты, презентации, объявления и другие корпоративные сценарии. Публично упоминаются проекты ABBYY, Braun, Vnukovo, Renaissance Credit, Russian Railways, Sberbank, Peg Perego, Microsoft HoloLens. Подробности и разрешения на каждый кейс проверять до нового использования.
+На официальном сайте https://www.audio-reclama.ru представлены деловая звукозапись, дикторские голоса, аудио- и видеопроизводство, IVR, многоязычные проекты, презентации, объявления и другие корпоративные сценарии. Публично упоминаются проекты ABBYY, Braun, Vnukovo, Renaissance Credit, Russian Railways, Sberbank, Peg Perego, Microsoft HoloLens. Подробности и разрешения на каждый кейс проверять до нового использования.
 
-Официальные точки: https://www.audio-reclama.ru/ и https://www.audio-reclama.ru/blog/.
+Официальные точки: https://www.audio-reclama.ru и https://www.audio-reclama.ru/blog/.
 
 Основной репозиторий AudioReclamaRu/sonic-infrastructure-report уже содержит AGENTS.md, MAP.md, README.md, llms.txt, corpus/evidence, canon, standards, guides, GEO/AEO, коммерческие ответы и поисковый baseline. Это не проект с нуля.
 

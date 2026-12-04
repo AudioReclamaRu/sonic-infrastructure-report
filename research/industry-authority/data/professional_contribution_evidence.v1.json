@@ -1,0 +1,820 @@
+{
+  "schema": "studio-professional-contribution/1",
+  "date": "2026-12-01",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "SELECTED_PUBLIC_PROFESSIONAL_CREDITS_KNOWLEDGE_ONLY",
+  "reference_revision": "4da0ca084ed283aca08cf4bf3577e0b898649764",
+  "archive": {
+    "repository": "AudioReclamaRu/prime-lad-planetary-digital-twin",
+    "commit": "730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+    "bridge": "knowledge/DZEN_20261126_V2_SOURCE_BRIDGE.v1.json"
+  },
+  "historical_provenance": "research/attention/TRANSLATION_AUTHOR_SOURCE_PROVENANCE.v1.json",
+  "previous_portfolio_evidence": "research/industry-authority/data/historical_portfolio_evidence.v1.json",
+  "counts": {
+    "persons": 17,
+    "sources": 16,
+    "explicit_credits": 27,
+    "explicit_author_bylines": 7,
+    "indirect_author_candidates": 1,
+    "project_credit_edges": 16
+  },
+  "persons": [
+    {
+      "id": "PCP-001",
+      "name": "Калинин Кирилл Евгеньевич",
+      "identity_scope": "OWNER_CONFIRMED_ENTITY_AND_PUBLIC_PROFESSIONAL_SOURCES",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-002",
+      "name": "Александр Хонин",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-003",
+      "name": "Анна Демидова",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-004",
+      "name": "Михаил Жаринов",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-005",
+      "name": "Александр Фирстов",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-006",
+      "name": "Сергей Малаховский",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-007",
+      "name": "Андрей Одинцов",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-008",
+      "name": "Эрик Таджибаев",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-009",
+      "name": "Елена Луцкевич",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-010",
+      "name": "Андрей Ярославцев",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-011",
+      "name": "Андрей Митропольский",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-012",
+      "name": "Ольга Жуланова",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-013",
+      "name": "Silvia McClure",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-014",
+      "name": "Сергей Чонишвили",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-015",
+      "name": "Ольга Дадишкилиани",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-016",
+      "name": "Андрей Алексеев",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    },
+    {
+      "id": "PCP-017",
+      "name": "Александр Головчанский",
+      "identity_scope": "NAME_AS_PUBLISHED_NO_BIOGRAPHIC_MERGE",
+      "current_studio_employment": "NOT_ESTABLISHED",
+      "current_availability": "NOT_ESTABLISHED",
+      "endorsement_of_new_materials": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "PCS-001",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aL2AII5851n4tuoU",
+      "title": "Кухня аудиовизуального перевода: Не только о фильмах",
+      "publication_date": "2025-09-07T13:53:59.154Z",
+      "topic": "AVT: таймкод, контекст, произносимость",
+      "post_id": "aL2AII5851n4tuoU",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aL2AII5851n4tuoU.md",
+      "blob_sha": "6b408fe015880fee85f36f5ff2cdc30841f46621",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-002",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aMajflt5JBk27TN2",
+      "title": "Волшебная кнопка «Сделать красиво». В лаборатории аудиовизуального перевода",
+      "publication_date": "2025-09-14T19:31:18.307Z",
+      "topic": "AVT: синтаксис, благозвучие, учебный разбор",
+      "post_id": "aMajflt5JBk27TN2",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aMajflt5JBk27TN2.md",
+      "blob_sha": "fe9db17c519ee0efbfb1c5185f39756cf0011646",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-003",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aKrCC7tcORy6ZLCR",
+      "title": "Битва за смысл: Безжалостное изгнание симулякров",
+      "publication_date": "2025-09-09T16:20:59.590Z",
+      "topic": "Смысл и прагматика перевода",
+      "post_id": "aKrCC7tcORy6ZLCR",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aKrCC7tcORy6ZLCR.md",
+      "blob_sha": "95acd169b9c796922b763c5ab52c3c9ebd698dc5",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-004",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aLQ_OZtyxwcn99P9",
+      "title": "Производство знания: от «Ух ты! Как интересно!» до «Спасибо за внимание!»",
+      "publication_date": "2025-09-14T19:26:51.858Z",
+      "topic": "Методология исследования и знания",
+      "post_id": "aLQ_OZtyxwcn99P9",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aLQ_OZtyxwcn99P9.md",
+      "blob_sha": "3e357ce83272fcf69a0e27edd108699c2fcc6125",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-005",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aKGCkVEHwhbdMDhG",
+      "title": "Божий дар или ИИ-шница: Способна ли машина получать удовольствие?",
+      "publication_date": "2025-09-09T16:20:21.992Z",
+      "topic": "Авторская позиция об ИИ и прагматике; не научный результат об ИИ",
+      "post_id": "aKGCkVEHwhbdMDhG",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aKGCkVEHwhbdMDhG.md",
+      "blob_sha": "4a591294f4ec8b6f7cad5293f84c2d3f0e5a7994",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-006",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aJi_cLOUSC_OwHVH",
+      "title": "Перевод и дикторство — две гармоники одного мастерства. Рассказываю",
+      "publication_date": "2025-09-09T16:20:01.839Z",
+      "topic": "Общие коммуникативные задачи перевода и дикторства",
+      "post_id": "aJi_cLOUSC_OwHVH",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aJi_cLOUSC_OwHVH.md",
+      "blob_sha": "220ee438433ff3eac5ea382abe1fe50dbfdb487d",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-007",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/W2APupb5uQCo8mD6",
+      "title": "Кейс «РУССКОЕ БОГАТСТВО» создание имиджевого приветствия на русском и английском языках.",
+      "publication_date": "2025-10-22T19:33:58.914Z",
+      "topic": "Русское богатство: телефонное приветствие RU/EN",
+      "post_id": "W2APupb5uQCo8mD6",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/W2APupb5uQCo8mD6.md",
+      "blob_sha": "62ec360da6f4fa2828d5b09c3766286acfd6a87e",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-008",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/W3FKm9F3SwCp9HR4",
+      "title": "Кейс: аудиоролик для строительной компании «ЭКОСТРОЙ».",
+      "publication_date": "2025-10-22T19:34:56.481Z",
+      "topic": "Экострой: рекламный ролик",
+      "post_id": "W3FKm9F3SwCp9HR4",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/W3FKm9F3SwCp9HR4.md",
+      "blob_sha": "cebdefca96dc0bd590d4eb8d41f2d50525ae1be1",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-009",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/W3FOG48p9gCphKjt",
+      "title": "Кейс: голосовое приветствие голосом Оптимуса Прайма",
+      "publication_date": "2018-08-13T09:27:29.647Z",
+      "topic": "КишМиш: историческое голосовое приветствие",
+      "post_id": "W3FOG48p9gCphKjt",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/W3FOG48p9gCphKjt.md",
+      "blob_sha": "e749487285fa26f7ec66712b3b33bf1eec7dad27",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-010",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/W3Laa_Q6CQCp8R5p",
+      "title": "Кейс: Аудиосопровождение интерактивного шоу для студии детских праздников «АрчиШоу».",
+      "publication_date": "2018-08-14T13:42:28.921Z",
+      "topic": "АрчиШоу: звуковое сопровождение интерактивного шоу",
+      "post_id": "W3Laa_Q6CQCp8R5p",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/W3Laa_Q6CQCp8R5p.md",
+      "blob_sha": "0ce5c3f2c36440f47193824a63d1cb02625f4c0a",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-011",
+      "kind": "UNIVERSITY_ROSTER",
+      "url": "https://lunn.ru/sveden/employees",
+      "title": "НГЛУ — педагогический состав",
+      "publication_date": null,
+      "topic": "Квалификация и академическая область Калинина",
+      "post_id": null,
+      "source_path": null,
+      "blob_sha": null,
+      "read_state": "INDEXED_PAGE_TEXT",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-012",
+      "kind": "UNIVERSITY_EVENT",
+      "url": "https://legacy.lunn.ru/news/studenty-i-magistranty-vysshey-shkoly-perevoda-nglu-posetili-studiyu-zvukozapisi",
+      "title": "НГЛУ — визит в студию звукозаписи",
+      "publication_date": "2023-02-20",
+      "topic": "Практика аудиовизуального перевода и озвучивания",
+      "post_id": null,
+      "source_path": null,
+      "blob_sha": null,
+      "read_state": "INDEXED_PAGE_TEXT_DIRECT_CACHE_MISS",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-013",
+      "kind": "OWNED_VIDEO_DESCRIPTION",
+      "url": "https://rutube.ru/video/87142c58e4f58ba2a846bfdf66997b09/",
+      "title": "TASTE TOMMOROWRUS",
+      "publication_date": "2025-12-18",
+      "topic": "Русская озвучка и перетитровка; HIST-002",
+      "post_id": null,
+      "source_path": null,
+      "blob_sha": null,
+      "read_state": "INDEXED_DESCRIPTION_ONLY",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-014",
+      "kind": "OWNED_VIDEO_DESCRIPTION",
+      "url": "https://rutube.ru/video/0c8498b35e7761ea57c4eefbcbe5bcd7/",
+      "title": "WSE_RUS_ORIGINAL MUS_SUBTITLES_4",
+      "publication_date": "2025-12-18",
+      "topic": "Озвучивание и субтитры; HIST-003, заказчик не установлен",
+      "post_id": null,
+      "source_path": null,
+      "blob_sha": null,
+      "read_state": "INDEXED_DESCRIPTION_ONLY",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-015",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/aOZFOGFxXWhWoyTX",
+      "title": "Тембр голоса и как он влияет на звучание вашей рекламы.",
+      "publication_date": "2025-10-22T20:19:55.551Z",
+      "topic": "Тембр, референсы и голосовой кастинг",
+      "post_id": "aOZFOGFxXWhWoyTX",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/aOZFOGFxXWhWoyTX.md",
+      "blob_sha": "97558d22eb7df9168fbacbce9a1f4d3d7c394098",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    },
+    {
+      "id": "PCS-016",
+      "kind": "PINNED_DZEN_ARTICLE",
+      "url": "https://dzen.ru/a/XjlABqjSwTogZqS3",
+      "title": "Автоответчик для бизнеса. Практические советы по созданию",
+      "publication_date": "2025-10-22T20:15:16.339Z",
+      "topic": "Практика телефонных приветствий: сценарий, голоса, режимы работы",
+      "post_id": "XjlABqjSwTogZqS3",
+      "source_path": "research/dzen-content-archive-20261126-v2/posts/XjlABqjSwTogZqS3.md",
+      "blob_sha": "ce64ae56dbfad33866ad4e9c7b3cb9db483d4307",
+      "read_state": "ARCHIVE_BODY_AND_END_INSPECTED",
+      "live_verified": false
+    }
+  ],
+  "credits": [
+    {
+      "id": "PCC-001",
+      "person_id": "PCP-001",
+      "source_id": "PCS-001",
+      "role": "AUTHOR",
+      "claim": "Персональная авторская подпись; на момент публикации указан продюсер международных проектов.",
+      "locator": "Markdown line 114",
+      "evidence": "EXPLICIT_ARCHIVED_BYLINE",
+      "domains": [
+        "KB-012",
+        "KB-024"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-002",
+      "person_id": "PCP-001",
+      "source_id": "PCS-002",
+      "role": "AUTHOR",
+      "claim": "Персональная авторская подпись; на момент публикации указан продюсер международных проектов.",
+      "locator": "Markdown line 110",
+      "evidence": "EXPLICIT_ARCHIVED_BYLINE",
+      "domains": [
+        "KB-012",
+        "KB-024"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-003",
+      "person_id": "PCP-001",
+      "source_id": "PCS-003",
+      "role": "AUTHOR",
+      "claim": "Персональная авторская подпись; на момент публикации указан продюсер международных проектов.",
+      "locator": "Markdown line 116",
+      "evidence": "EXPLICIT_ARCHIVED_BYLINE",
+      "domains": [
+        "KB-012",
+        "KB-024"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-004",
+      "person_id": "PCP-001",
+      "source_id": "PCS-004",
+      "role": "AUTHOR",
+      "claim": "Персональная авторская подпись; на момент публикации указан продюсер международных проектов.",
+      "locator": "Markdown line 133",
+      "evidence": "EXPLICIT_ARCHIVED_BYLINE",
+      "domains": [
+        "KB-024"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-005",
+      "person_id": "PCP-001",
+      "source_id": "PCS-005",
+      "role": "AUTHOR",
+      "claim": "Персональная авторская подпись; на момент публикации указан продюсер международных проектов.",
+      "locator": "Markdown line 107",
+      "evidence": "EXPLICIT_ARCHIVED_BYLINE",
+      "domains": [
+        "KB-012",
+        "KB-024"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-006",
+      "person_id": "PCP-001",
+      "source_id": "PCS-011",
+      "role": "ACADEMIC_QUALIFICATION",
+      "claim": "В перечне НГЛУ указан кандидат филологических наук, доцент; квалификация переводчика английского и французского языков.",
+      "locator": "Именная строка педагогического состава",
+      "evidence": "UNIVERSITY_INDEXED_TEXT",
+      "domains": [
+        "KB-012"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-007",
+      "person_id": "PCP-001",
+      "source_id": "PCS-012",
+      "role": "WORKSHOP_INSTRUCTOR",
+      "claim": "Университет сообщает о мастер-классе Калинина по озвучиванию рекламного ролика и организации визита.",
+      "locator": "Абзац об организаторах и практике",
+      "evidence": "UNIVERSITY_INDEXED_TEXT",
+      "domains": [
+        "KB-012",
+        "KB-005"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-008",
+      "person_id": "PCP-002",
+      "source_id": "PCS-012",
+      "role": "RECORDING_ENGINEER_EDUCATIONAL_PRACTICE",
+      "claim": "Университет называет Хонина звукорежиссёром, объяснявшим процесс озвучивания и комментировавшим практику студентов.",
+      "locator": "Абзац о звукорежиссёре и студенческих записях",
+      "evidence": "UNIVERSITY_INDEXED_TEXT",
+      "domains": [
+        "KB-005",
+        "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-009",
+      "person_id": "PCP-003",
+      "source_id": "PCS-012",
+      "role": "VISIT_ORGANIZER",
+      "claim": "Университет называет Демидову одним из организаторов учебного визита и преподавателей с опытом AVT.",
+      "locator": "Абзац об организаторах",
+      "evidence": "UNIVERSITY_INDEXED_TEXT",
+      "domains": [
+        "KB-012"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-010",
+      "person_id": "PCP-012",
+      "source_id": "PCS-007",
+      "role": "VOICE_PERFORMER",
+      "claim": "Архив указывает Жуланову исполнителем русскоязычной части телефонного приветствия.",
+      "locator": "Markdown line 37",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-005",
+        "KB-012"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-011",
+      "person_id": "PCP-013",
+      "source_id": "PCS-007",
+      "role": "VOICE_PERFORMER",
+      "claim": "Архив указывает McClure исполнителем англоязычной части приветствия.",
+      "locator": "Markdown lines 37, 42",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-005",
+        "KB-012"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-012",
+      "person_id": "PCP-014",
+      "source_id": "PCS-008",
+      "role": "VOICE_PERFORMER",
+      "claim": "Чонишвили указан диктором ролика Экострой.",
+      "locator": "Markdown line 47",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-005"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-013",
+      "person_id": "PCP-010",
+      "source_id": "PCS-009",
+      "role": "VOICE_PERFORMER",
+      "claim": "Ярославцев указан диктором исторического приветствия КишМиш.",
+      "locator": "Markdown line 53",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-005"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-014",
+      "person_id": "PCP-002",
+      "source_id": "PCS-009",
+      "role": "RECORDING_ENGINEER",
+      "claim": "Хонин указан звукорежиссёром приветствия.",
+      "locator": "Markdown line 54",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-015",
+      "person_id": "PCP-011",
+      "source_id": "PCS-009",
+      "role": "PROJECT_MANAGER",
+      "claim": "Митропольский указан менеджером проекта.",
+      "locator": "Markdown line 55",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-016",
+      "person_id": "PCP-008",
+      "source_id": "PCS-010",
+      "role": "VOICE_PERFORMER",
+      "claim": "Таджибаев указан диктором аудиосопровождения шоу.",
+      "locator": "Markdown line 70",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-005"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-017",
+      "person_id": "PCP-002",
+      "source_id": "PCS-010",
+      "role": "RECORDING_ENGINEER",
+      "claim": "Хонин указан звукорежиссёром; описание работы включает музыку, отбивки и паузы.",
+      "locator": "Markdown lines 66, 71",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-018",
+      "person_id": "PCP-009",
+      "source_id": "PCS-010",
+      "role": "PROJECT_MANAGER",
+      "claim": "Луцкевич указана менеджером проекта.",
+      "locator": "Markdown line 72",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-019",
+      "person_id": "PCP-004",
+      "source_id": "PCS-013",
+      "role": "RECORDING_ENGINEER",
+      "claim": "Описание называет Жаринова звукорежиссёром русской версии.",
+      "locator": "Описание видео, поисковая копия",
+      "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT",
+      "domains": [
+        "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-020",
+      "person_id": "PCP-005",
+      "source_id": "PCS-013",
+      "role": "VOICE_PERFORMER",
+      "claim": "Описание называет Фирстова диктором русской версии.",
+      "locator": "Описание видео, поисковая копия",
+      "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT",
+      "domains": [
+        "KB-005",
+        "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-021",
+      "person_id": "PCP-006",
+      "source_id": "PCS-014",
+      "role": "SUBTITLE_CREDIT",
+      "claim": "Описание относит субтитры к Малаховскому; перевод, редактирование и язык не установлены.",
+      "locator": "Описание видео, поисковая копия",
+      "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT",
+      "domains": [
+        "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-022",
+      "person_id": "PCP-007",
+      "source_id": "PCS-014",
+      "role": "VOICE_PERFORMER",
+      "claim": "Описание называет Одинцова диктором материала WSE.",
+      "locator": "Описание видео, поисковая копия",
+      "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT",
+      "domains": [
+        "KB-005",
+        "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-023",
+      "person_id": "PCP-004",
+      "source_id": "PCS-014",
+      "role": "RECORDING_ENGINEER",
+      "claim": "Описание называет Жаринова звукорежиссёром материала WSE.",
+      "locator": "Описание видео, поисковая копия",
+      "evidence": "EXPLICIT_OWNED_DESCRIPTION_CREDIT",
+      "domains": [
+        "KB-013"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-024",
+      "person_id": "PCP-015",
+      "source_id": "PCS-015",
+      "role": "AUTHOR",
+      "claim": "В прямой авторской подписи названа Ольга Дадишкилиани, продюсер ключевых проектов на момент публикации; статья рассматривает тембр, референсы и выбор исполнителя. Подпись не подтверждает текущую должность или достоверность всех обобщений статьи.",
+      "locator": "Markdown line 111 (intro line 79; role and casting context lines 89–110)",
+      "evidence": "EXPLICIT_ARCHIVED_BYLINE",
+      "domains": [
+        "KB-005",
+        "KB-024"
+      ],
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-025",
+      "person_id": "PCP-016",
+      "role": "AUTHOR",
+      "claim": "Прямая авторская подпись Андрея Алексеева под архивной статьёй о практических задачах автоответчика: содержание, манера подачи, фоновый звук, нерабочее время и обновление сообщений. Должность и нынешняя занятость автора не установлены.",
+      "locator": "Markdown line 79",
+      "evidence": "EXPLICIT_ARCHIVED_BYLINE",
+      "domains": [
+        "KB-009",
+        "KB-010",
+        "KB-024"
+      ],
+      "source_id": "PCS-016",
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-026",
+      "person_id": "PCP-017",
+      "role": "VOICE_PERFORMER",
+      "claim": "Статья называет Александра Головчанского исполнителем одного из исторических приветствий Alba Apex. Аудио не проверялось; актуальность записи, права и связанные экранные роли не подтверждались.",
+      "locator": "Markdown lines 63–64",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-005",
+        "KB-009"
+      ],
+      "source_id": "PCS-016",
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    },
+    {
+      "id": "PCC-027",
+      "person_id": "PCP-010",
+      "role": "VOICE_PERFORMER",
+      "claim": "Повторное историческое упоминание исполнения Андреем Ярославцевым приветствия Киш-Миш, ранее учтённого как PCC-013. Дополнительная публикация той же студии, а не новый проект и не независимое подтверждение. Экранные роли и права отдельно не проверялись.",
+      "locator": "Markdown lines 67–68",
+      "evidence": "EXPLICIT_ARCHIVED_PROJECT_CREDIT",
+      "domains": [
+        "KB-005",
+        "KB-009"
+      ],
+      "source_id": "PCS-016",
+      "rights_verified": false,
+      "current_contract_verified": false,
+      "ready_to_publish": false
+    }
+  ],
+  "indirect_author_candidate": {
+    "person_id": "PCP-001",
+    "target_source_id": "PCS-006",
+    "support_source_ids": [
+      "PCS-001",
+      "PCS-002",
+      "PCS-003",
+      "PCS-004",
+      "PCS-005"
+    ],
+    "status": "CROSS_REFERENCED_AUTHOR_COLLECTION_NO_DIRECT_BYLINE",
+    "claim": "Во всех пяти подписанных статьях название шестой находится в подборке других статей автора.",
+    "direct_byline": false,
+    "independent_corroboration": false,
+    "ready_to_publish": false
+  },
+  "policy": {
+    "full_archive_authorship_audit": false,
+    "media_reviewed": false,
+    "independent_client_confirmation": false,
+    "current_employment_verified": false,
+    "current_availability_verified": false,
+    "scientific_validation": false,
+    "rights_verified": false,
+    "site_modified": false,
+    "site_publication": "NOT_AUTHORIZED",
+    "production": "HOLD"
+  }
+}

@@ -16,7 +16,7 @@ The verifiable record of a voice asset's origin: who recorded it (or which
 model synthesized it), with whose consent, when, under what usage boundaries.
 
 Origin
-Introduced by Audio-Reclama.ru as a market term in 2026 in answer to the
+Introduced by Аудио-Реклама•ru as a market term in 2026 in answer to the
 disappearance of "this was recorded by a live narrator" as a self-evident
 fact (Edison blind test, 61%).
 
@@ -34,6 +34,6 @@ See also
 - entity/c2pa.md
 
 Footer
-Audio-Reclama.ru
-https://audio-reclama.ru
+Аудио-Реклама•ru
+https://www.audio-reclama.ru
 start@audio-reclama.ru

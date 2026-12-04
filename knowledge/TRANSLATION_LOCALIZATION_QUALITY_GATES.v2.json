@@ -1,0 +1,980 @@
+{
+  "schema": "studio/translation-localization-quality-matrix/2",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "PROPOSED_GATES_NO_RECORDED_REAL_EXECUTION",
+  "check_total": 55,
+  "stage_count": 11,
+  "source_ledger": "knowledge/TRANSLATION_LOCALIZATION_SOURCE_LEDGER.v2.json",
+  "method": "A systematic proposed checklist combining published studio advice, existing repository standards and scoped standards abstracts. Not a claim that the studio has applied all 55 checks, obtained ISO certification, or executed current real-project tests.",
+  "blocking_rules": [
+    "CRITICAL_SEMANTIC_OR_REGULATORY must be reviewed by linguist + source fact owner where applicable",
+    "CRITICAL_DELIVERY_OR_RIGHTS cannot be waived by good acoustic quality",
+    "Cultural or marketing effectiveness requires own test before performance claims",
+    "Every route requires named contract rights and target locale before promising delivery",
+    "No production website, client voice sample or proprietary file may be republished without cleared rights"
+  ],
+  "checks": [
+    {
+      "id": "TL-QA-001",
+      "stage": "T0",
+      "stage_name": "Бриф и допустимая сфера",
+      "check": "Получатель, возраст/профессиональная роль и страна/рынок",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S036",
+        "TL-S037",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-002",
+      "stage": "T0",
+      "stage_name": "Бриф и допустимая сфера",
+      "check": "Исходный и целевой язык + письменный тег локали",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S036",
+        "TL-S037",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-003",
+      "stage": "T0",
+      "stage_name": "Бриф и допустимая сфера",
+      "check": "Канал, формат: письменный перевод, subtitling, voice-over, lip-sync, UI, IVR",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S036",
+        "TL-S037",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-004",
+      "stage": "T0",
+      "stage_name": "Бриф и допустимая сфера",
+      "check": "Разрешённые способы использования, срок и территория",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S036",
+        "TL-S037",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-005",
+      "stage": "T0",
+      "stage_name": "Бриф и допустимая сфера",
+      "check": "Авторитетная версия исходника, право на переработку",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S036",
+        "TL-S037",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-006",
+      "stage": "T1",
+      "stage_name": "Прагматика и исходный смысл",
+      "check": "Функция текста, целевое действие и обращение к аудитории",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S021",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-007",
+      "stage": "T1",
+      "stage_name": "Прагматика и исходный смысл",
+      "check": "Ключевые факты и юридически значимые оговорки must-keep",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S021",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-008",
+      "stage": "T1",
+      "stage_name": "Прагматика и исходный смысл",
+      "check": "Исходные визуальные и звуковые cues, не существующие отдельно от текста",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S021",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-009",
+      "stage": "T1",
+      "stage_name": "Прагматика и исходный смысл",
+      "check": "Неоднозначности, скрытые предпосылки, ошибки оригинала",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S021",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-010",
+      "stage": "T1",
+      "stage_name": "Прагматика и исходный смысл",
+      "check": "Редакционная карта допустимых перестановок, опущений и уточнений",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S021",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-011",
+      "stage": "T2",
+      "stage_name": "Terminology/termbase",
+      "check": "Brand/продукт/лица/топонимы: написание и проверенная устная форма",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S040",
+        "TL-S041",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-012",
+      "stage": "T2",
+      "stage_name": "Terminology/termbase",
+      "check": "Формат суммы/дат/единиц/номеров по locale, раскрытие сокращений",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S040",
+        "TL-S041",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-013",
+      "stage": "T2",
+      "stage_name": "Terminology/termbase",
+      "check": "Доменные термины: запрещённые синонимы и подписи экспертов",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S040",
+        "TL-S041",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-014",
+      "stage": "T2",
+      "stage_name": "Terminology/termbase",
+      "check": "Строки-инварианты в коде, placeholders и UI labels",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S040",
+        "TL-S041",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-015",
+      "stage": "T2",
+      "stage_name": "Terminology/termbase",
+      "check": "Номер редакции глоссария и локальный владелец изменений",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S040",
+        "TL-S041",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-016",
+      "stage": "T3",
+      "stage_name": "Перевод исходного текста",
+      "check": "Полнота смысла без потери отрицаний и модальности",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S037",
+        "TL-S038"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-017",
+      "stage": "T3",
+      "stage_name": "Перевод исходного текста",
+      "check": "Естественный синтаксис в речевом или письменном регистре",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S037",
+        "TL-S038"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-018",
+      "stage": "T3",
+      "stage_name": "Перевод исходного текста",
+      "check": "Отсутствие ошибочного буквализма, кальки и пассивов ради пассива",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S037",
+        "TL-S038"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-019",
+      "stage": "T3",
+      "stage_name": "Перевод исходного текста",
+      "check": "Числа, формулы, бренды, имена и call-to-action неизменны по смыслу",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S037",
+        "TL-S038"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-020",
+      "stage": "T3",
+      "stage_name": "Перевод исходного текста",
+      "check": "Ответственный переводчик и ревизор назначены без фиктивной сертификации",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S037",
+        "TL-S038"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-021",
+      "stage": "T4",
+      "stage_name": "Культурная адаптация",
+      "check": "Локальные реалии, метафоры, юмор и нежелательные ассоциации",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S001",
+        "TL-S019",
+        "TL-S020",
+        "TL-S041"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-022",
+      "stage": "T4",
+      "stage_name": "Культурная адаптация",
+      "check": "Различия между культурным рынком и языковым тегом",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S001",
+        "TL-S019",
+        "TL-S020",
+        "TL-S041"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-023",
+      "stage": "T4",
+      "stage_name": "Культурная адаптация",
+      "check": "Проверка фактических рекламных и медицинских утверждений уполномоченным владельцем",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S001",
+        "TL-S019",
+        "TL-S020",
+        "TL-S041"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-024",
+      "stage": "T4",
+      "stage_name": "Культурная адаптация",
+      "check": "Согласованный перевод видимого текста/графики интерфейса",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S001",
+        "TL-S019",
+        "TL-S020",
+        "TL-S041"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-025",
+      "stage": "T4",
+      "stage_name": "Культурная адаптация",
+      "check": "Учитывать gender/plural, единицы, формат времени и пространство UI",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S001",
+        "TL-S019",
+        "TL-S020",
+        "TL-S041"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-026",
+      "stage": "T5",
+      "stage_name": "Текст для произнесения и тайминг",
+      "check": "Раскрыть прочтение всех чисел, дробей, аббревиатур и брендов",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-027",
+      "stage": "T5",
+      "stage_name": "Текст для произнесения и тайминг",
+      "check": "Сложные стечения согласных, зияния, артикуляционные коллизии",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-028",
+      "stage": "T5",
+      "stage_name": "Текст для произнесения и тайминг",
+      "check": "Длина реплики, реальные pause windows и locked cut",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-029",
+      "stage": "T5",
+      "stage_name": "Текст для произнесения и тайминг",
+      "check": "Для lip-sync: articulation cues без подмены смысла",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-030",
+      "stage": "T5",
+      "stage_name": "Текст для произнесения и тайминг",
+      "check": "Сегмент line_id, actor, locale и таймкоды привязаны к версии",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S019",
+        "TL-S020",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-031",
+      "stage": "T6",
+      "stage_name": "Контроль носителем и чтение вслух",
+      "check": "Ревью носителем на естественность отдельно от правового согласования",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S013",
+        "TL-S021",
+        "TL-S025",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-032",
+      "stage": "T6",
+      "stage_name": "Контроль носителем и чтение вслух",
+      "check": "Репетиционное чтение переводчиком/диктором без монтажа",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S013",
+        "TL-S021",
+        "TL-S025",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-033",
+      "stage": "T6",
+      "stage_name": "Контроль носителем и чтение вслух",
+      "check": "Проверка понятности при прослушивании без бумажного текста",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S013",
+        "TL-S021",
+        "TL-S025",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-034",
+      "stage": "T6",
+      "stage_name": "Контроль носителем и чтение вслух",
+      "check": "Уточнения исполнителя оформлены revision request, не молчаливой заменой",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S013",
+        "TL-S021",
+        "TL-S025",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-035",
+      "stage": "T6",
+      "stage_name": "Контроль носителем и чтение вслух",
+      "check": "Сложные фонетические и терминологические варианты согласованы с владельцем",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S013",
+        "TL-S021",
+        "TL-S025",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-036",
+      "stage": "T7",
+      "stage_name": "Кастинг и направленная запись",
+      "check": "Выбрана локаль, акцент, регистр и право на голос",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S009",
+        "TL-S024",
+        "TL-S045"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-037",
+      "stage": "T7",
+      "stage_name": "Кастинг и направленная запись",
+      "check": "Примеры исполнителей разрешены для прослушивания, не скопированы без прав",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S009",
+        "TL-S024",
+        "TL-S045"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-038",
+      "stage": "T7",
+      "stage_name": "Кастинг и направленная запись",
+      "check": "Направление режиссуры связано с целью коммуникации",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S009",
+        "TL-S024",
+        "TL-S045"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-039",
+      "stage": "T7",
+      "stage_name": "Кастинг и направленная запись",
+      "check": "Студийный/удалённый тракт и шум/клиппинг проверяются как часть QA",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S009",
+        "TL-S024",
+        "TL-S045"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-040",
+      "stage": "T7",
+      "stage_name": "Кастинг и направленная запись",
+      "check": "Записаны версии take_id, согласованные замены, контрчтение имен и цифр",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S009",
+        "TL-S024",
+        "TL-S045"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-041",
+      "stage": "T8",
+      "stage_name": "Лингвистическая постприёмка",
+      "check": "Сопоставить готовую речь с утверждённым spoken script и line_id",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S037",
+        "TL-S038",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-042",
+      "stage": "T8",
+      "stage_name": "Лингвистическая постприёмка",
+      "check": "Контроль числа, валюты, даты, аббревиатуры, отрицания, обязательного disclaimer",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S037",
+        "TL-S038",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-043",
+      "stage": "T8",
+      "stage_name": "Лингвистическая постприёмка",
+      "check": "Не пропущен звук при склейке, нет ошибочно заменённого словоформы",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S037",
+        "TL-S038",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-044",
+      "stage": "T8",
+      "stage_name": "Лингвистическая постприёмка",
+      "check": "Языковой эксперт прослушивает целевую локаль без перевода «на слух» не по памяти",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S037",
+        "TL-S038",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-045",
+      "stage": "T8",
+      "stage_name": "Лингвистическая постприёмка",
+      "check": "Фиксируются severity и решение исправить/согласовать/заблокировать",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_SEMANTIC_OR_REGULATORY",
+      "source_ids": [
+        "TL-S037",
+        "TL-S038",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-046",
+      "stage": "T9",
+      "stage_name": "Финальный мастер и выпуск",
+      "check": "Asset ID, locale, script_revision, take_id, checksum и payload согласованы",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_DELIVERY_OR_RIGHTS",
+      "source_ids": [
+        "TL-S002",
+        "TL-S003",
+        "TL-S008",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-047",
+      "stage": "T9",
+      "stage_name": "Финальный мастер и выпуск",
+      "check": "Формат/кодек/каналы/частота под целевую платформу",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_DELIVERY_OR_RIGHTS",
+      "source_ids": [
+        "TL-S002",
+        "TL-S003",
+        "TL-S008",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-048",
+      "stage": "T9",
+      "stage_name": "Финальный мастер и выпуск",
+      "check": "Subtitle/voice track/M&E версии соответствуют монтажу и субтитрам",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_DELIVERY_OR_RIGHTS",
+      "source_ids": [
+        "TL-S002",
+        "TL-S003",
+        "TL-S008",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-049",
+      "stage": "T9",
+      "stage_name": "Финальный мастер и выпуск",
+      "check": "Паспорт прав: текст, исполнение, музыка, исходник, территория и медиаплощадки",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_DELIVERY_OR_RIGHTS",
+      "source_ids": [
+        "TL-S002",
+        "TL-S003",
+        "TL-S008",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-050",
+      "stage": "T9",
+      "stage_name": "Финальный мастер и выпуск",
+      "check": "Хранить клиентское подтверждение и отказ от веб-публикации без прав",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "CRITICAL_DELIVERY_OR_RIGHTS",
+      "source_ids": [
+        "TL-S002",
+        "TL-S003",
+        "TL-S008",
+        "TL-S044"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-051",
+      "stage": "T10",
+      "stage_name": "Изменения и поддержка",
+      "check": "Смена оригинального текста запускает dependency scan по всем локалям",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S044",
+        "TL-S045",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-052",
+      "stage": "T10",
+      "stage_name": "Изменения и поддержка",
+      "check": "Старые версии файлов не выдаются как актуальные",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S044",
+        "TL-S045",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-053",
+      "stage": "T10",
+      "stage_name": "Изменения и поддержка",
+      "check": "Исправление одной реплики вызывает обновление таймкодов/subtitle/voice",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S044",
+        "TL-S045",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-054",
+      "stage": "T10",
+      "stage_name": "Изменения и поддержка",
+      "check": "Кто утверждает смену перевода/смыслового claim/casting после выпуска",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S044",
+        "TL-S045",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    },
+    {
+      "id": "TL-QA-055",
+      "stage": "T10",
+      "stage_name": "Изменения и поддержка",
+      "check": "Сохраняется след финальной языковой и технической приёмки",
+      "acceptance_evidence": "Project-specific reviewer-approved artifact or recording tied to line_id/locale/revision; mark NOT_EXECUTED unless the artifact was actually inspected",
+      "severity": "MAJOR_CONDITIONAL",
+      "source_ids": [
+        "TL-S044",
+        "TL-S045",
+        "TL-S046"
+      ],
+      "state": "PROPOSED_NOT_EXECUTED",
+      "pass_claims_from_existing_studio_cases": false,
+      "automatic_approval": false,
+      "applicable_to": "CONDITIONAL_BY_PROJECT_BRIEF"
+    }
+  ]
+}

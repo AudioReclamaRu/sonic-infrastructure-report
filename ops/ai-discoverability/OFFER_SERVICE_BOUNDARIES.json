@@ -1,0 +1,234 @@
+{
+  "schema": "studio/offer-service-boundary-registry/1",
+  "updated": "2026-11-25",
+  "status": "internal_evidence_map_not_current_commercial_terms",
+  "policy": {
+    "official_site_is_read_only": true,
+    "external_publication_authorized": false,
+    "github_pages_deployment_authorized": false,
+    "current_terms_confirmed": false,
+    "source_snapshot_freshness_must_be_preserved": true,
+    "purpose": "Keep product eligibility, fulfillment, output scope, revisions and rights distinct between Audio+ short orders and professional studio project routes."
+  },
+  "products": [
+    {
+      "id": "audio_plus_short_order",
+      "entity_type": "short_order_product",
+      "product_name": "Audio+",
+      "official_product_url": "https://audio.plus/",
+      "official_offer_url": "https://audio.plus/offer.html",
+      "audience": {
+        "observed_statement": "Покупатель — физическое лицо (данный сервис не предназначен для юридических лиц и ИП).",
+        "source_status": "stale_official_snapshot",
+        "retrieved_on": "2026-11-21",
+        "page_published_date": "2016-06-17",
+        "observed_crawl_age": "approximately 5 months",
+        "current_eligibility_confirmed": false,
+        "latest_observation_date": "2026-11-25"
+      },
+      "fulfillment": {
+        "model": "self_service_short_order",
+        "observed_scope": [
+          "Choose from the product page's audio-purpose options.",
+          "One order produces one file / one finished thought.",
+          "Product page displays a text limit of 90 words.",
+          "The offer text describes prepayment and a telephone greeting delivered in one version without alternate takes."
+        ],
+        "source_status": "stale_official_page_snapshots",
+        "product_page_observed_crawl_age": "approximately 4 months",
+        "offer_page_observed_crawl_age": "approximately 5 months",
+        "latest_observation_date": "2026-11-25"
+      },
+      "revisions": {
+        "offer_text_observations": [
+          "Offer clause 3.4 says the text cannot be changed after payment.",
+          "Offer clause 3.5 says the service does not rework or remake previously recorded audio materials.",
+          "Offer clause 3.8.1 restricts changes after acceptance into production.",
+          "Offer clause 3.11 describes a motivated objection within two business days and correction of deficiencies in a reasonable time."
+        ],
+        "product_page_observation": "The indexed product UI shows an optional paid change/correction/add-sounds entry (790 RUB observed), but the relation to offer clauses 3.4, 3.5, 3.8.1 and 3.11 is unresolved; not a current price or unconditional editing promise.",
+        "status": "unresolved_source_conflict",
+        "current_revision_terms_confirmed": false,
+        "instruction": "Do not promise editing, correction, re-recording or quote a current fee until the current offer and the meaning/stage of the product-page option are clarified."
+      },
+      "rights": {
+        "offer_clause": "16.1",
+        "observed_exclusive_right_holder": "service",
+        "observed_customer_permission": "simple_non_exclusive_license_with_sublicensing_right_as_worded_in_the_offer",
+        "source_status": "stale_official_snapshot",
+        "current_rights_terms_confirmed": false,
+        "instruction": "Do not transfer this wording to professional service routes or reinterpret it as an exclusive-right transfer.",
+        "latest_observation_date": "2026-11-25"
+      },
+      "price_status": {
+        "current_price_confirmed": false,
+        "historical_price_observations_are_not_publishable_as_current": true
+      },
+      "evidence_sources": [
+        {
+          "url": "https://audio.plus/offer.html",
+          "claim_scope": "buyer definition, advance payment, no post-payment text change, no rework/remake clause, one version for telephone greeting, rights section 16.1",
+          "status": "stale_official_snapshot",
+          "retrieved_on": "2026-11-21",
+          "crawl_age": "approximately 5 months"
+        },
+        {
+          "url": "https://audio.plus/",
+          "claim_scope": "self-service options, one-file/one-thought limit, 90-word input limit and product-page edit option",
+          "status": "stale_official_snapshot",
+          "retrieved_on": "2026-11-21",
+          "crawl_age": "approximately 4 months"
+        },
+        {
+          "url": "https://audio.plus/",
+          "claim_scope": "25-Nov indexed observation of one-order/one-file/one-thought, 90-word field, service options, price banner and edit option; not live verified",
+          "status": "indexed_snapshot_observed_not_live_verified",
+          "retrieved_on": "2026-11-25",
+          "crawl_age": "metadata inconsistent"
+        },
+        {
+          "url": "https://audio.plus/offer.html",
+          "claim_scope": "25-Nov indexed observation of clauses 1.1, 3.4, 3.5, 3.8.1, 3.11 and 16.1; dated text published 2016-06-17; not a legal opinion",
+          "status": "indexed_snapshot_observed_not_live_verified",
+          "retrieved_on": "2026-11-25",
+          "crawl_age": "metadata inconsistent"
+        }
+      ],
+      "fresh_indexed_observations_2026_11_25": {
+        "status": "indexed_snapshot_observed_not_live_verified",
+        "retrieved_on": "2026-11-25",
+        "freshness_note": "Search-index publication/refresh metadata and extracted crawl-age metadata disagree; this is a source observation, not a live page state.",
+        "product_page": {
+          "url": "https://audio.plus/",
+          "one_order_one_file_one_thought": true,
+          "text_limit_words": 90,
+          "ui_categories": [
+            "telephone_greeting_or_auto_attendant",
+            "audio_commercial",
+            "video_voiceover"
+          ],
+          "displayed_price_observation_rub": 1990,
+          "displayed_changes_option_rub": 790,
+          "dynamic_counter_observations": {
+            "audio_plus": 4615,
+            "studio_homepage": 4619,
+            "interpretation": "different dynamic surface counters; not unique customers, paid orders, revenue or conversion"
+          }
+        },
+        "offer_page": {
+          "url": "https://audio.plus/offer.html",
+          "published_date": "2016-06-17",
+          "clause_1_1": "Buyer defined as a natural person; offer text says service is not intended for legal entities and individual entrepreneurs.",
+          "clause_3_4": "Text cannot be changed after payment, as worded in the observed offer.",
+          "clause_3_5": "Service does not rework/remake already recorded audio materials, as worded in the observed offer.",
+          "clause_3_8_1": "Observed clause restricts changes after acceptance into production.",
+          "clause_3_11": "Motivated objections are described within two business days; deficiencies are to be corrected within a reasonable time, as worded in the observed offer.",
+          "clause_16_1": "Observed text retains exclusive right at service and gives the buyer a simple non-exclusive licence with sublicensing as worded."
+        },
+        "unresolved_conflicts": [
+          "The page displays a paid edit/correction/add-sounds option while offer clauses 3.4, 3.5 and 3.8.1 restrict changes/rework at different stages; the relationship and applicability are not reconciled.",
+          "The UI includes video voice-over while the offer definitions enumerate telephone greeting, informational audio commercial and congratulatory audio; contract coverage of video voice-over is not established.",
+          "Displayed prices/fees and page metadata are not live-verified current terms."
+        ],
+        "inference_rules": [
+          "Do not use indexed prices as current offers or publish them as a live price list.",
+          "Do not promise editing, correction or re-recording based on the UI option alone.",
+          "Do not treat video voice-over UI selection as proof that the dated offer covers it.",
+          "Do not generalize Audio+ audience, rights or revision terms to professional studio projects.",
+          "Do not treat page counters as verified unique buyers, paying customers, sales or conversion."
+        ]
+      }
+    }
+  ],
+  "professional_service_examples": [
+    {
+      "id": "radio_advertising_production",
+      "route_registry_id": "radio_advertising_production",
+      "entity_type": "professional_project_service",
+      "destination_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "observed_service_elements": [
+        "scenario",
+        "voice_casting",
+        "sound_design",
+        "licensed_music",
+        "transfer_of_author_and_exclusive_rights_advertised_on_page"
+      ],
+      "brief_fields": [
+        "script_available",
+        "audio_spot_type",
+        "voice",
+        "music",
+        "duration",
+        "text",
+        "comment"
+      ],
+      "rights": {
+        "observed_page_statement": "transfer of author's and exclusive rights is listed among the service elements",
+        "current_contract_scope_confirmed": false,
+        "status": "public_page_statement_not_a_contractual_scope_confirmation"
+      },
+      "source_status": "official_page_snapshot",
+      "retrieved_on": "2026-11-21",
+      "observed_crawl_age": "approximately 4 months"
+    },
+    {
+      "id": "video_voiceover_production",
+      "route_registry_id": "video_voiceover_production",
+      "entity_type": "professional_project_service",
+      "destination_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "observed_service_elements": [
+        "voice_and_dubbing_casting",
+        "ambience_and_effects",
+        "original_music",
+        "sound_design",
+        "voiceover",
+        "lip_sync"
+      ],
+      "brief_fields": [
+        "video_type",
+        "voice",
+        "text",
+        "files"
+      ],
+      "rights": {
+        "status": "not_established_by_the_inspected_page_snapshot"
+      },
+      "source_status": "official_page_snapshot",
+      "retrieved_on": "2026-11-21",
+      "observed_crawl_age": "approximately 4 months"
+    },
+    {
+      "id": "ivr_voice_production",
+      "route_registry_id": "ivr_voice_production",
+      "entity_type": "professional_project_service",
+      "destination_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "observed_service_elements": [
+        "IVR_menus",
+        "auto_attendants",
+        "auto_informers",
+        "audio_files_prepared_for_system_upload",
+        "62_languages_stated_on_page"
+      ],
+      "brief_fields": [
+        "project_description",
+        "voice",
+        "files"
+      ],
+      "rights": {
+        "status": "not_established_by_the_inspected_page_snapshot"
+      },
+      "source_status": "official_page_snapshot",
+      "retrieved_on": "2026-11-21",
+      "observed_crawl_age": "approximately 3 months"
+    }
+  ],
+  "non_equivalence_rules": [
+    "A short-order Audio+ product is not a default destination or price basis for professional project routes.",
+    "Individual-buyer eligibility, a one-file workflow and short text limits must not be silently generalised to business project scopes.",
+    "A non-exclusive licence model must not be replaced by an exclusive-right transfer statement; the reverse transfer is also prohibited without source evidence.",
+    "A project page's list of service elements does not prove every item is included in every quote.",
+    "Do not infer PBX configuration, telephony routing or live system integration from a statement that audio files are prepared for upload.",
+    "The product-page edit option and offer restrictions on changes/rework remain an unresolved source conflict."
+  ],
+  "linked_registry": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json"
+}

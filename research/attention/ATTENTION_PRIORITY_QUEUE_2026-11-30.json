@@ -1,0 +1,334 @@
+{
+  "schema": "studio-attention/priority-queue/1",
+  "date": "2026-11-30",
+  "source": "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json",
+  "status": "RESEARCH_PRIORITY_NOT_PUBLICATION",
+  "decision_model": {
+    "lanes": [
+      "commercial",
+      "attention"
+    ],
+    "rule": "Commercial readiness and demonstrable skill outrank raw traffic; preserve high-volume educational surfaces without pretending they are buyer leads",
+    "ai_visibility": "NOT_MEASURED",
+    "conversions": "NOT_MEASURED",
+    "costs": "NOT_MEASURED",
+    "market": "Google Search Console site property, not broad addressable-market volume"
+  },
+  "groups": [
+    {
+      "id": "BUY-01",
+      "tier": "P0",
+      "lane": "commercial",
+      "name": "Перевод и локализация: текст до голоса и голос после текста",
+      "route_id": "LOCALIZATION",
+      "why": "Стратегически сильная компетенция, отдельная текстовая и аудиовизуальная услуга; GSC page 1120 impressions /22 clicks; mixed translator-tool intent needs filtering; отдельный пакет 18 ответов закрывает 7 текстовых, 5 предпроизводственных, 4 производственных, 2 постзаписных вопроса",
+      "questions": [
+        "чем локализация текста отличается от перевода",
+        "когда нужна локализация до записи диктора",
+        "почему перевод фильма не помещается в хронометраж",
+        "как проверить перевод во время озвучивания",
+        "как локализовать обучающий курс на несколько рынков",
+        "что входит в технический перевод до записи",
+        "как перевести и озвучить корпоративную презентацию",
+        "какой перевод нужен для многоязычного IVR"
+      ],
+      "answer_assets": [
+        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/TEXT_TRANSLATION_BEFORE_DURING_AFTER_VOICE.v1.json",
+        "knowledge/TEXT_TRANSLATION_BUYER_FAQ_2026-11-30.md"
+      ],
+      "business_scope": "Textual translation, adaptation and linguistic review may be standalone; the precise contractual offer is project-specific",
+      "exclusions": [
+        "Generic machine translator apps are not automatically a buyer for professional human translation.",
+        "Do not claim Kirill Kalinin personally reviewed new copy.",
+        "Do not promise immediate availability of every voice/dialect."
+      ]
+    },
+    {
+      "id": "BUY-02",
+      "tier": "P0",
+      "lane": "commercial",
+      "name": "Аудиокниги: заказ, стоимость, процесс и права",
+      "route_id": "AUDIOBOOK",
+      "why": "Page 1163 impressions/33 clicks; GSC price and order queries documented",
+      "questions": [
+        "сколько стоит озвучить аудиокнигу",
+        "сколько стоит озвучить книгу 300 страниц",
+        "как заказать запись аудиокниги",
+        "чем многоголосая запись отличается от одноголосой",
+        "какие права нужны для записи аудиокниги"
+      ],
+      "answer_assets": [
+        "guides/audiobook-production.md",
+        "knowledge/CORE_PRIMARY_SOURCE_ANSWERS.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md"
+      ],
+      "business_scope": "Studio quotation requires manuscript size, difficulty, voices, rights and delivery spec",
+      "exclusions": [
+        "Never invent a fixed price from historical pages.",
+        "Not all book-download queries are production clients."
+      ],
+      "answer_pack_status": "KNOWLEDGE_DRAFT_8_ANSWERS_PER_COMMERCIAL_CLUSTER_PLUS_8_SCRIPT_ANSWERS_NOT_SITE_PUBLISHED"
+    },
+    {
+      "id": "BUY-03",
+      "tier": "P0",
+      "lane": "commercial",
+      "name": "Радиоролики и рекламный аудиопродакшн",
+      "route_id": "RADIO",
+      "why": "Service page 1352 impressions/14 clicks and concrete order queries near first page; proven studio portfolio",
+      "questions": [
+        "заказать аудиоролик",
+        "аудиореклама заказать",
+        "запись аудиоролика",
+        "чем студийная запись отличается от покупки эфирного размещения",
+        "как подготовить бриф радиоролика"
+      ],
+      "answer_assets": [
+        "guides/audio-advertising-production.md",
+        "research/industry-authority/AUTH-004_PRODUCTION_PLAYBOOKS.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md"
+      ],
+      "business_scope": "Script, voice, music, sound design and master deliverables determined in quote",
+      "exclusions": [
+        "Media buying is not automatically included.",
+        "No unproven conversion claims or universal production SLA."
+      ],
+      "answer_pack_status": "KNOWLEDGE_DRAFT_8_ANSWERS_PER_COMMERCIAL_CLUSTER_PLUS_8_SCRIPT_ANSWERS_NOT_SITE_PUBLISHED"
+    },
+    {
+      "id": "BUY-04",
+      "tier": "P0",
+      "lane": "commercial",
+      "name": "IVR, телефонные приветствия и корпоративные автоинформаторы",
+      "route_id": "IVR",
+      "why": "Service page 1325 impressions/7 clicks, avg position 30.1; direct requests for recording and corporate greetings",
+      "questions": [
+        "голосовое приветствие для атс",
+        "запись ivr",
+        "как записать приветствие для компании",
+        "как перевести меню IVR на несколько языков",
+        "какой формат файла принимает телефонная платформа"
+      ],
+      "answer_assets": [
+        "knowledge/IVR_REFERENCE_PACK_2026-11-30.md",
+        "knowledge/IVR_ANSWERS.v1.json"
+      ],
+      "business_scope": "Recording prompts and scripts versus installing PBX call routing must be distinguished",
+      "exclusions": [
+        "Do not claim integration or live PBX setup where uncontracted.",
+        "No invented universal audio format."
+      ]
+    },
+    {
+      "id": "BUY-05",
+      "tier": "P1",
+      "lane": "commercial",
+      "name": "Профессиональная запись голоса и каталог дикторов",
+      "route_id": "VOICES-CATALOG",
+      "why": "Catalog 6247 impressions/130 clicks; famous voices 17314/169 but rights and casting permissions matter",
+      "questions": [
+        "как заказать профессионального диктора",
+        "как выбрать голос для рекламы",
+        "сколько стоит запись голоса диктора",
+        "как проверить доступность и права конкретного исполнителя",
+        "диктор на английском"
+      ],
+      "answer_assets": [
+        "guides/choosing-a-voice.md",
+        "standards/voice-provenance-passport.md",
+        "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md"
+      ],
+      "business_scope": "Casting and rights must reflect actual performer consent and current availability",
+      "exclusions": [
+        "Do not imply celebrity endorsement or license to imitate voices.",
+        "Historic demos do not confirm current performer availability."
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
+    },
+    {
+      "id": "BUY-06",
+      "tier": "P1",
+      "lane": "commercial",
+      "name": "Озвучивание видео, презентаций и дубляж",
+      "route_id": "VIDEO-SERVICE",
+      "why": "Service page 223 impressions/2 clicks and strong educational article 13883/368",
+      "questions": [
+        "как заказать озвучку видеоролика",
+        "чем voice over отличается от дубляжа",
+        "что нужно для перевода видео",
+        "как синхронизировать перевод с губами",
+        "какие исходники передать студии"
+      ],
+      "answer_assets": [
+        "guides/video-voiceover.md",
+        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+        "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md"
+      ],
+      "business_scope": "Text translation and adaptation can be first paid stage before voice production",
+      "exclusions": [
+        "Do not infer entire video production package from voiceover query."
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
+    },
+    {
+      "id": "AUD-01",
+      "tier": "P0",
+      "lane": "attention",
+      "name": "Озвучка фильмов и сериалов: профессиональный взгляд",
+      "route_id": "FILM-EDITORIAL",
+      "why": "82817 impressions/1334 clicks; largest observed page; mixed entertainment/professional intent",
+      "questions": [
+        "студии озвучки",
+        "какая озвучка лучше",
+        "озвучка фильмов",
+        "какие существуют виды дубляжа",
+        "как отличить локализацию от буквального перевода"
+      ],
+      "answer_assets": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+        "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.md",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json"
+      ],
+      "business_scope": "Neutral education and legitimate film/localization production methods",
+      "exclusions": [
+        "Do not promise licensed access to a film or copying TV/film audio.",
+        "Do not frame opinionated ranking as objective industry status."
+      ],
+      "knowledge_status": "28_DEEP_DECISION_CARDS_DRAFT_NOT_SITE_DEPLOYED"
+    },
+    {
+      "id": "AUD-02",
+      "tier": "P0",
+      "lane": "attention",
+      "name": "Хрономер и хронометраж текста",
+      "route_id": "CHRONOMER",
+      "why": "46838 impressions/63 clicks, broad mostly tool-navigation demand",
+      "questions": [
+        "хрономер",
+        "хронометраж текста",
+        "сколько слов поместится в 30 секунд",
+        "как посчитать время дикторской речи",
+        "почему перевод длиннее оригинала"
+      ],
+      "answer_assets": [
+        "guides/chronomer-timing.md",
+        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+        "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.md",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json"
+      ],
+      "business_scope": "A timing tool supports brief/voice/localization workflows; no guaranteed duration from character count",
+      "exclusions": [
+        "Many branded/tool navigational clicks will not become studio buyers.",
+        "Do not change tool functionality in knowledge-only PR."
+      ],
+      "knowledge_status": "28_DEEP_DECISION_CARDS_DRAFT_NOT_SITE_DEPLOYED"
+    },
+    {
+      "id": "AUD-03",
+      "tier": "P0",
+      "lane": "attention",
+      "name": "Как озвучить видеоролик — обучающий вход",
+      "route_id": "VIDEO-HOWTO",
+      "why": "13883 impressions/368 clicks, strong action question",
+      "questions": [
+        "как озвучить видео",
+        "как озвучивать видео",
+        "как записать озвучку к видео",
+        "как самому озвучить видео",
+        "когда требуется профессиональный дубляж"
+      ],
+      "answer_assets": [
+        "guides/video-voiceover.md",
+        "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+        "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json"
+      ],
+      "business_scope": "Help DIY users; only refer complex language, rights, casting or mix requests to studio",
+      "exclusions": [
+        "No aggressive conversion bait or removing existing helpful steps."
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
+    },
+    {
+      "id": "AUD-04",
+      "tier": "P1",
+      "lane": "attention",
+      "name": "Голосовые работы для мультфильмов",
+      "route_id": "CARTOON-EXPERT",
+      "why": "12592 impressions/302 clicks; topical fit with dubbing/voice casting",
+      "questions": [
+        "озвучка мультфильмов",
+        "как озвучивать мультфильм",
+        "как переводить персонажей для другого языка",
+        "как соблюдать характер в дубляже"
+      ],
+      "answer_assets": [
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "guides/choosing-a-voice.md",
+        "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.md",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json"
+      ],
+      "business_scope": "Show process/requirements, not specific licensed character performance",
+      "exclusions": [
+        "Do not imply ability to copy protected character voices.",
+        "Do not overstate entertainment contract history."
+      ],
+      "knowledge_status": "28_DEEP_DECISION_CARDS_DRAFT_NOT_SITE_DEPLOYED"
+    },
+    {
+      "id": "AUD-05",
+      "tier": "P1",
+      "lane": "attention",
+      "name": "Каталог известных голосов",
+      "route_id": "CAST-FAMOUS",
+      "why": "17314 impressions/169 clicks; high visibility and mixed fan curiosity",
+      "questions": [
+        "голоса известных актеров",
+        "кто озвучивает рекламу",
+        "как работает кастинг медийного диктора",
+        "можно ли заказать голос известного актёра"
+      ],
+      "answer_assets": [
+        "guides/choosing-a-voice.md",
+        "standards/voice-provenance-passport.md",
+        "research/attention/ATTENTION_TO_EXPERTISE_BRIDGES.v1.json"
+      ],
+      "business_scope": "Information, casting and actual rights check; celebrity impersonations prohibited without consent",
+      "exclusions": [
+        "Fan search is not automatically commercial demand."
+      ],
+      "knowledge_status": "DRAFT_IN_GITHUB_NOT_SITE_PUBLISHED"
+    },
+    {
+      "id": "AUD-06",
+      "tier": "P2",
+      "lane": "attention",
+      "name": "Архив психоакустики и голосового восприятия",
+      "route_id": "PSYCH-ARCHIVE",
+      "why": "751 impressions/2 clicks; smaller but directly connected to technical expertise",
+      "questions": [
+        "психоакустика в аудиорекламе",
+        "может ли эквалайзер влиять на доверие",
+        "что означает 2400 Гц в голосе"
+      ],
+      "answer_assets": [
+        "research/psychoacoustics/README.md",
+        "knowledge/CORE_PRIMARY_SOURCE_ANSWERS.md"
+      ],
+      "business_scope": "Science-qualified research and safe interpretation",
+      "exclusions": [
+        "Do not present magical frequencies as proven."
+      ]
+    }
+  ]
+}

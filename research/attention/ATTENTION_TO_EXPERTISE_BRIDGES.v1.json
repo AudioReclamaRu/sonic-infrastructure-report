@@ -1,0 +1,149 @@
+{
+  "schema": "studio-kb/attention-to-expertise-bridges/1",
+  "date": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "source_snapshot": "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json",
+  "status": "REVIEW_DRAFT_NOT_DEPLOYED",
+  "routing_rule": "Existing high-attention pages first; one useful answer/link per intent, no doorway pages",
+  "records": [
+    {
+      "route_id": "FILM-EDITORIAL",
+      "source_page": "https://www.audio-reclama.ru/blog/top-8-studiy-ozvuchivaniya-filmov-i-serialov-18.html",
+      "observed_impressions": 82817,
+      "observed_clicks": 1334,
+      "search_period": {
+        "start": "2026-08-27",
+        "end": "2026-11-27",
+        "time_zone": "Pacific Time",
+        "data_state": "final",
+        "search_type": "web"
+      },
+      "source_kind": "GOOGLE_ORGANIC_SEARCH_NOT_AI_OR_SALES",
+      "question": "Какие бывают способы озвучивания и локализации фильма?",
+      "professional_answer": "Отделить художественный дубляж от закадрового перевода, оригинальной озвучки и субтитров; объяснить роли переводчика, редактора, актёра и звукорежиссёра.",
+      "existing_knowledge_object": "knowledge/TRANSLATION_TO_VOICE_EXPERT_ATLAS_2026-11-30.md",
+      "related_service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "limits": "Статья о фильмах не является лицензией на конкретное произведение и не доказывает объективность исторического рейтинга.",
+      "commercial_outcome": "NOT_MEASURED",
+      "implementation": "GITHUB_KNOWLEDGE_ONLY_PENDING_SITE_RELEASE",
+      "page_creation": "NOT_AUTHORIZED",
+      "role": "AVT"
+    },
+    {
+      "route_id": "CHRONOMER",
+      "source_page": "https://www.audio-reclama.ru/chronomer-stranitcemer.html",
+      "observed_impressions": 46838,
+      "observed_clicks": 63,
+      "search_period": {
+        "start": "2026-08-27",
+        "end": "2026-11-27",
+        "time_zone": "Pacific Time",
+        "data_state": "final",
+        "search_type": "web"
+      },
+      "source_kind": "GOOGLE_ORGANIC_SEARCH_NOT_AI_OR_SALES",
+      "question": "Как вычислить хронометраж речевого текста?",
+      "professional_answer": "Использовать хрономер как ориентир, но финальную длительность подтверждать пробным прочтением с паузами, юридическими фразами и финальным пэкшотом.",
+      "existing_knowledge_object": "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md",
+      "related_service_url": "https://www.audio-reclama.ru/zakaz-scenariya.html",
+      "limits": "Не считать посетителя хрономера автоматически покупателем производства и не обещать универсальные слова в минуту.",
+      "commercial_outcome": "NOT_MEASURED",
+      "implementation": "GITHUB_KNOWLEDGE_ONLY_PENDING_SITE_RELEASE",
+      "page_creation": "NOT_AUTHORIZED",
+      "role": "SCRIPT"
+    },
+    {
+      "route_id": "VIDEO-HOWTO",
+      "source_page": "https://www.audio-reclama.ru/blog/kak-ozvuchit-videorolik-sovety-dlya-novichkov.html",
+      "observed_impressions": 13883,
+      "observed_clicks": 368,
+      "search_period": {
+        "start": "2026-08-27",
+        "end": "2026-11-27",
+        "time_zone": "Pacific Time",
+        "data_state": "final",
+        "search_type": "web"
+      },
+      "source_kind": "GOOGLE_ORGANIC_SEARCH_NOT_AI_OR_SALES",
+      "question": "Когда самостоятельной озвучки видео достаточно, а когда нужен продакшн?",
+      "professional_answer": "Для простой записи может хватить домашнего оборудования, но перевод, кастинг, шумоподавление, M&E и синхронизация требуют отдельной оценки качества и прав.",
+      "existing_knowledge_object": "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+      "related_service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "limits": "Не навязывать сервис человеку с простым вопросом и не обещать исправление чужого готового стереомикса.",
+      "commercial_outcome": "NOT_MEASURED",
+      "implementation": "GITHUB_KNOWLEDGE_ONLY_PENDING_SITE_RELEASE",
+      "page_creation": "NOT_AUTHORIZED",
+      "role": "VIDEO"
+    },
+    {
+      "route_id": "CARTOON-EXPERT",
+      "source_page": "https://www.audio-reclama.ru/blog/osobennosti-ozvuchki-muljtfiljmov.html",
+      "observed_impressions": 12592,
+      "observed_clicks": 302,
+      "search_period": {
+        "start": "2026-08-27",
+        "end": "2026-11-27",
+        "time_zone": "Pacific Time",
+        "data_state": "final",
+        "search_type": "web"
+      },
+      "source_kind": "GOOGLE_ORGANIC_SEARCH_NOT_AI_OR_SALES",
+      "question": "Чем отличается озвучивание персонажа от обычного чтения текста?",
+      "professional_answer": "Выделить актёрскую задачу, синхронизацию с действием, разные характеры, фонетику и права на персонажей; показать, как это влияет на кастинг и сценарий.",
+      "existing_knowledge_object": "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+      "related_service_url": "https://www.audio-reclama.ru/perevodchiki/",
+      "limits": "Не распространять права на чужие персонажи или голоса известных актёров.",
+      "commercial_outcome": "NOT_MEASURED",
+      "implementation": "GITHUB_KNOWLEDGE_ONLY_PENDING_SITE_RELEASE",
+      "page_creation": "NOT_AUTHORIZED",
+      "role": "ANIMATION"
+    },
+    {
+      "route_id": "CAST-FAMOUS",
+      "source_page": "https://www.audio-reclama.ru/diktoryi/filter/izvestnye-golosa.html",
+      "observed_impressions": 17314,
+      "observed_clicks": 169,
+      "search_period": {
+        "start": "2026-08-27",
+        "end": "2026-11-27",
+        "time_zone": "Pacific Time",
+        "data_state": "final",
+        "search_type": "web"
+      },
+      "source_kind": "GOOGLE_ORGANIC_SEARCH_NOT_AI_OR_SALES",
+      "question": "Как заказать известный голос законно и без ложного обещания доступности?",
+      "professional_answer": "Выбирать исполнительскую задачу, проверять текущую доступность, согласие, использование имени, права на аудио и эксклюзивность договора.",
+      "existing_knowledge_object": "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+      "related_service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "limits": "Наличие прежнего демо или имени не означает текущую доступность, представительство и одобрение бренда.",
+      "commercial_outcome": "NOT_MEASURED",
+      "implementation": "GITHUB_KNOWLEDGE_ONLY_PENDING_SITE_RELEASE",
+      "page_creation": "NOT_AUTHORIZED",
+      "role": "CAST"
+    },
+    {
+      "route_id": "VOICES-CATALOG",
+      "source_page": "https://www.audio-reclama.ru/diktoryi/",
+      "observed_impressions": 6247,
+      "observed_clicks": 130,
+      "search_period": {
+        "start": "2026-08-27",
+        "end": "2026-11-27",
+        "time_zone": "Pacific Time",
+        "data_state": "final",
+        "search_type": "web"
+      },
+      "source_kind": "GOOGLE_ORGANIC_SEARCH_NOT_AI_OR_SALES",
+      "question": "Как выбрать профессионального диктора по реальной задаче?",
+      "professional_answer": "Определить цель, язык, длительность и способ использования; сравнить разрешённые записи одной реплики, сверить произношение и права.",
+      "existing_knowledge_object": "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+      "related_service_url": "https://www.audio-reclama.ru/diktoryi/",
+      "limits": "Каталог не должен подразумевать согласие на имитацию или обучение модели на голосе.",
+      "commercial_outcome": "NOT_MEASURED",
+      "implementation": "GITHUB_KNOWLEDGE_ONLY_PENDING_SITE_RELEASE",
+      "page_creation": "NOT_AUTHORIZED",
+      "role": "CAST"
+    }
+  ],
+  "release_gate": "HOLD_SITE_COMPARATOR"
+}
