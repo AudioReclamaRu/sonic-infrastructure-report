@@ -225,6 +225,9 @@ jobs:
           python tools/check_dzen_v2_source_bridge.py validate
           python -m unittest tools.tests.test_dzen_v2_source_bridge -v
 
+      - name: Dzen v2 archive checksum verifier regressions
+        run: python -m unittest tools.tests.test_dzen_archive_checksums -v
+
       - name: Selected Dzen editorial method lineage and source-bound retrieval
         run: |
           python tools/dzen_professional_lineage.py --check
