@@ -305,7 +305,7 @@
       "language": "ru",
       "service": "cross_service_discovery",
       "target_surface": "repository_knowledge",
-      "obstacle": "The previously missing export is now public at commit 730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8. The archive reports 355 full text extracts and 641 saved images, but explicitly marks completeness PARTIAL: its 172 videos and 30 shorts contain titles/descriptions only because no public transcripts were found. Independent verification here reconciled inventory and JSONL counts and the post/image tree counts; full checksum recomputation and end-to-end retrieval provenance have not been independently completed.",
+      "obstacle": "The public export at commit 730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8 reports 355 full text extracts and 641 saved images, but marks completeness PARTIAL because 172 videos and 30 shorts have titles/descriptions only and no public transcripts were found. Independent recomputation of all 1,010 SHA256SUMS entries found 1,006 exact matches, 3 matches after reversing Git's LF normalization to the recorded CRLF bytes, and one unresolved mismatch in publications.csv. End-to-end source retrieval provenance is not independently verified.",
       "evidence_refs": [
         "research/RELAY_DZEN_CORPUS_TASK_STATUS_2026-11-26.md",
         "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/commit/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
@@ -319,7 +319,7 @@
       "hypothesis": "A pinned, structurally reconciled public archive enables useful article-level source work without copying the corpus into this repository, while the declared transcript gap prevents claims of complete video/short content coverage.",
       "success_criteria": [
         "Pin the exact public commit, archive scope, retrieval statement and completeness limitation in the repository.",
-        "Reconcile inventory and JSONL totals, unique IDs and URLs, type counts, body-character total, and post/image tree counts; leave all-hash verification explicitly open until independently reproduced.",
+        "Reconcile inventory and JSONL totals, unique IDs and URLs, type counts, body-character total, and post/image tree counts; recompute every listed hash, distinguish exact from line-ending-normalized matches, and keep any unresolved mismatch open.",
         "State that 172 videos and 30 shorts contain only published titles/descriptions and keep archive completeness PARTIAL unless a public transcript source becomes available.",
         "Keep the existing 153-article triage labelled as machine retrieval/triage, not independent expert review or proof of service competence.",
         "Do not copy the full Dzen corpus into this repository, bypass access controls, spend money, or publish externally."
@@ -329,9 +329,14 @@
       "measurement_guard": null,
       "expected_effort": "medium",
       "risk": "low",
-      "blocker": "The source archive declares PARTIAL because 202 video/short items have no public transcripts. The export's 26/26 structural result and 1,010-row checksum manifest are present, but every checksum and the complete source-capture provenance have not been independently revalidated here.",
-      "unblock_condition": "Close the remaining archive-verification gap only after independently checking all listed hashes and source coverage. Close the transcript limitation only if public transcripts become available or the owner explicitly accepts title/description-only scope; otherwise keep this item partial and make no transcript-based claims.",
-      "validation_refs": []
+      "blocker": "The source archive declares PARTIAL because 202 video/short items have no public transcripts. One of 1,010 independently recomputed SHA-256 entries (publications.csv) does not match; three other entries match only after accounting for Git's LF checkout normalization. Complete source-page retrieval provenance is also unverified, and the export's 26/26 structural report has not been rerun here.",
+      "unblock_condition": "Keep the archive-verification gap open until a source revision fixes or explains the publications.csv checksum, all 1,010 entries verify, and source coverage/retrieval provenance is independently established. Close the transcript limitation only if public transcripts become available or the owner explicitly accepts title/description-only scope; otherwise keep this item partial and make no transcript-based claims.",
+      "validation_refs": [
+        "research/RELAY_DZEN_CORPUS_TASK_STATUS_2026-11-26.md",
+        "tools/verify_dzen_archive_checksums.py",
+        "tools/tests/test_dzen_archive_checksums.py",
+        "Pinned commit 730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8: 1,006 exact matches; 3 CRLF-normalized matches; publications.csv mismatch"
+      ]
     },
     {
       "id": "AI-DISC-2026-009",
