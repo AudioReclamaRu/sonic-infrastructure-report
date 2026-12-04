@@ -47,7 +47,7 @@ SEARCH_ATTENTION = "research/attention/GSC_ATTENTION_SNAPSHOT_2026-11-30.json"
 FILES = (MAP, ATLAS, CASES, SOURCES, ROUTES, INVENTORY, LOODLEVILLE, ARCHIVED_PRODUCTION, PROFESSIONAL_CREDITS,
          DZEN_TRIAGE, TRANSLATION_SCOPE, SEARCH_ATTENTION) + partner_credit.FILES
 SEARCH_GROUNDING = "knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json"
-FILES += (SEARCH_GROUNDING,) + screen.FILES + music.FILES + (structure.LEDGER, spatial.LEDGER, register.LEDGER, temporal.LEDGER, recurrence.LEDGER)
+FILES += (SEARCH_GROUNDING,) + screen.FILES + music.FILES + (structure.LEDGER, spatial.LEDGER, register.LEDGER, temporal.LEDGER) + recurrence.FILES
 POLICY = {"ready_to_publish":False,"commercial_terms_verified":False,"rights_for_republication_verified":False,"automatic_client_reply_permitted":False,"actual_client_outcomes":"NOT_MEASURED","site_publication":"NOT_AUTHORIZED"}
 
 def normalize(s):
@@ -205,7 +205,7 @@ def validate_archived_production(doc, credits):
 
 class Resolver:
     def __init__(self, data, atlas, cases, sources, routes, inventory, loodleville, archived_production, professional_credits,
-                 dzen_triage, translation_scope, search_attention, partner, external, partner_bridge, search_grounding, screen_doc, screen_visual, screen_media, music_snapshot, music_comparison, structure_doc, spatial_doc, register_doc, temporal_doc, recurrence_doc):
+                 dzen_triage, translation_scope, search_attention, partner, external, partner_bridge, search_grounding, screen_doc, screen_visual, screen_media, music_snapshot, music_comparison, structure_doc, spatial_doc, register_doc, temporal_doc, recurrence_doc, recurrence_waveform_doc):
         if (data.get("schema") != "studio-kb/portfolio-task-route-map/1"
                 or data.get("scope") != "knowledge_only" or data.get("policy") != POLICY
                 or data.get("sources") != {"atlas": ATLAS, "cases": CASES,
@@ -226,7 +226,7 @@ class Resolver:
         self.spatial_records = spatial.validate(spatial_doc, music_snapshot, self.structure_records)
         self.register_records = register.validate(register_doc,music_snapshot,self.spatial_records)
         self.temporal_records = temporal.validate(temporal_doc,music_snapshot)
-        self.recurrence_records = recurrence.validate(recurrence_doc,music_snapshot,temporal_doc)
+        self.recurrence_records = recurrence.validate(recurrence_doc,music_snapshot,temporal_doc,recurrence_waveform_doc)
         self.inventory = inventory
         self.observations = validate_inventory(inventory)
         self.aliases = {}

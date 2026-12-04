@@ -489,7 +489,7 @@ PRIORITY_GRADES = {
     "CHAIN-TR-04": "FIRST_PARTY_ARCHIVED_CASE",
     "CHAIN-TR-05": "INSTITUTIONAL_LEDGER_PRIOR_READ"
 }
-FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES + screen.FILES + music.FILES + (music.INVENTORY, structure.LEDGER, spatial.LEDGER, register.LEDGER, temporal.LEDGER, recurrence.LEDGER)
+FILES += (PRIORITY_CHAINS, CLIENT_LETTERS, ARTICLE_TRIAGE) + partner_credit.FILES + screen.FILES + music.FILES + (music.INVENTORY, structure.LEDGER, spatial.LEDGER, register.LEDGER, temporal.LEDGER) + recurrence.FILES
 
 
 def priority_citation_context(route, data):
@@ -598,4 +598,4 @@ def resolve(route, cw, data, *, root: Path):
             "measured_music_temporal_context": temporal.for_query(route["query_id"],
                 temporal.validate(data[temporal.LEDGER],data[music.SNAPSHOT])),
             "measured_music_recurrence_context": recurrence.for_query(route["query_id"],
-                recurrence.validate(data[recurrence.LEDGER],data[music.SNAPSHOT],data[temporal.LEDGER]))}
+                recurrence.validate(data[recurrence.LEDGER],data[music.SNAPSHOT],data[temporal.LEDGER],data[recurrence.waveform.LEDGER]))}
