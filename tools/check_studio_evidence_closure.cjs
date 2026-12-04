@@ -183,8 +183,6 @@ const discoveryPaths=[
  "research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md",
  "knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json",
  "knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json",
- "knowledge/STUDIO_PARTNER_CREDIT_CAP_CASE_CQ_BRIDGE_2026-12-04.v1.json",
- "knowledge/STUDIO_EVIDENCE_CLOSURE_2026-12-04.md",
  "knowledge/STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json",
  "knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json",
  "knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json",
@@ -202,7 +200,23 @@ function rootDiscoveryGaps(index, readme){
 }
 results.push({name:"root public repository discovery links reach existing strong evidence files",pass:rootDiscoveryGaps(rootLLMS,rootREADME).length===0&&discoveryPaths.every(p=>fs.existsSync(path.join(root,p)))});
 results.push({name:"root navigation regression detects hidden Loodleville evidence",pass:rootDiscoveryGaps(rootLLMS.replaceAll("("+navPrefix+discoveryPaths[1]+")","(missing)"),rootREADME).includes(discoveryPaths[1])});
-results.push({name:"root navigation regression detects hidden partner-credit CAP/CQ bridge",pass:rootDiscoveryGaps(rootLLMS.replaceAll("("+navPrefix+discoveryPaths[5]+")","(missing)"),rootREADME).includes(discoveryPaths[5])});
+const bridgePath="knowledge/STUDIO_PARTNER_CREDIT_CAP_CASE_CQ_BRIDGE_2026-12-04.v1.json";
+const closurePath="knowledge/STUDIO_EVIDENCE_CLOSURE_2026-12-04.md";
+const knowledgeREADME=fs.readFileSync(path.join(root,"knowledge/README.md"),"utf8");
+const knowledgeLLMS=fs.readFileSync(path.join(root,"knowledge/llms.txt"),"utf8");
+function additionalEvidenceNavigationGaps(readme, knowledgeReadme, knowledgeIndex){
+ const missing=[];
+ for(const p of [bridgePath,closurePath]){
+   const filename=path.basename(p);
+   if(!readme.includes("("+p+")"))missing.push("root README: "+p);
+   if(!knowledgeReadme.includes("("+filename+")"))missing.push("knowledge README: "+p);
+   if(!knowledgeIndex.includes("("+filename+")"))missing.push("knowledge index: "+p);
+   if(!fs.existsSync(path.join(root,p)))missing.push("missing file: "+p);
+ }
+ return missing;
+}
+results.push({name:"new partner-credit bridge and closure report remain discoverable in repository documentation",pass:additionalEvidenceNavigationGaps(rootREADME,knowledgeREADME,knowledgeLLMS).length===0});
+results.push({name:"navigation regression detects hidden partner-credit bridge from root README",pass:additionalEvidenceNavigationGaps(rootREADME.replaceAll("("+bridgePath+")","(missing)"),knowledgeREADME,knowledgeLLMS).some(x=>x==="root README: "+bridgePath)});
 results.push({name:"root navigation regression detects obsolete active partner summary",pass:rootDiscoveryGaps(rootLLMS+"\\n two historical APEC 2012 voice-over credit candidates",rootREADME).includes("stale active root summary")});
 
 console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));
