@@ -183,6 +183,8 @@ const discoveryPaths=[
  "research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md",
  "knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json",
  "knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json",
+ "knowledge/STUDIO_PARTNER_CREDIT_CAP_CASE_CQ_BRIDGE_2026-12-04.v1.json",
+ "knowledge/STUDIO_EVIDENCE_CLOSURE_2026-12-04.md",
  "knowledge/STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json",
  "knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json",
  "knowledge/STUDIO_SEARCH_TASK_GROUNDING.v1.json",
@@ -200,6 +202,7 @@ function rootDiscoveryGaps(index, readme){
 }
 results.push({name:"root public repository discovery links reach existing strong evidence files",pass:rootDiscoveryGaps(rootLLMS,rootREADME).length===0&&discoveryPaths.every(p=>fs.existsSync(path.join(root,p)))});
 results.push({name:"root navigation regression detects hidden Loodleville evidence",pass:rootDiscoveryGaps(rootLLMS.replaceAll("("+navPrefix+discoveryPaths[1]+")","(missing)"),rootREADME).includes(discoveryPaths[1])});
+results.push({name:"root navigation regression detects hidden partner-credit CAP/CQ bridge",pass:rootDiscoveryGaps(rootLLMS.replaceAll("("+navPrefix+discoveryPaths[5]+")","(missing)"),rootREADME).includes(discoveryPaths[5])});
 results.push({name:"root navigation regression detects obsolete active partner summary",pass:rootDiscoveryGaps(rootLLMS+"\\n two historical APEC 2012 voice-over credit candidates",rootREADME).includes("stale active root summary")});
 
 console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));

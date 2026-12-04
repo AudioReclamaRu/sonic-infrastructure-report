@@ -185,6 +185,11 @@ jobs:
           python tools/check_studio_competence_atlas.py validate
           python -m unittest tools.tests.test_studio_competence_atlas -v
 
+      - name: Direct partner-credit CAP/CQ bridge and query-scope regressions
+        run: |
+          python tools/check_studio_partner_credit_bridge.py validate
+          python -m unittest tools.tests.test_studio_partner_credit_bridge -v
+
       - name: Editorial archive 40-article audit
         run: |
           python tools/check_dzen_40_archive_map.py validate

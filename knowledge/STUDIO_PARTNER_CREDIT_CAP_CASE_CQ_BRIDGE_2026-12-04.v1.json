@@ -1,0 +1,111 @@
+{
+  "schema": "studio-kb/partner-credit-cap-case-cq-bridge/1",
+  "date": "2026-12-04",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "scope": "knowledge_only",
+  "status": "SUPPLEMENTAL_CONTEXT_ONLY_NO_CANONICAL_CASE_OR_CROSSWALK_CHANGE",
+  "source_records": {
+    "direct_recheck": "knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json",
+    "legacy_candidate_registry": "research/industry-authority/data/external_production_credits.v1.json",
+    "competence_atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+    "case_ledger": "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+    "question_crosswalk": "knowledge/AGENT_136_COMPETENCE_CROSSWALK.v1.json",
+    "question_router": "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
+    "service_routes": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json"
+  },
+  "records": [
+    {
+      "id": "PCX-001",
+      "external_credit_id": "EXT-001",
+      "origin_group": "KSAN_APEC_2012",
+      "claim_group": "APEC_EY_VOICEOVER",
+      "publisher": "КСАН",
+      "url": "https://ksan.ru/cases/621/all",
+      "publication_date": "2012-10-05",
+      "date_source": "publisher case listing",
+      "accessed_on": "2026-12-04",
+      "read_state": "DIRECT_TEXT_AND_IFRAME_LINKS_RETRIEVED",
+      "source_anchor": {
+        "locator": "Команда проекта / Озвучка роликов",
+        "credit_literal_tokens": ["Студия ", "audio", "-", "reclama", ".", "ru"],
+        "normalized_display": "Студия Аудио-Реклама•ru"
+      },
+      "competence_ids": ["CAP-031"],
+      "canonical_case_ids": [],
+      "case_record_decision": "NOT_ADDED_TO_CANONICAL_CASE_LEDGER",
+      "case_record_reason": "The participating-agency credit establishes a historical voice-over attribution, but it does not establish direct client acceptance, rights, playback, or a verified match to an existing canonical case identity.",
+      "context_observation": "The agency page describes English speech with regional accents associated with Russia, the United States, New Zealand, China, Japan, and Australia. It lists 14 embedded video locators; these are not a count of verified voice-over recordings.",
+      "contextual_query_links": [
+        {
+          "query_id": "CQ-090",
+          "relationship": "HISTORICAL_CONTEXT_ONLY_NOT_ANSWER_PROOF",
+          "rationale": "The existing question route maps to CAP-031. This credit shows a historical corporate-video voice-over context and reported accent variation; it does not establish a method for choosing a voice or validate the answer draft."
+        }
+      ],
+      "supersedes_legacy_query_ids_for_runtime_context": ["CQ-019", "CQ-078", "CQ-090", "CQ-091"],
+      "excluded_query_ids": ["CQ-019", "CQ-078", "CQ-091"],
+      "service_route_id": "video_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "embedded_video_locator_count": 14,
+      "verified_individual_voiceover_count": null,
+      "client_acceptance_verified": false,
+      "direct_client_contract_verified": false,
+      "rights_verified": false,
+      "translation_delivery_verified": false,
+      "media_playback_verified": false
+    },
+    {
+      "id": "PCX-002",
+      "external_credit_id": "EXT-002",
+      "origin_group": "KSAN_APEC_2012",
+      "claim_group": "APEC_PWC_VOICEOVER",
+      "publisher": "КСАН",
+      "url": "https://ksan.ru/cases/620/all",
+      "publication_date": "2012-10-01",
+      "date_source": "publisher case listing",
+      "accessed_on": "2026-12-04",
+      "read_state": "DIRECT_TEXT_AND_IFRAME_LINKS_RETRIEVED",
+      "source_anchor": {
+        "locator": "Команда проекта / Озвучка роликов",
+        "credit_literal_tokens": ["Студия ", "audio", "-", "reclama", ".", "ru"],
+        "normalized_display": "Студия Аудио-Реклама•ru"
+      },
+      "competence_ids": ["CAP-031"],
+      "canonical_case_ids": [],
+      "case_record_decision": "NOT_ADDED_TO_CANONICAL_CASE_LEDGER",
+      "case_record_reason": "The participating-agency credit establishes a historical voice-over attribution, but it does not establish direct client acceptance, rights, playback, or a verified match to an existing canonical case identity.",
+      "context_observation": "The agency page describes two PwC videos for the 2012 APEC summit, about economic integration and logistics chains. It lists two embedded video locators; these are not a count of verified voice-over recordings.",
+      "contextual_query_links": [
+        {
+          "query_id": "CQ-090",
+          "relationship": "HISTORICAL_CONTEXT_ONLY_NOT_ANSWER_PROOF",
+          "rationale": "The existing question route maps to CAP-031. This credit shows a historical corporate-video voice-over context; it does not establish a method for choosing a voice or validate the answer draft."
+        }
+      ],
+      "supersedes_legacy_query_ids_for_runtime_context": ["CQ-090", "CQ-091"],
+      "excluded_query_ids": ["CQ-091"],
+      "service_route_id": "video_voiceover_production",
+      "service_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "embedded_video_locator_count": 2,
+      "verified_individual_voiceover_count": null,
+      "client_acceptance_verified": false,
+      "direct_client_contract_verified": false,
+      "rights_verified": false,
+      "translation_delivery_verified": false,
+      "media_playback_verified": false
+    }
+  ],
+  "counts": {
+    "supplemental_context_records": 2,
+    "distinct_origin_groups": 1,
+    "canonical_case_additions": 0,
+    "crosswalk_records_changed": 0,
+    "new_answer_proofs": 0,
+    "embedded_video_locators": 16,
+    "verified_individual_voiceovers": null,
+    "verified_playbacks": 0,
+    "verified_client_acceptances": 0
+  },
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+}
