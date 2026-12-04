@@ -2,7 +2,7 @@
 type: research
 date: 2026-11-26
 lang: ru
-status: OWNER_SUPPLIED / NOT_VERIFIED_BY_ASSISTANT
+status: PARTIAL_EXPORT_PRESENT / NOT_FULLY_INDEPENDENTLY_VERIFIED
 source: owner-supplied Relay status report
 related:
   - ops/ai-discoverability/AGENT_CONTRACT.json
@@ -98,3 +98,23 @@ Assistant-verified through `prime-lad-mesh` MCP read tools (`mesh_board`, `mesh_
 | Assistant side effects | None: no task, attempt, message, claim or export was created; no Dzen material was read or copied |
 
 Interpretation: import of comment `7192563995` is **`NOT_VERIFIED_AT_RETRIEVAL`**, not proven absent and not proven failed. The Mesh read tools expose a message cursor but **not the Relay GitHub comment cursor**, so the Relay cursor itself cannot be confirmed from this evidence. Absence of a new message at one retrieval time is not proof that the route permanently failed; the existing-route correction remains the owner's decision. State stays `BLOCKED` for export while no exact-zero eligible executor and no accepted result exist. No paid fallback was used.
+
+## Проверка публичного экспорта в GitHub (2026-12-04)
+
+Проверен существующий v2 экспорт по точному коммиту [730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8](https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/commit/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8) в ветке research/dzen-content-archive-20261126-v2. Этот раздел дополняет, а не переписывает фактическое состояние проверок 26 ноября.
+
+### Что подтверждено чтением GitHub и независимой сверкой структуры
+
+- README, inventory.json, publications.jsonl, validation/report.json и validation/SHA256SUMS доступны по закреплённому коммиту.
+- Инвентарь указывает 355 публикаций; независимо разобранный полный JSONL содержит 355 записей, 355 уникальных ID и canonical URL, 153 статьи, 172 видео и 30 shorts. Сумма body_chars в JSONL совпадает с инвентарём: 750 319.
+- Git tree содержит 355 файлов в posts/ и 641 файл в assets/originals/. Манифест validation/SHA256SUMS содержит 1 010 записей.
+- Экспорт помечен PARTIAL. README и отчёт говорят, что у 172 видео и 30 shorts нет публичных транскриптов; в файлах для них оставлены опубликованные заголовки и описания.
+- README сообщает, что материалы получены со страниц публичного канала https://dzen.ru/audioreclamaru в авторизованной сессии интерфейса. Это происхождение указано экспортёром; полная независимая перепроверка всех исходных страниц не выполнялась.
+- Воспроизводимая локальная проверка [`tools/verify_dzen_archive_checksums.py`](../tools/verify_dzen_archive_checksums.py) пересчитала все 1 010 записей `validation/SHA256SUMS` в закреплённом коммите. Получено 1 006 точных совпадений, 3 совпадения после обратного восстановления CRLF (Git нормализует эти текстовые файлы в LF согласно `.gitattributes`) и 1 несовпадение: `publications.csv`. Полный результат остаётся FAIL; этот источник нельзя объявлять полностью проверенным. Регрессионные проверки инструмента находятся в [`tools/tests/test_dzen_archive_checksums.py`](../tools/tests/test_dzen_archive_checksums.py).
+- validation/report.json сообщает 26/26 успешных структурных проверок. Этот отчёт был прочитан, но не воспроизводился здесь на всём архиве. Наличие его результата не устраняет несовпадение `publications.csv` и не подтверждает полную цепочку получения всех исходных публикаций.
+
+### Вывод и оставшаяся граница
+
+Старое утверждение об отсутствии экспортированного архива было верным для проверок 26 ноября и устарело после публичного коммита 26 ноября. Подтверждены наличие полного набора индексированных экспортных файлов и приведённые выше счётчики. Из 1 010 хешей 1 009 воспроизводятся точно либо после объяснённой нормализации строк; `publications.csv` остаётся единственным несовпадением. Полная цепочка происхождения, права на использование и независимое покрытие исходных страниц не подтверждены. Экспорт не является доказательством методической корректности 153 статей, экспертной оценки, клиентских результатов или коммерческого эффекта.
+
+Рабочий статус: PARTIAL_OUTPUT_AVAILABLE. Полнота остаётся PARTIAL из-за отсутствующих транскриптов; проверка хешей не полностью пройдена из-за `publications.csv`; происхождение и покрытие источников остаются незавершёнными. Не копировать весь архив в этот репозиторий; не использовать платные запросы и не публиковать материал на сайте или внешних поверхностях.

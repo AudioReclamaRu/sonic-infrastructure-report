@@ -5,7 +5,7 @@ import json
 import unittest
 
 from tools.ai_discoverability_contract import (
-    CONTRACT, QUEUE, validate_contract, validate_queue,
+    CONTRACT, QUEUE, SCHEMA, validate_all, validate_contract, validate_queue,
 )
 
 
@@ -18,6 +18,7 @@ class TestMegabrainDiscoverabilityContract(unittest.TestCase):
     def test_contract_and_queue_are_valid(self):
         self.assertEqual(validate_contract(self.contract), [])
         self.assertEqual(validate_queue(self.queue), [])
+        self.assertEqual(validate_all(), [])
 
     def test_owner_is_not_required_to_collect_data(self):
         self.assertTrue(self.contract["execution_policy"]["must_not_require_owner_to_collect_or_upload_data"])
@@ -67,6 +68,33 @@ class TestMegabrainDiscoverabilityContract(unittest.TestCase):
         queue = json.loads(json.dumps(self.queue))
         queue["items"][1]["unblock_condition"] = None
         self.assertTrue(any("blocked work requires blocker" in e for e in validate_queue(queue)))
+
+    def test_unknown_status_fails(self):
+        queue = json.loads(json.dumps(self.queue))
+        queue["items"][0]["status"] = "waiting_for_maybe"
+        self.assertTrue(any(".status is invalid" in e for e in validate_queue(queue)))
+
+        queue["items"][0]["status"] = []
+        self.assertTrue(any(".status is invalid" in e for e in validate_queue(queue)))
+
+    def test_partial_output_status_requires_blocker_and_unblock_condition(self):
+        queue = json.loads(json.dumps(self.queue))
+        item = next(x for x in queue["items"] if x["id"] == "AI-DISC-2026-008")
+        item["status"] = "partial_output_available"
+        item["blocker"] = None
+        item["unblock_condition"] = None
+        self.assertTrue(any("blocked work requires blocker" in e for e in validate_queue(queue)))
+
+    def test_schema_status_enum_matches_runtime_validator(self):
+        schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
+        self.assertEqual(validate_all(), [])
+        self.assertEqual(set(schema["properties"]["status"]["enum"]), {
+            "candidate", "ready_for_agent_triage", "in_progress",
+            "blocked_until_region_attestation_available",
+            "blocked_until_authorized_machine_access", "blocked_by_owner_approval",
+            "waiting_for_public_update", "partial_output_available", "validated",
+            "done", "deferred", "rejected",
+        })
 
 
 if __name__ == "__main__":

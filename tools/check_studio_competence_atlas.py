@@ -13,6 +13,11 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
+try:
+    from . import engineering_stage_context as engineering
+except ImportError:
+    import engineering_stage_context as engineering
+
 ROOT = Path(__file__).resolve().parents[1]
 ATLAS = "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
 SOURCES = "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json"
@@ -268,6 +273,143 @@ def validate(
             issues.append("case competence linkage invalid: " + str(pid))
         if not isinstance(case.get("scope_limit"), str) or not case["scope_limit"].strip():
             issues.append("case lacks epistemic limit: " + str(pid))
+    try:
+        engineering.validate(a, c)
+    except (ValueError, KeyError, TypeError, AttributeError) as exc:
+        issues.append("engineering evidence boundary: " + str(exc))
+    # Scope recovered from the original project templates, not the homepage cards.
+    pinned_expected = {
+        "CASE-001": ("globus-group", (34, 42), None),
+        "CASE-002": ("abbyy", (35, 52), ("audio_files", "exact_reported", 214)),
+        "CASE-003": ("braun", (31, 39), ("target_languages", "exact_reported", 6)),
+        "CASE-004": ("vnukovo", (32, 39), ("audio_tracks", "greater_than", 7000)),
+        "CASE-005": ("pegperego", (25, 31), None),
+        "CASE-006": ("microsoft", (31, 38), None),
+        "CASE-007": ("renessans-kredit", (31, 38), ("audio_files", "greater_than", 500)),
+        "CASE-008": ("rzhd", (31, 38), None),
+        "CASE-009": ("mercedes", (31, 37), None),
+        "CASE-010": ("sberbank", (31, 38), ("audio_files", "greater_than", 1500)),
+        "CASE-011": ("nghm", (31, 41), ("episodes", "exact_reported", 29)),
+        "CASE-012": ("nizhniy-800", (31, 36), None),
+        "CASE-013": ("mbs", (31, 38), ("summary_audiobooks", "exact_reported", 48)),
+        "CASE-014": ("nss", (31, 38), ("audio_files", "greater_than", 13000)),
+    }
+    for case_id, (slug, lines, quantity) in pinned_expected.items():
+        p = case_map.get(case_id, {}).get("pinned_project_evidence", {})
+        q = p.get("quantity")
+        q_expected = None if quantity is None else dict(zip(("unit", "relation", "value"), quantity))
+        if not (
+            p.get("evidence_class") == "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ"
+            and p.get("source_revision") == "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9"
+            and p.get("source_path") == "ext/promo/" + slug + ".php"
+            and p.get("source_lines") == list(lines)
+            and p.get("source_url") == "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/" + slug + ".php#L" + str(lines[0]) + "-" + str(lines[1])
+            and q == q_expected
+            and all(p.get(k) is False for k in (
+                "independent_client_acceptance_verified", "current_contract_verified",
+                "media_playback_verified", "rights_for_republication_verified"))
+        ):
+            issues.append("pinned project scope missing or altered: " + case_id)
+    # Visible project-stage evidence is distinct from hidden template placeholders.
+    stage_expected = {
+        "CASE-001": [[37,["casting"]],[38,["recording"]],[39,["editing"]],[40,["processing"]],[41,["legal_support"]]],
+        "CASE-002": [[47,["casting"]],[48,["translation_en"]],[49,["recording"]],[50,["editing_and_processing"]],[51,["recipient_format"]],[52,["licensed_music"]]],
+        "CASE-003": [[34,["translation","proofreading","language_monitoring"]],[35,["casting"]],[36,["recording"]],[37,["editing_and_processing"]],[38,["mix_with_video"]],[39,["rights_transfer"]]],
+        "CASE-004": [[35,["casting"]],[36,["recording"]],[37,["editing_and_processing"]],[38,["recipient_system_file_preparation"]],[39,["rights_transfer"]]],
+        "CASE-005": [[28,["scriptwriting"]],[29,["actor_casting"]],[30,["video_shooting"]],[31,["licensed_music"]]],
+        "CASE-006": [[34,["casting"]],[35,["recording"]],[36,["editing_and_processing"]],[37,["mix_with_video"]],[38,["rights_transfer"]]],
+        "CASE-007": [[34,["casting"]],[35,["recording"]],[36,["editing_and_processing"]],[37,["recipient_system_file_preparation"]],[38,["rights_transfer"]]],
+        "CASE-008": [[34,["casting"]],[35,["recording"]],[36,["editing_and_processing"]],[37,["recipient_system_file_preparation"]],[38,["rights_transfer"]]],
+        "CASE-009": [[34,["casting"]],[35,["external_studio_recording"]],[36,["editing_and_processing"]],[37,["rights_transfer"]]],
+        "CASE-010": [[34,["casting"]],[35,["recording"]],[36,["editing_and_processing"]],[37,["recipient_system_file_preparation"]],[38,["rights_transfer"]]],
+        "CASE-011": [[34,["artist_and_musician_casting"]],[35,["shooting_coordination"]],[36,["lighting"]],[37,["video_shooting"]],[38,["video_editing"]],[39,["graphics"]],[40,["production_and_postproduction"]],[41,["social_video_preparation"]]],
+        "CASE-012": [[34,["casting"]],[35,["recording"]],[36,["editing"]]],
+        "CASE-013": [[34,["identity_design_unspecified_medium"]],[35,["casting"]],[36,["recording"]],[37,["editing_and_processing"]],[38,["rights_transfer"]]],
+        "CASE-014": [[34,["casting"]],[35,["recording"]],[36,["editing_and_processing"]],[37,["recipient_system_file_preparation"]],[38,["legal_support"]]],
+    }
+    excluded_expected = {
+        "CASE-006": [["broadcast_regions",18,"Европа, Африка"]],
+        "CASE-008": [["audio_files",18,"> 1500"]],
+        "CASE-009": [["audio_files",18,"> 7 000"]],
+        "CASE-011": [["broadcast_regions",18,"Европа, Африка"]],
+        "CASE-012": [["audio_files",18,"> 1500"]],
+    }
+    quantity_expected = {
+        "CASE-002": [42],
+        "CASE-003": [14,34],
+        "CASE-004": [18,19],
+        "CASE-007": [31],
+        "CASE-010": [31],
+        "CASE-011": [14,15],
+        "CASE-013": [31],
+        "CASE-014": [31],
+    }
+    if {cid for cid, c in case_map.items() if c.get("pinned_project_evidence")} != set(pinned_expected):
+        issues.append("pinned project template coverage drift")
+    for cid, expected in stage_expected.items():
+        p = case_map.get(cid, {}).get("pinned_project_evidence", {})
+        anchors = p.get("stage_anchors", [])
+        blocked = p.get("excluded_template_literals", [])
+        quantities = p.get("quantity_anchors", [])
+        source_url = p.get("source_url", "").split("#L")[0]
+        if ([[a.get("line"), a.get("stages")] for a in anchors] != expected
+                or p.get("production_stages") != [stage for _, stages in expected for stage in stages]
+                or any(not a.get("literal") or a.get("url") != source_url + "#L" + str(a.get("line"))
+                       for a in anchors)):
+            issues.append("pinned project stage anchors drift: " + cid)
+        if ([[a.get("field"), a.get("line"), a.get("literal")] for a in blocked] != excluded_expected.get(cid, [])
+                or any(a.get("classification") != "COMMENTED_OUT_TEMPLATE_NOT_PROJECT_EVIDENCE"
+                       or a.get("url") != source_url + "#L" + str(a.get("line")) for a in blocked)):
+            issues.append("commented project placeholders promoted: " + cid)
+        if ([a.get("line") for a in quantities] != quantity_expected.get(cid, [])
+                or any(a.get("url") != source_url + "#L" + str(a.get("line")) for a in quantities)):
+            issues.append("pinned quantity anchors drift: " + cid)
+    p2 = case_map.get("CASE-002", {}).get("pinned_project_evidence", {})
+    p4 = case_map.get("CASE-004", {}).get("pinned_project_evidence", {})
+    p8 = case_map.get("CASE-008", {}).get("pinned_project_evidence", {})
+    p9 = case_map.get("CASE-009", {}).get("pinned_project_evidence", {})
+    p11 = case_map.get("CASE-011", {}).get("pinned_project_evidence", {})
+    p13 = case_map.get("CASE-013", {}).get("pinned_project_evidence", {})
+    if (p2.get("explicit_translation_targets") != ["en"]
+            or p4.get("recorded_languages") != ["ru","en","de","es","el","tr","az","mo","uz","tg","kk"]
+            or p4.get("client_letter_quantity_verified") is not False
+            or p8.get("recorded_languages") != ["ru","en"]
+            or p8.get("prepared_for_client_system") is not True
+            or p9.get("recording_location_as_published") != "BBC London"
+            or p9.get("commissioning_agency") != "BBDO Moscow"
+            or p9.get("own_branch_verified") is not False
+            or p11.get("audioguide_for_same_client_verified") is not False
+            or "identity_design_medium" not in p13 or p13["identity_design_medium"] is not None):
+        issues.append("pinned production source boundary altered")
+    if (case_map.get("CASE-014", {}).get("pinned_project_evidence", {}).get("cooperation_years_reported") != 7
+            or "CAP-038" in case_map.get("CASE-014", {}).get("competence_ids", [])
+            or any("CAP-033" not in case_map.get(i, {}).get("competence_ids", [])
+                   for i in ("CASE-007", "CASE-010", "CASE-014"))):
+        issues.append("corporate speech infrastructure scope lost or telecom mistaken for banking")
+    if (case_map.get("CASE-003", {}).get("pinned_project_evidence", {}).get("target_languages") != ["hu","sk","pl","am","lv","lt"]
+            or not {"translation", "proofreading", "language_monitoring"}.issubset(
+                case_map.get("CASE-003", {}).get("pinned_project_evidence", {}).get("production_stages", []))):
+        issues.append("Braun language production scope lost")
+    # Service-page production options are scope evidence, not completed projects or prices.
+    music = cap_map.get("CAP-051", {}).get("pinned_service_evidence", {})
+    music_base = "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php"
+    options = music.get("options", [])
+    if (music.get("evidence_class") != "FIRST_PARTY_SERVICE_TEMPLATE_DIRECT_READ"
+            or music.get("source_revision") != "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9"
+            or music.get("source_path") != "ext/gimn-new-2.php"
+            or music.get("source_url") != music_base + "#L230-237"
+            or [(x.get("id"), x.get("line")) for x in options] != [
+                ("original_anthem_full", 230), ("existing_song_lyric_adaptation", 231),
+                ("standalone_lyrics", 232), ("anthem_customer_lyrics", 236),
+                ("performance_customer_lyrics_and_music", 237)]
+            or any(not x.get("literal") or x.get("url") != music_base + "#L" + str(x.get("line"))
+                   or "₽" in x.get("literal", "") for x in options)
+            or any(music.get(k) is not False for k in (
+                "current_terms_verified", "completed_named_case_verified", "adaptation_rights_verified"))):
+        issues.append("pinned music production scope or terms promoted")
+    if (cap_map.get("CAP-078", {}).get("name") != "Разработка фирменного стиля серии аудиокниг"
+            or cap_map.get("CAP-078", {}).get("service_route_id") != "audiobook_production"):
+        issues.append("audio-series identity medium improperly inferred")
     # Retain the historical credit uncertainty; a portfolio sample is not legal attribution.
     game = case_map.get("CASE-022", {})
     expected_historical = {
@@ -281,6 +423,45 @@ def validate(
     }
     if game.get("historical_attribution") != expected_historical or "HIST-004" not in game.get("scope_limit", ""):
         issues.append("historical attribution uncertainty lost: CASE-022")
+    # Separate the owner's personal credit and the first-party scope from original legal credits.
+    beltion = game.get("production_evidence_followup", {})
+    owner = beltion.get("owner_attestation", {})
+    project = beltion.get("project", {})
+    bel_sources = {x.get("id"): x for x in beltion.get("sources", []) if isinstance(x, dict)}
+    lim = beltion.get("limits", {})
+    if not (
+        beltion.get("evidence_class") == "OWNER_PERSONAL_ATTESTATION_AND_PUBLIC_PORTFOLIO_WITH_SECONDARY_CAST_CONTEXT"
+        and beltion.get("scope") == "ALL_CHARACTER_VOICEOVER_FIRST_PARTY_PORTFOLIO"
+        and owner.get("person") == "Игорь Табаков"
+        and owner.get("origin") == "FIRST_PARTY_DIRECT_OWNER_STATEMENT"
+        and owner.get("claim") == "Лично участвовал в озвучивании многих персонажей игры."
+        and owner.get("role_count") is None and owner.get("character_names") is None
+        and project.get("release_date") == "2009-04-16" and project.get("voice_language") == "ru"
+        and beltion.get("related_case") == "CASE-022"
+        and set(beltion.get("related_capabilities", [])) == {"CAP-022", "CAP-069"}
+        and beltion.get("task_route") == "game_character_voice"
+        and beltion.get("prior_historical_record") == "HIST-004"
+        and beltion.get("prior_media_id") == "MEDIA-SRCMEDIA-220"
+        and set(bel_sources) == {"BEL-S01", "BEL-S02", "BEL-S03", "BEL-S04", "BEL-S05", "BEL-S06"}
+        and bel_sources.get("BEL-S01", {}).get("origin") == "FIRST_PARTY_PORTFOLIO"
+        and bel_sources.get("BEL-S01", {}).get("claim") == "Озвучивание всех персонажей компьютерной RPG игры"
+        and bel_sources.get("BEL-S02", {}).get("url", "").endswith("ext/zvuk-dlya-media.php#L264-274")
+        and bel_sources.get("BEL-S03", {}).get("url") == "https://rutube.ru/video/4821ddce9ac0dbe57bb641bd1732defc/"
+        and bel_sources.get("BEL-S03", {}).get("playback_verified") is False
+        and bel_sources.get("BEL-S05", {}).get("origin") == "UNOFFICIAL_COMMUNITY_CREDIT"
+        and bel_sources.get("BEL-S05", {}).get("actor_count_reported") == 26
+        and bel_sources.get("BEL-S05", {}).get("actor_count_independently_verified") is False
+        and bel_sources.get("BEL-S05", {}).get("person_credit") == "Игорь Табаков"
+        and bel_sources.get("BEL-S05", {}).get("credit_studio") == "SoundFabrika"
+        and lim.get("actor_count_reported") == 26
+        and all(k in lim and lim[k] is None for k in ("verified_actor_count", "verified_character_count", "owner_role_count"))
+        and all(lim.get(k) is False for k in (
+            "all_character_scope_independently_verified", "original_credits_verified",
+            "legal_successor_verified", "rights_verified", "client_acceptance_verified",
+            "current_relationship", "full_game_development", "full_game_localization", "full_sound_production"))
+        and beltion.get("release") == "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION"
+    ):
+        issues.append("Beltion first-party scope or historical evidence boundary lost: CASE-022")
     if "HIST-004" not in cap_map.get("CAP-069", {}).get("limitation", ""):
         issues.append("historical attribution caveat lost: CAP-069")
     if (root / expected_historical["evidence_ref"]).is_file():

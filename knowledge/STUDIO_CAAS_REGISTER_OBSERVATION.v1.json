@@ -1,0 +1,282 @@
+{
+  "schema": "studio-kb/caas-register-observation/1",
+  "date": "2026-12-02",
+  "brand": "Аудио-Реклама•ru",
+  "source": {
+    "pr": 230,
+    "pr_head": "a536f159030edd0f3ca0abba187eab6d107e76ee",
+    "checkout_sha": "7563d263209572e74c105c2761c2f704a280f076",
+    "workflow_run_id": 46856765390,
+    "job_id": 143375233646,
+    "run_url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/46856765390",
+    "spatial_observation_blob": "82339dfa4ca303c9140ebda128cda06aae3f3be5",
+    "original_observation_blob": "1ed3eaa7b18269ff9545e3ad860e75c5c880a94c",
+    "extraction": "EXACT_CAAS_REGISTER_JSON_FROM_SUCCESSFUL_JOB"
+  },
+  "existing_case_id": "CASE-025",
+  "report": {
+    "checkout_sha": "7563d263209572e74c105c2761c2f704a280f076",
+    "inputs": [
+      {
+        "eligible_views": [
+          "MID_SUM",
+          "CENTER_DOMINANT_MASK",
+          "SIDE_DIFFERENCE"
+        ],
+        "expected_sha256": "0c180d5e21729c86586e369ca7a20c08df8a2c1fb73dbc4cba02939e5b8f14c6",
+        "fetch_attempts": 1,
+        "id": "SRCMEDIA-213",
+        "observed_sha256": "0c180d5e21729c86586e369ca7a20c08df8a2c1fb73dbc4cba02939e5b8f14c6",
+        "source_url": "https://www.audio-reclama.ru/playerOk/mp3/jingl/kaas-1.mp3",
+        "status": "HASH_BOUND_REGISTER_FEATURES_MEASURED"
+      },
+      {
+        "eligible_views": [
+          "MID_SUM",
+          "CENTER_DOMINANT_MASK",
+          "SIDE_DIFFERENCE"
+        ],
+        "expected_sha256": "eb1dd606415f17e9515a7951401ac21018f4a32da9dfdedc0f92a475bd952135",
+        "fetch_attempts": 1,
+        "id": "SRCMEDIA-216",
+        "observed_sha256": "eb1dd606415f17e9515a7951401ac21018f4a32da9dfdedc0f92a475bd952135",
+        "source_url": "https://www.audio-reclama.ru/playerOk/mp3/jingl/kaas-3.mp3",
+        "status": "HASH_BOUND_REGISTER_FEATURES_MEASURED"
+      }
+    ],
+    "observed_utc": "2026-12-02T10:01:09.068651+00:00",
+    "parameters": {
+      "alignment": {
+        "a_start": 9.25,
+        "b_pitch_shift": -1,
+        "b_start": 8,
+        "b_time_ratio": 0.8,
+        "bins": 12
+      },
+      "alignment_search": false,
+      "bands_midi_indices": {
+        "HIGH_REGISTER": [
+          84,
+          95
+        ],
+        "LOW_REGISTER": [
+          36,
+          59
+        ],
+        "MID_REGISTER": [
+          60,
+          83
+        ]
+      },
+      "bin_seconds": 0.25,
+      "fft_samples": 8192,
+      "frame_samples": 4096,
+      "hop_samples": 220,
+      "min_band_fraction": 0.03,
+      "null": "ELEVEN_CYCLIC_SHIFTS_OF_ALIGNED_12_BIN_OTHER_SEQUENCE_DESCRIPTIVE_ONLY",
+      "pitch_max": 97,
+      "pitch_min": 35,
+      "score": "FIXED_ALIGNED_PER_BIN_CENTERED_COSINE",
+      "threshold_candidate": null,
+      "views": [
+        "MID_SUM",
+        "CENTER_DOMINANT_MASK",
+        "SIDE_DIFFERENCE"
+      ]
+    },
+    "policy": {
+      "lead_melody_relation": null,
+      "musical_structure_confirmed": false,
+      "notes_or_audio_exported": false,
+      "publication_allowed": false,
+      "quality_approved": false,
+      "rights_verified": false,
+      "source_identity_verified": false,
+      "statistical_significance_established": false
+    },
+    "run_id": "46856765390",
+    "schema": "studio-caas-fixed-register-diagnostic/1",
+    "scope": "POST_SELECTION_EXPLORATORY_NOT_CONFIRMATORY",
+    "source_candidate": {
+      "best": {
+        "bins_at_or_above_support_threshold": 10,
+        "other_span_bins": 10,
+        "other_start_seconds": 8,
+        "other_time_ratio": 0.8,
+        "pitch_class_rotation_other_to_reference": 11,
+        "reference_bins": 12,
+        "reference_start_seconds": 9.25,
+        "score": 0.912307,
+        "window_origin": "REFERENCE"
+      },
+      "melody_identity_established": false,
+      "other": "SRCMEDIA-216",
+      "reference": "SRCMEDIA-213",
+      "score_minus_shuffled_q95": 0.206639,
+      "shuffle_controls": 19,
+      "shuffled_max_q95": 0.705668,
+      "status": "ORDERED_CHROMA_SIMILARITY_CANDIDATE",
+      "view": "CENTER_DOMINANT_MASK"
+    },
+    "source_spatial_run_id": 46855157197,
+    "views": [
+      {
+        "bands": [
+          {
+            "band": "LOW_REGISTER",
+            "cyclic_control_count": 11,
+            "cyclic_q95": 0.945284,
+            "eligible_bins": 12,
+            "mean_band_energy_fraction_a": 0.534013,
+            "mean_band_energy_fraction_b": 0.713527,
+            "mean_centered_cosine": 0.945774,
+            "score_minus_cyclic_q95": 0.00049,
+            "status": "REGISTER_SIMILARITY_MEASURED",
+            "support_bins_ge_0_8": 11
+          },
+          {
+            "band": "MID_REGISTER",
+            "cyclic_control_count": 11,
+            "cyclic_q95": 0.278563,
+            "eligible_bins": 12,
+            "mean_band_energy_fraction_a": 0.38916,
+            "mean_band_energy_fraction_b": 0.184368,
+            "mean_centered_cosine": 0.269899,
+            "score_minus_cyclic_q95": -0.008664,
+            "status": "REGISTER_SIMILARITY_MEASURED",
+            "support_bins_ge_0_8": 0
+          },
+          {
+            "band": "HIGH_REGISTER",
+            "cyclic_control_count": 0,
+            "cyclic_q95": null,
+            "eligible_bins": 5,
+            "mean_band_energy_fraction_a": 0.044408,
+            "mean_band_energy_fraction_b": 0.073659,
+            "mean_centered_cosine": null,
+            "score_minus_cyclic_q95": null,
+            "status": "INSUFFICIENT_REGISTER_SUPPORT",
+            "support_bins_ge_0_8": null
+          }
+        ],
+        "status": "FIXED_WINDOW_DIAGNOSTIC",
+        "view": "MID_SUM"
+      },
+      {
+        "bands": [
+          {
+            "band": "LOW_REGISTER",
+            "cyclic_control_count": 11,
+            "cyclic_q95": 0.885018,
+            "eligible_bins": 12,
+            "mean_band_energy_fraction_a": 0.612504,
+            "mean_band_energy_fraction_b": 0.854084,
+            "mean_centered_cosine": 0.89825,
+            "score_minus_cyclic_q95": 0.013233,
+            "status": "REGISTER_SIMILARITY_MEASURED",
+            "support_bins_ge_0_8": 11
+          },
+          {
+            "band": "MID_REGISTER",
+            "cyclic_control_count": 3,
+            "cyclic_q95": null,
+            "eligible_bins": 6,
+            "mean_band_energy_fraction_a": 0.296303,
+            "mean_band_energy_fraction_b": 0.089505,
+            "mean_centered_cosine": -0.056761,
+            "score_minus_cyclic_q95": null,
+            "status": "REGISTER_SIMILARITY_MEASURED",
+            "support_bins_ge_0_8": 0
+          },
+          {
+            "band": "HIGH_REGISTER",
+            "cyclic_control_count": 0,
+            "cyclic_q95": null,
+            "eligible_bins": 2,
+            "mean_band_energy_fraction_a": 0.021508,
+            "mean_band_energy_fraction_b": 0.023835,
+            "mean_centered_cosine": null,
+            "score_minus_cyclic_q95": null,
+            "status": "INSUFFICIENT_REGISTER_SUPPORT",
+            "support_bins_ge_0_8": null
+          }
+        ],
+        "status": "FIXED_WINDOW_DIAGNOSTIC",
+        "view": "CENTER_DOMINANT_MASK"
+      },
+      {
+        "bands": [
+          {
+            "band": "LOW_REGISTER",
+            "cyclic_control_count": 11,
+            "cyclic_q95": 0.289533,
+            "eligible_bins": 12,
+            "mean_band_energy_fraction_a": 0.305419,
+            "mean_band_energy_fraction_b": 0.253907,
+            "mean_centered_cosine": 0.246255,
+            "score_minus_cyclic_q95": -0.043279,
+            "status": "REGISTER_SIMILARITY_MEASURED",
+            "support_bins_ge_0_8": 1
+          },
+          {
+            "band": "MID_REGISTER",
+            "cyclic_control_count": 11,
+            "cyclic_q95": 0.082752,
+            "eligible_bins": 12,
+            "mean_band_energy_fraction_a": 0.587726,
+            "mean_band_energy_fraction_b": 0.459889,
+            "mean_centered_cosine": 0.07812,
+            "score_minus_cyclic_q95": -0.004633,
+            "status": "REGISTER_SIMILARITY_MEASURED",
+            "support_bins_ge_0_8": 0
+          },
+          {
+            "band": "HIGH_REGISTER",
+            "cyclic_control_count": 11,
+            "cyclic_q95": 0.342222,
+            "eligible_bins": 12,
+            "mean_band_energy_fraction_a": 0.084452,
+            "mean_band_energy_fraction_b": 0.274893,
+            "mean_centered_cosine": 0.241877,
+            "score_minus_cyclic_q95": -0.100346,
+            "status": "REGISTER_SIMILARITY_MEASURED",
+            "support_bins_ge_0_8": 0
+          }
+        ],
+        "status": "FIXED_WINDOW_DIAGNOSTIC",
+        "view": "SIDE_DIFFERENCE"
+      }
+    ]
+  },
+  "derived": {
+    "input_count": 2,
+    "view_count": 3,
+    "band_count": 9,
+    "measured_band_count": 7,
+    "insufficient_band_count": 2,
+    "mono_low_score": 0.945774,
+    "mono_low_cyclic_q95": 0.945284,
+    "mono_low_margin": 0.00049,
+    "center_low_score": 0.89825,
+    "center_low_cyclic_q95": 0.885018,
+    "center_low_margin": 0.013233,
+    "center_mid_score": -0.056761,
+    "center_mid_cyclic_q95": null,
+    "interpretation": "LOW_REGISTER_SIMILARITY_WEAK_ORDER_SPECIFICITY_LEAD_UNKNOWN",
+    "lead_melody_relation": null
+  },
+  "policy": {
+    "scope": "POST_SELECTION_EXPLORATORY_NOT_CONFIRMATORY",
+    "lead_melody_relation": null,
+    "source_identity_verified": false,
+    "common_accompaniment_verified": false,
+    "source_separation_verified": false,
+    "melody_identity_established": false,
+    "independent_significance_established": false,
+    "rights_verified": false,
+    "recognition_measured": false,
+    "quality_approved": false,
+    "new_named_cases": 0,
+    "publication_allowed": false
+  }
+}

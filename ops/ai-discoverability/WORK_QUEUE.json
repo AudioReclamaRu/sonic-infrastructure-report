@@ -1,6 +1,6 @@
 {
   "schema": "megabrain/ai-discoverability-work-queue/1",
-  "updated": "2026-11-26",
+  "updated": "2026-12-04",
   "policy": "Candidates require current-state triage; this queue is not an instruction to collect data or a quota.",
   "items": [
     {
@@ -254,11 +254,14 @@
       "language": "ru",
       "service": "cross_service_discovery",
       "target_surface": "official_website",
-      "obstacle": "Owner accounts of the GitLab merge state conflict: an earlier report said eight orthographic fixes were merged into master, while a later re-check says all listed changes remain in branches under review with no MR merged or published, no pipeline and no live-site check. Additional typos are likely CMS/database content; MR !71 (cartoon voiceover metadata) and MR !68 (JSON-LD service description) are also branch-only proposals. The assistant has not verified any merge request, branch, work item, CMS state or live page.",
+      "obstacle": "Read-only GitLab verification confirms MR !47 and !48 were merged on 2026-11-26 and MR !71 on 2026-11-27; the current public pages still render stale text. MR pipeline/deployment fields are empty and the latest master-pipeline query returned 403, so production release and the active CMS/render layer remain unverified. Work items #1, #8 and #9 remain open.",
       "evidence_refs": [
         "research/OFFICIAL_SITE_TEXT_FIX_STATUS_2026-11-26.md",
-        "owner-supplied GitLab site MR !47 and !48 references",
-        "owner-supplied GitLab site work item #8 and #9 references",
+        "research/OFFICIAL_SITE_TEXT_FIX_READONLY_CHECK_2026-12-04.md",
+        "GitLab MR !47: merge commit 3e0340b196675603bd8b7905fb9b2df849d90608",
+        "GitLab MR !48: merge commit f7f877d6310576a2e6a41e18427d883a247557cf",
+        "GitLab MR !71: merged 2026-11-27",
+        "GitLab work items #1, #8 and #9 remain open",
         "ops/ai-discoverability/AGENT_CONTRACT.json"
       ],
       "decision_to_unlock": "Whether the owner-reported source fixes have actually reached production and whether CMS/database text still diverges after the planned release.",
@@ -282,51 +285,58 @@
       },
       "expected_effort": "low",
       "risk": "low",
-      "blocker": "Conflicting owner accounts of merge state (OWNER_CONFIRMATION_REQUIRED); no MR confirmed merged or published; no pipeline or live-site check; CMS/DB corrections and several P1 issues remain open.",
-      "unblock_condition": "Owner or system engineer resolves which GitLab account is current and confirms the production release, then exact live-page strings can be re-checked read-only.",
-      "validation_refs": []
+      "blocker": "No verified production deployment; the sampled public pages still show old text. GitLab pipeline access returned 403, MR pipeline/deployment metadata is empty, the CMS/render source is unknown, and correction of CTAs or capability claims requires separate owner evidence.",
+      "unblock_condition": "Owner or system engineer confirms the authorized production release path and release of the source changes, resolves any required CMS text and CTA decisions, and permits a read-only recheck of the same public URLs. Recheck exact strings after release; do not infer publication from a source merge.",
+      "validation_refs": [
+        "research/OFFICIAL_SITE_TEXT_FIX_READONLY_CHECK_2026-12-04.md",
+        "https://www.audio-reclama.ru/blog/top-8-studiy-ozvuchivaniya-filmov-i-serialov-18.html",
+        "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+        "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+        "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html"
+      ]
     },
     {
       "id": "AI-DISC-2026-008",
-      "title": "Track owner-reported Relay task for public Dzen corpus export",
+      "title": "Verify partial public Dzen corpus and transcript boundary",
       "work_type": "add_knowledge_asset",
       "priority": "P2",
-      "status": "waiting_for_public_update",
+      "status": "partial_output_available",
       "market": "RU",
       "language": "ru",
       "service": "cross_service_discovery",
       "target_surface": "repository_knowledge",
-      "obstacle": "Owner reports that a corpus-export task was published through the existing Relay and later re-checked Relay #504: 597 comments, all from the owner account, with no later ACK, executor result or archive SHA; Control Room #16 has no executor confirmation and no target branch, export README or task-ID commit was found. Assistant read-only Agent Mesh check found the owner directive message 13116 and coordinator task PL-C650D4EE41, but lineage says canonical_task=NONE, no eligible worker, review task PL-D9805126FE blocked and dispatcher waiting_for_verified_free_model; comment-to-message import is NOT_VERIFIED. A second read-only check found no message containing the later continuation comment 7192563995 at board time 2026-11-26T12:57:10+00:00, intake cursor 13161 with processed/created/continuations all 0; the Relay cursor is not exposed by these tools. No exported corpus has been supplied for verification or analysis.",
+      "obstacle": "The public export at commit 730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8 reports 355 full text extracts and 641 saved images, but marks completeness PARTIAL because 172 videos and 30 shorts have titles/descriptions only and no public transcripts were found. Independent recomputation of all 1,010 SHA256SUMS entries found 1,006 exact matches, 3 matches after reversing Git's LF normalization to the recorded CRLF bytes, and one unresolved mismatch in publications.csv. End-to-end source retrieval provenance is not independently verified.",
       "evidence_refs": [
         "research/RELAY_DZEN_CORPUS_TASK_STATUS_2026-11-26.md",
-        "https://github.com/AudioReclamaRu/opencode-bridge-control/issues/504",
-        "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/issues/16",
-        "prime-lad-mesh MCP read-only receipt 2026-11-26: mesh message 13116, coordinator task PL-C650D4EE41, blocked review task PL-D9805126FE",
-        "prime-lad-mesh MCP second read-only receipt 2026-11-26T12:57:10Z: no message with 7192563995, intake cursor 13161, dispatcher waiting_for_verified_free_model",
-        "research/OPENCODE_ADMISSION_AND_INDEPENDENT_REVIEW_2026-11-26.md",
-        "prime-lad-mesh MCP receipt 2026-11-26T13:05-13:07Z: opencode-free requalified ok/available, PL-D9805126FE unblocked/claimed/completed, decision 13176, ACK 13178, handoff 13180",
-        "ops/ai-discoverability/AGENT_CONTRACT.json"
+        "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/commit/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+        "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/README.md",
+        "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/inventory.json",
+        "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/publications.jsonl",
+        "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/validation/report.json",
+        "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/blob/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8/research/dzen-content-archive-20261126-v2/validation/SHA256SUMS"
       ],
-      "decision_to_unlock": "Whether the existing agent has produced a complete, provenance-checked public corpus export suitable for owner reading and analysis.",
-      "hypothesis": "A Relay-exported repository corpus with completeness and provenance evidence would enable source analysis without placing ordinary copying work on the assistant; publication of the task alone is not such evidence.",
+      "decision_to_unlock": "Whether the available public archive is sufficient for source-bounded analysis of authored articles and what evidence remains missing for video and short publications.",
+      "hypothesis": "A pinned, structurally reconciled public archive enables useful article-level source work without copying the corpus into this repository, while the declared transcript gap prevents claims of complete video/short content coverage.",
       "success_criteria": [
-        "Record the task as OWNER_SUPPLIED / NOT_VERIFIED_BY_ASSISTANT until an executor response arrives.",
-        "Do not copy Dzen materials, bypass access restrictions, make paid requests or publish to the official site.",
-        "Wait for a commit SHA and completeness report before treating the export as delivered.",
-        "Verify archive completeness, provenance, checksums, indexes and unavailable-material manifest before any analysis.",
-        "Confirm the Relay comment-to-Mesh-message import before treating the task as imported; do not accept coordinator SUCCEEDED as worker execution or accepted result.",
-        "Keep the standing handoff rule: unavailable material → existing agent exports to repository → verify completeness and provenance → owner reads and analyses.",
-        "Create no second task, queue, bypass Relay or paid fallback; correct the existing route first and record BLOCKED if no exact-zero executor exists.",
-        "Keep the [REVIEW] verdict: the coordinator result is routing/decomposition only and PL-C650D4EE41 must be recorded as such; the export remains UNVERIFIED/BLOCKED until a real exact-zero admitted worker reports a commit SHA and completeness report."
+        "Pin the exact public commit, archive scope, retrieval statement and completeness limitation in the repository.",
+        "Reconcile inventory and JSONL totals, unique IDs and URLs, type counts, body-character total, and post/image tree counts; recompute every listed hash, distinguish exact from line-ending-normalized matches, and keep any unresolved mismatch open.",
+        "State that 172 videos and 30 shorts contain only published titles/descriptions and keep archive completeness PARTIAL unless a public transcript source becomes available.",
+        "Keep the existing 153-article triage labelled as machine retrieval/triage, not independent expert review or proof of service competence.",
+        "Do not copy the full Dzen corpus into this repository, bypass access controls, spend money, or publish externally."
       ],
       "autonomy_class": "repository_only",
       "requires_new_measurement": false,
       "measurement_guard": null,
-      "expected_effort": "low",
+      "expected_effort": "medium",
       "risk": "low",
-      "blocker": "No Relay import proof for comment 7191878601; continuation comment 7192563995 not visible in Mesh history at 2026-11-26T12:57:10Z (NOT_VERIFIED_AT_RETRIEVAL, not proven failed); no canonical task resolution (canonical_task=NONE), no worker claim/execution, no commit SHA or completeness report. OpenCode was admitted to the Mesh claim gate 2026-11-26T13:05:32Z and the review lane PL-D9805126FE was unblocked, claimed and independently completed, but the separate dispatcher provider probe still reports waiting_for_verified_free_model (owner login remedy). Target branch, export README and task-ID commit confirmed absent by read-only checks. No paid fallback.",
-      "unblock_condition": "Existing Relay/Mesh receipt confirms import and canonical task binding; a live exact-zero admitted OpenCode session continues the SAME task and reports a commit SHA plus completeness report, then archive completeness/provenance/checksums are verified. No paid fallback.",
-      "validation_refs": []
+      "blocker": "The source archive declares PARTIAL because 202 video/short items have no public transcripts. One of 1,010 independently recomputed SHA-256 entries (publications.csv) does not match; three other entries match only after accounting for Git's LF checkout normalization. Complete source-page retrieval provenance is also unverified, and the export's 26/26 structural report has not been rerun here.",
+      "unblock_condition": "Keep the archive-verification gap open until a source revision fixes or explains the publications.csv checksum, all 1,010 entries verify, and source coverage/retrieval provenance is independently established. Close the transcript limitation only if public transcripts become available or the owner explicitly accepts title/description-only scope; otherwise keep this item partial and make no transcript-based claims.",
+      "validation_refs": [
+        "research/RELAY_DZEN_CORPUS_TASK_STATUS_2026-11-26.md",
+        "tools/verify_dzen_archive_checksums.py",
+        "tools/tests/test_dzen_archive_checksums.py",
+        "Pinned commit 730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8: 1,006 exact matches; 3 CRLF-normalized matches; publications.csv mismatch"
+      ]
     },
     {
       "id": "AI-DISC-2026-009",

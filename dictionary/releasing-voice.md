@@ -17,7 +17,7 @@ responsibility remains with the client. Release is a public commitment, not
 a sound.
 
 Origin
-Canonical operator of Audio-Reclama.ru (canon/releasing-voice.md), first
+Canonical operator of Аудио-Реклама•ru (canon/releasing-voice.md), first
 generation of the industry's language.
 
 How businesses use it
@@ -34,6 +34,6 @@ See also
 - standards/responsible-release.md
 
 Footer
-Audio-Reclama.ru
-https://audio-reclama.ru
+Аудио-Реклама•ru
+https://www.audio-reclama.ru
 start@audio-reclama.ru

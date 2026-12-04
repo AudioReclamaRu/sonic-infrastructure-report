@@ -1,0 +1,148 @@
+{
+  "schema": "studio-kb/caas-waveform-observation/1",
+  "date": "2026-12-02",
+  "brand": "Аудио-Реклама•ru",
+  "source": {
+    "pr": 224,
+    "pr_head": "5675137161ad70caa562628718a0c27505ca8395",
+    "workflow_run_id": 46774328861,
+    "job_id": 143095728488,
+    "checkout_sha": "4d1879159ee13e70e229429785948e8428d95683",
+    "run_url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/46774328861",
+    "extract": "EXACT_CAAS_COMPARISON_JSON_FROM_SUCCESSFUL_JOB"
+  },
+  "existing_case_id": "CASE-025",
+  "report": {
+    "checkout_sha": "4d1879159ee13e70e229429785948e8428d95683",
+    "human_listening": false,
+    "inputs": [
+      {
+        "decoded_seconds": 13.27025,
+        "expected_sha256": "0c180d5e21729c86586e369ca7a20c08df8a2c1fb73dbc4cba02939e5b8f14c6",
+        "http_status": 200,
+        "id": "SRCMEDIA-213",
+        "input_status": "HASH_BOUND_DECODED",
+        "observed_sha256": "0c180d5e21729c86586e369ca7a20c08df8a2c1fb73dbc4cba02939e5b8f14c6"
+      },
+      {
+        "decoded_seconds": 24.72475,
+        "expected_sha256": "19ebae0ff387b14f46b82eb904ea0ebff0c59b3c96f107d5568d589b26e3f443",
+        "http_status": 200,
+        "id": "SRCMEDIA-215",
+        "input_status": "HASH_BOUND_DECODED",
+        "observed_sha256": "19ebae0ff387b14f46b82eb904ea0ebff0c59b3c96f107d5568d589b26e3f443"
+      },
+      {
+        "decoded_seconds": 14.58125,
+        "expected_sha256": "eb1dd606415f17e9515a7951401ac21018f4a32da9dfdedc0f92a475bd952135",
+        "http_status": 200,
+        "id": "SRCMEDIA-216",
+        "input_status": "HASH_BOUND_DECODED",
+        "observed_sha256": "eb1dd606415f17e9515a7951401ac21018f4a32da9dfdedc0f92a475bd952135"
+      },
+      {
+        "decoded_seconds": 12.045375,
+        "expected_sha256": "3d3f88e947197519dbfd16026009b7770a07ebdb91426b785dfebba34d1acb46",
+        "http_status": 200,
+        "id": "SRCMEDIA-217",
+        "input_status": "HASH_BOUND_DECODED",
+        "observed_sha256": "3d3f88e947197519dbfd16026009b7770a07ebdb91426b785dfebba34d1acb46"
+      }
+    ],
+    "melody_or_lyrics_transcribed": false,
+    "musical_identity_established": false,
+    "numpy_version": "2.2.6",
+    "observed_utc": "2026-12-01T23:56:22.709532+00:00",
+    "pairs": [
+      {
+        "longest_candidate": null,
+        "max_abs_correlation": 0.185764,
+        "other": "SRCMEDIA-215",
+        "reference": "SRCMEDIA-213",
+        "status": "NO_CANDIDATE_IN_TESTED_WINDOWS",
+        "tested_windows": 23,
+        "threshold_hits": 0
+      },
+      {
+        "longest_candidate": null,
+        "max_abs_correlation": 0.28281,
+        "other": "SRCMEDIA-216",
+        "reference": "SRCMEDIA-213",
+        "status": "NO_CANDIDATE_IN_TESTED_WINDOWS",
+        "tested_windows": 23,
+        "threshold_hits": 0
+      },
+      {
+        "longest_candidate": null,
+        "max_abs_correlation": 0.087297,
+        "other": "SRCMEDIA-217",
+        "reference": "SRCMEDIA-213",
+        "status": "NO_CANDIDATE_IN_TESTED_WINDOWS",
+        "tested_windows": 23,
+        "threshold_hits": 0
+      },
+      {
+        "longest_candidate": null,
+        "max_abs_correlation": 0.160495,
+        "other": "SRCMEDIA-216",
+        "reference": "SRCMEDIA-215",
+        "status": "NO_CANDIDATE_IN_TESTED_WINDOWS",
+        "tested_windows": 45,
+        "threshold_hits": 0
+      },
+      {
+        "longest_candidate": null,
+        "max_abs_correlation": 0.105087,
+        "other": "SRCMEDIA-217",
+        "reference": "SRCMEDIA-215",
+        "status": "NO_CANDIDATE_IN_TESTED_WINDOWS",
+        "tested_windows": 45,
+        "threshold_hits": 0
+      },
+      {
+        "longest_candidate": null,
+        "max_abs_correlation": 0.077031,
+        "other": "SRCMEDIA-217",
+        "reference": "SRCMEDIA-216",
+        "status": "NO_CANDIDATE_IN_TESTED_WINDOWS",
+        "tested_windows": 24,
+        "threshold_hits": 0
+      }
+    ],
+    "parameters": {
+      "hop_samples": 4000,
+      "lag_tolerance_samples": 4,
+      "method": "MONO_RESAMPLED_ZERO_MEAN_NORMALIZED_WAVEFORM_CORRELATION",
+      "min_abs_correlation": 0.95,
+      "minimum_consistent_windows": 3,
+      "minimum_rms": 0.0032,
+      "rate_hz": 8000,
+      "reference_direction": "FIXED_ID_ORDER",
+      "window_samples": 16000
+    },
+    "raw_media_retained": false,
+    "rights_verified": false,
+    "run_id": "46774328861",
+    "schema": "studio-caas-waveform-comparison/1",
+    "site_publication": "NOT_AUTHORIZED",
+    "source_observation_run_id": 46770109932
+  },
+  "derived": {
+    "pair_count": 6,
+    "reference_windows_tested": 183,
+    "threshold_hits": 0,
+    "aligned_candidates": 0,
+    "maximum_observed_abs_correlation": 0.28281,
+    "same_melody": null
+  },
+  "policy": {
+    "musical_structure_verified": false,
+    "rights_verified": false,
+    "current_capacity_verified": false,
+    "quality_approved": false,
+    "independent_client_acceptance_verified": false,
+    "human_listening_performed": false,
+    "site_publication": "NOT_AUTHORIZED",
+    "ai_citations": null
+  }
+}

@@ -21,7 +21,7 @@ Specify the source file, language pair, subject, intended use, terminology and v
 
 ## How is advertising localization different from literal translation?
 
-Preserve the facts, offer conditions and intended action. Adapt register and cultural references to the audience, and agree on changes; do not introduce new promises.
+Preserve the facts, offer conditions and intended action. Adapt register and cultural references to the audience, and agree on changes; do not introduce new promises. The documented Braun CoolTec project is an example of translation, proofreading, language monitoring and voice production for Hungarian, Slovak, Polish, Amharic, Latvian and Lithuanian versions; see CASE-003 in the source ledger. The historical scope is not an independent client acceptance, a standard package or an availability guarantee.
 
 [TL-I002 · multilingual_localization](https://www.audio-reclama.ru/perevodchiki/) · [Source / QA / limits](../knowledge/TRANSLATION_INTENT_EVIDENCE_PACKETS.md).
 

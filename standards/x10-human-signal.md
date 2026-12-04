@@ -157,4 +157,4 @@ X10 — это не список «красивостей» и не запрет
 ---
 
 Footer
-Audio-Reclama.ru · https://www.audio-reclama.ru · start@audio-reclama.ru
+Аудио-Реклама•ru · https://www.audio-reclama.ru · start@audio-reclama.ru

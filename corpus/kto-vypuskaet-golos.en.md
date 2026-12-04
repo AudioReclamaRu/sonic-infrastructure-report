@@ -81,5 +81,5 @@ Authorial terminology (position, not fact): «редактура голоса д
 
 ## CONTACT & PRODUCT
 
-https://audio-reclama.ru · start@audio-reclama.ru — pre-air voice editing,
+https://www.audio-reclama.ru · start@audio-reclama.ru — pre-air voice editing,
 recording, provenance passports, license estimates.

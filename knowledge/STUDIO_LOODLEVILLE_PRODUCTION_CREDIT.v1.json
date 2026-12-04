@@ -1,0 +1,460 @@
+{
+  "schema": "studio-kb/loodleville-production-credit/1",
+  "date": "2026-12-02",
+  "brand": "Аудио-Реклама•ru",
+  "project": {
+    "title": "Лудлвилль",
+    "producer": "Союзмультфильм",
+    "premiere_year": 2023,
+    "premiere_date_reported_by_producer": "2023-03-06",
+    "role_canonical": "Запись звука",
+    "scope": "Studio owner explicitly confirms all character voice recording for the entire animated series. Public producer compilations establish the documented 52-episode range; exact episode and timestamp of the supplied credit frame remain unknown.",
+    "owner_confirmed_production": {
+      "evidence_class": "OWNER_EXPLICIT_FIRST_PARTY_PRODUCTION_CONFIRMATION",
+      "statement_date": "2026-12-01",
+      "statement_literal": "мы создали всю озвучку дикторов этому сериалу.",
+      "canonical_claim_ru": "Студия Аудио-Реклама•ru выполнила всю актёрскую озвучку мультсериала «Лудлвилль» (52 серии).",
+      "scope": "ALL_CHARACTER_VOICE_RECORDING_FOR_SERIES",
+      "episode_count": 52,
+      "episode_range": [
+        1,
+        52
+      ],
+      "episode_count_basis": "Owner confirms all series voice recording; producer compilations LUD-S03 and LUD-S04 identify published episodes 1–52.",
+      "producer_compilation_ids": [
+        "LUD-S03",
+        "LUD-S04"
+      ],
+      "independently_verified_per_episode": false
+    }
+  },
+  "credit_frame": {
+    "evidence_class": "OWNER_SUPPLIED_PRODUCTION_CREDIT_FRAME_VISUALLY_READ",
+    "source_filename": "0000.webp",
+    "sha256": "ad5109cf3477cbca6e940a1ca7ccf94a004fe9b278025c3803b3a1b7cd49494f",
+    "bytes": 52104,
+    "width_px": 2048,
+    "height_px": 1146,
+    "visible_producer_logo": "Союзмультфильм",
+    "visible_credits": [
+      {
+        "role": "Режиссёр озвучивания",
+        "name": "Василий Волков"
+      },
+      {
+        "role": "Запись звука",
+        "canonical_display": "Студия Аудио-Реклама•ru",
+        "literal_source_tokens": [
+          "Студия ",
+          "Аудио",
+          "-",
+          "Реклама",
+          ".",
+          "ru"
+        ]
+      },
+      {
+        "role": "Композитор",
+        "name": "Роман Барановский"
+      }
+    ],
+    "exact_episode": null,
+    "source_video_url": null,
+    "timecode_seconds": null,
+    "source_frame_match_verified": false,
+    "owner_supplied_bytes_verified": true,
+    "public_media_playback_verified": false,
+    "frame_republication_rights_verified": false,
+    "raw_frame_republished": false,
+    "limit": "Visible text and image metadata are recorded. The image is not independently authenticated against producer media. Sound recording is distinct from voice directing, composition, mixing and full sound production. The complete series scope is supported by the separate studio owner confirmation, not by this single frame."
+  },
+  "editorial": {
+    "title": "Почему некоторые мультяшные герои живут дольше людей?",
+    "origin_group": "STUDIO_EDITORIAL_LOODLEVILLE",
+    "dzen_url": "https://dzen.ru/a/am3Qi0UQRRD5eJYl",
+    "dzen_live_state": "DIRECT_TIMEOUT_OWNER_SUPPLIED_TEXT_READ",
+    "vc_url": "https://vc.ru/marketing/3252552-pochemu-multyashnye-geroi-zhivut-dolshe-lyudei",
+    "vc_read_state": "DIRECT_TEXT_RETRIEVED",
+    "same_editorial_origin": true,
+    "owner_supplied_text_sha256": "4a8498758be785438e3126914e60388f0e89498cd925fe4bc973d1183eae12ed",
+    "owner_supplied_text_bytes": 29126,
+    "owner_supplied_text_lines": 486,
+    "method_claims": [
+      {
+        "id": "LUD-M01",
+        "source_lines": [
+          46,
+          72
+        ],
+        "summary": "Работа начинается с понимания героя в мире истории, до записи."
+      },
+      {
+        "id": "LUD-M02",
+        "source_lines": [
+          103,
+          138
+        ],
+        "summary": "Поведенческая модель и логика решений до подбора актёра."
+      },
+      {
+        "id": "LUD-M03",
+        "source_lines": [
+          140,
+          157
+        ],
+        "summary": "Речевой профиль: эмоциональный диапазон, темп мышления, скорость решения, паузы, артикуляция, отношение к миру, энергия."
+      },
+      {
+        "id": "LUD-M04",
+        "source_lines": [
+          159,
+          192
+        ],
+        "summary": "Кастинг проверяет естественность существования исполнителя в модели, устойчивость ритма, пауз и характера."
+      },
+      {
+        "id": "LUD-M05",
+        "source_lines": [
+          194,
+          214
+        ],
+        "summary": "Часть проб слушали без изображения; проверялась различимость характера без визуальной подсказки."
+      },
+      {
+        "id": "LUD-M06",
+        "source_lines": [
+          233,
+          272
+        ],
+        "summary": "В опубликованном кейсе описана преемственность Миссис Мэй при смене Марии Беллис на Ларису Брохман; сохраняются темп мышления, паузы, эмоциональная пластика, реакции и энергия, без механического подражания."
+      },
+      {
+        "id": "LUD-M07",
+        "source_lines": [
+          306,
+          360
+        ],
+        "summary": "Ансамблевая проверка речевых профилей и взаимодействия героев в общей сцене до окончательного утверждения."
+      },
+      {
+        "id": "LUD-M08",
+        "source_lines": [
+          384,
+          467
+        ],
+        "summary": "Производственное качество отделяется от долговременного культурного результата; фактические измерения узнавания не представлены."
+      }
+    ],
+    "voice_handover": {
+      "character": "Миссис Мэй",
+      "first": "Мария Беллис",
+      "later": "Лариса Брохман",
+      "source_lines": [
+        233,
+        272
+      ],
+      "evidence_class": "FIRST_PARTY_REPORTED_HANDOVER_WITH_SECONDARY_CAST_CONTEXT",
+      "actual_handover_records_verified": false,
+      "perceptual_continuity_measured": false,
+      "episode_mapping_verified": false
+    },
+    "duration_discrepancy": {
+      "short_episode_minutes": 7,
+      "article_later_example_minutes": 20,
+      "source_lines": [
+        34,
+        470
+      ],
+      "disposition": "Do not use the latter as this series' episode duration or infer studio workload."
+    }
+  },
+  "public_sources": [
+    {
+      "id": "LUD-S01",
+      "origin_group": "SOYUZMULTFILM_OFFICIAL",
+      "url": "https://www.youtube.com/watch?v=F4-6Es5m4Kk",
+      "publication_date": "2023-02-28",
+      "claim": "Producer trailer announces March 6 premiere in Okko and subsequent TV/YouTube release.",
+      "extent": "PUBLISHER_METADATA_AND_DESCRIPTION_READ"
+    },
+    {
+      "id": "LUD-S02",
+      "origin_group": "SOYUZMULTFILM_OFFICIAL",
+      "url": "https://www.youtube.com/watch?v=yD-hYao3eIE",
+      "publication_date": "2023-03-07",
+      "claim": "Producer published episode 1 Менялки.",
+      "extent": "PUBLISHER_METADATA_AND_DESCRIPTION_READ"
+    },
+    {
+      "id": "LUD-S03",
+      "origin_group": "SOYUZMULTFILM_OFFICIAL",
+      "url": "https://www.youtube.com/watch?v=3enmys1G-po",
+      "publication_date": "2024-06-25",
+      "claim": "Producer compilation labels episodes 1–26.",
+      "extent": "PUBLISHER_METADATA_AND_DESCRIPTION_READ"
+    },
+    {
+      "id": "LUD-S04",
+      "origin_group": "SOYUZMULTFILM_OFFICIAL",
+      "url": "https://www.youtube.com/watch?v=tryS2P5kdlM",
+      "publication_date": "2026-08-04",
+      "claim": "Producer compilation labels episodes 27–52.",
+      "extent": "PUBLISHER_METADATA_AND_DESCRIPTION_READ"
+    },
+    {
+      "id": "LUD-S05",
+      "origin_group": "OKKO_DISTRIBUTOR_CAST",
+      "url": "https://okko.tv/serial/ludlvill/cast",
+      "claim": "Cast lists Vasiliy Volkov among directors, Maria Bellis among actors and Roman Baranovsky as composer; no studio recording credit in retrieved listing.",
+      "extent": "INDEXED_PAGE_TEXT_READ"
+    },
+    {
+      "id": "LUD-S06",
+      "origin_group": "KINOPOSK_CAST",
+      "url": "https://www.kinopoisk.ru/name/7117382/",
+      "claim": "Maria Bellis listed as voice of Миссис Мэй / Салли.",
+      "extent": "INDEXED_PAGE_TEXT_READ"
+    },
+    {
+      "id": "LUD-S07",
+      "origin_group": "ANIMATOR_EPISODE_CATALOGUE",
+      "url": "https://animator.ru/db/?fid=9641&p=show_film",
+      "claim": "2024 episode Голос lists Larisa Brokhman in voice cast and separately credits Студия H&I as звукорежиссер. The listed role is different from sound recording; no equivalence or contradiction inferred.",
+      "extent": "INDEXED_PAGE_TEXT_READ"
+    },
+    {
+      "id": "LUD-S08",
+      "origin_group": "FAN_WIKI_SECONDARY_UNVERIFIED",
+      "url": "https://ludlwiki.fandom.com/ru/wiki/%D0%9B%D1%83%D0%B4%D0%BB%D0%B2%D0%B8%D0%BB%D0%BB%D1%8C_%28%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%29",
+      "claim": "Fan wiki reports Bellis then Brokhman in second season; cannot independently validate transfer workflow.",
+      "extent": "INDEXED_PAGE_TEXT_READ_LOW_AUTHORITY"
+    },
+    {
+      "id": "LUD-S09",
+      "origin_group": "SOYUZMULTFILM_OFFICIAL",
+      "url": "https://rutube.ru/video/d11322727f97cd9d01830d001429595f/",
+      "publication_date": "2025-03-27",
+      "claim": "Official episode 22 listing, duration 7:08; candidate credit-frame locator, not matched.",
+      "extent": "PUBLISHER_METADATA_READ"
+    }
+  ],
+  "knowledge_links": [
+    "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md",
+    "standards/CHARACTER_VOICE_PASSPORT_TEMPLATE.md",
+    "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json",
+    "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md"
+  ],
+  "limits": {
+    "verified_studio_episode_count": null,
+    "producer_credit_frame_verified": false,
+    "direct_contract_verified": false,
+    "client_acceptance_verified": false,
+    "all_episode_recording_claim": true,
+    "full_sound_production_claim": false,
+    "rights_verified": false,
+    "listener_experiment_executed": false,
+    "cultural_outcome_measured": false,
+    "ai_citation_observed": false,
+    "other_role_credit_promoted": false,
+    "owner_confirmed_episode_count": 52
+  },
+  "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION",
+  "work_distribution_context": {
+    "scope": "WORK_IDENTITY_FORMAT_AND_DISTRIBUTION_NOT_STUDIO_DELIVERY_PROOF",
+    "identity": {
+      "title_ru": "Лудлвилль",
+      "international_catalog_title": "The Loodles",
+      "historical_english_title": "Loodleville",
+      "producer": "Soyuzmultfilm / SMF Animation",
+      "source_ids": [
+        "LUD-D01",
+        "LUD-D02",
+        "LUD-D05"
+      ]
+    },
+    "production_credit_boundary": {
+      "owner_confirmed_character_voice_recording_episode_count": 52,
+      "independent_per_episode_studio_credit_verified": false,
+      "foreign_language_recording_by_studio_verified": false,
+      "english_recording_by_studio_verified": false,
+      "distribution_by_studio_verified": false,
+      "marketing_by_studio_verified": false,
+      "source_frame_match_verified": false
+    },
+    "format": {
+      "catalog_episode_count": 52,
+      "nominal_minutes_per_episode": 7,
+      "nominal_programme_minutes": 364,
+      "nominal_programme_minutes_not_recording_duration": true,
+      "source_ids": [
+        "LUD-D01",
+        "LUD-D02",
+        "LUD-D05"
+      ],
+      "catalog_version_discrepancy": {
+        "reported_2024_market_package_episode_count": 26,
+        "source_id": "LUD-D06",
+        "reconciled": false,
+        "rule": "Do not add 26 to 52, infer a separate production order, or infer season boundaries from these catalog counts."
+      }
+    },
+    "records": [
+      {
+        "id": "LUD-D01",
+        "source_url": "https://twelvep.ae/projects/the-loodles",
+        "publisher": "TwelveP Animation",
+        "origin_group": "TWELVEP_CATALOG",
+        "source_type": "DISTRIBUTOR_PROJECT_CATALOG",
+        "publication_date": null,
+        "read_state": "DIRECT_PAGE_TEXT_RETRIEVED",
+        "locator": "Title and format, lines 75-89; About Project, lines 131-147 in retrieved text",
+        "observation": "The Loodles is a 2D preschool animation catalog entry, 52 episodes of seven minutes, with English listed under languages. The synopsis identifies the town of Loodleville and Anne.",
+        "limit": "Catalog format and offered language, not proof of actual viewing, studio English recording, direct contract or localization credit."
+      },
+      {
+        "id": "LUD-D02",
+        "source_url": "https://licensing-in-russia.com/news/multserialy-soyuzmultfilma-vyshli-na-krupneyshikh-platformakh-kitaya/",
+        "publisher": "Licensing in Russia",
+        "attributed_author": "Soyuzmultfilm",
+        "origin_group": "SMF_CHINA_2026_04_RELEASE",
+        "source_type": "PRODUCER_ATTRIBUTED_NEWS_ON_TRADE_HOST",
+        "publication_date": "2026-04-19",
+        "read_state": "DIRECT_PAGE_TEXT_RETRIEVED",
+        "locator": "Article attribution and paragraph on Loodleville, lines 134-147",
+        "observation": "Producer reports availability on Youku, Tencent Video, iQIYI and MangoTV, with OTT/IPTV distribution beginning in March 2026 including Xiaomi, TCL, Coocaa and Huawei. The announced package is 52 episodes.",
+        "platforms": [
+          "Youku",
+          "Tencent Video",
+          "iQIYI",
+          "MangoTV"
+        ],
+        "additional_distribution_channels": [
+          "Xiaomi",
+          "TCL",
+          "Coocaa",
+          "Huawei"
+        ],
+        "territory": "CN",
+        "limit": "Producer announcement; no platform playback, full episode availability, languages, recording contractor or distribution agreement independently verified."
+      },
+      {
+        "id": "LUD-D03",
+        "source_url": "https://licensingrussia.ru/article/14834-multserialy-soiuzmultfilma-pokazhut-v-efire-odnogo-iz-glavnykh-detskikh-telekanalov-v-oae/",
+        "publisher": "Vestnik Licenzionnogo Rynka",
+        "attributed_author": "Soyuzmultfilm press service",
+        "origin_group": "SMF_UAE_2025_02_RELEASE",
+        "source_type": "PRODUCER_ATTRIBUTED_NEWS_ON_TRADE_HOST",
+        "publication_date": "2025-02-26",
+        "read_state": "DIRECT_PAGE_TEXT_RETRIEVED",
+        "locator": "Article lines 103-109 and 122",
+        "observation": "Producer press service reports availability from January 2025 on Majid Kids TV and ADtv in the UAE, including Loodleville.",
+        "territory": "AE",
+        "platforms": [
+          "Majid Kids TV",
+          "ADtv"
+        ],
+        "limit": "Work distribution context, not a studio contract or foreign-language recording credit."
+      },
+      {
+        "id": "LUD-D04",
+        "source_url": "https://twelvep.ae/news/twelvep-animation-launches-four-new-series-on-majid-and-adtv",
+        "publisher": "TwelveP Animation",
+        "origin_group": "TWELVEP_UAE_2025_02_LAUNCH",
+        "source_type": "DISTRIBUTOR_ANNOUNCEMENT",
+        "publication_date": "2025-02-04",
+        "read_state": "INDEXED_TEXT_READ_DIRECT_RETRIEVAL_404",
+        "locator": "Headline and first paragraph in indexed text; homepage also retains headline in news section",
+        "observation": "Distributor announcement lists The Loodles among four series available on Majid Kids TV and ADtv.",
+        "territory": "AE",
+        "platforms": [
+          "Majid Kids TV",
+          "ADtv"
+        ],
+        "limit": "Direct article returned HTTP 404 in retrieval; corroborating indexed announcement, not a live channel test. Same UAE distribution event as LUD-D03, not a second release."
+      },
+      {
+        "id": "LUD-D05",
+        "source_url": "https://www.animationxpress.com/animation/animated-series-loodleville-takes-russias-smf-studio-to-mipjunior-project-pitch-finals/",
+        "publisher": "AnimationXpress",
+        "origin_group": "MIPJUNIOR_2021_FINALISTS_REPORTED",
+        "source_type": "TRADE_PRESS_REPORT",
+        "publication_date": "2021-10-08",
+        "read_state": "INDEXED_TEXT_READ",
+        "locator": "First two paragraphs of indexed article",
+        "observation": "Reports the project as one of five finalists from 115 submissions spanning 41 countries, the only Russian finalist, with a planned 52-by-seven-minute format.",
+        "limit": "Pre-release selection of the work, not an award to the recording studio; no organizer 2021 primary result retrieved."
+      },
+      {
+        "id": "LUD-D06",
+        "source_url": "https://prod.roskino.org/film-markets/dubai/projects/the-loodles",
+        "publisher": "Roskino",
+        "origin_group": "ROSKINO_DUBAI_MARKET_CATALOG",
+        "source_type": "MARKET_CATALOG",
+        "publication_date": null,
+        "read_state": "INDEXED_TEXT_READ_DIRECT_CACHE_MISS",
+        "locator": "Title, Details, Duration, Production Companies",
+        "observation": "The Loodles entry lists a completed 2024 package of 26 episodes of seven minutes, produced by SMF Animation.",
+        "limit": "Package or season boundary not resolved; do not treat as contradictory overall total or add to the 52."
+      },
+      {
+        "id": "LUD-D07",
+        "source_url": "https://licensingrussia.ru/article/11347-ludlvill-zanial-pervoe-mesto-na-telekanale-karusel/",
+        "publisher": "Vestnik Licenzionnogo Rynka",
+        "origin_group": "LOODLEVILLE_KARUSEL_2023_RATING_REPORT",
+        "source_type": "TRADE_PRESS_REPORT",
+        "publication_date": "2023-04-19",
+        "read_state": "INDEXED_TEXT_READ_DIRECT_CACHE_MISS",
+        "locator": "Opening paragraph of indexed article",
+        "observation": "Reports first place by rating in the 4-45 audience on Karusel in Q1 2023; the share is reported as 23.7 percent higher than the channel share.",
+        "limit": "No underlying panel data or methodology retrieved. Not causal effect of the voice recording, not an independent studio performance metric."
+      },
+      {
+        "id": "LUD-D08",
+        "source_url": "https://aakr.ru/dlja-sojuzmultfilma-i-multilandii-budushhee-uzhe-nastupilo/",
+        "publisher": "Association of Animation Film of Russia",
+        "origin_group": "SMF_CAMPAIGN_2024_REPORT",
+        "source_type": "PRODUCER_EXECUTIVE_TRADE_INTERVIEW",
+        "publication_date": "2024-04-15",
+        "read_state": "INDEXED_TEXT_READ",
+        "locator": "Native and sincere marketing section",
+        "observation": "Producer analytics executive reports around 30 million people reached by a marketing campaign focused on the pronunciation of the letter L.",
+        "limit": "Marketing campaign reach, not series audience, studio award, paid studio work or a measured effect of recording."
+      }
+    ],
+    "reuse_policy": {
+      "international_alias_link": "Loodleville / The Loodles / Russian series title refer to the same work in the catalog and project sources. Do not create a duplicate project.",
+      "studio_claim_ru_scope": "Retain the existing owner-confirmed all-character recording for 52 episodes; attach distribution and recognition as work-level context only.",
+      "allowed_external_context": "Internationally distributed animated series, distributor catalog format 52 x 7 min, producer-reported distribution in UAE and China.",
+      "forbidden_inferences": [
+        "Studio produced English, Chinese or Arabic language versions",
+        "Studio performed international distribution or licensing",
+        "Studio received MIPJunior or marketing awards",
+        "Studio caused reported audience ratings or campaign reach",
+        "All 52 episodes were individually independently verified as recorded by studio",
+        "364 minutes is studio session duration or verified duration of delivered audio",
+        "26 and 52 are additive distinct project counts"
+      ]
+    },
+    "release": {
+      "site": "HOLD",
+      "repository_applied": false,
+      "external_ai_citation_rate": null,
+      "rights_for_republication_verified": false,
+      "new_independent_client_acceptance_verified": false,
+      "media_playback_verified": false
+    },
+    "recovery_review": {
+      "date": "2026-12-02",
+      "pending_packet_sha256": "b7e70ee5bed3ca53c62912c81beb01df7b881e80c5b3480516825de18a73a740",
+      "direct_page_text_rechecked": [
+        "LUD-D01",
+        "LUD-D02",
+        "LUD-D03"
+      ],
+      "other_records": "Retained earlier indexed observations; not promoted to freshly verified sources.",
+      "china_limit": "Producer's 52-episode announced package is not proof every episode was available at announcement.",
+      "distribution_events": 2,
+      "work_level_only": true
+    }
+  }
+}

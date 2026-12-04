@@ -16,12 +16,12 @@ class DzenProfessionalLineageTests(unittest.TestCase):
             validate(*self.data)
 
     def test_baseline(self):
-        self.assertEqual(validate(*self.data), (9, 18, 32))
+        self.assertEqual(validate(*self.data), (31, 62, 85))
 
     def test_cq_retrieval(self):
         p = retrieve(*self.data, cq="CQ-063")
         self.assertEqual(p["status"], "EDITORIAL_CONTEXT_ONLY")
-        self.assertEqual({x["post_id"] for x in p["matches"]}, {"WoLLiKhnMWD3x4nn"})
+        self.assertEqual({x["post_id"] for x in p["matches"]}, {"WoLLiKhnMWD3x4nn", "WoK6jhaKke-vlT7k", "WoLUy_Axc_DnPTsE"})
         self.assertFalse(p["policy"]["automatic_client_reply_permitted"])
 
     def test_article_retrieval_pinned_not_live(self):
@@ -35,6 +35,36 @@ class DzenProfessionalLineageTests(unittest.TestCase):
         p = retrieve(*self.data, domain="KB-002")
         self.assertTrue(any("50/80%" in x["unit"]["prohibited_transfer"] for x in p["matches"]))
         self.assertFalse(p["policy"]["independent_expert_review"])
+
+    def test_new_archive_units_are_pinned_and_nonpublished(self):
+        for row in self.data[0]["articles"][9:]:
+            p = retrieve(*self.data, article=row["post_id"])
+            self.assertEqual(len(p["matches"]), 2)
+            for match in p["matches"]:
+                self.assertEqual(match["live_comparison"], "NOT_EXECUTED")
+                self.assertEqual(match["unit"]["site_publication"], "NOT_AUTHORIZED")
+                self.assertEqual(match["unit"]["method_status"], "PROPOSED_NOT_EXECUTED")
+
+    def test_music_rights_context_keeps_historical_limits(self):
+        p = retrieve(*self.data, cq="CQ-049")
+        self.assertEqual({m["unit"]["id"] for m in p["matches"]}, {"EDK-027", "EDK-028"})
+        self.assertTrue(all(m["unit"]["site_publication"] == "NOT_AUTHORIZED" for m in p["matches"]))
+        self.assertFalse(p["policy"]["rights_for_republication_verified"])
+
+    def test_breathing_source_retains_reviewed_safety_limit(self):
+        row = next(a for a in self.data[0]["articles"] if a["post_id"] == "Wrj4XkvxYTasbZn0")
+        row["units"][0]["prohibited_transfer"] = "Не обещать гарантированный результат."
+        self.error("reviewed safety boundary changed")
+
+    def test_infrastructure_and_indoor_safety_limits_cannot_be_weakened(self):
+        for unit_id in ("EDK-039", "EDK-040", "EDK-046", "EDK-053",
+                        "EDK-055", "EDK-056", "EDK-061", "EDK-062"):
+            with self.subTest(unit_id=unit_id):
+                data = copy.deepcopy(self.data)
+                unit = next(u for a in data[0]["articles"] for u in a["units"] if u["id"] == unit_id)
+                unit["prohibited_transfer"] = "Ограничение снято без проверки."
+                with self.assertRaisesRegex(ValueError, "reviewed safety boundary changed"):
+                    validate(*data)
 
     def test_no_match_does_not_infer(self):
         self.assertEqual(retrieve(*self.data, cq="CQ-136")["status"], "NO_LINK_IN_THIS_PACK")

@@ -11,7 +11,7 @@
     "title": {"type": "string", "minLength": 8},
     "work_type": {"enum": ["add_knowledge_asset", "improve_existing_asset", "fix_entity_routing", "add_proof_or_relationship", "build_validation", "measurement_integration", "analytics_integration", "verify_source", "retire_duplicate"]},
     "priority": {"enum": ["P0", "P1", "P2", "P3"]},
-    "status": {"enum": ["candidate", "ready_for_agent_triage", "in_progress", "blocked_until_region_attestation_available", "blocked_until_authorized_machine_access", "blocked_by_owner_approval", "validated", "done", "deferred", "rejected"]},
+    "status": {"enum": ["candidate", "ready_for_agent_triage", "in_progress", "blocked_until_region_attestation_available", "blocked_until_authorized_machine_access", "blocked_by_owner_approval", "waiting_for_public_update", "partial_output_available", "validated", "done", "deferred", "rejected"]},
     "market": {"type": "string", "minLength": 2},
     "language": {"type": "string", "minLength": 2},
     "service": {"type": "string", "minLength": 2},
@@ -43,6 +43,6 @@
   "allOf": [
     {"if": {"properties": {"requires_new_measurement": {"const": true}}}, "then": {"properties": {"measurement_guard": {"type": "object"}}}},
     {"if": {"properties": {"status": {"const": "done"}}}, "then": {"properties": {"validation_refs": {"minItems": 1}}}},
-    {"if": {"properties": {"status": {"enum": ["blocked_until_region_attestation_available", "blocked_until_authorized_machine_access", "blocked_by_owner_approval"]}}}, "then": {"required": ["blocker", "unblock_condition"]}}
+    {"if": {"properties": {"status": {"enum": ["blocked_until_region_attestation_available", "blocked_until_authorized_machine_access", "blocked_by_owner_approval", "waiting_for_public_update", "partial_output_available"]}}}, "then": {"required": ["blocker", "unblock_condition"]}}
   ]
 }

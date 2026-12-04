@@ -1,0 +1,25 @@
+name: public-surface-observation
+on:
+  pull_request:
+    paths:
+      - 'tools/public_surface_probe.py'
+      - 'tools/tests/test_public_surface_probe.py'
+      - '.github/workflows/public-surface-observation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-http-observation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline observation regressions
+        run: python -m unittest tools.tests.test_public_surface_probe -v
+      - name: Observe fixed public URLs without credentials
+        run: python tools/public_surface_probe.py
