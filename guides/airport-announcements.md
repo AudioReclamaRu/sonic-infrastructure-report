@@ -23,7 +23,10 @@ To commission multilingual airport or public-venue announcements, treat the work
 
 The studio's published Vnukovo airport project is a concrete example: the project page describes a complete update of airport audio announcements in 11 named languages, with more than 7,000 tracks. The listed work includes voice casting, organization of recording, editing, spatial/dynamic/frequency processing, preparation of files for the airport system and transfer of rights. These figures and stages describe that published project, not a minimum or standard scope for every airport.
 
+A separate recorded example is the Russian Railways project for Strizh and Sapsan services: Russian and English announcements, casting, recording, editing, preparation of files for the railway's receiving system and rights transfer, as stated by the studio. The number of delivered files is not established. The Vnukovo client recommendation supports cooperation and quality, not the numerical quantities. Neither project establishes hardware installation, live scheduling, PA certification, TTS deployment or a present client relationship. The exact claim boundaries are recorded under CASE-004 and CASE-008 in the [project evidence registry](../knowledge/STUDIO_COMPETENCE_CASES.v1.json).
+
 - [Vnukovo airport-announcement project](https://www.audio-reclama.ru/project/vnukovo.html)
+- [Russian Railways announcement project](https://www.audio-reclama.ru/project/rzhd.html)
 - [Translation and multimedia localization](https://www.audio-reclama.ru/perevodchiki/)
 
 ## What the buyer is actually commissioning
@@ -108,6 +111,14 @@ The Vnukovo project page documents preparation of files for loading into the air
 | Rights | Territory, channels, term, performer/recording rights and any exclusivity |
 | Governance | Script approvers, localization reviewers, technical acceptor and release owner |
 
+## Extending an existing voice library
+
+A new language or a changed announcement is not necessarily a commission to replace the entire voice library. In the 21 October 2026 Vnukovo procurement notice (GPB 1028010), the requested material was a Vietnamese recording for Terminal A; the 27 October submission deadline has passed. [Retained procurement notice](https://zakupki.kontur.ru/GPPO1028010). This is a documented buyer need, not a new studio case, a confirmed contract, a current offer or a guarantee of Vietnamese performer availability.
+
+RBC's 14 November 2026 report quotes the Vnukovo press office describing the matching of additional foreign-language voices to existing Russian and English announcements and the use of prerecorded speech segments. [Airport announcement reporting](https://www.rbc.ru/technology_and_media/14/11/2026/6af07ace3c02e1f36c5b6847). The report does not name this studio as the supplier of those recordings.
+
+For a proposed update brief, identify each affected message, source revision, target language, existing voice reference (where permitted), required edit or new recording, receiving-system specification, and final approval owner. Preserve approved unchanged files and agree on compatibility and the right to reuse or replace voice assets. A specialist recording package can be specified separately from the integrator's hardware and deployment work. Such a support arrangement must be agreed per project; do not promise a maintenance subscription, airline PRAM qualification or system certification.
+
 ## Questions this guide answers
 
 - How do we produce airport announcements in multiple languages?
@@ -157,6 +168,6 @@ The announcement package is ready for handover when every approved message ID ha
 
 ## Next step
 
-Send the announcement inventory, language/locale matrix and receiving-system specification to **start@audio-reclama.ru**. The project brief can then define the production route and responsibilities.
+For commissioned recorded announcements, send the announcement inventory, language/locale matrix and receiving-system specification to **start@audio-reclama.ru**, or use the existing [general professional project brief](https://www.audio-reclama.ru/online-zakaz.html) after confirming availability. A dedicated airport or railway checkout is not asserted. The project brief defines production, linguistic approval and integration responsibilities separately.
 
 Official website: https://www.audio-reclama.ru

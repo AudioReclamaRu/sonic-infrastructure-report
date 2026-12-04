@@ -9,6 +9,8 @@
     "catalog": "knowledge/STUDIO_PORTFOLIO_SEMANTIC_CATALOG.v1.json",
     "atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
     "cases": "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+    "case_sources": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
+    "client_letters": "knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json",
     "questions": "knowledge/AGENT_136_QUESTION_ANSWER_ROUTER.v1.json",
     "tasks": "knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json",
     "routes": "ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json",
@@ -159,6 +161,7 @@
       "title": "Многоязычные объявления для терминала",
       "route_id": null,
       "task_id": null,
+      "brief_intake_task_id": "airport_announcements",
       "capability_ids": [
         "CAP-040",
         "CAP-033"
@@ -202,6 +205,7 @@
       "title": "Реплики для поездов и вокзалов",
       "route_id": null,
       "task_id": null,
+      "brief_intake_task_id": "rail_announcements",
       "capability_ids": [
         "CAP-041",
         "CAP-033"

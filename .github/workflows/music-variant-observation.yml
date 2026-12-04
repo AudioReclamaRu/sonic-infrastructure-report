@@ -1,0 +1,36 @@
+name: music-variant-observation
+on:
+  pull_request:
+    paths:
+      - 'knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.v1.json'
+      - 'tools/music_observation_snapshot.py'
+      - 'tools/caas_waveform_compare.py'
+      - 'tools/tests/test_music_observation_snapshot.py'
+      - '.github/workflows/music-variant-observation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Require bounded comparison dependencies
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6
+      - name: Frozen snapshot and synthetic waveform controls
+        run: |
+          python -m tools.music_observation_snapshot
+          python -m unittest tools.tests.test_music_observation_snapshot -v
+      - name: Compare four hash-bound public CAAS recordings
+        run: python -m tools.caas_waveform_compare

@@ -6,7 +6,7 @@ status: position
 ---
 Status: POSITION
 Canonical term: Law of Ritual (Закон Обряда)
-Audio-Reclama.ru
+Аудио-Реклама•ru
 
 # Operator 03 · Law of Ritual
 
@@ -125,4 +125,4 @@ further without the author.
 ## Product
 
 Return-points measured in publication rhythm. For production: the release
-ritual — check, then air. https://audio-reclama.ru · start@audio-reclama.ru
+ritual — check, then air. https://www.audio-reclama.ru · start@audio-reclama.ru

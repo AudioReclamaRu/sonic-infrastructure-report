@@ -311,7 +311,7 @@
         "SRC-001"
       ],
       "service_route_id": "multilingual_localization",
-      "limitation": "По Braun заявлены шесть рынков; локали конкретного проекта, не универсальная готовность всех.",
+      "limitation": "Braun CoolTec: в исходнике названы шесть языков и отдельные этапы перевода, proofreading и language monitoring. Это исторический проект, не обещание универсального покрытия или текущих условий.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
@@ -549,14 +549,23 @@
         "SRC-016"
       ],
       "service_route_id": "voice_catalogue",
-      "limitation": "Качество конкретного тракта зависит от исполнителя/локации.",
+      "limitation": "12 закреплённых проектных описаний прямо перечисляют организацию записи, включая один случай внешней студии. Отдельная актёрская режиссура, условия тракта и конкретные параметры не установлены для каждого проекта.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-001",
         "CASE-002",
-        "CASE-004"
+        "CASE-003",
+        "CASE-004",
+        "CASE-006",
+        "CASE-007",
+        "CASE-008",
+        "CASE-009",
+        "CASE-010",
+        "CASE-012",
+        "CASE-013",
+        "CASE-014"
       ],
       "knowledge_domain_ids": [
         "KB-002",
@@ -576,15 +585,23 @@
         "SRC-018"
       ],
       "service_route_id": "radio_advertising_production",
-      "limitation": "Процедура проекта не доказывает неизменный набор плагинов/измерений.",
+      "limitation": "12 проектных описаний прямо перечисляют монтаж; в 11 из них также указаны пространственная, динамическая и частотная обработка. Это перечисление этапов, не измерения качества, не универсальная цепочка плагинов и не доказательство одинаковой обработки всех заказов.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-001",
+        "CASE-002",
+        "CASE-003",
         "CASE-004",
+        "CASE-006",
+        "CASE-007",
         "CASE-008",
-        "CASE-013"
+        "CASE-009",
+        "CASE-010",
+        "CASE-012",
+        "CASE-013",
+        "CASE-014"
       ],
       "knowledge_domain_ids": [
         "KB-002",
@@ -720,16 +737,20 @@
       "source_ids": [
         "SRC-015",
         "SRC-016",
-        "SRC-017"
+        "SRC-017",
+        "SRC-032"
       ],
       "service_route_id": "ivr_voice_production",
-      "limitation": "Подготовка файлов не равна установке АТС/аппаратуры.",
+      "limitation": "Подготовка больших комплектов речевых файлов к загрузке: НСС, Сбербанк, Ренессанс Кредит, Внуково, РЖД. Это производство контента под принимающую систему, не установка АТС или эксплуатация инфраструктуры.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-004",
-        "CASE-008"
+        "CASE-008",
+        "CASE-007",
+        "CASE-010",
+        "CASE-014"
       ],
       "knowledge_domain_ids": [
         "KB-002",
@@ -841,8 +862,7 @@
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
         "CASE-007",
-        "CASE-010",
-        "CASE-014"
+        "CASE-010"
       ],
       "knowledge_domain_ids": [
         "KB-009",
@@ -1119,14 +1139,56 @@
         "SRC-007"
       ],
       "service_route_id": "corporate_song_anthem_production",
-      "limitation": "Авторство, согласования и права на переделки индивидуальны.",
+      "limitation": "Пять прямо перечисленных вариантов: авторский гимн целиком, текстовая адаптация известной песни, отдельное написание текста, гимн с текстом заказчика и вокальная запись по предоставленным тексту и музыке. Права, актуальные условия и состав команды согласуются индивидуально.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [],
       "knowledge_domain_ids": [
         "KB-016"
-      ]
+      ],
+      "pinned_service_evidence": {
+        "evidence_class": "FIRST_PARTY_SERVICE_TEMPLATE_DIRECT_READ",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/gimn-new-2.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php#L230-237",
+        "options": [
+          {
+            "id": "original_anthem_full",
+            "line": 230,
+            "literal": "Авторский корпоративный гимн с текстом, аранжировкой и исполнением вокалистами студии",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php#L230"
+          },
+          {
+            "id": "existing_song_lyric_adaptation",
+            "line": 231,
+            "literal": "Переделка текста известной песни с исполнением вокалистами студии",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php#L231"
+          },
+          {
+            "id": "standalone_lyrics",
+            "line": 232,
+            "literal": "Написание текстов для песен любых жанров и рекламных аудиороликов",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php#L232"
+          },
+          {
+            "id": "anthem_customer_lyrics",
+            "line": 236,
+            "literal": "Авторский корпоративный гимн с текстом заказчика, аранжировкой и исполнением вокалистами студии",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php#L236"
+          },
+          {
+            "id": "performance_customer_lyrics_and_music",
+            "line": 237,
+            "literal": "Исполнение песни вокалистами студии по тексту и с музыкой заказчика",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/gimn-new-2.php#L237"
+          }
+        ],
+        "current_terms_verified": false,
+        "completed_named_case_verified": false,
+        "adaptation_rights_verified": false,
+        "scope_limit": "Историческое описание вариантов производства, не актуальный прайс, гарантия доступности вокалистов или разрешение на использование чужого произведения."
+      }
     },
     {
       "id": "CAP-052",
@@ -1177,7 +1239,7 @@
         "SRC-021"
       ],
       "service_route_id": "video_voiceover_production",
-      "limitation": "Англоязычный Mercedes-Benz packshot — подтверждённый единичный кейс.",
+      "limitation": "Исторический кейс Mercedes-Benz: англоязычный пэкшот, запись организована на BBC London по заказу BBDO Moscow, затем обработка и передача прав. Не утверждать прямой договор, собственный филиал или текущую доступность площадки.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
@@ -1482,7 +1544,7 @@
         "SRC-006"
       ],
       "service_route_id": "video_voiceover_production",
-      "limitation": "Бельтион: Свод равновесия — портфельный контекст персонажной записи с неустановленной исторической атрибуцией (HIST-004). Не утверждать работу нынешнего юридического лица или бренда до сверки оригинального кредита; не разработка RPG.",
+      "limitation": "Бельтион: Свод равновесия — историческое портфолио озвучивания всех персонажей RPG; личное участие владельца в озвучивании многих персонажей подтверждено им самим, а Gameloc отдельно указывает его в составе актёров (CASE-022). Первичная юридическая атрибуция остаётся неустановленной (HIST-004); не утверждать договор нынешнего юридического лица, разработку игры или полную локализацию.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
@@ -1582,7 +1644,7 @@
     {
       "id": "CAP-074",
       "family": "OPERATIONS",
-      "name": "Подготовка речевых и музыкальных исходников к передаче заказчику",
+      "name": "Подготовка звуковых файлов к требованиям получателя",
       "status": "CASE_DOCUMENTED",
       "source_ids": [
         "SRC-015",
@@ -1590,12 +1652,17 @@
         "SRC-017"
       ],
       "service_route_id": "general_voice_order_intake",
-      "limitation": "Принимающая система и последующее воспроизведение — зона отдельной приёмки.",
+      "limitation": "Шесть исторических проектных описаний прямо указывают подготовку готовых файлов к заданному формату или загрузке в систему получателя. Это не гарантия передачи raw takes, stems, исходных проектов, установки, эксплуатации или приёмки системы.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",
       "related_case_ids": [
-        "CASE-004"
+        "CASE-002",
+        "CASE-004",
+        "CASE-007",
+        "CASE-008",
+        "CASE-010",
+        "CASE-014"
       ],
       "knowledge_domain_ids": [
         "KB-020",
@@ -1674,13 +1741,13 @@
     {
       "id": "CAP-078",
       "family": "OPERATIONS",
-      "name": "Разработка визуального фирменного стиля к серии аудиокниг",
+      "name": "Разработка фирменного стиля серии аудиокниг",
       "status": "CASE_DOCUMENTED",
       "source_ids": [
         "SRC-020"
       ],
-      "service_route_id": "video_production",
-      "limitation": "Указано в кейсе Moscow Business School; текущий перечень графического дизайна требует подтверждения.",
+      "service_route_id": "audiobook_production",
+      "limitation": "В кейсе Moscow Business School указан фирменный стиль без уточнения, звуковой он, визуальный или комплексный. Не выводить отдельную услугу графического дизайна или брендбук.",
       "independent_client_verification": "NOT_EXECUTED",
       "commercial_terms_current": "NOT_VERIFIED",
       "site_publication": "NOT_AUTHORIZED",

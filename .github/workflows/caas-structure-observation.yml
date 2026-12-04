@@ -1,0 +1,72 @@
+name: caas-structure-observation
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'tools/caas_structure_probe/**'
+      - '.github/workflows/caas-structure-observation.yml'
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: tools/caas_structure_probe
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Require existing media tools or install into ephemeral runner
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          command -v ffmpeg
+          python -m pip install --disable-pip-version-check --only-binary=:all: -r requirements.txt
+      - name: Verify source hashes and fixed protocol against frozen measurement snapshot
+        run: |
+          python - <<'PY'
+          import hashlib,json,subprocess
+          from pathlib import Path
+          import caas_music_structure_probe as p
+          manifest=json.loads(Path("transfer_manifest.json").read_text())
+          root=Path("../..")
+          for item in manifest["exact_sources"]:
+              raw=(root/item["path"]).read_bytes()
+              assert len(raw)==item["size"]
+              assert hashlib.sha256(raw).hexdigest()==item["sha256"]
+          doc=json.loads((root/"knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.v1.json").read_text())
+          rows={x["id"]:x for x in doc["rows"]}
+          assert len(p.TARGETS)==4 and doc["source"]["workflow_run_id"]==p.SOURCE_RUN
+          for ident,name,digest,duration in p.TARGETS:
+              x=rows[ident]
+              assert p.ORIGIN+name==x["url"] and digest==x["sha256"]
+              assert abs(duration-x["signal"]["decoded_seconds"])<1e-6
+          assert p.WAVEFORM_RUN==46774328861
+          print("SOURCE_BINDING_PASS",subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip())
+          PY
+      - name: Offline controls
+        run: python -m unittest -v
+      - name: Synthetic holdout and dominant-backing limits
+        run: |
+          for model in v01 v02; do
+            for split in holdout stress; do
+              python benchmark_structure.py --model "$model" --split "$split" > "$RUNNER_TEMP/caas-benchmark.json"
+              python -c 'import json,sys; d=json.load(open(sys.argv[1])); print("STRUCTURE_BENCHMARK "+json.dumps({k:d[k] for k in ("scope","model","split","counts","summaries")},ensure_ascii=False))' "$RUNNER_TEMP/caas-benchmark.json"
+            done
+          done
+      - name: Analyze four original hash-bound public recordings
+        run: |
+          rc=0
+          python caas_music_structure_probe.py --fetch --require-originals > "$RUNNER_TEMP/caas-structure.json" || rc=$?
+          python -c 'import json,sys,subprocess; d=json.load(open(sys.argv[1])); d["checkout_sha"]=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(); print("CAAS_STRUCTURE "+json.dumps(d,ensure_ascii=False,allow_nan=False,sort_keys=True))' "$RUNNER_TEMP/caas-structure.json"
+          exit "$rc"

@@ -82,4 +82,4 @@ reasonable doubt.
 ## Product
 
 Verification certificates, hash-locked releases, provenance passports, public
-register. https://audio-reclama.ru · start@audio-reclama.ru
+register. https://www.audio-reclama.ru · start@audio-reclama.ru

@@ -20,10 +20,26 @@ REQUIRED = {
     "measurement_guard", "expected_effort", "risk", "blocker", "unblock_condition",
     "validation_refs",
 }
+ALLOWED_STATUSES = {
+    "candidate",
+    "ready_for_agent_triage",
+    "in_progress",
+    "blocked_until_region_attestation_available",
+    "blocked_until_authorized_machine_access",
+    "blocked_by_owner_approval",
+    "waiting_for_public_update",
+    "partial_output_available",
+    "validated",
+    "done",
+    "deferred",
+    "rejected",
+}
 BLOCKED = {
     "blocked_until_region_attestation_available",
     "blocked_until_authorized_machine_access",
     "blocked_by_owner_approval",
+    "waiting_for_public_update",
+    "partial_output_available",
 }
 
 
@@ -107,6 +123,8 @@ def validate_item(item: Any, index: int) -> list[str]:
         errors.append(f"{prefix}.id has invalid format")
     if item["priority"] not in {"P0", "P1", "P2", "P3"}:
         errors.append(f"{prefix}.priority is invalid")
+    if not isinstance(item["status"], str) or item["status"] not in ALLOWED_STATUSES:
+        errors.append(f"{prefix}.status is invalid")
     if item["autonomy_class"] not in {"repository_only", "authorized_external_read_only", "requires_owner_approval"}:
         errors.append(f"{prefix}.autonomy_class is invalid")
     for field in ("title", "market", "language", "service", "target_surface", "obstacle", "decision_to_unlock", "hypothesis"):
@@ -130,7 +148,7 @@ def validate_item(item: Any, index: int) -> list[str]:
         errors.append(f"{prefix}.measurement_guard must be null when measurement is not required")
     if item["status"] == "done" and not item["validation_refs"]:
         errors.append(f"{prefix}: done requires validation_refs")
-    if item["status"] in BLOCKED:
+    if isinstance(item["status"], str) and item["status"] in BLOCKED:
         if not item["blocker"] or not item["unblock_condition"]:
             errors.append(f"{prefix}: blocked work requires blocker and unblock_condition")
     if item["status"] == "ready_for_agent_triage" and item["autonomy_class"] == "requires_owner_approval":
@@ -177,6 +195,10 @@ def validate_all() -> list[str]:
             errors.append("work-item schema must reject undeclared fields")
         if not isinstance(schema.get("properties"), dict):
             errors.append("work-item schema must declare properties")
+        else:
+            status_enum = schema["properties"].get("status", {}).get("enum")
+            if not isinstance(status_enum, list) or set(status_enum) != ALLOWED_STATUSES or len(status_enum) != len(ALLOWED_STATUSES):
+                errors.append("work-item schema status enum must match validator statuses")
     return errors
 
 

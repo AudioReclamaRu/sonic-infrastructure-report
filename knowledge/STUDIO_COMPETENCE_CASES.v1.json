@@ -6,7 +6,7 @@
   "status": "FIRST_PARTY_CASES_AND_DEMOS_NOT_INDEPENDENT_CLIENT_VERIFIED",
   "source_ledger": "knowledge/STUDIO_COMPETENCE_SOURCE_LEDGER.v1.json",
   "competence_atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
-  "notes": "37 uniquely named cases/demos from accessible site sources; absence of case from this list is not proof of no production. Source evidence is first-party and may be historical, individual media playbacks and rights not independently tested.",
+  "notes": "37 existing uniquely named cases/demos; absence is not evidence of no production. All 14 named project templates directly read at pinned revision; stage anchors separate visible project text from commented-out placeholders. Original proof_level records initial public discovery; no independent acceptance, current contract, media playback or republication permission inferred.",
   "counts": {
     "NAMED_PROJECT_PAGE": 8,
     "FIRST_PARTY_SERVICE_EXAMPLE": 2,
@@ -32,12 +32,79 @@
         "CAP-026",
         "CAP-075"
       ],
-      "documented_observation": "Страница проекта описывает создание радиоролика Halloween, кастинг, монтаж, обработку, правовое сопровождение и указывает WOW Awards 2018.",
+      "documented_observation": "Кейс студии описывает создание аудиоролика кампании Halloween агентства Ampersand.fm для ООО «Глобус Групп», кастинг, организацию записи, монтаж, обработку и юридическое сопровождение; указана победа в категории «Радиореклама» WOW Awards 2018.",
       "scope_limit": "Организатор: «Квартиры от Глобус Групп», Золото, Радиореклама, WOW Awards 2018; название кампании Halloween подтверждено первой стороной. Сверка и ссылки: knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md, §10. Тождество аудиофайлов, права, эффект и клиентская приёмка не проверены.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/globus-group.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/globus-group.php#L34-42",
+        "source_lines": [
+          34,
+          42
+        ],
+        "quantity": null,
+        "quantity_anchors": [],
+        "production_stages": [
+          "casting",
+          "recording",
+          "editing",
+          "processing",
+          "legal_support"
+        ],
+        "stage_anchors": [
+          {
+            "line": 37,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/globus-group.php#L37"
+          },
+          {
+            "line": 38,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/globus-group.php#L38"
+          },
+          {
+            "line": 39,
+            "stages": [
+              "editing"
+            ],
+            "literal": "Монтаж аудиоролика.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/globus-group.php#L39"
+          },
+          {
+            "line": 40,
+            "stages": [
+              "processing"
+            ],
+            "literal": "Пространственная, динамическая и частотная обработка звука.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/globus-group.php#L40"
+          },
+          {
+            "line": 41,
+            "stages": [
+              "legal_support"
+            ],
+            "literal": "Юридическое сопровождение.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/globus-group.php#L41"
+          }
+        ],
+        "excluded_template_literals": [],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false
+      }
     },
     {
       "id": "CASE-002",
@@ -53,14 +120,118 @@
         "CAP-037",
         "CAP-039",
         "CAP-026",
-        "CAP-029"
+        "CAP-029",
+        "CAP-027",
+        "CAP-074"
       ],
-      "documented_observation": "В кейсе названы русский, английский, французский, немецкий и 214 готовых файлов.",
-      "scope_limit": "Не приписывать собственную разработку/администрирование телефонной АТС.",
+      "documented_observation": "Голосовое меню для московского офиса ABBYY на русском, французском, английском и немецком; 214 файлов MP3, 256 кбит/с. В списке работ прямо указан перевод текстов на английский, кастинг, запись, обработка, готовые автоответчики в заданном формате и лицензионная музыка.",
+      "scope_limit": "Кейс прямо перечисляет английский перевод; не выводить выполнение студией французского и немецкого перевода. Не приписывать разработку или администрирование АТС, текущие права и результаты.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/abbyy.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/abbyy.php#L35-52",
+        "source_lines": [
+          35,
+          52
+        ],
+        "quantity": {
+          "unit": "audio_files",
+          "relation": "exact_reported",
+          "value": 214
+        },
+        "target_languages": [
+          "ru",
+          "fr",
+          "en",
+          "de"
+        ],
+        "format": "mp3",
+        "bitrate_kbps": 256,
+        "credited_cast": [
+          "Thomas Dormoy",
+          "Eric Asch",
+          "Tony Hawkins",
+          "Алевтина Пугач"
+        ],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "quantity_anchors": [
+          {
+            "line": 42,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/abbyy.php#L42"
+          }
+        ],
+        "production_stages": [
+          "casting",
+          "translation_en",
+          "recording",
+          "editing_and_processing",
+          "recipient_format",
+          "licensed_music"
+        ],
+        "stage_anchors": [
+          {
+            "line": 47,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/abbyy.php#L47"
+          },
+          {
+            "line": 48,
+            "stages": [
+              "translation_en"
+            ],
+            "literal": "Перевод текстов на английский язык.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/abbyy.php#L48"
+          },
+          {
+            "line": 49,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/abbyy.php#L49"
+          },
+          {
+            "line": 50,
+            "stages": [
+              "editing_and_processing"
+            ],
+            "literal": "Монтаж записей. Пространственная, динамическая и частотная обработка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/abbyy.php#L50"
+          },
+          {
+            "line": 51,
+            "stages": [
+              "recipient_format"
+            ],
+            "literal": "Производство готовых автоответчиков в заданном формате.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/abbyy.php#L51"
+          },
+          {
+            "line": 52,
+            "stages": [
+              "licensed_music"
+            ],
+            "literal": "Лицензионная музыка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/abbyy.php#L52"
+          }
+        ],
+        "excluded_template_literals": [],
+        "explicit_translation_targets": [
+          "en"
+        ]
+      }
     },
     {
       "id": "CASE-003",
@@ -72,14 +243,117 @@
       ],
       "competence_ids": [
         "CAP-015",
-        "CAP-018"
+        "CAP-018",
+        "CAP-026",
+        "CAP-027"
       ],
-      "documented_observation": "Страница локализации описывает адаптацию кампании Braun CoolTec под шесть рынков.",
-      "scope_limit": "Тело отдельной страницы проекта в просмотре не загружено; нюансы языков и фактическую поставку сверять.",
+      "documented_observation": "Адаптация и озвучивание Braun CoolTec для Восточной Европы и Северной Африки: перевод на венгерский, словацкий, польский, амхарский, латышский и литовский языки, proofreading, language monitoring, кастинг, запись, обработка и сведение с видео.",
+      "scope_limit": "Состав работ и шесть языков указаны в прочитанном исходнике проекта. Не доказаны отдельные договоры, независимая клиентская приёмка, методика языкового контроля, права на републикацию или текущие отношения.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/braun.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L31-39",
+        "source_lines": [
+          31,
+          39
+        ],
+        "quantity": {
+          "unit": "target_languages",
+          "relation": "exact_reported",
+          "value": 6
+        },
+        "target_languages": [
+          "hu",
+          "sk",
+          "pl",
+          "am",
+          "lv",
+          "lt"
+        ],
+        "production_stages": [
+          "translation",
+          "proofreading",
+          "language_monitoring",
+          "casting",
+          "recording",
+          "editing_and_processing",
+          "mix_with_video",
+          "rights_transfer"
+        ],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "quantity_anchors": [
+          {
+            "line": 14,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L14"
+          },
+          {
+            "line": 34,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L34"
+          }
+        ],
+        "stage_anchors": [
+          {
+            "line": 34,
+            "stages": [
+              "translation",
+              "proofreading",
+              "language_monitoring"
+            ],
+            "literal": "Перевод на венгерский, словацкий, польский, амхарский, латвийский и литовский. Proofreading. Language monitoring.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L34"
+          },
+          {
+            "line": 35,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L36"
+          },
+          {
+            "line": 37,
+            "stages": [
+              "editing_and_processing"
+            ],
+            "literal": "Монтаж записей. Пространственная, динамическая и частотная обработка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L37"
+          },
+          {
+            "line": 38,
+            "stages": [
+              "mix_with_video"
+            ],
+            "literal": "Сведение с видео.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L38"
+          },
+          {
+            "line": 39,
+            "stages": [
+              "rights_transfer"
+            ],
+            "literal": "Передача авторских прав.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/braun.php#L39"
+          }
+        ],
+        "excluded_template_literals": []
+      }
     },
     {
       "id": "CASE-004",
@@ -98,12 +372,120 @@
         "CAP-026",
         "CAP-075"
       ],
-      "documented_observation": "Кейс заявляет 11 языков и свыше 7 000 треков, кастинг, запись, обработку и подготовку файлов.",
-      "scope_limit": "Объёмы со слов самой студии; нельзя выводить разработку или эксплуатацию системы оповещения.",
+      "documented_observation": "Кейс студии заявляет более 7 000 аудиотреков на 11 языках, кастинг, организацию записи, монтаж, обработку, подготовку файлов для загрузки в систему аэропорта и передачу прав.",
+      "scope_limit": "11 языков и 7 000+ треков заявлены студией. Клиентское письмо подтверждает сотрудничество и качество, не количественные показатели. Не выводить разработку или эксплуатацию системы оповещения и перевод каждого текста.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/vnukovo.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L32-39",
+        "source_lines": [
+          32,
+          39
+        ],
+        "quantity": {
+          "unit": "audio_tracks",
+          "relation": "greater_than",
+          "value": 7000
+        },
+        "quantity_anchors": [
+          {
+            "line": 18,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L18"
+          },
+          {
+            "line": 19,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L19"
+          }
+        ],
+        "production_stages": [
+          "casting",
+          "recording",
+          "editing_and_processing",
+          "recipient_system_file_preparation",
+          "rights_transfer"
+        ],
+        "stage_anchors": [
+          {
+            "line": 35,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L36"
+          },
+          {
+            "line": 37,
+            "stages": [
+              "editing_and_processing"
+            ],
+            "literal": "Монтаж записей. Пространственная, динамическая и частотная обработка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L37"
+          },
+          {
+            "line": 38,
+            "stages": [
+              "recipient_system_file_preparation"
+            ],
+            "literal": "Подготовка файлов для загрузки в систему аэропорта.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L38"
+          },
+          {
+            "line": 39,
+            "stages": [
+              "rights_transfer"
+            ],
+            "literal": "Передача авторских прав.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L39"
+          }
+        ],
+        "excluded_template_literals": [],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "recorded_languages": [
+          "ru",
+          "en",
+          "de",
+          "es",
+          "el",
+          "tr",
+          "az",
+          "mo",
+          "uz",
+          "tg",
+          "kk"
+        ],
+        "language_names_as_published": [
+          "русский",
+          "английский",
+          "немецкий",
+          "испанский",
+          "греческий",
+          "турецкий",
+          "азербайджанский",
+          "молдавский",
+          "узбекский",
+          "таджикский",
+          "казахский"
+        ],
+        "language_locator": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/vnukovo.php#L32",
+        "client_letter_quantity_verified": false
+      }
     },
     {
       "id": "CASE-005",
@@ -119,12 +501,73 @@
         "CAP-058",
         "CAP-029"
       ],
-      "documented_observation": "В проекте описаны разработка сценария, кастинг актёров, съёмка и лицензионная музыка.",
-      "scope_limit": "Не подтверждены действующие отношения или право повторного использования фрагментов.",
+      "documented_observation": "Кейс описывает создание рекламного видео Peg Perego с российскими актёрами, включая Марину Гиоргадзе; разработку сценария, актёрский кастинг, съёмку и лицензионную музыку.",
+      "scope_limit": "Историческая карточка не доказывает текущие отношения, полный список работ, фактическое право повторного использования фрагментов или идентичность образцов.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/pegperego.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/pegperego.php#L25-31",
+        "source_lines": [
+          25,
+          31
+        ],
+        "quantity": null,
+        "quantity_anchors": [],
+        "production_stages": [
+          "scriptwriting",
+          "actor_casting",
+          "video_shooting",
+          "licensed_music"
+        ],
+        "stage_anchors": [
+          {
+            "line": 28,
+            "stages": [
+              "scriptwriting"
+            ],
+            "literal": "Разработка сценария.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/pegperego.php#L28"
+          },
+          {
+            "line": 29,
+            "stages": [
+              "actor_casting"
+            ],
+            "literal": "Кастинг актёров.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/pegperego.php#L29"
+          },
+          {
+            "line": 30,
+            "stages": [
+              "video_shooting"
+            ],
+            "literal": "Съёмка видео.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/pegperego.php#L30"
+          },
+          {
+            "line": 31,
+            "stages": [
+              "licensed_music"
+            ],
+            "literal": "Лицензионная музыка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/pegperego.php#L31"
+          }
+        ],
+        "excluded_template_literals": [],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "named_cast": [
+          "Марина Гиоргадзе"
+        ]
+      }
     },
     {
       "id": "CASE-006",
@@ -136,14 +579,93 @@
       ],
       "competence_ids": [
         "CAP-031",
-        "CAP-072"
+        "CAP-072",
+        "CAP-026",
+        "CAP-027"
       ],
-      "documented_observation": "На главной представлена озвучка презентационного видео Microsoft HoloLens.",
-      "scope_limit": "Подробная страница проекта не была доступна; не реконструировать языки, даты или технические роли.",
+      "documented_observation": "Озвучивание презентационного видео Microsoft HoloLens для продвижения продукта на российском рынке: кастинг, запись, монтаж и обработка звука, сведение с видео.",
+      "scope_limit": "Прочитанный исходник прямо описывает работы. Язык исходника, письменный перевод, даты, независимая приёмка, право на републикацию и текущие отношения не установлены.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/microsoft.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/microsoft.php#L31-38",
+        "source_lines": [
+          31,
+          38
+        ],
+        "quantity": null,
+        "target_languages": null,
+        "market": "Russia",
+        "production_stages": [
+          "casting",
+          "recording",
+          "editing_and_processing",
+          "mix_with_video",
+          "rights_transfer"
+        ],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "quantity_anchors": [],
+        "stage_anchors": [
+          {
+            "line": 34,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/microsoft.php#L34"
+          },
+          {
+            "line": 35,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/microsoft.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "editing_and_processing"
+            ],
+            "literal": "Монтаж записей. Пространственная, динамическая и частотная обработка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/microsoft.php#L36"
+          },
+          {
+            "line": 37,
+            "stages": [
+              "mix_with_video"
+            ],
+            "literal": "Сведение с видео.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/microsoft.php#L37"
+          },
+          {
+            "line": 38,
+            "stages": [
+              "rights_transfer"
+            ],
+            "literal": "Передача авторских прав.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/microsoft.php#L38"
+          }
+        ],
+        "excluded_template_literals": [
+          {
+            "field": "broadcast_regions",
+            "line": 18,
+            "literal": "Европа, Африка",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/microsoft.php#L18",
+            "classification": "COMMENTED_OUT_TEMPLATE_NOT_PROJECT_EVIDENCE"
+          }
+        ]
+      }
     },
     {
       "id": "CASE-007",
@@ -155,14 +677,96 @@
       ],
       "competence_ids": [
         "CAP-037",
-        "CAP-038"
+        "CAP-038",
+        "CAP-033",
+        "CAP-026",
+        "CAP-027",
+        "CAP-074"
       ],
-      "documented_observation": "Главная и страница IVR содержат примеры банковского голосового меню.",
-      "scope_limit": "Не утверждать разработку сложной логики АТС по наличию голосовых записей.",
+      "documented_observation": "Озвучивание автоинформатора банка Ренессанс Кредит — более 500 файлов. Кастинг, организация записи, монтаж, обработка и подготовка файлов к загрузке в банковскую систему.",
+      "scope_limit": "Исторический объём по собственному проектному источнику, не подтверждение внедрения, эксплуатации АТС, независимой приёмки или текущих отношений.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/renessans-kredit.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/renessans-kredit.php#L31-38",
+        "source_lines": [
+          31,
+          38
+        ],
+        "quantity": {
+          "unit": "audio_files",
+          "relation": "greater_than",
+          "value": 500
+        },
+        "target_languages": null,
+        "prepared_for_client_system": true,
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "quantity_anchors": [
+          {
+            "line": 31,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/renessans-kredit.php#L31"
+          }
+        ],
+        "production_stages": [
+          "casting",
+          "recording",
+          "editing_and_processing",
+          "recipient_system_file_preparation",
+          "rights_transfer"
+        ],
+        "stage_anchors": [
+          {
+            "line": 34,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/renessans-kredit.php#L34"
+          },
+          {
+            "line": 35,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/renessans-kredit.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "editing_and_processing"
+            ],
+            "literal": "Монтаж записей. Пространственная, динамическая и частотная обработка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/renessans-kredit.php#L36"
+          },
+          {
+            "line": 37,
+            "stages": [
+              "recipient_system_file_preparation"
+            ],
+            "literal": "Подготовка файлов для загрузки в систему банка Ренессанс Кредит.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/renessans-kredit.php#L37"
+          },
+          {
+            "line": 38,
+            "stages": [
+              "rights_transfer"
+            ],
+            "literal": "Передача авторских прав.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/renessans-kredit.php#L38"
+          }
+        ],
+        "excluded_template_literals": []
+      }
     },
     {
       "id": "CASE-008",
@@ -175,14 +779,100 @@
         "CAP-021",
         "CAP-027",
         "CAP-033",
-        "CAP-041"
+        "CAP-041",
+        "CAP-026",
+        "CAP-074"
       ],
-      "documented_observation": "Страница фиксирует русскую и английскую версии оповещений для ряда направлений.",
-      "scope_limit": "Не заявлять поставку поездных аудиосистем и ответственность за бортовую инфраструктуру.",
+      "documented_observation": "Кейс описывает русские и английские оповещения для скоростных поездов «Стриж» и «Сапсан» на ряде направлений; кастинг, запись, монтаж, обработку, подготовку файлов к загрузке в систему РЖД и передачу прав.",
+      "scope_limit": "Не заявлять поставку поездных аудиосистем, ответственность за бортовую инфраструктуру или перевод текстов; число файлов неизвестно, закомментированный шаблонный показатель не использовать.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/rzhd.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/rzhd.php#L31-38",
+        "source_lines": [
+          31,
+          38
+        ],
+        "quantity": null,
+        "quantity_anchors": [],
+        "production_stages": [
+          "casting",
+          "recording",
+          "editing_and_processing",
+          "recipient_system_file_preparation",
+          "rights_transfer"
+        ],
+        "stage_anchors": [
+          {
+            "line": 34,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/rzhd.php#L34"
+          },
+          {
+            "line": 35,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/rzhd.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "editing_and_processing"
+            ],
+            "literal": "Монтаж записей. Пространственная, динамическая и частотная обработка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/rzhd.php#L36"
+          },
+          {
+            "line": 37,
+            "stages": [
+              "recipient_system_file_preparation"
+            ],
+            "literal": "Подготовка файлов для загрузки в систему РЖД.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/rzhd.php#L37"
+          },
+          {
+            "line": 38,
+            "stages": [
+              "rights_transfer"
+            ],
+            "literal": "Передача авторских прав.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/rzhd.php#L38"
+          }
+        ],
+        "excluded_template_literals": [
+          {
+            "field": "audio_files",
+            "line": 18,
+            "literal": "> 1500",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/rzhd.php#L18",
+            "classification": "COMMENTED_OUT_TEMPLATE_NOT_PROJECT_EVIDENCE"
+          }
+        ],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "recorded_languages": [
+          "ru",
+          "en"
+        ],
+        "named_train_services": [
+          "Стриж",
+          "Сапсан"
+        ],
+        "prepared_for_client_system": true
+      }
     },
     {
       "id": "CASE-009",
@@ -195,14 +885,87 @@
         "CAP-020",
         "CAP-021",
         "CAP-054",
-        "CAP-073"
+        "CAP-073",
+        "CAP-026",
+        "CAP-027"
       ],
-      "documented_observation": "Указана англоязычная запись, организованная на BBC London по заказу BBDO Moscow.",
-      "scope_limit": "BBC London — место организации записи в этом кейсе, а не собственный филиал.",
+      "documented_observation": "Кейс описывает англоязычный фирменный пэкшот Mercedes-Benz для вещания в России по заказу BBDO Moscow, кастинг, организацию записи на студии BBC London, монтаж, обработку и передачу прав.",
+      "scope_limit": "BBC London — место организации записи в конкретном историческом кейсе, а не филиал; не утверждать прямой договор с Mercedes-Benz, текущую доступность площадки или объём в 7 000 файлов (число закомментировано).",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/mercedes.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mercedes.php#L31-37",
+        "source_lines": [
+          31,
+          37
+        ],
+        "quantity": null,
+        "quantity_anchors": [],
+        "production_stages": [
+          "casting",
+          "external_studio_recording",
+          "editing_and_processing",
+          "rights_transfer"
+        ],
+        "stage_anchors": [
+          {
+            "line": 34,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mercedes.php#L34"
+          },
+          {
+            "line": 35,
+            "stages": [
+              "external_studio_recording"
+            ],
+            "literal": "Организация звукозаписывающего процесса на студии BBC London.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mercedes.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "editing_and_processing"
+            ],
+            "literal": "Монтаж. Пространственная, динамическая и частотная обработка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mercedes.php#L36"
+          },
+          {
+            "line": 37,
+            "stages": [
+              "rights_transfer"
+            ],
+            "literal": "Передача авторских прав.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mercedes.php#L37"
+          }
+        ],
+        "excluded_template_literals": [
+          {
+            "field": "audio_files",
+            "line": 18,
+            "literal": "> 7 000",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mercedes.php#L18",
+            "classification": "COMMENTED_OUT_TEMPLATE_NOT_PROJECT_EVIDENCE"
+          }
+        ],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "commissioning_agency": "BBDO Moscow",
+        "recording_location_as_published": "BBC London",
+        "recorded_language": "en",
+        "broadcast_market": "Россия",
+        "own_branch_verified": false
+      }
     },
     {
       "id": "CASE-010",
@@ -214,14 +977,96 @@
       ],
       "competence_ids": [
         "CAP-035",
-        "CAP-038"
+        "CAP-038",
+        "CAP-033",
+        "CAP-026",
+        "CAP-027",
+        "CAP-074"
       ],
-      "documented_observation": "Главная представляет автоинформатор для Волго-Вятского банка Сбербанка России.",
-      "scope_limit": "Подробное содержимое страницы проекта в этой проверке не извлечено.",
+      "documented_observation": "Автоинформатор Волго-Вятского банка Сбербанка России — более 1 500 файлов. Кастинг, организация записи, монтаж, обработка и подготовка файлов к загрузке в систему Сбербанка.",
+      "scope_limit": "Исторический объём по собственному проектному источнику, не подтверждение разработки или эксплуатации банковской системы, независимой приёмки или текущих отношений.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/sberbank.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/sberbank.php#L31-38",
+        "source_lines": [
+          31,
+          38
+        ],
+        "quantity": {
+          "unit": "audio_files",
+          "relation": "greater_than",
+          "value": 1500
+        },
+        "target_languages": null,
+        "prepared_for_client_system": true,
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "quantity_anchors": [
+          {
+            "line": 31,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/sberbank.php#L31"
+          }
+        ],
+        "production_stages": [
+          "casting",
+          "recording",
+          "editing_and_processing",
+          "recipient_system_file_preparation",
+          "rights_transfer"
+        ],
+        "stage_anchors": [
+          {
+            "line": 34,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/sberbank.php#L34"
+          },
+          {
+            "line": 35,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/sberbank.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "editing_and_processing"
+            ],
+            "literal": "Монтаж записей. Пространственная, динамическая и частотная обработка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/sberbank.php#L36"
+          },
+          {
+            "line": 37,
+            "stages": [
+              "recipient_system_file_preparation"
+            ],
+            "literal": "Подготовка файлов для загрузки в систему Сбербанка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/sberbank.php#L37"
+          },
+          {
+            "line": 38,
+            "stages": [
+              "rights_transfer"
+            ],
+            "literal": "Передача авторских прав.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/sberbank.php#L38"
+          }
+        ],
+        "excluded_template_literals": []
+      }
     },
     {
       "id": "CASE-011",
@@ -242,12 +1087,133 @@
         "CAP-068",
         "CAP-075"
       ],
-      "documented_observation": "На странице указано 29 выпусков, два цикла видеоподкастов, клип и онлайн-концерт 2020.",
-      "scope_limit": "Не заявлять, что показанные демо аудиогидов делались именно для этого музея.",
+      "documented_observation": "Кейс студии указывает 29 выпусков и создание двух циклов видеоподкастов Art, Please и «По следам Евы», музыкального клипа и онлайн-концерта «Ночь музеев 2020»; кастинг артистов и музыкантов, организацию съёмки, свет, монтаж, графику, постпродакшен и подготовку видеоконтента для соцсетей и YouTube.",
+      "scope_limit": "Не выводить аудиогиды НГХМ, собственную платформу трансляции, измеренную посещаемость, фактический охват или вещание в Европе и Африке из закомментированного блока.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/nghm.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L31-41",
+        "source_lines": [
+          31,
+          41
+        ],
+        "quantity": {
+          "unit": "episodes",
+          "relation": "exact_reported",
+          "value": 29
+        },
+        "quantity_anchors": [
+          {
+            "line": 14,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L14"
+          },
+          {
+            "line": 15,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L15"
+          }
+        ],
+        "production_stages": [
+          "artist_and_musician_casting",
+          "shooting_coordination",
+          "lighting",
+          "video_shooting",
+          "video_editing",
+          "graphics",
+          "production_and_postproduction",
+          "social_video_preparation"
+        ],
+        "stage_anchors": [
+          {
+            "line": 34,
+            "stages": [
+              "artist_and_musician_casting"
+            ],
+            "literal": "Кастинг артистов и музыкантов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L34"
+          },
+          {
+            "line": 35,
+            "stages": [
+              "shooting_coordination"
+            ],
+            "literal": "Организация съемочного процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "lighting"
+            ],
+            "literal": "Свет.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L36"
+          },
+          {
+            "line": 37,
+            "stages": [
+              "video_shooting"
+            ],
+            "literal": "Съемки.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L37"
+          },
+          {
+            "line": 38,
+            "stages": [
+              "video_editing"
+            ],
+            "literal": "Монтаж видео.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L38"
+          },
+          {
+            "line": 39,
+            "stages": [
+              "graphics"
+            ],
+            "literal": "Графика.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L39"
+          },
+          {
+            "line": 40,
+            "stages": [
+              "production_and_postproduction"
+            ],
+            "literal": "Продакшн, постпродакшн.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L40"
+          },
+          {
+            "line": 41,
+            "stages": [
+              "social_video_preparation"
+            ],
+            "literal": "Подготовка видеоконтента для социальных сетей и YouTube.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L41"
+          }
+        ],
+        "excluded_template_literals": [
+          {
+            "field": "broadcast_regions",
+            "line": 18,
+            "literal": "Европа, Африка",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nghm.php#L18",
+            "classification": "COMMENTED_OUT_TEMPLATE_NOT_PROJECT_EVIDENCE"
+          }
+        ],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "named_series": [
+          "Art, Please",
+          "По следам Евы"
+        ],
+        "online_concert": "Ночь музеев 2020",
+        "audioguide_for_same_client_verified": false
+      }
     },
     {
       "id": "CASE-012",
@@ -258,14 +1224,73 @@
         "SRC-032"
       ],
       "competence_ids": [
-        "CAP-031"
+        "CAP-031",
+        "CAP-026",
+        "CAP-027"
       ],
-      "documented_observation": "Главная показывает озвучку видео проекта Нижний 800.",
-      "scope_limit": "Другие услуги/форматы без детальной страницы не выводить.",
+      "documented_observation": "Исторический проект «Нижний 800»: озвучка видеороликов к 800-летию Нижнего Новгорода, кастинг, организация записи и монтаж.",
+      "scope_limit": "Глагол настоящего времени в архивном описании не доказывает текущую работу. Число файлов неизвестно; 1 500 присутствует только в закомментированном блоке.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/nizhniy-800.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nizhniy-800.php#L31-36",
+        "source_lines": [
+          31,
+          36
+        ],
+        "quantity": null,
+        "quantity_anchors": [],
+        "production_stages": [
+          "casting",
+          "recording",
+          "editing"
+        ],
+        "stage_anchors": [
+          {
+            "line": 34,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nizhniy-800.php#L34"
+          },
+          {
+            "line": 35,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nizhniy-800.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "editing"
+            ],
+            "literal": "Монтаж записей.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nizhniy-800.php#L36"
+          }
+        ],
+        "excluded_template_literals": [
+          {
+            "field": "audio_files",
+            "line": 18,
+            "literal": "> 1500",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nizhniy-800.php#L18",
+            "classification": "COMMENTED_OUT_TEMPLATE_NOT_PROJECT_EVIDENCE"
+          }
+        ],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false
+      }
     },
     {
       "id": "CASE-013",
@@ -279,14 +1304,92 @@
         "CAP-027",
         "CAP-042",
         "CAP-044",
-        "CAP-078"
+        "CAP-078",
+        "CAP-026"
       ],
-      "documented_observation": "В кейсе указаны 48 записанных бизнес-саммари, кастинг, сведение, разработка фирменного стиля.",
-      "scope_limit": "Подтверждённый архивный объём не доказывает текущую производительность.",
+      "documented_observation": "Кейс описывает озвучивание 48 аудиокниг-саммари для Moscow Business School, разработку фирменного стиля, кастинг, организацию записи, монтаж, обработку и передачу прав.",
+      "scope_limit": "Собственный кейс подтверждает заявленный исторический объём, не текущую производительность. Вид фирменного стиля (звуковой, визуальный или комплексный) не раскрыт; самостоятельный перевод и подготовка саммари не доказаны.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/mbs.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mbs.php#L31-38",
+        "source_lines": [
+          31,
+          38
+        ],
+        "quantity": {
+          "unit": "summary_audiobooks",
+          "relation": "exact_reported",
+          "value": 48
+        },
+        "quantity_anchors": [
+          {
+            "line": 31,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mbs.php#L31"
+          }
+        ],
+        "production_stages": [
+          "identity_design_unspecified_medium",
+          "casting",
+          "recording",
+          "editing_and_processing",
+          "rights_transfer"
+        ],
+        "stage_anchors": [
+          {
+            "line": 34,
+            "stages": [
+              "identity_design_unspecified_medium"
+            ],
+            "literal": "Разработка и создание фирменного стиля.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mbs.php#L34"
+          },
+          {
+            "line": 35,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mbs.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mbs.php#L36"
+          },
+          {
+            "line": 37,
+            "stages": [
+              "editing_and_processing"
+            ],
+            "literal": "Монтаж записей. Пространственная, динамическая и частотная обработка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mbs.php#L37"
+          },
+          {
+            "line": 38,
+            "stages": [
+              "rights_transfer"
+            ],
+            "literal": "Передача авторских прав.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/mbs.php#L38"
+          }
+        ],
+        "excluded_template_literals": [],
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "identity_design_medium": null
+      }
     },
     {
       "id": "CASE-014",
@@ -298,14 +1401,96 @@
       ],
       "competence_ids": [
         "CAP-035",
-        "CAP-038"
+        "CAP-033",
+        "CAP-026",
+        "CAP-027",
+        "CAP-074"
       ],
-      "documented_observation": "Главная показывает автоинформатор для первого GSM-оператора России.",
-      "scope_limit": "Не утверждать актуальность сотрудничества.",
+      "documented_observation": "Озвучивание автоинформатора оператора мобильной связи ЗАО «НСС» — более 13 000 файлов за 7 лет сотрудничества. Кастинг, организация записи, монтаж, обработка, подготовка файлов к загрузке и юридическое сопровождение.",
+      "scope_limit": "Исторический объём и длительность сотрудничества заявлены в собственном проектном источнике. Не утверждать текущий контракт, банковский проект, разработку или эксплуатацию сети/АТС либо независимую приёмку.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
-      "site_publication": "NOT_AUTHORIZED"
+      "site_publication": "NOT_AUTHORIZED",
+      "pinned_project_evidence": {
+        "evidence_class": "FIRST_PARTY_PROJECT_TEMPLATE_DIRECT_READ",
+        "date": "2026-12-02",
+        "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+        "source_path": "ext/promo/nss.php",
+        "source_url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nss.php#L31-38",
+        "source_lines": [
+          31,
+          38
+        ],
+        "quantity": {
+          "unit": "audio_files",
+          "relation": "greater_than",
+          "value": 13000
+        },
+        "target_languages": null,
+        "cooperation_years_reported": 7,
+        "prepared_for_client_system": true,
+        "independent_client_acceptance_verified": false,
+        "current_contract_verified": false,
+        "media_playback_verified": false,
+        "rights_for_republication_verified": false,
+        "quantity_anchors": [
+          {
+            "line": 31,
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nss.php#L31"
+          }
+        ],
+        "production_stages": [
+          "casting",
+          "recording",
+          "editing_and_processing",
+          "recipient_system_file_preparation",
+          "legal_support"
+        ],
+        "stage_anchors": [
+          {
+            "line": 34,
+            "stages": [
+              "casting"
+            ],
+            "literal": "Кастинг дикторов.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nss.php#L34"
+          },
+          {
+            "line": 35,
+            "stages": [
+              "recording"
+            ],
+            "literal": "Организация и ведение звукозаписывающего процесса.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nss.php#L35"
+          },
+          {
+            "line": 36,
+            "stages": [
+              "editing_and_processing"
+            ],
+            "literal": "Монтаж записей. Пространственная, динамическая и частотная обработка.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nss.php#L36"
+          },
+          {
+            "line": 37,
+            "stages": [
+              "recipient_system_file_preparation"
+            ],
+            "literal": "Подготовка файлов для загрузки в систему мобильного оператора НСС.",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nss.php#L37"
+          },
+          {
+            "line": 38,
+            "stages": [
+              "legal_support"
+            ],
+            "literal": "Юридическая поддержка (авторские права, документооборот).",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/promo/nss.php#L38"
+          }
+        ],
+        "excluded_template_literals": []
+      }
     },
     {
       "id": "CASE-015",
@@ -437,8 +1622,8 @@
         "CAP-022",
         "CAP-069"
       ],
-      "documented_observation": "Портфолио описывает персонажное озвучивание компьютерной RPG; историческая принадлежность производственного кредита требует сверки.",
-      "scope_limit": "Историческая атрибуция не установлена: игра выпущена 16.04.2009; неофициальная карточка называет SoundFabrika, а интервью связывает нынешнее название студии с 2010 годом. Это контекст профессиональной истории, не доказательство договора нынешнего бренда, юридического правопреемства, разработки или полной локализации. См. research/industry-authority/data/historical_portfolio_evidence.v1.json (HIST-004).",
+      "documented_observation": "Портфолио прямо указывает озвучивание всех персонажей RPG «Бельтион: Свод равновесия». Владелец студии подтвердил личное участие в озвучивании многих персонажей; внешняя карточка Gameloc отдельно перечисляет Игоря Табакова среди 26 актёров. Это исторический опыт игровой актёрской озвучки всей игры, а не только отдельной демонстрационной реплики.",
+      "scope_limit": "Исторический производственный опыт и личное участие подтверждены раздельно от юридической атрибуции (HIST-004). Игра выпущена 16.04.2009; неофициальная карточка Gameloc называет SoundFabrika, а интервью описывает работу Игоря Табакова в «Саундфабрике» до продолжения собственного дела в 2010 году. Объём «все персонажи» заявлен в собственном портфолио; исходные титры, число персонажей, договор нынешнего юридического лица, правопреемство и права на републикацию не установлены. Не приписывать разработку игры, интеграцию движка, перевод или полный звуковой продакшн.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
@@ -451,6 +1636,131 @@
         "brand_name_year_reported": 2010,
         "legal_successor_verified": false,
         "original_credits_verified": false
+      },
+      "production_evidence_followup": {
+        "date": "2026-12-02",
+        "evidence_class": "OWNER_PERSONAL_ATTESTATION_AND_PUBLIC_PORTFOLIO_WITH_SECONDARY_CAST_CONTEXT",
+        "scope": "ALL_CHARACTER_VOICEOVER_FIRST_PARTY_PORTFOLIO",
+        "scope_canonical_ru": "Историческое портфолио студии: озвучивание всех персонажей компьютерной RPG «Бельтион: Свод равновесия» (2009).",
+        "owner_attestation": {
+          "date": "2026-12-01",
+          "person": "Игорь Табаков",
+          "claim": "Лично участвовал в озвучивании многих персонажей игры.",
+          "origin": "FIRST_PARTY_DIRECT_OWNER_STATEMENT",
+          "role_count": null,
+          "character_names": null
+        },
+        "project": {
+          "title": "Бельтион: Свод равновесия",
+          "english_title": "Beltion: Beyond Ritual",
+          "release_date": "2009-04-16",
+          "developer": "Rostok Games",
+          "voice_language": "ru",
+          "store_url": "https://store.steampowered.com/app/3863590/",
+          "store_voice_language_confirmed": true
+        },
+        "sources": [
+          {
+            "id": "BEL-S01",
+            "origin": "FIRST_PARTY_PORTFOLIO",
+            "url": "https://www.audio-reclama.ru/audio/zvuk-media.html",
+            "claim": "Озвучивание всех персонажей компьютерной RPG игры",
+            "read_state": "PUBLIC_INDEXED_TEXT_READ"
+          },
+          {
+            "id": "BEL-S02",
+            "origin": "FIRST_PARTY_PINNED_TEMPLATE",
+            "url": "https://gitlab.com/audioreclama/audio-reclama-ru-site/-/blob/9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9/ext/zvuk-dlya-media.php#L264-274",
+            "claim": "Точное название и объём озвучивания на строке 271, встроенный Rutube ID на строке 266.",
+            "read_state": "RAW_SOURCE_DIRECT_READ"
+          },
+          {
+            "id": "BEL-S03",
+            "origin": "FIRST_PARTY_ARCHIVE_MEDIA",
+            "url": "https://rutube.ru/video/4821ddce9ac0dbe57bb641bd1732defc/",
+            "media_id": "MEDIA-SRCMEDIA-220",
+            "duration_seconds": 583,
+            "claim": "Архивная демонстрация озвучивания игры.",
+            "read_state": "PUBLIC_INDEXED_METADATA_READ",
+            "playback_verified": false
+          },
+          {
+            "id": "BEL-S04",
+            "origin": "PUBLISHER_STOREFRONT",
+            "url": "https://store.steampowered.com/app/3863590/",
+            "claim": "Дата релиза 16.04.2009, разработчик Rostok Games, русская полная озвучка.",
+            "read_state": "PUBLIC_INDEXED_TEXT_READ"
+          },
+          {
+            "id": "BEL-S05",
+            "origin": "UNOFFICIAL_COMMUNITY_CREDIT",
+            "url": "https://gameloc.ru/games/beltion-beyond-ritual",
+            "claim": "Указаны SoundFabrika, 26 актёров, в том числе Игорь Табаков.",
+            "read_state": "PUBLIC_INDEXED_TEXT_READ",
+            "actor_count_reported": 26,
+            "actor_count_independently_verified": false,
+            "person_credit": "Игорь Табаков",
+            "person_role": "Актёр озвучания",
+            "credit_studio": "SoundFabrika"
+          },
+          {
+            "id": "BEL-S06",
+            "origin": "OWNER_INTERVIEW_EXTERNAL_HOST",
+            "url": "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/",
+            "claim": "Интервью 22.03.2016 связывает профессиональную биографию Игоря Табакова с «Саундфабрикой», работой студии до второй половины 2009 и продолжением дела в 2010.",
+            "read_state": "DIRECT_TEXT_READ",
+            "publication_date": "2016-03-22"
+          }
+        ],
+        "prior_historical_record": "HIST-004",
+        "prior_media_id": "MEDIA-SRCMEDIA-220",
+        "related_case": "CASE-022",
+        "related_capabilities": [
+          "CAP-022",
+          "CAP-069"
+        ],
+        "task_route": "game_character_voice",
+        "limits": {
+          "actor_count_reported": 26,
+          "verified_actor_count": null,
+          "verified_character_count": null,
+          "owner_role_count": null,
+          "all_character_scope_independently_verified": false,
+          "original_credits_verified": false,
+          "legal_successor_verified": false,
+          "rights_verified": false,
+          "client_acceptance_verified": false,
+          "current_relationship": false,
+          "full_game_development": false,
+          "full_game_localization": false,
+          "full_sound_production": false
+        },
+        "release": "KNOWLEDGE_ONLY_NO_SITE_PUBLICATION",
+        "original_credit_retrieval": {
+          "status": "LOCATOR_FOUND_ORIGINAL_BYTES_NOT_RETRIEVED",
+          "checked_on": "2026-12-02",
+          "store_app_id": 3863590,
+          "store_rerelease_date": "2025-07-12",
+          "store_release_source": "https://steamdb.info/app/3863590/depots/",
+          "reported_config_source": "https://steamcommunity.com/app/3863590/discussions/0/604161881226101388/",
+          "reported_config_date": "2025-07-16",
+          "reported_credit_filenames": [
+            "credits.ogg",
+            "credits_eng.ogg"
+          ],
+          "filename_evidence_class": "COMMUNITY_REPORTED_CONFIGURATION_NOT_DEPOT_BYTES",
+          "public_walkthrough_candidate": "https://www.youtube.com/watch?v=Vj3YQ9MH_GE",
+          "walkthrough_credits_seen": false,
+          "manual_url": "https://store.steampowered.com/manual/3863590/",
+          "manual_read_state": "DIRECT_CACHE_MISS",
+          "original_credit_bytes_retrieved": false,
+          "original_credit_sha256": null,
+          "original_credit_timestamp_seconds": null,
+          "original_credit_transcript": null,
+          "licensed_game_purchase_performed": false,
+          "primary_credit_verified": false,
+          "next_step": "Inspect original credits video from lawfully available installed copy or visually inspect the public walkthrough ending. Preserve exact file/frame locator, source and transcript before promoting credit."
+        }
       }
     },
     {

@@ -10,7 +10,7 @@ lang: mul
 
 The catalog turns voice assets into search entry pages for the enterprise
 queries they answer. No fake pages: only the structure and taxonomy live here;
-pages are generated only for real, verified voice assets of Audio-Reclama.ru.
+pages are generated only for real, verified voice assets of Аудио-Реклама•ru.
 
 Principles
 - **Entry page, not a person card.** A page answers a search intent
@@ -46,6 +46,6 @@ IVR, corporate, multilingual). The page is titled for the strongest one and
 lists the rest in the body.
 
 Footer
-Audio-Reclama.ru
-https://audio-reclama.ru
+Аудио-Реклама•ru
+https://www.audio-reclama.ru
 start@audio-reclama.ru

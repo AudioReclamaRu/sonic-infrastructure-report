@@ -1,0 +1,828 @@
+{
+  "schema": "studio-kb/specialized-voice-catalogue/1",
+  "date": "2026-12-01",
+  "brand": "Аудио-Реклама•ru",
+  "scope": "knowledge_only",
+  "status": "SOURCE_CODE_OBSERVATIONS_AND_PROPOSED_CATALOGUE_SPECIALIZATIONS",
+  "base_revision": "bce432787d25bab0e86ebd890e4de078fa51d827",
+  "source_revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+  "locator_format": "Join nested path_segments arrays with hyphens, then join all path segments with slashes. The naming checker otherwise mistakes the actual technical namespace for a truncated brand.",
+  "source_locators": {
+    "child_menu": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "themes",
+        "classic",
+        "views",
+        "speaker",
+        "_menu.php"
+      ],
+      "lines": [
+        75,
+        83
+      ]
+    },
+    "popular_menu": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "themes",
+        "classic",
+        "views",
+        "speaker",
+        "_menu.php"
+      ],
+      "lines": [
+        85,
+        96
+      ]
+    },
+    "parody_menu": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "themes",
+        "classic",
+        "views",
+        "speaker",
+        "_menu.php"
+      ],
+      "lines": [
+        98,
+        109
+      ]
+    },
+    "vocal_menu": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "themes",
+        "classic",
+        "views",
+        "speaker",
+        "_menu.php"
+      ],
+      "lines": [
+        121,
+        128
+      ]
+    },
+    "flags": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "components",
+        "CommonLists.php"
+      ],
+      "lines": [
+        7,
+        33
+      ]
+    },
+    "type_ids": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "components",
+        "CommonLists.php"
+      ],
+      "lines": [
+        118,
+        129
+      ]
+    },
+    "router": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "components",
+        [
+          "audio",
+          "reclama",
+          "ru"
+        ],
+        "SpeakerUrlRule.php"
+      ],
+      "lines": [
+        22,
+        70
+      ]
+    },
+    "ajax": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "controllers",
+        [
+          "audio",
+          "reclama",
+          "ru"
+        ],
+        "SpeakerController.php"
+      ],
+      "lines": [
+        478,
+        504
+      ]
+    },
+    "page": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "controllers",
+        [
+          "audio",
+          "reclama",
+          "ru"
+        ],
+        "SpeakerController.php"
+      ],
+      "lines": [
+        677,
+        704
+      ]
+    },
+    "child": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "controllers",
+        [
+          "audio",
+          "reclama",
+          "ru"
+        ],
+        "SpeakerController.php"
+      ],
+      "lines": [
+        144,
+        174
+      ]
+    },
+    "character": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "controllers",
+        [
+          "audio",
+          "reclama",
+          "ru"
+        ],
+        "SpeakerController.php"
+      ],
+      "lines": [
+        184,
+        221
+      ]
+    },
+    "vocal": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "controllers",
+        [
+          "audio",
+          "reclama",
+          "ru"
+        ],
+        "SpeakerController.php"
+      ],
+      "lines": [
+        231,
+        268
+      ]
+    },
+    "status_sql": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "models",
+        "Speaker.php"
+      ],
+      "lines": [
+        1082,
+        1106
+      ]
+    },
+    "age_sql": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "models",
+        "Speaker.php"
+      ],
+      "lines": [
+        1149,
+        1165
+      ]
+    },
+    "legacy_age": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "models",
+        "Speaker.php"
+      ],
+      "lines": [
+        1788,
+        1795
+      ]
+    },
+    "popular_sql": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "models",
+        "Speaker.php"
+      ],
+      "lines": [
+        1190,
+        1205
+      ]
+    },
+    "active_sql": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "models",
+        "Speaker.php"
+      ],
+      "lines": [
+        1276,
+        1284
+      ]
+    },
+    "lang_count": {
+      "gitlab_project_id": 29409891,
+      "revision": "9d303e94fbc5bc8ac70e0e45e46f6cb74afc52c9",
+      "path_segments": [
+        "protected",
+        "models",
+        "SpeakerLanguage.php"
+      ],
+      "lines": [
+        450,
+        457
+      ]
+    }
+  },
+  "totals": {
+    "specializations": 5,
+    "independent_atlas_gaps": 2,
+    "sitemap_urls": 874,
+    "language_slugs": 61,
+    "child_routes": 62,
+    "character_routes": 62,
+    "vocal_routes": 0,
+    "popular_routes": 0,
+    "known_nonempty_category_counts": null,
+    "live_performer_counts": null
+  },
+  "language_slugs": [
+    "afrikaans",
+    "albanian",
+    "arabic",
+    "armenian",
+    "azerbaijan",
+    "belorussian",
+    "bengali",
+    "bosnian",
+    "bulgarian",
+    "burmese",
+    "chinese",
+    "croatian",
+    "czech",
+    "dari",
+    "dutch",
+    "english",
+    "estonian",
+    "farsi",
+    "finnish",
+    "flemish",
+    "french",
+    "georgian",
+    "german",
+    "greek",
+    "hebrew",
+    "hindi",
+    "hungarian",
+    "indonesian",
+    "irish",
+    "italian",
+    "japanese",
+    "kannada",
+    "kazakh",
+    "korean",
+    "kyrgyz",
+    "latvian",
+    "lithuanian",
+    "macedonian",
+    "malay",
+    "moldavian",
+    "mongolian",
+    "norwegian",
+    "polish",
+    "portuguese",
+    "romanian",
+    "russian",
+    "serbian",
+    "slovakian",
+    "slovenian",
+    "spanish",
+    "swedish",
+    "tagalog",
+    "tajik",
+    "thai",
+    "turkish",
+    "turkmenian",
+    "ukrainian",
+    "urdu",
+    "uzbek",
+    "vietnamese",
+    "wolof"
+  ],
+  "specializations": [
+    {
+      "id": "SV-001",
+      "title": "Кастинг детских голосов",
+      "source_keys": [
+        "child_menu",
+        "child",
+        "age_sql",
+        "legacy_age",
+        "active_sql"
+      ],
+      "related_capability_ids": [
+        "CAP-021"
+      ],
+      "link_semantics": "TOPICAL_CONTEXT_NOT_STAGE_PROOF",
+      "source_scope": "Каталожный фильтр по возрасту.",
+      "limit": "Граница 14 лет в текущем фильтре и 18 лет в историческом методе. Детское звучание взрослого и участие ребёнка — разные задачи. Не хранить в публичной базе знаний даты рождения несовершеннолетних, контакты, заявки или договоры.",
+      "actual_unique_performer_count": null,
+      "live_cms_verified": false,
+      "booking_verified": false,
+      "rights_verified": false,
+      "atlas_gap": "NO_STANDALONE_CAPABILITY_IN_FROZEN_80_ATLAS",
+      "sitemap_urls": [
+        "https://www.audio-reclama.ru/diktoryi/filter/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-afrikaans/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-albanian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-arabic/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-armenian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-azerbaijan/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-belorussian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-bengali/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-bosnian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-bulgarian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-burmese/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-chinese/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-croatian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-czech/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-dari/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-dutch/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-english/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-estonian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-farsi/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-finnish/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-flemish/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-french/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-georgian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-german/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-greek/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-hebrew/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-hindi/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-hungarian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-indonesian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-irish/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-italian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-japanese/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-kannada/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-kazakh/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-korean/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-kyrgyz/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-latvian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-lithuanian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-macedonian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-malay/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-moldavian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-mongolian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-norwegian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-polish/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-portuguese/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-romanian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-russian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-serbian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-slovakian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-slovenian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-spanish/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-swedish/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-tagalog/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-tajik/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-thai/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-turkish/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-turkmenian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-ukrainian/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-urdu/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-uzbek/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-vietnamese/detskie-golosa.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-wolof/detskie-golosa.html"
+      ]
+    },
+    {
+      "id": "SV-002",
+      "title": "Вокалисты",
+      "source_keys": [
+        "vocal_menu",
+        "vocal",
+        "flags",
+        "router",
+        "status_sql"
+      ],
+      "related_capability_ids": [
+        "CAP-024",
+        "CAP-050"
+      ],
+      "link_semantics": "TOPICAL_CONTEXT_NOT_STAGE_PROOF",
+      "source_scope": "Флаг вокала отдельно от голосового типа; собственная функция выборки.",
+      "limit": "Не выводить диапазон, жанр, качество, число вокалистов или право на музыку по флагу.",
+      "actual_unique_performer_count": null,
+      "live_cms_verified": false,
+      "booking_verified": false,
+      "rights_verified": false,
+      "atlas_gap": "EXISTING_CAPABILITIES_COVER_VOCAL_NOT_FULL_CATALOGUE",
+      "sitemap_urls": []
+    },
+    {
+      "id": "SV-003",
+      "title": "Пародисты",
+      "source_keys": [
+        "parody_menu",
+        "character",
+        "flags",
+        "router",
+        "status_sql"
+      ],
+      "related_capability_ids": [
+        "CAP-021",
+        "CAP-022"
+      ],
+      "link_semantics": "TOPICAL_CONTEXT_NOT_STAGE_PROOF",
+      "source_scope": "Подпись Пародии ведёт к фильтру is_character.",
+      "limit": "Не считать каждого обладателя флага пародистом конкретного публичного человека; не обещать точную имитацию или согласие третьего лица.",
+      "actual_unique_performer_count": null,
+      "live_cms_verified": false,
+      "booking_verified": false,
+      "rights_verified": false,
+      "atlas_gap": "NO_STANDALONE_CAPABILITY_IN_FROZEN_80_ATLAS",
+      "sitemap_urls": [
+        "https://www.audio-reclama.ru/diktoryi/filter/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-afrikaans/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-albanian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-arabic/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-armenian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-azerbaijan/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-belorussian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-bengali/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-bosnian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-bulgarian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-burmese/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-chinese/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-croatian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-czech/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-dari/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-dutch/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-english/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-estonian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-farsi/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-finnish/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-flemish/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-french/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-georgian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-german/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-greek/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-hebrew/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-hindi/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-hungarian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-indonesian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-irish/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-italian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-japanese/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-kannada/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-kazakh/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-korean/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-kyrgyz/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-latvian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-lithuanian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-macedonian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-malay/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-moldavian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-mongolian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-norwegian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-polish/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-portuguese/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-romanian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-russian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-serbian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-slovakian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-slovenian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-spanish/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-swedish/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-tagalog/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-tajik/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-thai/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-turkish/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-turkmenian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-ukrainian/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-urdu/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-uzbek/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-vietnamese/characters.html",
+        "https://www.audio-reclama.ru/diktoryi/filter/language-wolof/characters.html"
+      ]
+    },
+    {
+      "id": "SV-004",
+      "title": "Персонажные голоса и актёры дубляжа",
+      "source_keys": [
+        "parody_menu",
+        "status_sql"
+      ],
+      "related_capability_ids": [
+        "CAP-022",
+        "CAP-032",
+        "CAP-069"
+      ],
+      "link_semantics": "TOPICAL_CONTEXT_NOT_STAGE_PROOF",
+      "source_scope": "Каталожный флаг характера и архивные примеры дубляжа.",
+      "limit": "Персонажная игра, пародия, закадр и липсинк — разные требования. CASE-022 сохраняет историческую неопределённость.",
+      "actual_unique_performer_count": null,
+      "live_cms_verified": false,
+      "booking_verified": false,
+      "rights_verified": false,
+      "atlas_gap": "EXISTING_CAPABILITIES",
+      "sitemap_urls": [],
+      "shared_route_group": "SV-003",
+      "archive_candidates": [
+        {
+          "id": "cdf7cee71f876e9a5f872e19227b8f79",
+          "url": "https://rutube.ru/video/cdf7cee71f876e9a5f872e19227b8f79/",
+          "title": "Чонишвили озвучивает Бивиса и Батхеда",
+          "scope": "ARCHIVE_TITLE_ONLY_NOT_CURRENT_BOOKING_OR_FULL_WORK_CREDIT"
+        },
+        {
+          "id": "4821ddce9ac0dbe57bb641bd1732defc",
+          "url": "https://rutube.ru/video/4821ddce9ac0dbe57bb641bd1732defc/",
+          "title": "Аудио-Реклама•ru|beltion-sound.wmv",
+          "scope": "ARCHIVE_TITLE_ONLY_NOT_CURRENT_BOOKING_OR_FULL_WORK_CREDIT"
+        },
+        {
+          "id": "048546af678318272ead70cabe6d01db",
+          "url": "https://rutube.ru/video/048546af678318272ead70cabe6d01db/",
+          "title": "Озвучивание компьютерных игр. Аудио-Реклама•ru - Beltion",
+          "scope": "ARCHIVE_TITLE_ONLY_NOT_CURRENT_BOOKING_OR_FULL_WORK_CREDIT"
+        },
+        {
+          "id": "2fbb6ea80d8fa7a9c701f0d162c53c62",
+          "url": "https://rutube.ru/video/2fbb6ea80d8fa7a9c701f0d162c53c62/",
+          "title": "Диктор Андрей Лысенко. Дубляж + Липсинк",
+          "scope": "ARCHIVE_TITLE_ONLY_NOT_CURRENT_BOOKING_OR_FULL_WORK_CREDIT"
+        },
+        {
+          "id": "15d1c82d61c6a76a984183f1682c2179",
+          "url": "https://rutube.ru/video/15d1c82d61c6a76a984183f1682c2179/",
+          "title": "Диктор Татаринцев дубляж липсинк",
+          "scope": "ARCHIVE_TITLE_ONLY_NOT_CURRENT_BOOKING_OR_FULL_WORK_CREDIT"
+        }
+      ]
+    },
+    {
+      "id": "SV-005",
+      "title": "Известные голоса",
+      "source_keys": [
+        "popular_menu",
+        "flags",
+        "router",
+        "popular_sql"
+      ],
+      "related_capability_ids": [
+        "CAP-021"
+      ],
+      "link_semantics": "TOPICAL_CONTEXT_NOT_STAGE_PROOF",
+      "source_scope": "Фильтр is_popular.",
+      "limit": "Каталожная популярность не является объективной общественной известностью или доступностью; проверять участие и права.",
+      "actual_unique_performer_count": null,
+      "live_cms_verified": false,
+      "booking_verified": false,
+      "rights_verified": false,
+      "atlas_gap": "EXISTING_CASTING_CONTEXT",
+      "sitemap_urls": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "SV-F01",
+      "priority": "P1",
+      "observation": "В обоих обработчиках type=8 заменяет весь status на [5]. Условие вокала 6 и другие выбранные признаки теряются. Статический дефект композиции фильтров при соответствующем запросе.",
+      "sources": [
+        "ajax",
+        "page",
+        "type_ids",
+        "flags",
+        "vocal_menu",
+        "status_sql"
+      ],
+      "runtime": "NOT_EXECUTED",
+      "proposed_fix": "Сохранить валидированные существующие статусы и добавить 5 без дубликатов; подтвердить правила пересечения и обратную совместимость в существующем инженерном контуре."
+    },
+    {
+      "id": "SV-F02",
+      "priority": "P1",
+      "observation": "Основной фильтр использует границу 14 лет включительно по дате рождения, исторический метод — меньше 18 лет. Активность исторического пути не установлена.",
+      "sources": [
+        "age_sql",
+        "legacy_age"
+      ],
+      "runtime": "NOT_EXECUTED",
+      "proposed_fix": "Установить одну семантику каталожного детского голоса; правовой возраст и возраст звучания хранить как разные сущности. Не менять границу без согласования."
+    },
+    {
+      "id": "SV-F03",
+      "priority": "P1",
+      "observation": "62+62 URL детских и характерных голосов присутствуют в закреплённой карте, отдельных маршрутов вокала и известных нет. Наличие непустого индексируемого списка не установлено.",
+      "sources": [
+        "router",
+        "popular_menu",
+        "vocal_menu"
+      ],
+      "runtime": "NOT_EXECUTED",
+      "proposed_fix": "Сверить полный CMS-экспорт, canonical, индексируемость и непустые результаты; не генерировать декартово произведение маршрутов без проверки."
+    },
+    {
+      "id": "SV-F04",
+      "priority": "P1",
+      "observation": "Число в языковом меню вычисляется COUNT(1) строк связей speaker_language, а общий список группируется по s.id. Сумма языковых счётчиков не равна числу людей при пересечении языков; возможные дубли связей отдельно проверить.",
+      "sources": [
+        "lang_count",
+        "active_sql"
+      ],
+      "runtime": "NOT_EXECUTED",
+      "proposed_fix": "Раздельные count distinct speaker_id, count distinct language_id и count distinct пар; категории пересекаются."
+    }
+  ],
+  "source_model_matrix": [
+    {
+      "id": "SV-T01",
+      "type": 8,
+      "status": [],
+      "language": "ru",
+      "expected": [
+        5
+      ],
+      "actual_status_in_source_model": [
+        5
+      ],
+      "actual_type_in_source_model": 4,
+      "result": "PASS",
+      "verification": "JS_TRANSLATION_OF_EXACT_PHP_BRANCH_NOT_PHP_OR_BROWSER_EXECUTION",
+      "expected_semantics": "Independent checked status filters intersect; validate intended UX in staging."
+    },
+    {
+      "id": "SV-T02",
+      "type": 8,
+      "status": [
+        6
+      ],
+      "language": "ru",
+      "expected": [
+        5,
+        6
+      ],
+      "actual_status_in_source_model": [
+        5
+      ],
+      "actual_type_in_source_model": 4,
+      "result": "FAIL",
+      "verification": "JS_TRANSLATION_OF_EXACT_PHP_BRANCH_NOT_PHP_OR_BROWSER_EXECUTION",
+      "expected_semantics": "Independent checked status filters intersect; validate intended UX in staging."
+    },
+    {
+      "id": "SV-T03",
+      "type": 8,
+      "status": [
+        6
+      ],
+      "language": "en",
+      "expected": [
+        5,
+        6
+      ],
+      "actual_status_in_source_model": [
+        5
+      ],
+      "actual_type_in_source_model": 3,
+      "result": "FAIL",
+      "verification": "JS_TRANSLATION_OF_EXACT_PHP_BRANCH_NOT_PHP_OR_BROWSER_EXECUTION",
+      "expected_semantics": "Independent checked status filters intersect; validate intended UX in staging."
+    },
+    {
+      "id": "SV-T04",
+      "type": 5,
+      "status": [
+        6
+      ],
+      "language": "ru",
+      "expected": [
+        6
+      ],
+      "actual_status_in_source_model": [
+        6
+      ],
+      "actual_type_in_source_model": 5,
+      "result": "PASS",
+      "verification": "JS_TRANSLATION_OF_EXACT_PHP_BRANCH_NOT_PHP_OR_BROWSER_EXECUTION",
+      "expected_semantics": "Independent checked status filters intersect; validate intended UX in staging."
+    },
+    {
+      "id": "SV-T05",
+      "type": 15,
+      "status": [
+        6
+      ],
+      "language": "ru",
+      "expected": [
+        6
+      ],
+      "actual_status_in_source_model": [
+        6
+      ],
+      "actual_type_in_source_model": 15,
+      "result": "PASS",
+      "verification": "JS_TRANSLATION_OF_EXACT_PHP_BRANCH_NOT_PHP_OR_BROWSER_EXECUTION",
+      "expected_semantics": "Independent checked status filters intersect; validate intended UX in staging."
+    },
+    {
+      "id": "SV-T06",
+      "type": 8,
+      "status": [
+        1,
+        6
+      ],
+      "language": "ru",
+      "expected": [
+        1,
+        5,
+        6
+      ],
+      "actual_status_in_source_model": [
+        5
+      ],
+      "actual_type_in_source_model": 4,
+      "result": "FAIL",
+      "verification": "JS_TRANSLATION_OF_EXACT_PHP_BRANCH_NOT_PHP_OR_BROWSER_EXECUTION",
+      "expected_semantics": "Independent checked status filters intersect; validate intended UX in staging."
+    }
+  ],
+  "required_cms_aggregate_contract": {
+    "privacy": "Aggregate counts and opaque internal keys only as needed for reconciliation; no minors' birthdates, contact details, prices, private demos or rights records in public repo.",
+    "group_by": [
+      "language_id",
+      "catalogue_type",
+      "is_character",
+      "is_vocal",
+      "is_popular"
+    ],
+    "counts": [
+      "distinct_active_public_speaker_id",
+      "distinct_language_id",
+      "distinct_speaker_language_pair",
+      "distinct_nonempty_canonical_filter_url",
+      "distinct_bookable_performer_if_authorized_and_separately_verified"
+    ],
+    "invariants": [
+      "All category counts overlap; never sum as people.",
+      "Empty result is zero only after successful query; otherwise unknown.",
+      "Source language, output language, proficiency, performance specialization, public profile and booking eligibility are separate.",
+      "Rights, current availability and parental/guardian consent where applicable remain separate controlled checks."
+    ],
+    "execution": "NOT_EXECUTED"
+  },
+  "limits": [
+    "Frozen atlas 80/37/32 remains unchanged: independent new capabilities require versioned atlas edition and updated acceptance tests.",
+    "No direct requests to origin, live PHP execution, CMS, sitemap changes or production deployment. No age or performer identity inferred from archive.",
+    "No new client cases, no counts of actual children, vocalists or parodists."
+  ]
+}

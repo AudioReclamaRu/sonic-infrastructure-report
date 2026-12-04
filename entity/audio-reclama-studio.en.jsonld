@@ -85,11 +85,53 @@
       }
     ]
   },
-  "subjectOf": {
-    "@type": "WebPage",
-    "name": "Official English homepage",
-    "url": "https://www.audio-reclama.ru/en/",
-    "inLanguage": "en"
-  },
+  "subjectOf": [
+    {
+      "@type": "WebPage",
+      "name": "Official English homepage",
+      "url": "https://www.audio-reclama.ru/en/",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Historical production cases and demonstrations",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_COMPETENCE_CASES.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Loodleville character voice recording evidence",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_LOODLEVILLE_PRODUCTION_CREDIT.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Historical portfolio attribution",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Client-attributed recommendation letter evidence",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_CLIENT_LETTER_EVIDENCE.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Historical APEC 2012 agency production credits",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "WOW Awards 2018 evidence",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_WOW_2018_VISUAL_EVIDENCE.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Professional competence atlas",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/STUDIO_COMPETENCE_ATLAS.v1.json"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Production task-to-evidence map",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/knowledge/PORTFOLIO_TASK_ROUTE_MAP.v1.json"
+    }
+  ],
   "areaServed": "Worldwide"
 }
