@@ -205,7 +205,7 @@ def validate_archived_production(doc, credits):
 
 class Resolver:
     def __init__(self, data, atlas, cases, sources, routes, inventory, loodleville, archived_production, professional_credits,
-                 dzen_triage, translation_scope, search_attention, partner, external, search_grounding, screen_doc, screen_visual, screen_media, music_snapshot, music_comparison, structure_doc, spatial_doc, register_doc, temporal_doc, recurrence_doc):
+                 dzen_triage, translation_scope, search_attention, partner, external, partner_bridge, search_grounding, screen_doc, screen_visual, screen_media, music_snapshot, music_comparison, structure_doc, spatial_doc, register_doc, temporal_doc, recurrence_doc):
         if (data.get("schema") != "studio-kb/portfolio-task-route-map/1"
                 or data.get("scope") != "knowledge_only" or data.get("policy") != POLICY
                 or data.get("sources") != {"atlas": ATLAS, "cases": CASES,
@@ -218,7 +218,7 @@ class Resolver:
         self.archived_production = validate_archived_production(archived_production, professional_credits)
         self.documentary_credits = self._validate_documentary_credits(dzen_triage, translation_scope)
         self.search_attention = search_attention
-        self.partner_credits = partner_credit.validate(partner, external)
+        self.partner_credits = partner_credit.validate(partner, external, partner_bridge)
         self.screen_records = screen.validate(screen_doc, screen_visual, screen_media, dzen_triage, cases)
         self.engineering_records = engineering.validate(atlas, cases)
         self.music_records = music.validate(music_snapshot, music_comparison, inventory)

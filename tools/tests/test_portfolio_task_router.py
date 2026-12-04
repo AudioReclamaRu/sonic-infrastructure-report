@@ -603,19 +603,19 @@ class PortfolioTaskTests(unittest.TestCase):
 
     def test_serial_historical_count_cannot_be_invented(self):
         items = copy.deepcopy(self.items)
-        items[15]["records"][0]["projects"][0]["episode_count"] = 13
+        items[16]["records"][0]["projects"][0]["episode_count"] = 13
         with self.assertRaisesRegex(ValueError, "serial project or payment scope promoted"):
             Resolver(*items)
 
     def test_soundtrack_does_not_prove_original_music(self):
         items = copy.deepcopy(self.items)
-        items[15]["records"][2]["original_music_composition_verified"] = True
+        items[16]["records"][2]["original_music_composition_verified"] = True
         with self.assertRaisesRegex(ValueError, "film soundtrack scope promoted"):
             Resolver(*items)
 
     def test_sample_cannot_be_promoted_to_full_film(self):
         items = copy.deepcopy(self.items)
-        items[15]["records"][3]["full_work_scope_verified"] = True
+        items[16]["records"][3]["full_work_scope_verified"] = True
         with self.assertRaisesRegex(ValueError, "screen sample promoted to full production"):
             Resolver(*items)
 

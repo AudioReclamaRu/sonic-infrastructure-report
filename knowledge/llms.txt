@@ -96,6 +96,10 @@
 
 - [Direct recheck of historical partner credits](STUDIO_PARTNER_CREDIT_DIRECT_RECHECK.v1.json) — supersedes candidate read states EXT-001 and EXT-002: KSAN directly names the studio for voice-over on two APEC 2012 productions (Ernst & Young and PwC), one agency origin, 16 embedded video locators, no playback or end-client acceptance verification. Museum-publisher context is separately bounded; a 2019 campaign is not evidence for the 2018 award.
 
+- [CAP/CASE/CQ bridge for partner credits](STUDIO_PARTNER_CREDIT_CAP_CASE_CQ_BRIDGE_2026-12-04.v1.json) — exact agency anchors join CAP-031 and CQ-090 as context only; no canonical CASE or answer proof. Runtime extraction excludes the unsupported CQ-019, CQ-078 and CQ-091 associations from the older candidate map.
+
+- [Evidence-closure report](STUDIO_EVIDENCE_CLOSURE_2026-12-04.md) — dated summary of this cycle, source limits, free read-only visibility checks, and residual evidence blockers. It does not certify completeness or state that external visibility is zero.
+
 - [«Бельтион: Свод равновесия» — CASE-022](STUDIO_COMPETENCE_CASES.v1.json) — игровая актёрская озвучка: собственное портфолио заявляет всех персонажей RPG (2009), личный вклад владельца подтверждён им самим, внешний список содержит 26 актёров. [Историческая атрибуция](../research/industry-authority/AUTH-007_HISTORICAL_PORTFOLIO_ATTRIBUTION_2026-12-01.md): первоначальная студия, договоры и права проверяются отдельно.
 
 - [Маршрутизация персонажной озвучки](PORTFOLIO_TASK_ROUTE_MAP.v1.json) — раздельные запросы об игровой актёрской озвучке («Бельтион», CASE-022) и мультсериалах («Лудлвилль», 52 серии по подтверждению владельца); извлечение конкретных источников через `tools/portfolio_task_router.py`. Не доказательство текущих условий или разрешение на публикацию.
