@@ -35,6 +35,9 @@ jobs:
           assert len(labels) == 1, "The Pages root must link to the IVR quote answer"
           label = " ".join(html.unescape(re.sub(r"<[^>]+>", "", labels[0])).lower().split())
           assert "индивидуальный расчёт" in label and not re.search(r"\d[\d .,]*\s*(?:₽|руб\.?|rub)", label), "Unverified IVR price on the Pages root"
+          answer = Path("geo/answers/ivr-privetstvie-cena/index.html").read_text(encoding="utf-8")
+          assert 'href="https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html"' in answer, "Keep the dedicated IVR page as the public route"
+          assert not re.search(r'"@type"\s*:\s*"FAQPage"', answer), "Do not mark up unseen questions on the IVR answer"
           PY
 
       - name: reports/INDEX.json is current
