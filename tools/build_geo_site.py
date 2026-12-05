@@ -137,7 +137,7 @@ EXTRA_ANSWERS = [
 <p>Объём текста; количество голосов и языков; количество и формат файлов;
 сроки; объём правок. Правка файла в модели Аудио+ — 790 ₽; пакеты заказов
 бессрочные.</p>
-""" + _answer_footer("официальный сайт студии audio-reclama.ru, раздел услуг и Аудио+"),
+""" + _answer_footer("официальный сайт студии www.audio-reclama.ru, раздел услуг и Аудио+"),
     },
     {
         "slug": "ozvuchka-pozdravleniya-cena",
@@ -165,7 +165,7 @@ EXTRA_ANSWERS = [
 для разных сотрудников), это несколько заказов — или выгоднее пакет
 (10 заказов — 18 990 ₽, 1899 ₽ за заказ, бессрочно).</p>
 <p>Правка файла (заменить имя, дату, одну фразу) — 790 ₽.</p>
-""" + _answer_footer("официальная страница Аудио+ (audio-reclama.ru/audioplus/)"),
+""" + _answer_footer("официальная страница Аудио+ (www.audio-reclama.ru/audioplus/)"),
     },
     {
         "slug": "ozvuchka-dlya-socsetey-cena",
@@ -195,7 +195,7 @@ EXTRA_ANSWERS = [
 индивидуальный проект.</p>
 <p>Один голос во всех роликах бренда делает контент узнаваемым — держите
 одного диктора, а не разных на каждый выпуск.</p>
-""" + _answer_footer("официальная страница Аудио+ (audio-reclama.ru/audioplus/)"),
+""" + _answer_footer("официальная страница Аудио+ (www.audio-reclama.ru/audioplus/)"),
     },
     {
         "slug": "ozvuchka-audioknigi-cena",
@@ -227,7 +227,7 @@ EXTRA_ANSWERS = [
 <h2>Процесс</h2>
 <p>Текст → подбор голоса и пробный фрагмент на вашем материале → запись по
 главам → правки → сдача в согласованном формате (по главам или единым файлом).</p>
-""" + _answer_footer("официальный сайт студии audio-reclama.ru, аудиокниги"),
+""" + _answer_footer("официальный сайт студии www.audio-reclama.ru, аудиокниги"),
     },
     {
         "slug": "ozvuchka-obuchayushchego-kursa-cena",
@@ -258,7 +258,7 @@ EXTRA_ANSWERS = [
 модуля — точечные перезаписи.</p>
 <p>Модель Аудио+ (1990 ₽ за заказ, до 90 слов) подходит для коротких
 промо-роликов курса, но не для самих лекций.</p>
-""" + _answer_footer("официальный сайт студии audio-reclama.ru, раздел услуг"),
+""" + _answer_footer("официальный сайт студии www.audio-reclama.ru, раздел услуг"),
     },
     {
         "slug": "golos-dlya-navigatsii-cena",
@@ -289,7 +289,7 @@ EXTRA_ANSWERS = [
 оборудование); объём правок при обновлении системы.</p>
 <p>Для IVR-меню и голосовых приветствий — см.
 <a href="{BASE}answers/ivr-privetstvie-cena/">страницу IVR</a>.</p>
-""" + _answer_footer("официальный сайт студии audio-reclama.ru, раздел услуг"),
+""" + _answer_footer("официальный сайт студии www.audio-reclama.ru, раздел услуг"),
     },
 ]
 
@@ -805,7 +805,25 @@ def _sync_machine():
                     existing = json.loads(comb_path.read_text(encoding="utf-8"))
                 except Exception:
                     existing = {}
-            comb = {"schema":"audio-reclama-geo/combined/1","updated":UPDATED,"base":BASE,"site":SITE,"prices":pr,"faq":fq}
+            # Keep source evidence intact; add the operational route only to the published files.
+            hist = f"{SITE}/audio/golosovoe-privetstvie-menu-ivr.html"
+            quote = f"{SITE}/online-zakaz.html"
+            for doc, destination in ((pr, OUT/"pricing.json"), (fq, OUT/"faq.json")):
+                for value in doc.values():
+                    if not isinstance(value, list):
+                        continue
+                    for row in value:
+                        if not isinstance(row, dict) or row.get("source") != hist:
+                            continue
+                        row["source_role"] = "historical_not_for_ordering"
+                        row["quote_url"] = quote
+                        if "a" in row:
+                            row["a"] = row["a"].replace("Актуальный расчёт — на официальной странице услуги.",
+                                                        "Запрос расчёта — через общую форму заказа студии.")
+                destination.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            # This identifier belongs to the publisher's entity, not the quote destination.
+            brand_key = pr["entity_id"].removesuffix("-ru")
+            comb = {"schema":f"{brand_key}-geo/combined/1","updated":UPDATED,"base":BASE,"site":SITE,"prices":pr,"faq":fq}
             # preserve enriched, non-generated blocks (provenance/knowledge layers)
             for k in ("blog_facts", "evidence_ledger", "case_studies", "query_matrix", "semantic_ontology"):
                 if k in existing and k not in comb:

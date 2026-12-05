@@ -72,8 +72,6 @@
         "unit": "расчёт",
         "scope": "Стоимость рассчитывается индивидуально (объём, структура меню, языки, условия).",
         "source": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
-        "source_role": "historical_not_for_ordering",
-        "quote_url": "https://www.audio-reclama.ru/online-zakaz.html",
         "observed_at": "2026-11-06",
         "status": "verify"
       }
@@ -96,10 +94,8 @@
       {
         "id": "F2",
         "q": "Сколько стоит голосовое приветствие/меню IVR?",
-        "a": "Стоимость рассчитывается индивидуально (зависит от объёма, структуры меню, языков и условий). Запрос расчёта — через общую форму заказа студии.",
+        "a": "Стоимость рассчитывается индивидуально (зависит от объёма, структуры меню, языков и условий). Актуальный расчёт — на официальной странице услуги.",
         "source": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
-        "source_role": "historical_not_for_ordering",
-        "quote_url": "https://www.audio-reclama.ru/online-zakaz.html",
         "observed_at": "2026-11-06",
         "status": "verify_individual"
       },
