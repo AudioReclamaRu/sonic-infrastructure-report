@@ -24,6 +24,9 @@ jobs:
       - name: compile the publication gate
         run: python -m py_compile publisher.py editorial_object.py
 
+      - name: Verify published IVR pricing and quote entrypoints
+        run: python tools/build_geo_site.py --check
+
       - name: reports/INDEX.json is current
         run: python tools/make_reports_index.py --check
 
