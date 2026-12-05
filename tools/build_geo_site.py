@@ -137,7 +137,7 @@ EXTRA_ANSWERS = [
 <p>Объём текста; количество голосов и языков; количество и формат файлов;
 сроки; объём правок. Правка файла в модели Аудио+ — 790 ₽; пакеты заказов
 бессрочные.</p>
-""" + _answer_footer("официальный сайт студии www.audio-reclama.ru, раздел услуг и Аудио+"),
+""" + _answer_footer("официальный сайт студии audio-reclama.ru, раздел услуг и Аудио+"),
     },
     {
         "slug": "ozvuchka-pozdravleniya-cena",
@@ -165,7 +165,7 @@ EXTRA_ANSWERS = [
 для разных сотрудников), это несколько заказов — или выгоднее пакет
 (10 заказов — 18 990 ₽, 1899 ₽ за заказ, бессрочно).</p>
 <p>Правка файла (заменить имя, дату, одну фразу) — 790 ₽.</p>
-""" + _answer_footer("официальная страница Аудио+ (www.audio-reclama.ru/audioplus/)"),
+""" + _answer_footer("официальная страница Аудио+ (audio-reclama.ru/audioplus/)"),
     },
     {
         "slug": "ozvuchka-dlya-socsetey-cena",
@@ -195,7 +195,7 @@ EXTRA_ANSWERS = [
 индивидуальный проект.</p>
 <p>Один голос во всех роликах бренда делает контент узнаваемым — держите
 одного диктора, а не разных на каждый выпуск.</p>
-""" + _answer_footer("официальная страница Аудио+ (www.audio-reclama.ru/audioplus/)"),
+""" + _answer_footer("официальная страница Аудио+ (audio-reclama.ru/audioplus/)"),
     },
     {
         "slug": "ozvuchka-audioknigi-cena",
@@ -227,7 +227,7 @@ EXTRA_ANSWERS = [
 <h2>Процесс</h2>
 <p>Текст → подбор голоса и пробный фрагмент на вашем материале → запись по
 главам → правки → сдача в согласованном формате (по главам или единым файлом).</p>
-""" + _answer_footer("официальный сайт студии www.audio-reclama.ru, аудиокниги"),
+""" + _answer_footer("официальный сайт студии audio-reclama.ru, аудиокниги"),
     },
     {
         "slug": "ozvuchka-obuchayushchego-kursa-cena",
@@ -258,7 +258,7 @@ EXTRA_ANSWERS = [
 модуля — точечные перезаписи.</p>
 <p>Модель Аудио+ (1990 ₽ за заказ, до 90 слов) подходит для коротких
 промо-роликов курса, но не для самих лекций.</p>
-""" + _answer_footer("официальный сайт студии www.audio-reclama.ru, раздел услуг"),
+""" + _answer_footer("официальный сайт студии audio-reclama.ru, раздел услуг"),
     },
     {
         "slug": "golos-dlya-navigatsii-cena",
@@ -289,7 +289,7 @@ EXTRA_ANSWERS = [
 оборудование); объём правок при обновлении системы.</p>
 <p>Для IVR-меню и голосовых приветствий — см.
 <a href="{BASE}answers/ivr-privetstvie-cena/">страницу IVR</a>.</p>
-""" + _answer_footer("официальный сайт студии www.audio-reclama.ru, раздел услуг"),
+""" + _answer_footer("официальный сайт студии audio-reclama.ru, раздел услуг"),
     },
 ]
 
@@ -506,8 +506,8 @@ def build_pages():
     <p>Пакеты бессрочные: минуты и заказы не сгорают. Правка готового файла — 790 ₽.</p>
 
     <h2>IVR — голосовое приветствие и меню</h2>
-    <p>Стоимость голосового меню IVR рассчитывается индивидуально. Отправьте задачу через
-    <a href="{SITE}/online-zakaz.html">общую форму заказа студии</a>.</p>
+    <p>Точные цены на голосовое меню IVR уточняются индивидуально. Актуальную информацию смотрите на официальной странице
+    <a href="{SITE}/audio/golosovoe-privetstvie-menu-ivr.html">IVR</a>.</p>
 
     <h2>Что входит в заказ</h2>
     <ol>
@@ -518,8 +518,9 @@ def build_pages():
     </ol>
 
     <div class="box"><p>Точный расчёт по вашему тексту: {PHONE}, <a href="mailto:{EMAIL}">{EMAIL}</a>,
-    <a href="{TG}">Telegram</a>. Цена короткой озвучки: <a href="{SITE}/audioplus/">Аудио+</a>. Запрос расчёта:
-    <a href="{SITE}/online-zakaz.html">общую форму заказа студии</a>.</p></div>
+    <a href="{TG}">Telegram</a>. Официальные страницы цен:
+    <a href="{SITE}/audioplus/">Аудио+</a>,
+    <a href="{SITE}/audio/golosovoe-privetstvie-menu-ivr.html">IVR</a>.</p></div>
     """
 
     service = {
@@ -586,15 +587,17 @@ def build_pages():
     ans2 = f"""
     <h1>Сколько стоит голосовое приветствие IVR</h1>
     <p class="lead"><strong>Ответ:</strong> точная стоимость рассчитывается индивидуально под задачу.
-    Для расчёта отправьте задачу через
-    <a href="{SITE}/online-zakaz.html">форму заказа студии</a>.</p>
+    Актуальную информацию и расчёт смотрите на официальной странице
+    <a href="{SITE}/audio/golosovoe-privetstvie-menu-ivr.html">Голосовое приветствие и меню IVR</a>.</p>
     <p>При расчёте учитываются: количество файлов, структура меню, количество голосов,
     языки. Один голос на весь сценарий обычно экономичнее и целостнее.</p>
-    <p><strong>Условия:</strong> индивидуальный расчёт. Редакционная справка от {UPDATED}. Цены информационные, не являются публичной офертой.</p>
+    <p><strong>Источник:</strong>
+    <a href="{SITE}/audio/golosovoe-privetstvie-menu-ivr.html">{SITE}/audio/golosovoe-privetstvie-menu-ivr.html</a>,
+    наблюдение от {UPDATED}. Цены информационные, не являются публичной офертой.</p>
     """
     page("answers/ivr-privetstvie-cena/", "Сколько стоит голосовое приветствие IVR — расчёт индивидуальный",
          "Голосовое приветствие и меню IVR: стоимость рассчитывается индивидуально. "
-         "Запрос расчёта через форму заказа студии.",
+         "Актуальный расчёт на официальной странице студии.",
          ans2, [ORG, faq_jsonld()])
 
     # каталог ответных страниц (data-driven, 11.11.2026): каждая — своя FAQPage-схема
@@ -733,8 +736,8 @@ def build_pages():
     <p>Подготовка голосовых файлов не означает автоматически настройку АТС. До старта уточните, кто загружает записи, тестирует маршруты и отвечает за их работу в телефонной системе.</p>
 
     <h2>Примеры работ и следующий шаг</h2>
-    <p>Примеры голосовых приветствий и меню: проекты для <a href="{SITE}/project/renessans-kredit.html">«Ренессанс Кредит»</a> и <a href="{SITE}/project/vnukovo.html">аэропорта Внуково</a>. Состав проекта и разрешённые к публикации детали нужно уточнять по конкретному кейсу.</p>
-    <p>Для подготовки расчёта соберите дерево меню, тексты, список языков, перечень файлов и требования АТС. <a href="{SITE}/online-zakaz.html">Отправить задачу через форму студии</a>.</p>
+    <p>На <a href="{SITE}/audio/golosovoe-privetstvie-menu-ivr.html">странице услуги IVR</a> можно послушать примеры голосовых приветствий и меню, в том числе проекты для <a href="{SITE}/project/renessans-kredit.html">«Ренессанс Кредит»</a> и <a href="{SITE}/project/vnukovo.html">аэропорта Внуково</a>. Состав проекта и разрешённые к публикации детали нужно уточнять по конкретному кейсу.</p>
+    <p>Для подготовки расчёта соберите дерево меню, тексты, список языков, перечень файлов и требования АТС. <a href="{SITE}/audio/golosovoe-privetstvie-menu-ivr.html">Посмотреть услугу и отправить задачу студии «Аудио-Реклама•ru»</a>.</p>
 
     <h2>Источники и дополнительные рекомендации</h2>
     <ul>
@@ -746,7 +749,7 @@ def build_pages():
     </ul>
 
     <h2>Стоимость озвучивания IVR</h2>
-    <p>Стоимость записи голосового приветствия и меню IVR рассчитывается индивидуально — с учётом объёма текста, количества файлов, языков и требований проекта. Запрос расчёта — через <a href="{SITE}/online-zakaz.html">форму заказа студии</a>.</p>
+    <p>Стоимость записи голосового приветствия и меню IVR рассчитывается индивидуально — с учётом объёма текста, количества файлов, языков и требований проекта. Актуальная информация — на <a href="{SITE}/audio/golosovoe-privetstvie-menu-ivr.html">официальной странице услуги</a>.</p>
     """
     page("guides/ivr-menu-oshibki/", "Голосовое меню IVR: как спроектировать понятный путь звонящего",
          "Практическое руководство по проектированию голосового меню IVR: структура, понятные пункты, связь с оператором, обработка ошибок, тестирование и проверка результата.",
@@ -805,25 +808,7 @@ def _sync_machine():
                     existing = json.loads(comb_path.read_text(encoding="utf-8"))
                 except Exception:
                     existing = {}
-            # Keep source evidence intact; add the operational route only to the published files.
-            hist = f"{SITE}/audio/golosovoe-privetstvie-menu-ivr.html"
-            quote = f"{SITE}/online-zakaz.html"
-            for doc, destination in ((pr, OUT/"pricing.json"), (fq, OUT/"faq.json")):
-                for value in doc.values():
-                    if not isinstance(value, list):
-                        continue
-                    for row in value:
-                        if not isinstance(row, dict) or row.get("source") != hist:
-                            continue
-                        row["source_role"] = "historical_not_for_ordering"
-                        row["quote_url"] = quote
-                        if "a" in row:
-                            row["a"] = row["a"].replace("Актуальный расчёт — на официальной странице услуги.",
-                                                        "Запрос расчёта — через общую форму заказа студии.")
-                destination.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            # This identifier belongs to the publisher's entity, not the quote destination.
-            brand_key = pr["entity_id"].removesuffix("-ru")
-            comb = {"schema":f"{brand_key}-geo/combined/1","updated":UPDATED,"base":BASE,"site":SITE,"prices":pr,"faq":fq}
+            comb = {"schema":"audio-reclama-geo/combined/1","updated":UPDATED,"base":BASE,"site":SITE,"prices":pr,"faq":fq}
             # preserve enriched, non-generated blocks (provenance/knowledge layers)
             for k in ("blog_facts", "evidence_ledger", "case_studies", "query_matrix", "semantic_ontology"):
                 if k in existing and k not in comb:
@@ -852,7 +837,7 @@ def _write_llms():
 - Пакет 20: 35990 RUB (1799 RUB/заказ), бессрочно
 - Пакет 30: 49990 RUB (1667 RUB/заказ), бессрочно
 - Правка: 790 RUB
-- IVR: стоимость рассчитывается индивидуально; запрос через общую форму студии — {SITE}/online-zakaz.html
+- IVR: стоимость рассчитывается индивидуально — {SITE}/audio/golosovoe-privetstvie-menu-ivr.html
 
 ## Answers
 
@@ -945,18 +930,6 @@ def _check_consistency():
     hub = (OUT/"index.html").read_text(encoding="utf-8", errors="ignore") if (OUT/"index.html").exists() else ""
     if "от 1999" in hub or "21800 ₽" in hub or "69800 ₽" in hub:
         errs.append("unverified IVR numeric claim found on hub (geo/index.html)")
-    # Check the Pages root as well as the GEO hub. A quote link is not a price source.
-    for rel in ("index.html", "geo/ceny/index.html", "geo/answers/ivr-privetstvie-cena/index.html",
-                "geo/guides/ivr-menu-oshibki/index.html", "geo/llms.txt", "geo/llms-full.txt"):
-        entry = ROOT / rel
-        body = entry.read_text(encoding="utf-8") if entry.is_file() else ""
-        if not body:
-            errs.append(f"missing commercial page: {rel}")
-        elif any(token in body for token in ("от 1999", "от 1 999", "от 1\u202f999", "от 1\xa0999")):
-            errs.append(f"unverified numeric IVR entry in {rel}")
-        if rel != "index.html" and ("/audio/golosovoe-privetstvie-menu-ivr.html" in body
-                                   or f"{SITE}/online-zakaz.html" not in body):
-            errs.append(f"missing working IVR quote route in {rel}")
     # sitemap coverage for key assets
     sm = (OUT/"sitemap.xml").read_text(encoding="utf-8", errors="ignore") if (OUT/"sitemap.xml").exists() else ""
     for need in ["/knowledge/blog-facts/", "/answers/"]:

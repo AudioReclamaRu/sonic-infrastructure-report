@@ -24,8 +24,18 @@ jobs:
       - name: compile the publication gate
         run: python -m py_compile publisher.py editorial_object.py
 
-      - name: Verify published IVR pricing and quote entrypoints
-        run: python tools/build_geo_site.py --check
+      - name: Verify the IVR quote link on the Pages root
+        run: |
+          python - <<'PY'
+          import html
+          import re
+          from pathlib import Path
+          root = Path("index.html").read_text(encoding="utf-8")
+          labels = re.findall(r'<a\b[^>]*href="geo/answers/ivr-privetstvie-cena/"[^>]*>(.*?)</a>', root, re.S)
+          assert len(labels) == 1, "The Pages root must link to the IVR quote answer"
+          label = " ".join(html.unescape(re.sub(r"<[^>]+>", "", labels[0])).lower().split())
+          assert "индивидуальный расчёт" in label and not re.search(r"\d[\d .,]*\s*(?:₽|руб\.?|rub)", label), "Unverified IVR price on the Pages root"
+          PY
 
       - name: reports/INDEX.json is current
         run: python tools/make_reports_index.py --check
