@@ -20,6 +20,9 @@ on:
       - 'llms.txt'
       - 'llms-full.txt'
       - 'tools/build_geo_site.py'
+      - 'tools/check_geo_publication.py'
+      - 'tools/tests/test_geo_publication.py'
+      - '.github/workflows/pages.yml'
   workflow_dispatch:
 
 permissions:
@@ -62,6 +65,11 @@ jobs:
           test -f _site/geo/knowledge/semantic-ontology/index.html
           python -c "import json,pathlib,re; d=json.loads(pathlib.Path('_site/geo/knowledge/semantic-ontology.json').read_text(encoding='utf-8')); assert d['schema'].endswith('/semantic-ontology/1'); h=pathlib.Path('_site/geo/knowledge/semantic-ontology/index.html').read_text(encoding='utf-8'); assert re.search(r'<script type=\"application/ld\\+json\">', h)"
           touch _site/.nojekyll
+
+      - name: verify GEO publication paths and evidence
+        run: |
+          python -m unittest tools.tests.test_geo_publication -v
+          python tools/check_geo_publication.py _site
 
       - uses: actions/upload-pages-artifact@v3
         with:
