@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор ориентировочной стоимости озвучки · Аудио-Реклама.ru</title>
+<meta name="description" content="Ориентировочные диапазоны стоимости озвучки по наблюдаемым прайсам каталога дикторов. Не оферта.">
+<style>body{font:16px/1.5 system-ui,sans-serif;background:#f4f3ed;color:#17221e;margin:0}main{max-width:640px;margin:auto;padding:28px 18px}select,input,button{font:inherit}button{background:#154c3d;color:#fff;border:0;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer}#out{margin-top:14px;font-weight:650;min-height:3em}.hint{color:#40554c;font-size:.9em}</style>
+<script src="prices-calculator.js" defer></script></head>
+<body><main>
+<h1>Ориентировочная стоимость озвучки</h1>
+<p>Диапазоны — из наблюдаемых личных прайсов 393 дикторов каталога (2026-12-07). Это <strong>не оферта</strong>: точная стоимость — после выбора голоса, текста и согласования ТЗ.</p>
+<p><label>Тип работы<br><select id="svc">
+<option value="audio_spot">Рекламный аудиоролик (15–45 сек)</option>
+<option value="ivr">Голосовое приветствие / IVR</option>
+<option value="video_voiceover">Озвучка видео</option>
+<option value="a4_page">Запись текста (стр. А4)</option>
+<option value="vocal">Вокал</option>
+<option value="processing">Обработка записи</option>
+</select></label></p>
+<p><label><input type="checkbox" id="fed"> Федеральный диктор</label></p>
+<p><button type="button" id="calc-go">Показать диапазон</button></p>
+<p id="out"></p>
+<p class="hint">Источник данных: наблюдаемые прайсы каталога (prices.json). Права, территории и срочность обсуждаются отдельно и влияют на итоговую смету.</p>
+<p><a href="./">← Аудиолаборатория</a> · <a href="braun/">Пример маршрута: Braun CoolTec</a></p>
+</main></body></html>
