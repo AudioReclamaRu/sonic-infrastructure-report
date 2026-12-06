@@ -1,76 +1,159 @@
 {
-  "updated": "2026-11-06",
-  "policy": "Only public/verifiable facts. No invented KPIs, results, efficiency metrics, or testimonials. Separate historical/intermediate milestones from confirmed outcomes. Status public_reference_observed = named on public site; details require confirmation/permission.",
+  "updated": "2026-12-06",
+  "policy": "Public, attributed facts only. Separate studio reporting, customer-authored evidence, organizer records and editorial coverage. public_reference_observed is not independent confirmation of every project detail. No invented outcomes or licence terms.",
   "cases": [
+    {
+      "id": "CS-GLOBUS-WOW-RADIO",
+      "client": "Глобус Групп",
+      "project_url": "https://www.audio-reclama.ru/blog/luchshaya-radioreklama-2018-goda-po-versii-wow-awards.html",
+      "source_observed": "https://wowfest.ru/archive/2018/",
+      "public_summary_observed": "«Квартиры от Глобус Групп»: золото WOW Awards 2018, категория «Радиореклама».",
+      "blog_milestone_ref": "",
+      "status": "public_reference_observed",
+      "verified_facts": "Архив организатора указывает «Золото» и называет «Глобус Групп | Аудио-Реклама.ru».",
+      "needs_confirmation": "В статье студии встречается «гран-при»; в этой справке используется формулировка организатора. Не доказательство охвата, продаж или полного распределения авторских ролей.",
+      "evidence_urls": [
+        "https://wowfest.ru/archive/2018/",
+        "https://www.audio-reclama.ru/blog/luchshaya-radioreklama-2018-goda-po-versii-wow-awards.html"
+      ],
+      "provenance": [
+        {
+          "url": "https://wowfest.ru/archive/2018/",
+          "origin": "award_organizer",
+          "supports": "Золото, название ролика и совместное указание заказчика и студии.",
+          "limit": "Не подтверждает коммерческие результаты или все авторские роли."
+        },
+        {
+          "url": "https://www.audio-reclama.ru/blog/luchshaya-radioreklama-2018-goda-po-versii-wow-awards.html",
+          "origin": "studio_report",
+          "supports": "Описание производства от студии.",
+          "limit": "Формулировка «гран-при» расходится с «Золото» в архиве организатора."
+        }
+      ]
+    },
     {
       "id": "CS-VNUKOVO",
       "client": "Международный аэропорт Внуково",
       "project_url": "https://www.audio-reclama.ru/project/vnukovo.html",
-      "source_observed": "https://www.audio-reclama.ru/ (project card, observed 2026-11-06)",
+      "source_observed": "https://www.audio-reclama.ru/project/vnukovo.html",
       "public_summary_observed": "Информационные объявления для аэропорта на 11 языках (формулировка карточки на главной).",
       "blog_milestone_ref": "BF-VNUKOVO-001",
       "status": "public_reference_observed",
-      "verified_facts": "Только публично наблюдаемая формулировка карточки; BF-VNUKOVO-001 — blog_milestone (этап, не канонический итог).",
-      "needs_confirmation": "Точная роль студии, итоговые объёмы/языки/файлы по этапам, даты, разрешённые аудиопримеры, права, KPI/результаты (не выдумывать).",
+      "verified_facts": "По данным студии: 11 языков, более 7 000 треков, кастинг и подготовка оповещений. Письмо аэропорта от 24.01.2020 подтверждает многолетнюю работу с «Лама Медиа» над оповещениями.",
+      "needs_confirmation": "Объём и состав производства опубликованы студией. Письмо не подтверждает цифры, конкретные языки или условия передачи прав.",
       "evidence_urls": [
         "https://www.audio-reclama.ru/project/vnukovo.html",
+        "https://www.audio-reclama.ru/themes/classic/img/recommendation/vnukovo-500.jpg",
         "https://www.audio-reclama.ru/blog/devyat-yazikov-dlya-vnukovo.html"
+      ],
+      "provenance": [
+        {
+          "url": "https://www.audio-reclama.ru/project/vnukovo.html",
+          "origin": "studio_report",
+          "supports": "По данным студии: 11 языков, более 7 000 треков, кастинг и подготовка оповещений.",
+          "limit": "Объём и состав производства опубликованы студией."
+        },
+        {
+          "url": "https://www.audio-reclama.ru/themes/classic/img/recommendation/vnukovo-500.jpg",
+          "origin": "client_letter_hosted_by_studio",
+          "supports": "Письмо аэропорта от 24.01.2020 подтверждает многолетнюю работу с «Лама Медиа» над оповещениями.",
+          "limit": "Письмо не подтверждает цифры, конкретные языки или условия передачи прав."
+        }
       ]
     },
     {
       "id": "CS-ABBYY",
       "client": "ABBYY",
       "project_url": "https://www.audio-reclama.ru/project/abbyy.html",
-      "source_observed": "https://www.audio-reclama.ru/ (project card, observed 2026-11-06)",
+      "source_observed": "https://www.audio-reclama.ru/project/abbyy.html",
       "public_summary_observed": "Голосовое меню для IT компании ABBYY на 4 языках (формулировка карточки).",
       "blog_milestone_ref": "",
       "status": "public_reference_observed",
-      "verified_facts": "Публичная формулировка карточки проекта на главной/странице проекта — требует сверки деталей.",
-      "needs_confirmation": "Объём работ, роль, языки/версии, даты, разрешения на публикацию деталей, метрики (не выдумывать).",
+      "verified_facts": "По данным студии: перевод, кастинг, четыре языка и 214 файлов телефонного меню для московского офиса ABBYY.",
+      "needs_confirmation": "Не отзыв заказчика и не независимая проверка объёма.",
       "evidence_urls": [
         "https://www.audio-reclama.ru/project/abbyy.html"
+      ],
+      "provenance": [
+        {
+          "url": "https://www.audio-reclama.ru/project/abbyy.html",
+          "origin": "studio_report",
+          "supports": "По данным студии: перевод, кастинг, четыре языка и 214 файлов телефонного меню для московского офиса ABBYY.",
+          "limit": "Не отзыв заказчика и не независимая проверка объёма."
+        }
       ]
     },
     {
       "id": "CS-RZD",
       "client": "РЖД",
-      "project_url": "https://www.audio-reclama.ru/ (project reference)",
-      "source_observed": "https://www.audio-reclama.ru/ (observed 2026-11-06)",
+      "project_url": "https://www.audio-reclama.ru/project/rzhd.html",
+      "source_observed": "https://www.audio-reclama.ru/project/rzhd.html",
       "public_summary_observed": "Оповещения в скоростных поездах «Стриж» и «Сапсан» (формулировка карточки).",
       "blog_milestone_ref": "",
       "status": "public_reference_observed",
-      "verified_facts": "Публичная формулировка карточки; детали не подтверждены в этом проходе.",
-      "needs_confirmation": "Роль студии, состав работ, языки, даты, доказательства, разрешения.",
+      "verified_facts": "По данным студии: русские и английские оповещения для «Стрижа» и «Сапсана», кастинг и запись.",
+      "needs_confirmation": "Условия передачи прав не опубликованы.",
       "evidence_urls": [
-        "https://www.audio-reclama.ru/"
+        "https://www.audio-reclama.ru/project/rzhd.html"
+      ],
+      "provenance": [
+        {
+          "url": "https://www.audio-reclama.ru/project/rzhd.html",
+          "origin": "studio_report",
+          "supports": "По данным студии: русские и английские оповещения для «Стрижа» и «Сапсана», кастинг и запись.",
+          "limit": "Условия передачи прав не опубликованы."
+        }
       ]
     },
     {
       "id": "CS-MICROSOFT-HOLOLENS",
       "client": "Microsoft",
       "project_url": "https://www.audio-reclama.ru/project/microsoft.html",
-      "source_observed": "https://www.audio-reclama.ru/ (observed 2026-11-06)",
+      "source_observed": "https://www.audio-reclama.ru/project/microsoft.html",
       "public_summary_observed": "Озвучивание презентационного видео Microsoft HoloLens (формулировка карточки).",
       "blog_milestone_ref": "",
       "status": "public_reference_observed",
-      "verified_facts": "Публичная формулировка карточки; детали не подтверждены.",
-      "needs_confirmation": "Роль, объём, версии/языки, даты, права на использование названия/примера.",
+      "verified_facts": "По данным студии: озвучка презентации HoloLens для российского рынка, кастинг и сведение с видео.",
+      "needs_confirmation": "Источник не устанавливает, что студия переводила исходник.",
       "evidence_urls": [
         "https://www.audio-reclama.ru/project/microsoft.html"
+      ],
+      "provenance": [
+        {
+          "url": "https://www.audio-reclama.ru/project/microsoft.html",
+          "origin": "studio_report",
+          "supports": "По данным студии: озвучка презентации HoloLens для российского рынка, кастинг и сведение с видео.",
+          "limit": "Источник не устанавливает, что студия переводила исходник."
+        }
       ]
     },
     {
       "id": "CS-BRAUN",
       "client": "Braun",
       "project_url": "https://www.audio-reclama.ru/project/braun.html",
-      "source_observed": "https://www.audio-reclama.ru/ (observed 2026-11-06)",
+      "source_observed": "https://www.audio-reclama.ru/project/braun.html",
       "public_summary_observed": "Перевод и озвучка видеорекламы на Восточную Европу и Северную Африку (формулировка карточки).",
       "blog_milestone_ref": "",
       "status": "public_reference_observed",
-      "verified_facts": "Публичная формулировка карточки; детали не подтверждены.",
-      "needs_confirmation": "Конкретные рынки/языки/объёмы, роль, даты, доказательства, разрешения.",
+      "verified_facts": "По данным студии: шесть языковых версий, включая амхарскую, редактура, языковой контроль, кастинг и сведение. Biz360 описывает локализацию Braun для Восточной Европы по интервью со студией.",
+      "needs_confirmation": "Не опубликованы условия лицензии. Не свидетельство Braun и не подтверждение шести языков.",
       "evidence_urls": [
-        "https://www.audio-reclama.ru/project/braun.html"
+        "https://www.audio-reclama.ru/project/braun.html",
+        "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/"
+      ],
+      "provenance": [
+        {
+          "url": "https://www.audio-reclama.ru/project/braun.html",
+          "origin": "studio_report",
+          "supports": "По данным студии: шесть языковых версий, включая амхарскую, редактура, языковой контроль, кастинг и сведение.",
+          "limit": "Не опубликованы условия лицензии."
+        },
+        {
+          "url": "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/",
+          "origin": "external_editorial_studio_interview",
+          "supports": "Biz360 описывает локализацию Braun для Восточной Европы по интервью со студией.",
+          "limit": "Не свидетельство Braun и не подтверждение шести языков."
+        }
       ]
     },
     {
