@@ -1,0 +1,1144 @@
+{
+  "schema": "studio-proof-of-choice/1",
+  "date": "2026-12-06",
+  "scope": "Reference to all atlas competencies, not an expansion of commercial claims or evidence",
+  "atlas": "knowledge/STUDIO_COMPETENCE_ATLAS.v1.json",
+  "atlas_git_blob": "a2d00aaabf8f9f1f0ba329ca2b19cc3dddca1b18",
+  "exclusions_preserved": [
+    "EX-001",
+    "EX-002",
+    "EX-003",
+    "EX-004",
+    "EX-005",
+    "EX-006",
+    "EX-007",
+    "EX-008",
+    "EX-009",
+    "EX-010",
+    "EX-011",
+    "EX-012",
+    "EX-013",
+    "EX-014",
+    "EX-015"
+  ],
+  "claim_state_rules": {
+    "SERVICE_LISTED": "May describe only what the current service page explicitly offers.",
+    "SERVICE_AND_CASE": "Keep current terms separate from historical demonstration.",
+    "CASE_DOCUMENTED": "Historical attribution only unless active service independently verified.",
+    "PORTFOLIO_EXAMPLE": "Demonstrates stated example, not repeatable current delivery.",
+    "PROCESS_PUBLISHED": "Method research, no delivery promise.",
+    "OWNER_ATTESTED_AND_PUBLIC_DEMOS": "Preserve attribution and replay/publication rights limits.",
+    "EDITORIAL_RESEARCH_ONLY": "No sale or scientific result asserted."
+  },
+  "families": [
+    {
+      "id": "WRITING",
+      "criterion": "Длительность и смысл на целевом канале",
+      "test": "Один текст прогнать в двух темпах: укладывается ли согласованная версия по времени без потери обязательного призыва, маркировки и произношения?",
+      "negative": "Версия укладывается по времени, но теряет адрес, ограничение или призыв.",
+      "evidence_status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "id": "TRANSLATION",
+      "criterion": "Эквивалентность смысла и локали",
+      "test": "Заморозить исходник, утверждённые термины и локаль; независимый редактор отмечает пропуск, число, единицу и запись имени.",
+      "negative": "Текст беглый, но одна цифра или региональная форма изменяет смысл.",
+      "evidence_status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "id": "VOICE",
+      "criterion": "Соответствие голоса роли и тексту",
+      "test": "Одинаковая реплика для слепого сравнения; отдельно проверить произношение сложного фрагмента и ясность.",
+      "negative": "Эффектное демо выигрывает по тембру, но читает имя или число неправильно.",
+      "evidence_status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "id": "AUDIO_PRODUCTION",
+      "criterion": "Мастер соответствует приёмке, не только приятному звучанию",
+      "test": "Сопоставить тот же материал с требованиями согласованного получателя: формат, канал, метрика уровня, смысл и дубль. Проверять отдельно.",
+      "negative": "Один и тот же WAV проходит один профиль, но не другой; высокое качество звука не доказывает разрешение на использование.",
+      "evidence_status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "id": "TELEPHONY",
+      "criterion": "Профиль файла, затем реальный вызов",
+      "test": "В двух файлах один тон; сверить кодеки с документацией 3CX и Eltex; отдельно загрузить и сделать тестовый звонок при доступности тестовой АТС.",
+      "negative": "Одинаковый тон/расширение проходит один профиль и не проходит другой; корректный WAV может лежать не в той ветке.",
+      "evidence_status": "OFFLINE_FORMAT_DISCRIMINATION_VERIFIED_ONLY"
+    },
+    {
+      "id": "LONGFORM",
+      "criterion": "Непрерывность голоса, порядка и персонажей",
+      "test": "Сверить выборочные главы, порядок файлов, навигацию и произношение по согласованному словарю; независимо проверить фрагмент на стыке.",
+      "negative": "Удачный трейлер скрывает переставленную главу или смену голоса персонажа.",
+      "evidence_status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "id": "MUSIC",
+      "criterion": "Задача, права и сохранность идентичности",
+      "test": "Для конкретного назначения сопоставить адаптации и документ, который подтверждает именно нужный набор прав; не выдавать аудиоанализ за проверку лицензии.",
+      "negative": "Музыкально подходящий фрагмент не разрешено использовать в нужном канале или регионе.",
+      "evidence_status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "id": "VIDEO",
+      "criterion": "Синхронизация, полнота исходников и версии",
+      "test": "Проверить два коротких фрагмента: время входа голоса/субтитров, читаемость, версию титров и экспорт; согласовать границы задачи.",
+      "negative": "Видеоряд выглядит хорошо, но реплика приходит за пределами кадра либо экспортирован старый текст.",
+      "evidence_status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "id": "INDUSTRIES",
+      "criterion": "Часть, которую поставщик реально выполняет",
+      "test": "Различить заказчика, конечное назначение, стадию работ, формат выдачи и документированную ответственность специалиста.",
+      "negative": "Проект из нужной отрасли найден, но поставщик выполнял только запись, а не интеграцию.",
+      "evidence_status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "id": "OPERATIONS",
+      "criterion": "След согласования и принятия точной версии",
+      "test": "Провести обезличенный бриф, назначение роли, утверждение текста, выпуск файлов и квитанцию приёмки; проверить соответствие версии.",
+      "negative": "Есть письмо об отправке, но нет доказательства приёмки конкретного мастера; прежний кейс не даёт прав на новую публикацию.",
+      "evidence_status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "id": "KNOWLEDGE",
+      "criterion": "Воспроизводимость из открытой опоры",
+      "test": "Независимый читатель повторяет процедуру по открытому примеру и получает тот же вывод; отрицательный контроль оставляется видимым.",
+      "negative": "Редакционная интерпретация или подписанная рекомендация не превращаются в лабораторный факт или услугу.",
+      "evidence_status": "PROPOSED_NOT_EXECUTED"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "CAP-001",
+      "family": "WRITING",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-010",
+        "SRC-002",
+        "SRC-018"
+      ],
+      "case_ids": [
+        "CASE-001"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-002",
+      "family": "WRITING",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-010",
+        "SRC-019"
+      ],
+      "case_ids": [
+        "CASE-005"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-003",
+      "family": "WRITING",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-010",
+        "SRC-003"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-004",
+      "family": "WRITING",
+      "claim_status": "PROCESS_PUBLISHED",
+      "source_ids": [
+        "SRC-013",
+        "SRC-031"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-005",
+      "family": "WRITING",
+      "claim_status": "PROCESS_PUBLISHED",
+      "source_ids": [
+        "SRC-010",
+        "SRC-013"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-006",
+      "family": "WRITING",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-010",
+        "SRC-002"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-007",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-008",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-009",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-010",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-011",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-012",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-013",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-014",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-015",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-011",
+        "SRC-001"
+      ],
+      "case_ids": [
+        "CASE-003"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-016",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-011",
+        "SRC-005"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-017",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-011",
+        "SRC-016"
+      ],
+      "case_ids": [
+        "CASE-002"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-018",
+      "family": "TRANSLATION",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-004",
+        "SRC-011"
+      ],
+      "case_ids": [
+        "CASE-003",
+        "CASE-027"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-019",
+      "family": "VOICE",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-012",
+        "SRC-002",
+        "SRC-003"
+      ],
+      "case_ids": [
+        "CASE-028"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-020",
+      "family": "VOICE",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-012",
+        "SRC-011",
+        "SRC-016"
+      ],
+      "case_ids": [
+        "CASE-002",
+        "CASE-009"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-021",
+      "family": "VOICE",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016",
+        "SRC-019"
+      ],
+      "case_ids": [
+        "CASE-002",
+        "CASE-004",
+        "CASE-008",
+        "CASE-009",
+        "CASE-013"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-022",
+      "family": "VOICE",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-004",
+        "SRC-006",
+        "SRC-019"
+      ],
+      "case_ids": [
+        "CASE-022"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-023",
+      "family": "VOICE",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-012"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-024",
+      "family": "VOICE",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-006",
+        "SRC-007"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-025",
+      "family": "AUDIO_PRODUCTION",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-002",
+        "SRC-018"
+      ],
+      "case_ids": [
+        "CASE-001"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-026",
+      "family": "AUDIO_PRODUCTION",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-012",
+        "SRC-015",
+        "SRC-016"
+      ],
+      "case_ids": [
+        "CASE-001",
+        "CASE-002",
+        "CASE-003",
+        "CASE-004",
+        "CASE-006",
+        "CASE-007",
+        "CASE-008",
+        "CASE-009",
+        "CASE-010",
+        "CASE-012",
+        "CASE-013",
+        "CASE-014"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-027",
+      "family": "AUDIO_PRODUCTION",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "case_ids": [
+        "CASE-001",
+        "CASE-002",
+        "CASE-003",
+        "CASE-004",
+        "CASE-006",
+        "CASE-007",
+        "CASE-008",
+        "CASE-009",
+        "CASE-010",
+        "CASE-012",
+        "CASE-013",
+        "CASE-014"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-028",
+      "family": "AUDIO_PRODUCTION",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-004",
+        "SRC-006"
+      ],
+      "case_ids": [
+        "CASE-023"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-029",
+      "family": "AUDIO_PRODUCTION",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-002",
+        "SRC-016",
+        "SRC-019"
+      ],
+      "case_ids": [
+        "CASE-002",
+        "CASE-005"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-030",
+      "family": "AUDIO_PRODUCTION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-004",
+        "SRC-006"
+      ],
+      "case_ids": [
+        "CASE-023"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-031",
+      "family": "AUDIO_PRODUCTION",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-004",
+        "SRC-001"
+      ],
+      "case_ids": [
+        "CASE-006",
+        "CASE-012",
+        "CASE-023",
+        "CASE-027",
+        "CASE-028",
+        "CASE-029",
+        "CASE-030"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-032",
+      "family": "AUDIO_PRODUCTION",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-004"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-033",
+      "family": "AUDIO_PRODUCTION",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-032"
+      ],
+      "case_ids": [
+        "CASE-004",
+        "CASE-008",
+        "CASE-007",
+        "CASE-010",
+        "CASE-014"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-034",
+      "family": "AUDIO_PRODUCTION",
+      "claim_status": "PROCESS_PUBLISHED",
+      "source_ids": [
+        "SRC-013",
+        "SRC-015"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-035",
+      "family": "TELEPHONY",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "case_ids": [
+        "CASE-010",
+        "CASE-014"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-036",
+      "family": "TELEPHONY",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-037",
+      "family": "TELEPHONY",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-003",
+        "SRC-016"
+      ],
+      "case_ids": [
+        "CASE-002",
+        "CASE-007"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-038",
+      "family": "TELEPHONY",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-001",
+        "SRC-003"
+      ],
+      "case_ids": [
+        "CASE-007",
+        "CASE-010"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-039",
+      "family": "TELEPHONY",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-016"
+      ],
+      "case_ids": [
+        "CASE-002"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-040",
+      "family": "TELEPHONY",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-015"
+      ],
+      "case_ids": [
+        "CASE-004"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-041",
+      "family": "TELEPHONY",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-017"
+      ],
+      "case_ids": [
+        "CASE-008"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-042",
+      "family": "LONGFORM",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-005",
+        "SRC-020"
+      ],
+      "case_ids": [
+        "CASE-013",
+        "CASE-035"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-043",
+      "family": "LONGFORM",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "case_ids": [
+        "CASE-036"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-044",
+      "family": "LONGFORM",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-005",
+        "SRC-020"
+      ],
+      "case_ids": [
+        "CASE-013",
+        "CASE-037"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-045",
+      "family": "LONGFORM",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "case_ids": [
+        "CASE-015",
+        "CASE-016",
+        "CASE-017"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-046",
+      "family": "LONGFORM",
+      "claim_status": "OWNER_ATTESTED_AND_PUBLIC_DEMOS",
+      "source_ids": [
+        "SRC-005",
+        "SRC-028"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-047",
+      "family": "LONGFORM",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "case_ids": [
+        "CASE-018",
+        "CASE-019",
+        "CASE-020",
+        "CASE-021",
+        "CASE-030"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-048",
+      "family": "LONGFORM",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-049",
+      "family": "MUSIC",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "case_ids": [
+        "CASE-025"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-050",
+      "family": "MUSIC",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "case_ids": [
+        "CASE-025"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-051",
+      "family": "MUSIC",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-007"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-052",
+      "family": "MUSIC",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "case_ids": [
+        "CASE-024"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-053",
+      "family": "MUSIC",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "case_ids": [
+        "CASE-023"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-054",
+      "family": "MUSIC",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-021"
+      ],
+      "case_ids": [
+        "CASE-009"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-055",
+      "family": "MUSIC",
+      "claim_status": "PORTFOLIO_EXAMPLE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "case_ids": [
+        "CASE-026"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-056",
+      "family": "VIDEO",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-009",
+        "SRC-019"
+      ],
+      "case_ids": [
+        "CASE-005"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-057",
+      "family": "VIDEO",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-019",
+        "SRC-022"
+      ],
+      "case_ids": [
+        "CASE-005",
+        "CASE-011"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-058",
+      "family": "VIDEO",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-019",
+        "SRC-022"
+      ],
+      "case_ids": [
+        "CASE-005",
+        "CASE-011"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-059",
+      "family": "VIDEO",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-009",
+        "SRC-022"
+      ],
+      "case_ids": [
+        "CASE-011"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-060",
+      "family": "VIDEO",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-009",
+        "SRC-022",
+        "SRC-006"
+      ],
+      "case_ids": [
+        "CASE-011",
+        "CASE-024"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-061",
+      "family": "VIDEO",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "case_ids": [
+        "CASE-011"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-062",
+      "family": "VIDEO",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "case_ids": [
+        "CASE-011"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-063",
+      "family": "VIDEO",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "case_ids": [
+        "CASE-011"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-064",
+      "family": "VIDEO",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-009"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-065",
+      "family": "VIDEO",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-009"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-066",
+      "family": "VIDEO",
+      "claim_status": "PORTFOLIO_EXAMPLE",
+      "source_ids": [
+        "SRC-004"
+      ],
+      "case_ids": [
+        "CASE-027"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-067",
+      "family": "VIDEO",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "case_ids": [
+        "CASE-011"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-068",
+      "family": "INDUSTRIES",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "case_ids": [
+        "CASE-011"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-069",
+      "family": "INDUSTRIES",
+      "claim_status": "PORTFOLIO_EXAMPLE",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "case_ids": [
+        "CASE-022"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-070",
+      "family": "INDUSTRIES",
+      "claim_status": "SERVICE_LISTED",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-071",
+      "family": "INDUSTRIES",
+      "claim_status": "PORTFOLIO_EXAMPLE",
+      "source_ids": [
+        "SRC-002",
+        "SRC-006"
+      ],
+      "case_ids": [
+        "CASE-026"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-072",
+      "family": "INDUSTRIES",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-008",
+        "SRC-001"
+      ],
+      "case_ids": [
+        "CASE-006",
+        "CASE-029",
+        "CASE-031",
+        "CASE-032",
+        "CASE-033",
+        "CASE-034"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-073",
+      "family": "OPERATIONS",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-021"
+      ],
+      "case_ids": [
+        "CASE-009"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-074",
+      "family": "OPERATIONS",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-015",
+        "SRC-016",
+        "SRC-017"
+      ],
+      "case_ids": [
+        "CASE-002",
+        "CASE-004",
+        "CASE-007",
+        "CASE-008",
+        "CASE-010",
+        "CASE-014"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-075",
+      "family": "OPERATIONS",
+      "claim_status": "SERVICE_AND_CASE",
+      "source_ids": [
+        "SRC-013",
+        "SRC-015",
+        "SRC-019"
+      ],
+      "case_ids": [
+        "CASE-001",
+        "CASE-004",
+        "CASE-011"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-076",
+      "family": "OPERATIONS",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-015",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "case_ids": [
+        "CASE-001",
+        "CASE-004"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-077",
+      "family": "OPERATIONS",
+      "claim_status": "PROCESS_PUBLISHED",
+      "source_ids": [
+        "SRC-013",
+        "SRC-031"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-078",
+      "family": "OPERATIONS",
+      "claim_status": "CASE_DOCUMENTED",
+      "source_ids": [
+        "SRC-020"
+      ],
+      "case_ids": [
+        "CASE-013"
+      ],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-079",
+      "family": "KNOWLEDGE",
+      "claim_status": "EDITORIAL_RESEARCH_ONLY",
+      "source_ids": [
+        "SRC-023",
+        "SRC-029"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    },
+    {
+      "id": "CAP-080",
+      "family": "KNOWLEDGE",
+      "claim_status": "EDITORIAL_RESEARCH_ONLY",
+      "source_ids": [
+        "SRC-024",
+        "SRC-029"
+      ],
+      "case_ids": [],
+      "test_status": "NO_INDIVIDUAL_ACCEPTANCE_RESULT"
+    }
+  ]
+}

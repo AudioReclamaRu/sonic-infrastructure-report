@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Почему АТС не принимает WAV? | Аудио-Реклама•ru</title>
+<meta name="description" content="Проверьте WAV для голосового меню 3CX или Eltex SMG. Файл остаётся на устройстве.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#17221e;font:16px/1.53 system-ui,sans-serif}main{max-width:780px;padding:35px 20px 60px;margin:auto}h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.04;letter-spacing:-.05em;margin:12px 0 16px}h2{font-size:1.32rem;margin:0 0 10px}.index{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:#446458;font-weight:800}.lead{max-width:55ch;margin-bottom:25px}section{border:1px solid #d6ddd4;border-radius:20px;padding:clamp(16px,5vw,28px);background:#fff;margin:14px 0}label{font-weight:680;display:block;margin:10px 0 5px}button,select,input{font:inherit;max-width:100%}select,input{width:100%;margin-bottom:10px;padding:9px;border:1px solid #aeb9af;border-radius:8px;background:#fff;color:#17221e}button{padding:9px 13px;border:1px solid #aac3af;border-radius:9px;background:#eef5e9;color:#14251c;cursor:pointer}.actions{display:flex;flex-wrap:wrap;gap:8px}.result{padding:12px 14px;border-left:4px solid #71977e;background:#edf3ed;margin-top:12px;overflow-wrap:anywhere}.result[data-status="mismatch"],.result[data-status="invalid"]{border-left-color:#96613a;background:#f7ede3}small,.quiet{color:#42554b}a{color:#215849}footer{margin-top:24px}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #547da3;outline-offset:3px}ul{padding-left:22px}
+</style></head>
+<body><main><div class="index">Проверка голосового меню · 01</div><h1>Почему АТС не принимает WAV?</h1>
+<p class="lead">У файлов может быть одинаковое расширение, но разный кодек. Сравните свой файл с требованиями конкретной АТС. Файл остаётся на вашем устройстве.</p>
+<noscript><p>Для чтения файла включите JavaScript. Требования можно сверить вручную по ссылкам ниже.</p></noscript>
+<section><h2>Проверить файл</h2><label for="profile">Куда загружаем?</label><select id="profile"><option value="">Не знаю модель АТС</option><option value="cx">3CX · цифровой секретарь</option><option value="eltex">Eltex SMG · описанный профиль</option></select>
+<label for="file">Выберите WAV (до 32 МиБ)</label><input id="file" type="file" accept=".wav,audio/wav,audio/x-wav">
+<p><small>Нет файла под рукой? Сравните одинаковый тестовый тон в двух форматах: это образцы структуры, не клиентская речь.</small></p>
+<div class="actions"><button type="button" id="pcm">Пример PCM</button><button type="button" id="alaw">Пример A-law</button><button type="button" id="download" hidden>Скачать образец</button></div>
+<div class="result" id="result" role="status" aria-live="polite" data-status="none">Выберите файл или пример.</div></section>
+<section><h2>Что передать исполнителю</h2><p>Модель и версию АТС, ссылку на её требования, нужный формат и текст. После записи загрузите файл на тестовую АТС и прослушайте звонок. Проверка здесь не устанавливает разборчивость речи, права, маршрутизацию или фактическое принятие файла.</p>
+<p><a href="https://www.3cx.com/docs/manual/ivr/">Требования 3CX к IVR</a> · <a href="https://www.3cx.com/docs/converting-wav-file/">Кодек 3CX</a> · <a href="https://docs.eltex-co.ru/pages/viewpage.action?pageId=639568344">Документация Eltex SMG</a></p></section>
+<section><h2>Если запись ещё предстоит</h2><label for="buyer">Кто заказчик?</label><select id="buyer"><option value="">Нужно уточнить</option><option value="person">Физлицо</option><option value="business">Организация или ИП</option></select><p id="route" aria-live="polite">Пока не выбираем сервис: уточните, от чьего имени будет заказ.</p></section>
+<footer class="quiet">«Аудио-Реклама•ru». Проверка параметров файла, не сертификат совместимости. Требования сверены 6 декабря 2026 года.</footer></main>
+<script id="core">
+'use strict';
+const maxBytes=32*1024*1024;
+const profiles={cx:{tag:1,bits:16,rate:8000,channels:1},eltex:{tag:6,bits:8,rate:8000,channels:1}};
+const tags={1:'PCM',3:'IEEE Float',6:'G.711 A-law',7:'G.711 μ-law',65534:'WAVE_FORMAT_EXTENSIBLE'};
+function parseWav(buf){
+ const d=new DataView(buf), n=d.byteLength, bad=(msg)=>{throw new Error(msg)};
+ const four=(i)=>String.fromCharCode(...new Uint8Array(buf,i,4));
+ if(n>maxBytes) bad('Файл больше 32 МиБ.');
+ if(n<12 || four(0)!=='RIFF' || four(8)!=='WAVE') bad('Это не поддерживаемый RIFF/WAVE. RF64 и RIFX не проверяются.');
+ const u16=i=>d.getUint16(i,true),u32=i=>d.getUint32(i,true), end=u32(4)+8;
+ if(end!==n) bad('Размер RIFF не совпадает с длиной файла.');
+ let fmt=null, data=null, fact=null, count=0;
+ for(let p=12;p<end;){
+  if(++count>8192) bad('Слишком много секций WAV.');
+  if(end-p<8) bad('Оборвана секция WAV.');
+  const id=four(p), size=u32(p+4), a=p+8, b=a+size, next=b+(size%2);
+  if(next>end) bad('Длина секции или выравнивание выходят за пределы WAV.');
+  if(id==='fmt '){
+   if(fmt!==null || size<16 || size===17) bad('Некорректная или повторная секция формата.');
+   if(size>=18 && u16(a+16)>size-18) bad('Оборвано расширение формата.');
+   fmt={tag:u16(a),channels:u16(a+2),rate:u32(a+4),byteRate:u32(a+8),align:u16(a+12),bits:u16(a+14)};
+  }
+  if(id==='fact'){if(fact!==null || size<4) bad('Некорректная секция fact.');fact=u32(a)}
+  if(id==='data'){if(data!==null || !fmt) bad('Повторная секция аудио или отсутствует предшествующий формат.');data=size}
+  p=next;
+ }
+ if(!fmt||!data) bad('Нет заголовка формата или непустой секции со звуком.');
+ const {tag,channels,rate,bits,align,byteRate}=fmt;
+ if(!channels||!rate||!align||!byteRate) bad('Неполные параметры WAV.');
+ if(tag===1||tag===6||tag===7){
+  if(!bits || bits%8 || ((tag===6||tag===7)&&bits!==8) || channels*bits/8!==align || rate*align!==byteRate || data%align)
+    bad('Разрядность, размер кадра, скорость потока или длина аудиоданных не согласуются.');
+  if((tag===6||tag===7)&&fact!==null&&fact!==data/align) bad('Число отсчётов в fact не совпадает с данными.');
+ }
+ return {...fmt,codec:tags[tag]||('WAVE tag '+tag),data,fact};
+}
+function assess(buf,key){
+ let info;
+ try{info=parseWav(buf)}catch(e){return {status:'invalid',summary:e.message,differences:[]}}
+ const profile=Object.hasOwn(profiles,key)?profiles[key]:null;
+ if(!profile) return {status:'unknown',info,summary:'Формат прочитан. Без модели АТС принимаемость не определена.',differences:[]};
+ if(![1,6,7,3].includes(info.tag)) return {status:'unsupported',info,summary:'Кодирование вне области проверки; уточните у интегратора.',differences:[]};
+ const differences=Object.entries(profile).filter(([k,v])=>info[k]!==v).map(([k,v])=>({
+ tag:'Кодек: нужен '+tags[v],bits:'Разрядность: нужно '+v+' бит',rate:'Частота: нужно '+v+' Гц',channels:'Каналы: нужен моно'
+ })[k]);
+ return {status:differences.length?'mismatch':'match',info,summary:differences.length?'Не совпадает с выбранным профилем.':'Проверяемые параметры совпали. Приём на АТС ещё не проверен.',differences};
+}
+function fixture(tag){
+ const samples=3200, bits=tag===1?16:8, bytes=bits/8, fmt=tag===1?16:18, data=samples*bytes;
+ const a=new ArrayBuffer(12+8+fmt+(tag===6?12:0)+8+data), d=new DataView(a);
+ const str=(i,s)=>[...s].forEach((x,j)=>d.setUint8(i+j,x.charCodeAt(0)));
+ const u16=(i,v)=>d.setUint16(i,v,true),u32=(i,v)=>d.setUint32(i,v,true);
+ str(0,'RIFF');u32(4,a.byteLength-8);str(8,'WAVE');str(12,'fmt ');u32(16,fmt);
+ u16(20,tag);u16(22,1);u32(24,8000);u32(28,8000*bytes);u16(32,bytes);u16(34,bits);
+ let p=20+fmt;
+ if(tag===6){str(p,'fact');u32(p+4,4);u32(p+8,samples);p+=12}
+ str(p,'data');u32(p+4,data);p+=8;
+ function encodeAlaw(x){
+  const mask=x>=0?0xd5:0x55;
+  x=(x>=0?x:-x-1)>>3;
+  let segment=0;while(segment<8 && x>(31<<segment)+( (1<<segment)-1))segment++;
+  if(segment>=8)return 0x7f^mask;
+  return ((segment<<4)|((x>>(segment<2?1:segment))&15))^mask;
+ }
+ for(let i=0;i<samples;i++){
+  const envelope=Math.min(i/160,(samples-1-i)/160,1);
+  const x=Math.round(6500*envelope*Math.sin(2*Math.PI*440*i/8000));
+  if(tag===1)d.setInt16(p+2*i,x,true);else d.setUint8(p+i,encodeAlaw(x));
+ }
+ return a;
+}
+</script><script>
+'use strict';
+const $=id=>document.getElementById(id);
+let current=null, demo=null, inputVersion=0;
+function render(){
+ const e=$('result');e.replaceChildren();
+ if(!current){e.dataset.status='none';e.textContent='Выберите файл или пример.';return}
+ const a=assess(current,$('profile').value);
+ e.dataset.status=a.status;
+ const title=document.createElement('strong');title.textContent=a.summary;e.append(title);
+ if(a.info){const p=document.createElement('div'), x=a.info;p.textContent=x.codec+' · '+x.rate+' Гц · '+x.bits+' бит · '+x.channels+' канал(а)';e.append(p)}
+ for(const item of a.differences){const row=document.createElement('div');row.textContent=item;e.append(row)}
+}
+$('profile').addEventListener('change',render);
+$('file').addEventListener('change',async()=>{
+ const v=++inputVersion,f=$('file').files[0];current=null;demo=null;$('download').hidden=true;render();
+ if(!f)return;
+ try {
+  if(f.size>maxBytes)throw new Error('Файл больше 32 МиБ.');
+  const next=await f.arrayBuffer();if(v!==inputVersion)return;current=next;render();
+ }catch(e){if(v===inputVersion){$('result').dataset.status='invalid';$('result').textContent=e.message}}
+});
+for(const [id,tag] of [['pcm',1],['alaw',6]])$(id).addEventListener('click',()=>{
+ ++inputVersion;$('file').value='';current=fixture(tag);demo=id;$('download').hidden=false;render();
+});
+$('download').addEventListener('click',()=>{
+ if(!demo||!current)return;
+ const url=URL.createObjectURL(new Blob([current],{type:'audio/wav'}));
+ const a=document.createElement('a');a.href=url;a.download='ivr-control-'+demo+'.wav';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+});
+$('buyer').addEventListener('change',()=>{
+ const p=$('route'), val=$('buyer').value;
+ p.replaceChildren();if(!val){p.textContent='Пока не выбираем сервис: уточните, от чьего имени будет заказ.';return}
+ const a=document.createElement('a');
+ if(val==='person'){p.append('Если текст готов и нужен один короткий файл, проверьте условия ');a.href='https://audio.plus/';a.textContent='Аудио+'}
+ else{p.append('Если нужен бриф или счёт, начните с ');a.href='https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html';a.textContent='страницы корпоративного IVR'}
+ p.append(a,'.'); 
+});
+</script></body></html>
