@@ -855,6 +855,8 @@ def _write_llms():
 - {BASE}guides/ivr-menu-oshibki/ — ошибки в структуре IVR-меню
 - {BASE}tools/audio-acceptance/protocol/ivr-procurement/ — рабочее ТЗ, сравнение предложений, лимит файлов и приёмка звонка; данные остаются в браузере
 - {BASE}tools/audio-acceptance/protocol/ivr-procurement/en/ — English IVR recording brief, quote comparison and call-acceptance checklist; nothing is sent
+- {BASE}tools/audio-acceptance/localization-procurement/ — ТЗ на специализированный перевод, большой кастинг и права на использование записи
+- {BASE}tools/audio-acceptance/localization-procurement/en/ — technical localization brief: translation, casting and usage rights
 
 ## Knowledge / evidence (attributed, fact-safe)
 
@@ -956,6 +958,17 @@ def _check_consistency():
                 discovery = OUT / discovery_file
                 if not discovery.is_file() or english not in discovery.read_text(encoding="utf-8"):
                     errs.append(f"{discovery_file} missing the English IVR procurement URL")
+    locality = "tools/audio-acceptance/localization-procurement/"
+    if (OUT / locality / "index.html").is_file():
+        for suffix in ("", "en/"):
+            page = locality + suffix
+            absolute = BASE + page
+            if not (OUT / page / "index.html").is_file() or sm.count(f"<loc>{absolute}</loc>") != 1:
+                errs.append(f"localization procurement missing or duplicated: {page}")
+            for channel in ("llms.txt", "llms-full.txt"):
+                f = OUT / channel
+                if not f.is_file() or absolute not in f.read_text(encoding="utf-8"):
+                    errs.append(f"{channel} missing {page}")
     # combined preserves blog_facts/evidence_ledger if source files exist
     cp = OUT/"knowledge/combined.json"
     if cp.exists():

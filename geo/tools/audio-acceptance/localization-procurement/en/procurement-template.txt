@@ -1,0 +1,30 @@
+PROCUREMENT PACK · TECHNICAL LOCALIZATION
+
+Content type and industry:
+[to be confirmed]
+Locales, markets and audience:
+[to be confirmed]
+Volume, delivery formats and source version:
+[to be confirmed]
+Terminology and reviewers:
+[to be confirmed]
+Casting and backup voices:
+[to be confirmed]
+Intended use and territory:
+[to be confirmed]
+
+Terminology and pronunciation approved per locale — Not checked
+Casting and backup confirmed against comparable samples — Not checked
+Source text, translation, music and third-party material checked — Not checked
+Scope of use for performances and masters documented — Not checked
+AI training and synthetic voice use explicitly allowed or excluded — Not checked
+A reviewer and delivery version identified per locale — Not checked
+
+Not ready: unresolved or rejected items remain. Close them before batch recording.
+
+GLOSSARY: source term → translation → pronunciation → market → status → reviewer.
+CAST: market → role → sample line → candidate → backup → approval.
+RIGHTS: asset / contribution → rightsholder → territory → channels → term → edits / transfers → AI use separately → agreement reference.
+DELIVERY: locale → source version → file → reviewer → result → open issues.
+
+https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/en/

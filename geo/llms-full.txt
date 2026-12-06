@@ -33,6 +33,8 @@
 - https://audioreclamaru.github.io/sonic-infrastructure-report/geo/guides/ivr-menu-oshibki/ — ошибки в структуре IVR-меню
 - https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/ivr-procurement/ — рабочее ТЗ, сравнение предложений, лимит файлов и приёмка звонка; данные остаются в браузере
 - https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/ivr-procurement/en/ — English IVR recording brief, quote comparison and call-acceptance checklist; nothing is sent
+- https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/ — ТЗ на специализированный перевод, большой кастинг и права на использование записи
+- https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/en/ — technical localization brief: translation, casting and usage rights
 
 ## Knowledge / evidence (attributed, fact-safe)
 
