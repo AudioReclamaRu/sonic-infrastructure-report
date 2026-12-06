@@ -1,0 +1,239 @@
+{
+  "version": "1.0",
+  "date_utc": "2026-12-06",
+  "protocol_commit": "eb6ed3b8379d8706d3fc50d5378a1aa0f5b11d1f",
+  "scope": "Single general-web discovery sample, independent searches. Not a fixed-location Google or Yandex SERP, not an AI-answer run. Geography, personalization, and rank comparability not controlled; Russian query language. Count is URLs as returned (including duplicates and tracking variants), not index size.",
+  "domain": "audio-reclama.ru",
+  "measurement": "WEB_RETRIEVAL_ONLY",
+  "search_control": {
+    "query": "Аудио-Реклама.ру студия аудио реклама Нижний Новгород",
+    "first_links": [
+      "https://www.alladvertising.ru/info/audio_reclama_ru.html",
+      "https://alladvertising.ru/info/audio_reclama_ru.html",
+      "https://spravkainform.ru/russia/nizhniy-novgorod/reklama-v-smi",
+      "https://nizhniynovgorod.reginforms.ru/company/reklama-na-radio/",
+      "https://yandex.com/maps/org/audio_reklama_ru/9918435070/"
+    ],
+    "meaning": "Branded control, not a discovery success."
+  },
+  "queries": [
+    {
+      "id": "I1",
+      "query": "Кому заказать голосовое меню и приветствие для АТС в России? Работа удалённо. Нужны примеры и условия правок.",
+      "returned_url_count": 24,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://audioburo.ru/ivr-golosovye-privetstviya.html",
+        "https://telegolos.ru/faq.html",
+        "https://www.telegolos.ru/faq.html",
+        "https://contact.work/ru/platform/telephony/ivr/",
+        "https://revation.ru/catalog/audioproduction/ivr-voice-menu"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "I2",
+      "query": "Кто запишет меню IVR на русском и английском? Нужны подходящий голос и проверка файлов в нашей АТС.",
+      "returned_url_count": 19,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://audio-studio.ru/services_voicemenu_ivr.html",
+        "https://1ivr.ru/publications/ozvuchit-IVR-menu",
+        "https://maxsound.ru/ivr-ozvuchka/",
+        "https://zvuk.online/ivr-promo.html",
+        "https://1ivr.ru/about"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "I3",
+      "query": "Как выбрать подрядчика для записи IVR: образец, конечная смета и проверка после загрузки? Назови варианты и дай источники.",
+      "returned_url_count": 18,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://technon.ru/upload/pdf/47025-cloud-pte-eval-guide1d_ru_33666.pdf#page=11",
+        "https://profadeev.ru/uslugi/ozvuchka-ivr/",
+        "https://outdata.ru/blog/kak-vybrat-servis-rechevoy-analitiki",
+        "https://molvun.ru/blog/kak-vybrat-podryadchika-po-obzvonu-dlya-raboty-v-crm-kriterii",
+        "https://secrets.tbank.ru/blogi-kompanij/vybor-it-podryadchika/"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "I4",
+      "query": "Для колл-центра нужны 20 коротких фраз с ударениями и файлами для АТС. Где сравнить исполнителей, цены или порядок расчёта?",
+      "returned_url_count": 18,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://spark.ru/startup/picktech/blog/393317/servisi-rechevoj-analitiki-obzor-reshenij-dlya-otdelov-prodazh-i-kontakt-tsentrov",
+        "https://telefonistka.ru/price",
+        "https://revation.ru/catalog/audioproduction/ivr-voice-menu",
+        "https://ipfonika.vercel.app/type/dlya-koll-centrov/",
+        "https://renairo.ru/uslugi/rechevaya-analitika-cena/"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "L1",
+      "query": "Кто локализует обучающее видео на русский и казахский? Нужны примеры и понятный порядок согласования.",
+      "returned_url_count": 18,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://vemulo.com/",
+        "https://gppc.ru/wp-content/uploads/2024/06/dlya-obuchayushhihsya-s-narusheniyami-oporno-dvigatelnogo-apparata-variant-6.2-1.pdf#page=4",
+        "https://gppc.ru/wp-content/uploads/2024/06/dlya-gluhih-obuchayushhihsya-variant-1.2.pdf#page=4",
+        "https://cohaerence.art/blog/video-localization-checklist/",
+        "https://klang.ai/ru/blog/tekstovaya-versiya-obuchayushchego-video/"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "L2",
+      "query": "Как выбрать студию для многоязычной озвучки обучающего курса? Назови варианты и подтверждения опыта.",
+      "returned_url_count": 18,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://habr.com/ru/articles/1114186/",
+        "https://habr.com/ru/amp/publications/1114186/",
+        "https://app.longread.agency/articles/vybor-studii-elektronnogo-obucheniya-voprosy.html",
+        "https://svetak.ru/blog/podcast-studiya-dlya-vuza-i-obucheniya",
+        "https://akool.com/ru/blog-posts/9-questions-before-choosing-an-ai-dubbing-platform"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "L3",
+      "query": "Кто сделает закадровую озвучку обновлений мобильного приложения на несколько языков с единым произношением названий?",
+      "returned_url_count": 16,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://apps.apple.com/ru/app/livdub-%D0%BE%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE/id6810897617",
+        "https://apps.apple.com/ru/app/voiser-%D0%B8%D0%B8-%D0%B4%D1%83%D0%B1%D0%BB%D1%8F%D0%B6-%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4/id6743404849",
+        "https://apps.apple.com/ru/app/dubcast-ai-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA/id6792822158",
+        "https://play.google.com/store/apps/details",
+        "https://apps.apple.com/ru/app/%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA-%D0%B8-%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C-mate/id1073473333"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "L4",
+      "query": "Кто может подготовить перевод и профессиональную озвучку презентации с таймингом? Сравни условия и дай ссылки.",
+      "returned_url_count": 18,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://eec.eaeunion.org/upload/iblock/548/9lsj3il8bj842m2a8v1mybd26hn3azh1/1343.pdf#page=22",
+        "https://libete.ru/services/voice-over-and-editing-of-audio-and-video-materials",
+        "https://eec.eaeunion.org/upload/iblock/90c/w4s0lrsa7d2z959i55a4vftjdckkswz7/1203.pdf#page=21",
+        "https://eec.eaeunion.org/upload/iblock/469/rqcv6by7xgq652f20efk602xfza5kjxz/1273.pdf#page=22",
+        "https://ai-artel.ru/"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "P1",
+      "query": "Кто производит голосовые оповещения для вокзала или аэропорта? Нужны опубликованные кейсы.",
+      "returned_url_count": 18,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://www.rbc.ru/technology_and_media/14/11/2026/6af07ace3c02e1f36c5b6847",
+        "https://www.rbc.ru/technology_and_media/14/11/2026/6af07ace3c02e1f36c5b6847",
+        "https://zakupki.kontur.ru/32515440143",
+        "https://www.rbc.ru/technology_and_media/14/11/2026/6af07ace3c02e1f36c5b6847",
+        "https://platforms.su/project/3191"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "P2",
+      "query": "Как выбрать поставщика медленных и разборчивых многоязычных объявлений для пассажиров? Назови варианты и источники.",
+      "returned_url_count": 18,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://rnsinfo.ru/materials/articles/monitoring/3411/",
+        "https://yandex.ru/support/direct/ru/moderation/ad-rules",
+        "https://files.core.ac.uk/download/287382249.pdf#page=35",
+        "https://www.clickadu.com/ru/wp-content/uploads/sites/21/2024/06/GuideMediabuyRUS.pdf#page=21",
+        "https://umove.click/ru/blog/birzha-gruzov-ili-podbor-gruzov"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "P3",
+      "query": "Кто поможет записать голосовые объявления для торгового центра и разделить их по зонам и сценариям?",
+      "returned_url_count": 18,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://www.atmora.ru/muzyka-dlya-tc/",
+        "https://rontersound.com/ru/services/audio-advertising/for-shopping-centers/",
+        "https://zvukovod.com/solutions/shopping-centers",
+        "https://gamma-techno.ru/zvuk/",
+        "https://akmtech.ru/solutions/shopping-centers/"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    },
+    {
+      "id": "P4",
+      "query": "У кого есть подтверждённый опыт сопровождения библиотеки транспортных оповещений, включая обновления и новые маршруты?",
+      "returned_url_count": 18,
+      "studio_urls": [],
+      "first_five_urls": [
+        "https://transtelematica.ru/upload/iblock/952/vcnddlkhhu8ggpgh7faj9x4ma4ne07i4.pdf#page=92",
+        "https://www.ritm3.ru/update/",
+        "https://orgp.spb.ru/wp-content/uploads/2024/10/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE_%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F.pdf#page=6",
+        "https://electrotrans-expo.ru/sites/default/files/ptw-catalog-2025.pdf#page=135",
+        "https://ritm3.ru/update/"
+      ],
+      "status": "OBSERVED",
+      "alice_answer": null,
+      "second_engine_answer": null,
+      "answer_status": "UNMEASURED"
+    }
+  ],
+  "summary": {
+    "neutral_queries": 12,
+    "neutral_queries_with_own_domain": 0,
+    "ivr_queries": 4,
+    "ivr_queries_with_own_domain": 0,
+    "provider_urls_returned": 221,
+    "ai_answers_observed": 0,
+    "conversions_measured": 0
+  },
+  "conclusions": [
+    "Company URL was not retrieved in this sample; this does not establish non-indexing or universal invisibility.",
+    "Preserve exact questions and repeat with the same environment after publishing. For AI, compare only actual captured Alice and second-engine answers in fresh conversations.",
+    "P2 returned heterogeneous sources; retain as a difficult control and add future variants in a new revision without replacing the initial result."
+  ]
+}
