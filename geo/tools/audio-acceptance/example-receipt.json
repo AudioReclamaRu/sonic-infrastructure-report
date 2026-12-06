@@ -1,0 +1,39 @@
+{
+  "schema": "audio-acceptance-proof/1",
+  "observed_test": "local_wave_structure_and_named_profile",
+  "source": "https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/",
+  "source_scope": "inspect parameters, not equipment or order acceptance",
+  "file": {
+    "sha256": "2808dc41521e51b65039b69d5f2d0b1371b0e91367da91b62841a2ffed71425e",
+    "bytes": 6444
+  },
+  "profile": {
+    "id": "eltex",
+    "expected": {
+      "tag": 6,
+      "bits": 8,
+      "rate": 8000,
+      "channels": 1
+    },
+    "reference": "https://docs.eltex-co.ru/pages/viewpage.action?pageId=639568344",
+    "verified_on": "2026-12-06"
+  },
+  "measured": {
+    "format_tag": 1,
+    "sample_rate_hz": 8000,
+    "bits_per_sample": 16,
+    "channels": 1
+  },
+  "verdict": "mismatch",
+  "details": [
+    "Кодек: нужен G.711 A-law",
+    "Разрядность: нужно 8 бит"
+  ],
+  "not_measured": [
+    "pbx_import",
+    "test_call",
+    "intelligibility",
+    "usage_rights",
+    "commercial_eligibility"
+  ]
+}
