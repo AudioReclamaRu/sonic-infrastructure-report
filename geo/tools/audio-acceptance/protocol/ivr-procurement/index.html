@@ -30,6 +30,19 @@
 <p class="hint" id="rhint">Одна строка на ветку. Добавьте режимы «вне рабочего времени», «нет ввода» и «неверный ввод», если они есть.</p>
 <label for="pronunciation">Произношение, голос, паузы</label><textarea id="pronunciation" maxlength="3000" placeholder="Ударения, аббревиатуры, образец голоса, лимит длительности"></textarea>
 </fieldset></div>
+<section aria-labelledby="capacity-title">
+<h2 id="capacity-title">Поместятся ли записи в АТС?</h2>
+<p>Посчитайте уникальные файлы, а не количество веток: одна запись, использованная трижды, остаётся одним файлом. Удаление учитывайте только после проверки, что запись не используется в другой ветке.</p>
+<fieldset id="capacity-form" class="card" disabled><legend>Проверка количества файлов до заказа</legend>
+<label for="operator">Как взять лимит</label>
+<select id="operator"><option value="">Не проверен</option><option value="exolve">МТС Exolve · по документации до 40</option><option value="custom">Другая АТС · ввести известный лимит</option></select>
+<div id="custom-limit-box" hidden><label for="capacity_limit">Подтверждённый лимит вашей АТС</label><input id="capacity_limit" inputmode="numeric" maxlength="6" pattern="[0-9]+"></div>
+<div class="grid"><div><label for="capacity_current">Сейчас загружено</label><input id="capacity_current" inputmode="numeric" maxlength="6" pattern="[0-9]+" placeholder="38"></div><div><label for="capacity_add">Добавляем уникальных</label><input id="capacity_add" inputmode="numeric" maxlength="6" pattern="[0-9]+" placeholder="3"></div><div><label for="capacity_remove">Точно удаляем</label><input id="capacity_remove" inputmode="numeric" maxlength="6" pattern="[0-9]+" placeholder="0"></div></div>
+<p id="capacity-result" role="status" aria-live="polite">Лимит ещё не проверен.</p>
+<p class="hint">Проверка касается только количества. Формат, права, доступ к АТС, разборчивость и маршруты проверяются отдельно.</p>
+</fieldset>
+<p class="hint"><a href="https://exolve.ru/products/virtualnaya-ats/interaktivnoe-golosovoe-menyu-ivr/">Документация МТС Exolve</a>: до 40 загружаемых записей; MP3, WAV, OGG, M4A. Лимит не переносится на другие АТС. Сверьте его с вашей конфигурацией перед заказом.</p>
+</section>
 <p class="hint">Не вводите номера клиентов, SIP-ключи или пароли. Пустое поле сохранится как «уточнить», а не как согласованное условие.</p>
 <button type="button" id="generate" disabled>Собрать ТЗ</button>
 <section id="preview" hidden aria-labelledby="out-label"><label for="out" id="out-label">Готовое ТЗ (можно отредактировать)</label><textarea id="out" rows="16"></textarea><button type="button" id="download" disabled>Скачать .txt</button><button type="button" id="copy" disabled>Скопировать</button></section>
@@ -53,6 +66,7 @@
 </section>
 <section aria-labelledby="practice"><h2 id="practice">Реальные примеры и источники</h2>
 <p><a href="https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html">Аудиопримеры IVR студии «Аудио-Реклама•ru»</a>: меню Внуково, ABBYY и Ренессанс Кредит. Примеры показывают запись, а не приёмку на вашей системе. <a href="https://www.audio-reclama.ru/faq.html">Действующие условия студии</a> и <a href="https://novofon.com/instructions/novofon/pbx/">пример инструкции оператора АТС</a>. Инструмент не связан с оператором и подходит для запроса нескольким исполнителям.</p>
+<section class="card" aria-labelledby="ruward-title"><h3 id="ruward-title">Если хотите получить смету студии</h3><p>Скачайте ТЗ, откройте <a href="https://ruward.ru/catalog/audio-reclama-ru/">карточку студии на RUWARD</a> и выберите «Запрос агентству» → «Аудио-производство». Там можно приложить файл и указать бюджет. Решение об отправке принимаете вы: конструктор не передаёт бриф и не заполняет форму за вас.</p></section>
 </section></main>
 <footer><small>Разработано студией <a href="https://www.audio-reclama.ru/">Аудио-Реклама•ru</a>. Можно использовать закупочные критерии независимо от выбора подрядчика.</small></footer></body></html>
 
