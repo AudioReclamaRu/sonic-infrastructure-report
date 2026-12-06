@@ -13,7 +13,9 @@
 <label for="file">Выберите WAV (до 32 МиБ)</label><input id="file" type="file" accept=".wav,audio/wav,audio/x-wav">
 <p><small>Нет файла под рукой? Сравните одинаковый тестовый тон в двух форматах: это образцы структуры, не клиентская речь.</small></p>
 <div class="actions"><button type="button" id="pcm">Пример PCM</button><button type="button" id="alaw">Пример A-law</button><button type="button" id="download" hidden>Скачать образец</button></div>
-<div class="result" id="result" role="status" aria-live="polite" data-status="none">Выберите файл или пример.</div></section>
+<div class="result" id="result" role="status" aria-live="polite" data-status="none">Выберите файл или пример.</div>
+<p style="margin-bottom:0"><button type="button" id="receipt" disabled>Скачать квитанцию проверки</button></p>
+<p><small id="receipt-status" role="status">JSON можно приложить к брифу любому исполнителю. Внутри параметры, контрольная сумма и границы проверки; нет файла, имени файла и контактов.</small></p></section>
 <section><h2>Что передать исполнителю</h2><p>Модель и версию АТС, ссылку на её требования, нужный формат и текст. После записи загрузите файл на тестовую АТС и прослушайте звонок. Проверка здесь не устанавливает разборчивость речи, права, маршрутизацию или фактическое принятие файла.</p>
 <p><a href="https://www.3cx.com/docs/manual/ivr/">Требования 3CX к IVR</a> · <a href="https://www.3cx.com/docs/converting-wav-file/">Кодек 3CX</a> · <a href="https://docs.eltex-co.ru/pages/viewpage.action?pageId=639568344">Документация Eltex SMG</a></p></section>
 <section><h2>Если запись ещё предстоит</h2><label for="buyer">Кто заказчик?</label><select id="buyer"><option value="">Нужно уточнить</option><option value="person">Физлицо</option><option value="business">Организация или ИП</option></select><p id="route" aria-live="polite">Пока не выбираем сервис: уточните, от чьего имени будет заказ.</p></section>
@@ -25,7 +27,7 @@
 <section lang="en" aria-labelledby="international">
 <h2 id="international">Audio acceptance before ordering</h2>
 <p>A .wav extension does not identify a codec. Compare the same synthetic tone under two named PBX profiles: 3CX checks PCM, 8 kHz, 16-bit mono; the documented Eltex SMG profile checks G.711 A-law, 8 kHz, 8-bit mono. A matching file is not proof of a successful call.</p>
-<p>For short-form material, check the destination profile first. Our two synthetic masters have the same integrated loudness (−23.0 LUFS) but different three-second maxima. <a href="https://github.com/AudioReclamaRu/sonic-infrastructure-report/tree/6e3e6dbbe917c5f33f35f9f687d033e6c80dcea9/tools/shortform_loudness_check">See the reproducible measurement</a>.</p>
+<p>For short-form material, check the destination profile first. Our two synthetic masters have the same integrated loudness (−23.0 LUFS) but different three-second maxima. <a href="https://github.com/AudioReclamaRu/sonic-infrastructure-report/tree/6e3e6dbbe917c5f33f35f9f687d033e6c80dcea9/tools/shortform_loudness_check">See the reproducible measurement</a>. <a href="example-receipt.json">Inspect a portable sample receipt</a>.</p>
 <p><a href="https://www.audio-reclama.ru/perevodchiki/">Corporate voice production and localization</a>. <a href="https://audio.plus/offer.html">Audio+ short orders: current eligibility</a> (individual customers).</p></section>
 <nav aria-label="Публичная база знаний"><a href="../../">К базе знаний</a> · <a href="https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/6e3e6dbbe917c5f33f35f9f687d033e6c80dcea9/tools/ivr_wav_check/README.md">Исходник и протокол WAV</a></nav><footer class="quiet">«Аудио-Реклама•ru». Проверка параметров файла, не сертификат совместимости. Требования сверены 6 декабря 2026 года.</footer></main>
 <script id="core">
@@ -105,7 +107,7 @@ function fixture(tag){
 const $=id=>document.getElementById(id);
 let current=null, demo=null, inputVersion=0;
 function render(){
- const e=$('result');e.replaceChildren();
+ const e=$('result');e.replaceChildren(); $('receipt').disabled=!current;
  if(!current){e.dataset.status='none';e.textContent='Выберите файл или пример.';return}
  const a=assess(current,$('profile').value);
  e.dataset.status=a.status;
@@ -129,6 +131,35 @@ $('download').addEventListener('click',()=>{
  if(!demo||!current)return;
  const url=URL.createObjectURL(new Blob([current],{type:'audio/wav'}));
  const a=document.createElement('a');a.href=url;a.download='ivr-control-'+demo+'.wav';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+});
+$('receipt').addEventListener('click',async()=>{
+ const buf=current, key=$('profile').value;
+ if(!buf)return;
+ const b=$('receipt'), message=$('receipt-status');
+ const a=assess(buf,key);
+ try {
+   if(!globalThis.crypto?.subtle)throw new Error('нужен защищённый контекст');
+   b.disabled=true;
+   const digest=await crypto.subtle.digest('SHA-256',buf);
+   const hex=Array.from(new Uint8Array(digest), x=>x.toString(16).padStart(2,'0')).join('');
+   const docs={cx:'https://www.3cx.com/docs/manual/ivr/',eltex:'https://docs.eltex-co.ru/pages/viewpage.action?pageId=639568344'};
+   const receipt={
+    schema:'audio-acceptance-proof/1',
+    observed_test:'local_wave_structure_and_named_profile',
+    source:'https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/',
+    source_scope:'inspect parameters, not equipment or order acceptance',
+    file:{sha256:hex,bytes:buf.byteLength},
+    profile:Object.hasOwn(profiles,key)?{id:key,expected:profiles[key],reference:docs[key],verified_on:'2026-12-06'}:null,
+    measured:a.info?{format_tag:a.info.tag,sample_rate_hz:a.info.rate,bits_per_sample:a.info.bits,channels:a.info.channels}:null,
+    verdict:a.status,
+    details:a.differences,
+    not_measured:['pbx_import','test_call','intelligibility','usage_rights','commercial_eligibility']
+   };
+   const u=URL.createObjectURL(new Blob([JSON.stringify(receipt,null,2)+'\n'],{type:'application/json'}));
+   const link=document.createElement('a');link.href=u;link.download='audio-acceptance-receipt.json';link.click();setTimeout(()=>URL.revokeObjectURL(u),2000);
+   message.textContent='Квитанция скачана. Сам файл не передавался.';
+ }catch(e){message.textContent='Квитанция недоступна: '+e.message}
+ finally {b.disabled=!current}
 });
 $('buyer').addEventListener('change',()=>{
  const p=$('route'), val=$('buyer').value;
