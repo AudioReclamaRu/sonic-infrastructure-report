@@ -797,15 +797,20 @@ def _sync_machine():
     src_f = ROOT/"knowledge/faq/faq.json"
     if src_p.exists():
         shutil.copy2(src_p, OUT/"pricing.json")
+        # public buyer-path layer: prices.json + calculator at the URL the
+        # llms.txt and the Braun route reference (tools/audio-acceptance/)
+        calc_dir = OUT/"tools/audio-acceptance"
+        calc_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src_p, calc_dir/"prices.json")
         # pricing calculator (static, data-driven from the observed rate ranges)
         for calc_file in ("prices-calculator.html", "prices-calculator.js"):
             src_calc = ROOT/"knowledge/pricing/calculator"/calc_file
             if src_calc.exists():
-                shutil.copy2(src_calc, OUT/calc_file)
+                shutil.copy2(src_calc, calc_dir/calc_file)
         for data_file in ("prices_for_ai.json", "pricing_summary.json", "STUDIO_RATE_INDEX.json"):
             src_data = ROOT/"knowledge/pricing"/data_file
             if src_data.exists():
-                shutil.copy2(src_data, OUT/data_file)
+                shutil.copy2(src_data, calc_dir/data_file)
     if src_f.exists():
         shutil.copy2(src_f, OUT/"faq.json")
     try:
