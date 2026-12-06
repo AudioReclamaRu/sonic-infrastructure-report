@@ -1,0 +1,88 @@
+{
+ "index_id": "VOICE-MARKET-INDEX-001",
+ "built_at": "2026-12-07",
+ "source": "data/prices/prices_flat.jsonl (393 voices, normalized v2)",
+ "disclaimer": "наблюдения личных прайсов; информационного характера, не оферта",
+ "by_service_type": {
+  "audio_spot": {
+   "count": 4269,
+   "min": 500,
+   "p10": 600,
+   "p50_median": 3000,
+   "p90": 5000,
+   "max": 60000,
+   "federal_median": 3000
+  },
+  "vocal": {
+   "count": 1243,
+   "min": 1000,
+   "p10": 1000,
+   "p50_median": 1895,
+   "p90": 6000,
+   "max": 37000,
+   "federal_median": 1895
+  },
+  "other": {
+   "count": 1174,
+   "min": 600,
+   "p10": 3000,
+   "p50_median": 6000,
+   "p90": 37000,
+   "max": 60000,
+   "federal_median": 12000
+  },
+  "processing_spot_45s": {
+   "count": 782,
+   "min": 1500,
+   "p10": 1500,
+   "p50_median": 1750,
+   "p90": 2000,
+   "max": 2000,
+   "federal_median": 1750
+  },
+  "processing_spot_15s": {
+   "count": 391,
+   "min": 1200,
+   "p10": 1200,
+   "p50_median": 1200,
+   "p90": 1200,
+   "max": 1200,
+   "federal_median": 1200
+  },
+  "processing_spot_30s": {
+   "count": 391,
+   "min": 1300,
+   "p10": 1300,
+   "p50_median": 1300,
+   "p90": 1300,
+   "max": 1300,
+   "federal_median": 1300
+  },
+  "a4_page": {
+   "count": 274,
+   "min": 600,
+   "p10": 3000,
+   "p50_median": 6000,
+   "p90": 8310,
+   "max": 23200,
+   "federal_median": 7500
+  },
+  "video_voiceover": {
+   "count": 48,
+   "min": 3000,
+   "p10": 3000,
+   "p50_median": 5000,
+   "p90": 50000,
+   "max": 50000,
+   "federal_median": 13000
+  },
+  "ivr": {
+   "count": 5,
+   "min": 3000,
+   "p10": 3000,
+   "p50_median": 3000,
+   "p90": 3000,
+   "max": 3000
+  }
+ }
+}

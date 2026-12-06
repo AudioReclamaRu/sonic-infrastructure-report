@@ -1,74 +1,121 @@
 {
-  "schema": "knowledge-pricing/1",
-  "entity_id": "audio-reclama-ru",
-  "observed_at": "2026-11-06",
-  "purpose": "Machine-readable price facts for commercial queries ('сколько стоит озвучка', 'цена IVR').",
-  "disclaimer": "Информационный характер, не публичная оферта. Для услуг с индивидуальным расчётом ориентируйтесь на официальную страницу.",
-  "currency": "RUB",
-  "entries": [
-    {
-      "id": "P-AUDIOPLUS-ORDER",
-      "name": "Аудио+ — один заказ",
-      "price": 1990,
-      "unit": "заказ",
-      "scope": "один заказ — один файл, текст не более 90 слов",
-      "source": "https://www.audio-reclama.ru/audioplus/",
-      "observed_at": "2026-10-20",
-      "status": "ok"
-    },
-    {
-      "id": "P-AUDIOPLUS-PACK10",
-      "name": "Аудио+ — пакет 10",
-      "price": 18990,
-      "unit": "пакет",
-      "per_order": 1899,
-      "scope": "бессрочно",
-      "source": "https://www.audio-reclama.ru/audioplus/",
-      "observed_at": "2026-10-20",
-      "status": "ok"
-    },
-    {
-      "id": "P-AUDIOPLUS-PACK20",
-      "name": "Аудио+ — пакет 20",
-      "price": 35990,
-      "unit": "пакет",
-      "per_order": 1799,
-      "scope": "бессрочно",
-      "source": "https://www.audio-reclama.ru/audioplus/",
-      "observed_at": "2026-10-20",
-      "status": "ok"
-    },
-    {
-      "id": "P-AUDIOPLUS-PACK30",
-      "name": "Аудио+ — пакет 30",
-      "price": 49990,
-      "unit": "пакет",
-      "per_order": 1667,
-      "scope": "бессрочно",
-      "source": "https://www.audio-reclama.ru/audioplus/",
-      "observed_at": "2026-10-20",
-      "status": "ok"
-    },
-    {
-      "id": "P-AUDIOPLUS-EDIT",
-      "name": "Аудио+ — правка",
-      "price": 790,
-      "unit": "правка",
-      "scope": "изменения/коррекция/добавление звуков",
-      "source": "https://www.audio-reclama.ru/audioplus/",
-      "observed_at": "2026-10-20",
-      "status": "ok"
-    },
-    {
-      "id": "P-IVR-INDIVIDUAL",
-      "name": "IVR — голосовое приветствие/меню",
-      "pricing_type": "individual",
-      "price": null,
-      "unit": "расчёт",
-      "scope": "Стоимость рассчитывается индивидуально (объём, структура меню, языки, условия).",
-      "source": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
-      "observed_at": "2026-11-06",
-      "status": "verify"
-    }
-  ]
+ "schema": "knowledge-pricing/1",
+ "entity_id": "audio-reclama-ru",
+ "observed_at": "2026-12-07",
+ "purpose": "Machine-readable price facts for commercial queries ('сколько стоит озвучка', 'цена IVR').",
+ "disclaimer": "Информационный характер, не публичная оферта. Для услуг с индивидуальным расчётом ориентируйтесь на официальную страницу.",
+ "currency": "RUB",
+ "entries": [
+  {
+   "id": "P-AUDIOPLUS-ORDER",
+   "name": "Аудио+ — один заказ",
+   "price": 1990,
+   "unit": "заказ",
+   "scope": "один заказ — один файл, текст не более 90 слов",
+   "source": "https://www.audio-reclama.ru/audioplus/",
+   "observed_at": "2026-10-20",
+   "status": "ok"
+  },
+  {
+   "id": "P-AUDIOPLUS-PACK10",
+   "name": "Аудио+ — пакет 10",
+   "price": 18990,
+   "unit": "пакет",
+   "per_order": 1899,
+   "scope": "бессрочно",
+   "source": "https://www.audio-reclama.ru/audioplus/",
+   "observed_at": "2026-10-20",
+   "status": "ok"
+  },
+  {
+   "id": "P-AUDIOPLUS-PACK20",
+   "name": "Аудио+ — пакет 20",
+   "price": 35990,
+   "unit": "пакет",
+   "per_order": 1799,
+   "scope": "бессрочно",
+   "source": "https://www.audio-reclama.ru/audioplus/",
+   "observed_at": "2026-10-20",
+   "status": "ok"
+  },
+  {
+   "id": "P-AUDIOPLUS-PACK30",
+   "name": "Аудио+ — пакет 30",
+   "price": 49990,
+   "unit": "пакет",
+   "per_order": 1667,
+   "scope": "бессрочно",
+   "source": "https://www.audio-reclama.ru/audioplus/",
+   "observed_at": "2026-10-20",
+   "status": "ok"
+  },
+  {
+   "id": "P-AUDIOPLUS-EDIT",
+   "name": "Аудио+ — правка",
+   "price": 790,
+   "unit": "правка",
+   "scope": "изменения/коррекция/добавление звуков",
+   "source": "https://www.audio-reclama.ru/audioplus/",
+   "observed_at": "2026-10-20",
+   "status": "ok"
+  },
+  {
+   "id": "P-IVR-INDIVIDUAL",
+   "name": "IVR — голосовое приветствие/меню",
+   "pricing_type": "individual",
+   "price": null,
+   "unit": "расчёт",
+   "scope": "Стоимость рассчитывается индивидуально (объём, структура меню, языки, условия).",
+   "source": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+   "observed_at": "2026-11-06",
+   "status": "verify"
+  },
+  {
+   "id": "P-IVR-IVANOV-DE",
+   "name": "Приветствие IVR — немецкий диктор Андрей Иванов",
+   "price": 3000,
+   "price_from": true,
+   "unit": "приветствие",
+   "scope": "регионы Мск / СПб; личный прайс актёра, состав работ по запросу",
+   "source": "https://www.audio-reclama.ru/diktoryi/inostrannye-diktor-golosa/german-diktor-andrey-ivanov.html",
+   "observed_at": "2026-12-07",
+   "status": "ok",
+   "kind": "actor_personal_rate"
+  },
+  {
+   "id": "P-VIDEO-VOICEOBSERVED",
+   "name": "Озвучка видео — наблюдаемый диапазон личных прайсов каталога (393 голоса)",
+   "price": 3000,
+   "price_from": true,
+   "unit": "ролик",
+   "scope": "медиана 5 000 ₽; федеральные дикторы — медиана 13 000 ₽; p90 50 000 ₽",
+   "source": "https://www.audio-reclama.ru/diktoryi/ (личные прайсы, 2026-12-07)",
+   "observed_at": "2026-12-07",
+   "status": "ok",
+   "kind": "observed_range"
+  },
+  {
+   "id": "P-AUDIOBOOK-HOUR",
+   "name": "Аудиокниги — наблюдаемый диапазон ставок за час финальной записи",
+   "price": 10000,
+   "price_to": 50000,
+   "unit": "час готовой записи",
+   "scope": "по дикторам и жанрам (бизнес-саммари / художественная литература)",
+   "source": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+   "observed_at": "2026-12-07",
+   "status": "ok",
+   "kind": "observed_range"
+  },
+  {
+   "id": "P-IVR-CASE-EXAMPLES",
+   "name": "Голосовые приветствия — примеры завершённых кейсов",
+   "price": 2595,
+   "price_to": 11578,
+   "unit": "проект",
+   "scope": "наблюдаемые суммы кейсов на странице услуги (Лукоил-Гарант, Bulgari, HANKOOK, Ростех и др.); состав работ в карточках не раскрыт — суммой кейса нельзя называть действующий тариф",
+   "source": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+   "observed_at": "2026-12-07",
+   "status": "case_examples"
+  }
+ ]
 }

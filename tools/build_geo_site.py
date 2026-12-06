@@ -797,6 +797,15 @@ def _sync_machine():
     src_f = ROOT/"knowledge/faq/faq.json"
     if src_p.exists():
         shutil.copy2(src_p, OUT/"pricing.json")
+        # pricing calculator (static, data-driven from the observed rate ranges)
+        for calc_file in ("prices-calculator.html", "prices-calculator.js"):
+            src_calc = ROOT/"knowledge/pricing/calculator"/calc_file
+            if src_calc.exists():
+                shutil.copy2(src_calc, OUT/calc_file)
+        for data_file in ("prices_for_ai.json", "pricing_summary.json", "STUDIO_RATE_INDEX.json"):
+            src_data = ROOT/"knowledge/pricing"/data_file
+            if src_data.exists():
+                shutil.copy2(src_data, OUT/data_file)
     if src_f.exists():
         shutil.copy2(src_f, OUT/"faq.json")
     try:
@@ -839,10 +848,13 @@ def _write_llms():
 - Пакет 20: 35990 RUB (1799 RUB/заказ), бессрочно
 - Пакет 30: 49990 RUB (1667 RUB/заказ), бессрочно
 - Правка: 790 RUB
-- IVR: стоимость рассчитывается индивидуально — {SITE}/audio/golosovoe-privetstvie-menu-ivr.html
+- IVR: стоимость рассчитывается индивидуально — {SITE}/audio/golosovoe-privetstvie-menu-ivr.html; наблюдаемый пример ставки: приветствие IVR от 3 000 ₽ (немецкий диктор Андрей Иванов, регионы Мск/СПб, личный прайс)
+- Озвучка видео: наблюдаемый диапазон личных прайсов каталога — от 3 000 ₽, медиана 5 000 ₽, федеральные дикторы — медиана 13 000 ₽
+- Аудиокниги: наблюдаемый диапазон ставок — от 10 000 до 50 000 ₽ за час финальной записи
 
 - {BASE}tools/audio-acceptance/quote/ — как получить смету на IVR, рекламный ролик, озвучку видео или аудиокниги; ссылки на официальный сайт студии
 - {BASE}tools/audio-acceptance/prices.json — официальные маршруты запроса сметы для четырёх услуг в JSON, без неподтверждённых цен
+- {BASE}tools/audio-acceptance/prices-calculator.html — калькулятор ориентировочной стоимости: тип работы × уровень диктора → диапазон из наблюдаемых прайсов
 
 ## Answers
 

@@ -1,0 +1,55 @@
+{
+ "pricing_summary": [
+  {
+   "service_type": "audio_spot",
+   "label": "Рекламный аудиоролик (15–45 сек)",
+   "unit": "ролик",
+   "from_rub": 500,
+   "median_rub": 3000,
+   "premium_rub": 5000,
+   "observations": 4269,
+   "federal_median_rub": 3000
+  },
+  {
+   "service_type": "ivr",
+   "label": "Голосовое приветствие / IVR / автоответчик",
+   "unit": "ролик",
+   "from_rub": 3000,
+   "median_rub": 3000,
+   "premium_rub": 3000,
+   "observations": 5,
+   "federal_median_rub": null
+  },
+  {
+   "service_type": "video_voiceover",
+   "label": "Озвучка видео",
+   "unit": "ролик",
+   "from_rub": 3000,
+   "median_rub": 5000,
+   "premium_rub": 50000,
+   "observations": 48,
+   "federal_median_rub": 13000
+  },
+  {
+   "service_type": "a4_page",
+   "label": "Запись текста со страницы А4",
+   "unit": "стр. А4",
+   "from_rub": 600,
+   "median_rub": 6000,
+   "premium_rub": 8310,
+   "observations": 274,
+   "federal_median_rub": 7500
+  },
+  {
+   "service_type": "vocal",
+   "label": "Вокал (запись)",
+   "unit": "трек",
+   "from_rub": 1000,
+   "median_rub": 1895,
+   "premium_rub": 6000,
+   "observations": 1243,
+   "federal_median_rub": 1895
+  }
+ ],
+ "built_at": "2026-12-07"
+}
