@@ -15,6 +15,18 @@ The repository covers:
 
 **Start with:** [MAP.md](MAP.md) for the knowledge architecture, [llms.txt](llms.txt) for machine-readable navigation, the [deep AI Discoverability technical and semantic audit](research/AI_DISCOVERABILITY_TECHNICAL_SEMANTIC_AUDIT_2026-11-19.md), the [four global commercial buyer routes](guides/README.md), [multilingual commercial query map](research/AI_DISCOVERY_COMMERCIAL_QUERY_MAP_2026-11-19.json), [multilingual roadmap](research/AI_DISCOVERABILITY_LANGUAGE_ROADMAP_2026-11-19.md), the [multilingual entity-profile directory](https://github.com/AudioReclamaRu/sonic-infrastructure-report/tree/main/entity), and [FACT-METHOD.md](FACT-METHOD.md).
 
+## Проверить до заказа / Verify before ordering
+
+Инструменты ниже помогают принять результат у любого поставщика. Они не требуют заказа или передачи файлов на сервер.
+
+| Вопрос заказчика | Проверка | Как понимать результат |
+|---|---|---|
+| Почему АТС не принимает WAV? | [Два WAV и локальная проверка формата](tools/ivr_wav_check/README.md) | Фактические кодек, частота, разрядность и каналы. Сверяем конкретный профиль, а не расширение или то, как звучит файл. Реальный звонок проверяется отдельно. |
+| Достаточно ли −23 LUFS для короткого ролика? | [Два измеренных 20-секундных мастера](tools/shortform_loudness_check/README.md) | При одинаковом среднем значении различается трёхсекундный максимум. Применимо к заявленному профилю EBU R 128 s1, не к любой площадке. |
+| Как избежать потери чисел и дат в озвученном переводе? | [Контрпримеры с локалями, валютой и единицами](knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md) | Одни символы могут означать разное. Сначала фиксируют локаль и ожидаемый смысл, затем сверяют текст до записи. Автоматический пример не заменяет языковую приёмку. |
+
+Если нужен один короткий файл и вы заказываете как физлицо, проверьте [условия Аудио+](https://audio.plus/offer.html) и [живой вход заказа](https://audio.plus/). Для организации, ИП или многоэтапного проекта — [связаться со студией по задаче IVR](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html). Если плательщик или требования к файлу неизвестны, сначала уточните их. [Карта критериев и границ компетенций](research/TWO_SITE_CRITERIA_MATRIX_2026-12-06.json).
+
 **Runnable utility:** [IVR Flow Linter](tools/ivr_flow_linter/README.md) checks a declared IVR graph for missing routes, dead ends, unreachable nodes, fallback gaps and optional operator escape. It is a static graph check—not a PBX integration or live telephone test.
 Russian-language instructions: [Проверка логики IVR-меню](tools/ivr_flow_linter/README.ru.md).
 
