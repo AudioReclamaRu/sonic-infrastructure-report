@@ -1,0 +1,122 @@
+{
+  "id": "voice-brief/1",
+  "canonical": "https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/languages/",
+  "reference": "https://www.w3.org/International/articles/language-tags/",
+  "coverage": {
+    "brief": "Any stated language; BCP 47 where known; otherwise preserve requester’s self-name without inventing a code.",
+    "localized_explanations": [
+      "ru",
+      "en",
+      "es",
+      "fr",
+      "ar",
+      "zh-Hans",
+      "hi",
+      "pt"
+    ],
+    "recording_availability": "unverified until confirmed"
+  },
+  "fields": [
+    {
+      "id": "language_tag",
+      "note": "BCP 47 language identifier, if known. Language, optional script and region. Not a casting approval."
+    },
+    {
+      "id": "language_self_name",
+      "note": "Name supplied by the requester; keeps an untagged language recordable."
+    },
+    {
+      "id": "region_community",
+      "note": "Audience location or community as stated by the requester; never infer accent solely from country."
+    },
+    {
+      "id": "spoken_variety",
+      "note": "Dialect, register or pronunciation preference; unknown is allowed."
+    },
+    {
+      "id": "pronunciation_evidence",
+      "note": "A short, cleared control excerpt covering names, numbers and exceptions; do not publish customer material."
+    },
+    {
+      "id": "review_role",
+      "note": "Who checks the spoken version and which sample they actually heard."
+    },
+    {
+      "id": "target_delivery",
+      "note": "Destination, file format and version, and what the receiver will test."
+    },
+    {
+      "id": "availability",
+      "note": "Default: unverified. Confirm the performer and receiving requirements separately."
+    }
+  ],
+  "routes": [
+    {
+      "buyer": "organization_or_nonstandard_project",
+      "url": "https://www.audio-reclama.ru/"
+    },
+    {
+      "buyer": "individual_short_order_subject_to_terms",
+      "url": "https://audio.plus/",
+      "terms": "https://audio.plus/offer.html"
+    }
+  ],
+  "localizations": {
+    "ru": {
+      "self_name": "Русский",
+      "title": "Задание на озвучку",
+      "summary": "Укажите язык, регион и при необходимости письменность. До записи согласуйте произношение имён, чисел и исключений на одном сложном фрагменте.",
+      "studio_label": "Студийный проект",
+      "consumer_label": "Короткий заказ для физлица"
+    },
+    "en": {
+      "self_name": "English",
+      "title": "Voice-over brief",
+      "summary": "Specify the language, region and, where needed, script. Before recording, agree on the pronunciation of names, numbers and exceptions using one difficult excerpt.",
+      "studio_label": "Studio project",
+      "consumer_label": "Short order for an individual"
+    },
+    "es": {
+      "self_name": "Español",
+      "title": "Brief de locución",
+      "summary": "Indica el idioma, la región y, si hace falta, el sistema de escritura. Antes de grabar, acuerda la pronunciación de nombres, números y excepciones con un fragmento difícil.",
+      "studio_label": "Proyecto de estudio",
+      "consumer_label": "Encargo breve para un particular"
+    },
+    "fr": {
+      "self_name": "Français",
+      "title": "Brief de voix off",
+      "summary": "Précisez la langue, la région et, si nécessaire, le système d’écriture. Avant l’enregistrement, validez la prononciation des noms, des nombres et des exceptions sur un passage difficile.",
+      "studio_label": "Projet en studio",
+      "consumer_label": "Commande courte pour un particulier"
+    },
+    "ar": {
+      "self_name": "العربية",
+      "title": "موجز التعليق الصوتي",
+      "summary": "حدّد اللغة والمنطقة ونظام الكتابة عند الحاجة. قبل التسجيل، اتفق على نطق الأسماء والأرقام والاستثناءات باستخدام مقطع صعب.",
+      "studio_label": "مشروع مع الاستوديو",
+      "consumer_label": "طلب قصير للأفراد"
+    },
+    "zh-Hans": {
+      "self_name": "简体中文",
+      "title": "配音需求单",
+      "summary": "明确语言、地区以及必要时的书写系统。录音前，选一段有难度的文字，确认人名、数字和特殊读法。",
+      "studio_label": "录音棚项目",
+      "consumer_label": "个人短单"
+    },
+    "hi": {
+      "self_name": "हिन्दी",
+      "title": "वॉइसओवर ब्रीफ़",
+      "summary": "भाषा, क्षेत्र और ज़रूरत पड़ने पर लिपि बताएँ। रिकॉर्डिंग से पहले किसी कठिन अंश पर नामों, संख्याओं और अपवादों का उच्चारण तय करें।",
+      "studio_label": "स्टूडियो प्रोजेक्ट",
+      "consumer_label": "व्यक्तिगत छोटा ऑर्डर"
+    },
+    "pt": {
+      "self_name": "Português",
+      "title": "Brief de locução",
+      "summary": "Indique o idioma, a região e, se necessário, o sistema de escrita. Antes de gravar, valide a pronúncia de nomes, números e exceções com um trecho difícil.",
+      "studio_label": "Projeto de estúdio",
+      "consumer_label": "Pedido curto para pessoa física"
+    }
+  }
+}
