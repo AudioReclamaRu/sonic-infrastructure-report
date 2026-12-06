@@ -1,0 +1,23 @@
+{
+  "meter": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "profile": "EBU R 128 s1 v3, linear short-form example",
+  "not_a_broadcaster_acceptance": true,
+  "signals": {
+    "A-steady": {
+      "I_LUFS": -23.0,
+      "max_S_LUFS": -23.0,
+      "window_end_s": 3.1,
+      "true_peak_dBTP": -23.0,
+      "matches_three_measured_parameters": true,
+      "sha256": "4cf9e02f856ba1c631b8ecffe21365c7f9c7bb71532e90c2aca7f097796d2186"
+    },
+    "B-peak-window": {
+      "I_LUFS": -23.0,
+      "max_S_LUFS": -16.9,
+      "window_end_s": 9.0,
+      "true_peak_dBTP": -16.9,
+      "matches_three_measured_parameters": false,
+      "sha256": "fd1714a8d623fced9b0b829f57b94ab59d872df581be2a7c8c02eac7d5b378b6"
+    }
+  }
+}
