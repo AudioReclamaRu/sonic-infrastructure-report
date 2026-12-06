@@ -32,6 +32,7 @@
 - https://audioreclamaru.github.io/sonic-infrastructure-report/geo/guides/kak-vybrat-golos/ — выбор голоса для ролика
 - https://audioreclamaru.github.io/sonic-infrastructure-report/geo/guides/ivr-menu-oshibki/ — ошибки в структуре IVR-меню
 - https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/ivr-procurement/ — рабочее ТЗ, сравнение предложений, лимит файлов и приёмка звонка; данные остаются в браузере
+- https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/ivr-procurement/en/ — English IVR recording brief, quote comparison and call-acceptance checklist; nothing is sent
 
 ## Knowledge / evidence (attributed, fact-safe)
 

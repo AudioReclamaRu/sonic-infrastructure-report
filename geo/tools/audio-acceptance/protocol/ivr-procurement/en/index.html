@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IVR voice-over brief template and phone menu acceptance checklist</title>
+<meta name="description" content="Build a multilingual IVR recording brief, compare two quotes, and check what the caller actually hears and where the call goes. Free, private, no signup.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<link rel="canonical" href="https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/ivr-procurement/en/">
+<link rel="alternate" hreflang="en" href="https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/ivr-procurement/en/"><link rel="alternate" hreflang="ru" href="https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/ivr-procurement/">
+<script src="brief.js" defer></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#17221e;font:16px/1.55 system-ui,sans-serif}main,footer{max-width:970px;margin:auto;padding:28px 18px}h1{font-size:clamp(2rem,7vw,4.35rem);line-height:1.04;letter-spacing:-.05em;margin:.2em 0}h2{font-size:1.45rem;margin-top:1.4em}h3{margin:.5em 0}.lead{max-width:67ch}.k{font-size:.77rem;letter-spacing:.1em;font-weight:700;color:#385b50}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}.card{background:white;border:1px solid #d5dad3;border-radius:14px;padding:17px}label{display:block;font-weight:650;margin-top:11px}input,textarea,button,select{font:inherit}select{display:block;max-width:100%;margin:4px 0;padding:5px}input,textarea{width:100%;border:1px solid #76817c;border-radius:7px;padding:8px;color:#17221e;background:white}textarea{min-height:110px;resize:vertical}button{background:#154c3d;color:white;border:0;border-radius:8px;padding:10px 14px;cursor:pointer;min-height:44px;margin:6px 6px 6px 0}button[disabled]{opacity:.5;cursor:default}a{color:#145142}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #99532c;outline-offset:3px}fieldset{min-width:0;border:0;padding:0;margin:0}legend{padding:0;font-weight:720}small,.hint{color:#465b52}dl{margin:0}dt{font-weight:700;margin-top:12px}dd{margin:0}pre{white-space:pre-wrap}[hidden]{display:none!important}
+</style></head>
+<body><main>
+<p class="k">OPEN PROCUREMENT TOOL · PHONE MENUS <a lang="ru" href="../">Русский</a></p>
+<h1>Brief an IVR recording. Accept a working call.</h1>
+<p class="lead">Give every supplier the same scope, then verify the route, not just the WAV. The brief stays in your browser. This tool sends nothing and supports work with any supplier.</p>
+<noscript><p>JavaScript is off. <a href="ivr-recording-brief.txt" download>Download the blank brief</a> and use the acceptance checklist below.</p></noscript>
+<section aria-labelledby="create-title">
+<h2 id="create-title">Build the recording brief</h2>
+<div class="grid">
+<fieldset class="card"><legend>1. Scope and handoff</legend>
+<label for="project">Project or rollout</label><input id="project" maxlength="160" placeholder="Customer support phone menu">
+<label for="languages">Languages, locales and fallback</label><input id="languages" maxlength="240" placeholder="English (UK), Polish; confirm default language">
+<label for="platform">Phone platform and intake format</label><input id="platform" maxlength="240" placeholder="Platform, format, codec, sample rate, channels">
+<label for="deadline">Delivery date, time zone and caller markets</label><input id="deadline" maxlength="200" placeholder="Coordinate independent dates for delivery and live rollout">
+</fieldset>
+<fieldset class="card"><legend>2. Routes and edge cases</legend>
+<label for="routes">Locale → key → spoken prompt → destination</label><textarea id="routes" maxlength="8000" placeholder="en-GB → 2 → For support, press two → Support queue"></textarea>
+<label for="pronunciation">Pronunciation, pace and file naming</label><textarea id="pronunciation" maxlength="3000" placeholder="Read digits and brand names as specified; use stable prompt IDs"></textarea>
+<label for="rights">Usage rights and version owner</label><input id="rights" maxlength="240" placeholder="Channels, territories, duration; who signs off and owns updates">
+</fieldset>
+</div>
+<p class="hint">Do not enter caller records, phone credentials or other sensitive material. Blank fields are exported as unresolved.</p>
+<button type="button" id="generate" disabled>Generate brief</button>
+<section id="preview" hidden aria-labelledby="out-label"><label id="out-label" for="out">Brief ready to review or edit</label><textarea id="out" rows="16"></textarea><button type="button" id="download" disabled>Download .txt</button><button type="button" id="copy" disabled>Copy brief</button></section>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+<section aria-labelledby="limits">
+<h2 id="limits">Check the number of unique files</h2>
+<p>Enter the limit verified for your account or installation. A reused voice clip is one file even if it plays in multiple branches. Do not remove a file until you know no remaining branch needs it.</p>
+<fieldset id="capacity-form" class="card" disabled><legend>Capacity planning</legend>
+<div class="grid">
+<div><label for="capacity_limit">Verified file limit</label><input id="capacity_limit" inputmode="numeric" maxlength="6" pattern="[0-9]+"></div>
+<div><label for="capacity_current">Files already in use</label><input id="capacity_current" inputmode="numeric" maxlength="6" pattern="[0-9]+"></div>
+<div><label for="capacity_add">Unique files to add</label><input id="capacity_add" inputmode="numeric" maxlength="6" pattern="[0-9]+"></div>
+<div><label for="capacity_remove">Files safe to remove</label><input id="capacity_remove" inputmode="numeric" maxlength="6" pattern="[0-9]+"></div>
+</div><p id="capacity-result" role="status">Not checked.</p></fieldset>
+</section>
+<section aria-labelledby="compare">
+<h2 id="compare">Compare two supplier quotes</h2>
+<p>Check the same scope, usage rights, sample and revision rules, and who will run acceptance. An unknown is not a pass. Compare price and schedule after these are confirmed.</p>
+<div id="comparison" class="grid" hidden aria-label="Compare two supplier quotes"></div>
+<p><a href="ivr-quote-comparison.tsv" download>Download quote comparison and recording requirements</a>.</p>
+</section>
+<section aria-labelledby="accept">
+<h2 id="accept">Acceptance checklist for the actual call</h2>
+<ol>
+<li>Identify the approved script and recording version, verify the import profile, and map each locale and key to the expected queue.</li>
+<li>Make a call for each language. Without reading the script, note which action you heard, press the key, and record the actual destination. Passing file import does not pass call acceptance.</li>
+<li>Try timeout, invalid input and after-hours routing if included. Reject a critical failing branch regardless of average results.</li>
+<li>Record a result per branch: locale, key, asset version, expected and actual destination, pass/fail/not tested. Define a rollback owner before rollout.</li>
+</ol>
+<p><strong>Platform examples:</strong> <a href="https://help.twilio.com/articles/55716162901019">Twilio Studio Gather Input on Call</a> lets you configure keypad input and its timeout. <a href="https://docs.asterisk.org/Getting-Started/Installing-Asterisk/Installing-Asterisk-From-Source/Exploring-Sound-Prompts/">Asterisk sound prompts</a> explains why available file formats can affect playback selection. Verify the actual platform and do not assume one profile works everywhere.</p>
+<p><a href="ivr-recording-brief.txt" download>Download a blank text brief</a>.</p>
+</section>
+<section aria-labelledby="examples">
+<h2 id="examples">Who made this tool?</h2>
+<p>Audio-Reclama.ru, a studio with <a href="https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html">public recordings of phone menus</a>, including ABBYY and Vnukovo. These are studio portfolio examples, not evidence that your own platform accepts the files. See <a href="https://www.audio-reclama.ru/">the studio website</a> if you want to explore the service. No form is submitted from this tool.</p>
+</section></main>
+<footer><small>Reusable criteria from <a href="../">the original Russian-language tool</a>. No connection to Twilio or Asterisk is claimed.</small></footer></body></html>

@@ -854,6 +854,7 @@ def _write_llms():
 - {BASE}guides/kak-vybrat-golos/ — выбор голоса для ролика
 - {BASE}guides/ivr-menu-oshibki/ — ошибки в структуре IVR-меню
 - {BASE}tools/audio-acceptance/protocol/ivr-procurement/ — рабочее ТЗ, сравнение предложений, лимит файлов и приёмка звонка; данные остаются в браузере
+- {BASE}tools/audio-acceptance/protocol/ivr-procurement/en/ — English IVR recording brief, quote comparison and call-acceptance checklist; nothing is sent
 
 ## Knowledge / evidence (attributed, fact-safe)
 
@@ -947,6 +948,14 @@ def _check_consistency():
             discovery = OUT / discovery_file
             if not discovery.is_file() or canonical not in discovery.read_text(encoding="utf-8"):
                 errs.append(f"{discovery_file} missing the IVR procurement URL")
+        if (OUT / ivr_tool / "en" / "index.html").is_file():
+            english = canonical + "en/"
+            if sm.count(f"<loc>{english}</loc>") != 1:
+                errs.append("sitemap must include the English IVR procurement URL exactly once")
+            for discovery_file in ("llms.txt", "llms-full.txt"):
+                discovery = OUT / discovery_file
+                if not discovery.is_file() or english not in discovery.read_text(encoding="utf-8"):
+                    errs.append(f"{discovery_file} missing the English IVR procurement URL")
     # combined preserves blog_facts/evidence_ledger if source files exist
     cp = OUT/"knowledge/combined.json"
     if cp.exists():

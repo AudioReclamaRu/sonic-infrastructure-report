@@ -1,0 +1,27 @@
+IVR RECORDING AND CALL ACCEPTANCE BRIEF
+
+Project:
+[to be confirmed]
+Locales and fallback:
+[to be confirmed]
+Platform and input format:
+[to be confirmed]
+Dates, time zone and markets:
+[to be confirmed]
+Route map:
+[to be confirmed]
+Pronunciation and file naming:
+[to be confirmed]
+Usage rights and version owner:
+[to be confirmed]
+
+Unique-file capacity: Not checked. Enter the verified limit and all three counts, including explicit zeros.
+
+QUOTE ON THE SAME SCOPE
+Itemize translation, casting, recording, post-production, usage rights and replacement costs. Specify the sample, revisions, availability, delivery time zone and file profiles.
+
+ACCEPTANCE
+Verify voice, approved text and import. On a test call for each locale, record the heard instruction, key pressed and actual destination. Test applicable fallback, invalid input, timeout and after-hours routes. Reject any failed critical branch.
+
+Receipt: locale | key | asset/version | expected destination | actual destination | pass / fail / not tested.
+Buyer checklist: https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/ivr-procurement/en/
