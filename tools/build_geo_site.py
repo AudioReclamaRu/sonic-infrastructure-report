@@ -784,8 +784,9 @@ def _write_sitemap(urls=None):
     urls = urls or _discover_urls()
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    # Build date is not a last-significant-change date for each page.
     for u in urls:
-        sm.append(f"<url><loc>{BASE}{u}</loc><lastmod>{UPDATED}</lastmod></url>")
+        sm.append(f"<url><loc>{BASE}{u}</loc></url>")
     sm.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     print(f"wrote geo/sitemap.xml ({len(urls)} urls)")
