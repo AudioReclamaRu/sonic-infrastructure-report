@@ -1,0 +1,105 @@
+{
+  "schema": "voice-acceptance-playbook/1",
+  "canonical": "https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/",
+  "language": [
+    "ru",
+    "en"
+  ],
+  "purpose": "Reusable buyer-side acceptance outline; not a certification or industry standard.",
+  "states": [
+    "pass",
+    "fail",
+    "not_measured",
+    "not_applicable"
+  ],
+  "tests": [
+    {
+      "id": "ivr",
+      "title": "Телефония / IVR",
+      "title_en": "Telephony / IVR",
+      "question": "На какой АТС и в каком меню прозвучит запись?",
+      "check": "Прикрепить профиль системы, проверить WAV, затем пройти тестовый звонок и все ветки меню.",
+      "boundary": "A file check is not a test call.",
+      "reference": "https://www.3cx.com/docs/manual/ivr/"
+    },
+    {
+      "id": "spot",
+      "title": "Ролик / эфир",
+      "title_en": "Short-form / broadcast",
+      "question": "Какое требование площадки действует для этого выхода?",
+      "check": "Зафиксировать версию требований, измерить интегральную громкость, кратковременный максимум и истинный пик отдельно; проверить финальный экспорт.",
+      "boundary": "Do not apply broadcast limits to every platform.",
+      "reference": "https://tech.ebu.ch/publications/r128s1"
+    },
+    {
+      "id": "local",
+      "title": "Локализация / дубляж",
+      "title_en": "Localization / dubbing",
+      "question": "Кто подтверждает произношение, роли и попадание в кадр?",
+      "check": "Проверить самый неудобный фрагмент на каждой принятой локали и сверить ID реплик, таймкоды и роли после экспорта.",
+      "boundary": "A matching line count does not prove timing or language quality.",
+      "reference": "https://www.w3.org/TR/dapt/"
+    },
+    {
+      "id": "accessible",
+      "title": "Доступность / обучение",
+      "title_en": "Accessibility / learning",
+      "question": "Можно ли понять материал без звука и без экрана там, где это требуется?",
+      "check": "Для аудио проверить текстовую альтернативу по назначению; для видео отдельно определить необходимость субтитров, расшифровки и аудиоописания.",
+      "boundary": "A transcript is not automatically a caption track or audio description.",
+      "reference": "https://www.w3.org/WAI/media/av/transcripts/"
+    },
+    {
+      "id": "transport",
+      "title": "Системы объявлений",
+      "title_en": "Passenger announcements",
+      "question": "Что услышит человек в шуме, если платформа или время изменятся?",
+      "check": "Согласовать словарь названий, чисел и исключений; проверить один изменённый и один аварийный сценарий на целевой или согласованной тестовой системе.",
+      "boundary": "Desk tests are not on-site acoustic acceptance.",
+      "reference": "https://www.audio-reclama.ru/feedbacks.html"
+    },
+    {
+      "id": "narration",
+      "title": "Длинное повествование",
+      "title_en": "Long-form narration",
+      "question": "Что проверим до записи всей книги или курса?",
+      "check": "Утвердить голос и словарь на сложном отрывке; согласовать длительность глав, порядок правок и формат площадки, затем прослушать стыки после сборки.",
+      "boundary": "A sample is not a finished production.",
+      "reference": null
+    },
+    {
+      "id": "voice-rights",
+      "title": "Живой голос / синтез",
+      "title_en": "Human / synthetic voice",
+      "question": "Можно ли использовать этот голос именно так и кто отвечает за ошибку?",
+      "check": "Дать одинаковый сложный отрывок разным вариантам, оценить ошибки и правки вслепую; отдельно письменно согласовать среду, срок и допустимость синтеза, обучения и клонирования.",
+      "boundary": "Passing a listening test does not grant usage rights.",
+      "reference": null
+    },
+    {
+      "id": "short-order",
+      "title": "Короткий заказ",
+      "title_en": "Short-form order",
+      "question": "Кто покупатель и нужен ли один готовый файл?",
+      "check": "Сначала сверить условия сервиса. Для организации, ИП или нестандартного производства не подменять согласование простой формой для физлица.",
+      "boundary": "Do not use the individual-consumer route for a business buyer.",
+      "reference": "https://audio.plus/offer.html"
+    }
+  ],
+  "receipt_fields": [
+    "scenario",
+    "target_profile_version",
+    "artifact_version_or_hash",
+    "expected",
+    "observed",
+    "state",
+    "evidence",
+    "not_measured",
+    "owner_role"
+  ],
+  "routing": {
+    "studio": "https://www.audio-reclama.ru",
+    "consumer": "https://audio.plus/",
+    "consumer_terms": "https://audio.plus/offer.html"
+  }
+}
