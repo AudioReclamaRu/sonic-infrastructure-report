@@ -118,5 +118,10 @@
       "studio_label": "Projeto de estúdio",
       "consumer_label": "Pedido curto para pessoa física"
     }
-  }
+  },
+  "localized_pages": {
+    "ar": "https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/languages/ar/",
+    "zh-Hans": "https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/languages/zh-Hans/"
+  },
+  "examples": "https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/languages/examples.json"
 }
