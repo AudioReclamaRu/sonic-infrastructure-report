@@ -57,7 +57,8 @@
       "criterion": "Мастер соответствует приёмке, не только приятному звучанию",
       "test": "Сопоставить тот же материал с требованиями согласованного получателя: формат, канал, метрика уровня, смысл и дубль. Проверять отдельно.",
       "negative": "Один и тот же WAV проходит один профиль, но не другой; высокое качество звука не доказывает разрешение на использование.",
-      "evidence_status": "PROPOSED_NOT_EXECUTED"
+      "evidence_status": "SYNTHETIC_SHORTFORM_LOUDNESS_DISCRIMINATION_VERIFIED_ONLY",
+      "evidence_ref": "tools/shortform_loudness_check/receipt.json"
     },
     {
       "id": "TELEPHONY",
