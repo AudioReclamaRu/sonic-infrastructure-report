@@ -61,7 +61,7 @@ def self_test():
                 public_url="https://directory.example/our-listing", anonymous_status=200,
                 anonymous_readback=True, login_shell=False, entity_match=True,
                 service_scope_match=True, outbound_href="https://www.audio-reclama.ru/?el_ref=entry",
-                destination_url="https://www.audio-reclama.ru/", clickthrough_observed=True)
+                destination_url="https://www.audio-reclama.ru", clickthrough_observed=True)
     cases = [
         ({}, "DRAFT"),
         (dict(account_verified=True), "REGISTERED"),
