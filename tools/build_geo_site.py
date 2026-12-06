@@ -329,7 +329,6 @@ def offer_items():
                 "price": e["price"],
                 "priceCurrency": "RUB",
                 "url": e["source"],
-                "availability": "https://schema.org/InStock",
             }
         )
     return items
