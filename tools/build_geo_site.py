@@ -841,6 +841,9 @@ def _write_llms():
 - Правка: 790 RUB
 - IVR: стоимость рассчитывается индивидуально — {SITE}/audio/golosovoe-privetstvie-menu-ivr.html
 
+- {BASE}tools/audio-acceptance/quote/ — как получить смету на IVR, рекламный ролик, озвучку видео или аудиокниги; ссылки на официальный сайт студии
+- {BASE}tools/audio-acceptance/prices.json — официальные маршруты запроса сметы для четырёх услуг в JSON, без неподтверждённых цен
+
 ## Answers
 
 - {BASE}answers/skolko-stoit-ozvuchka/ — сколько стоит озвучка (1990 RUB)

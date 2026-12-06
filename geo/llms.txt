@@ -14,6 +14,9 @@
 - Правка: 790 RUB
 - IVR: стоимость рассчитывается индивидуально — https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html
 
+- https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/quote/ — как получить смету на IVR, рекламный ролик, озвучку видео или аудиокниги; ссылки на официальный сайт студии
+- https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/prices.json — официальные маршруты запроса сметы для четырёх услуг в JSON, без неподтверждённых цен
+
 ## Answers
 
 - https://audioreclamaru.github.io/sonic-infrastructure-report/geo/answers/skolko-stoit-ozvuchka/ — сколько стоит озвучка (1990 RUB)
