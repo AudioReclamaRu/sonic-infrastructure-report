@@ -1,0 +1,71 @@
+{
+  "id": "voice-brief-examples/1",
+  "schema_description": "https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/languages/brief.json",
+  "synthetic": true,
+  "handling": {
+    "retain_input_exactly": [
+      "language_tag",
+      "language_self_name"
+    ],
+    "note": "Optional UI locale aliases do not replace the input. Null means missing or unverified. Examples do not place orders or promise performers."
+  },
+  "examples": [
+    {
+      "request": {
+        "buyer": "organization",
+        "use_case": "IVR"
+      },
+      "response": {
+        "route": "studio",
+        "href": "https://www.audio-reclama.ru/",
+        "records": [
+          {
+            "language_tag": "cmn-Hant-TW",
+            "language_self_name": "台灣華語",
+            "region_community": "臺灣用戶",
+            "spoken_variety": "臺灣華語",
+            "pronunciation_evidence": "Synthetic branch name and 3-digit extension",
+            "review_role": "customer’s Mandarin reviewer",
+            "target_delivery": "IVR; platform and file profile TBD",
+            "availability": "unverified"
+          },
+          {
+            "language_tag": "yue-Hant-HK",
+            "language_self_name": "廣東話",
+            "region_community": "香港用戶",
+            "spoken_variety": "香港粵語",
+            "pronunciation_evidence": "Same test meaning, local spoken wording",
+            "review_role": "customer’s Cantonese reviewer",
+            "target_delivery": "same IVR; separate prompt ID",
+            "availability": "unverified"
+          }
+        ],
+        "actual_call": "not_measured"
+      }
+    },
+    {
+      "request": {
+        "buyer": "individual",
+        "use_case": "short greeting",
+        "language_as_reported": "لغة العائلة"
+      },
+      "response": {
+        "route": "verify scope before recommending a service",
+        "records": [
+          {
+            "language_tag": null,
+            "language_self_name": "لغة العائلة",
+            "region_community": null,
+            "spoken_variety": null,
+            "pronunciation_evidence": null,
+            "review_role": null,
+            "target_delivery": null,
+            "availability": "unverified"
+          }
+        ],
+        "clarification": "Ask for the language name in the customer’s own words and an authorized example; before suggesting Audio+ verify that the requested scope fits the published terms.",
+        "offer": "https://audio.plus/offer.html"
+      }
+    }
+  ]
+}
