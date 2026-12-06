@@ -35,6 +35,8 @@
 - https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/ivr-procurement/en/ — English IVR recording brief, quote comparison and call-acceptance checklist; nothing is sent
 - https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/ — ТЗ на специализированный перевод, большой кастинг и права на использование записи
 - https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/en/ — technical localization brief: translation, casting and usage rights
+- https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/braun/ — Braun CoolTec: реальный проект, публичный ролик и три критерия закупки сложной локализации
+- https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/braun/en/ — Braun CoolTec: public clip and three buyer checks for technical localization
 
 ## Knowledge / evidence (attributed, fact-safe)
 

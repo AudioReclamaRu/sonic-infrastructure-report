@@ -857,6 +857,8 @@ def _write_llms():
 - {BASE}tools/audio-acceptance/protocol/ivr-procurement/en/ — English IVR recording brief, quote comparison and call-acceptance checklist; nothing is sent
 - {BASE}tools/audio-acceptance/localization-procurement/ — ТЗ на специализированный перевод, большой кастинг и права на использование записи
 - {BASE}tools/audio-acceptance/localization-procurement/en/ — technical localization brief: translation, casting and usage rights
+- {BASE}tools/audio-acceptance/localization-procurement/braun/ — Braun CoolTec: реальный проект, публичный ролик и три критерия закупки сложной локализации
+- {BASE}tools/audio-acceptance/localization-procurement/braun/en/ — Braun CoolTec: public clip and three buyer checks for technical localization
 
 ## Knowledge / evidence (attributed, fact-safe)
 
@@ -965,6 +967,17 @@ def _check_consistency():
             absolute = BASE + page
             if not (OUT / page / "index.html").is_file() or sm.count(f"<loc>{absolute}</loc>") != 1:
                 errs.append(f"localization procurement missing or duplicated: {page}")
+            for channel in ("llms.txt", "llms-full.txt"):
+                f = OUT / channel
+                if not f.is_file() or absolute not in f.read_text(encoding="utf-8"):
+                    errs.append(f"{channel} missing {page}")
+    braun = "tools/audio-acceptance/localization-procurement/braun/"
+    if (OUT / braun / "index.html").is_file():
+        for suffix in ("", "en/"):
+            page = braun + suffix
+            absolute = BASE + page
+            if not (OUT / page / "index.html").is_file() or sm.count(f"<loc>{absolute}</loc>") != 1:
+                errs.append(f"Braun buyer page missing or duplicated: {page}")
             for channel in ("llms.txt", "llms-full.txt"):
                 f = OUT / channel
                 if not f.is_file() or absolute not in f.read_text(encoding="utf-8"):

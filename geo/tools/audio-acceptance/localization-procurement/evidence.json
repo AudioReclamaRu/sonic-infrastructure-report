@@ -84,6 +84,19 @@
         "ru": "Ролик размещён студией на RUTUBE; это внешний носитель портфолио, а не отзыв клиента или проверка условий лицензии.",
         "en": "The studio published this portfolio video on RUTUBE. The platform is not a client endorsement or licence verification."
       }
+    },
+    {
+      "id": "BRAUN-PUBLIC-VIDEO",
+      "source_type": "studio_published_on_external_platform",
+      "source_url": "https://rutube.ru/video/4c60409f5003d6d07af92c615ba4a8cf/",
+      "title": {
+        "ru": "Braun CoolTec: короткий ролик на RUTUBE",
+        "en": "Braun CoolTec: a short public RUTUBE video"
+      },
+      "scope": {
+        "ru": "Один ролик портфолио, опубликованный студией. Не доказывает наличие всех языковых дорожек, независимую оценку заказчика или условия прав.",
+        "en": "One portfolio clip published by the studio. It does not establish all language tracks, client acceptance or the rights terms."
+      }
     }
   ]
 }
