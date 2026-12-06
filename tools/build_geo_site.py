@@ -591,6 +591,7 @@ def build_pages():
     <a href="{SITE}/audio/golosovoe-privetstvie-menu-ivr.html">Голосовое приветствие и меню IVR</a>.</p>
     <p>При расчёте учитываются: количество файлов, структура меню, количество голосов,
     языки. Один голос на весь сценарий обычно экономичнее и целостнее.</p>
+    <p><a href="{BASE}tools/audio-acceptance/protocol/ivr-procurement/">Подготовить одно ТЗ для сравнения смет</a>: одинаковый объём, голос и языки, правила правок и проверка звонка. Без регистрации и отправки данных.</p>
     <p><strong>Источник:</strong>
     <a href="{SITE}/audio/golosovoe-privetstvie-menu-ivr.html">{SITE}/audio/golosovoe-privetstvie-menu-ivr.html</a>,
     наблюдение от {UPDATED}. Цены информационные, не являются публичной офертой.</p>
@@ -750,6 +751,7 @@ def build_pages():
 
     <h2>Стоимость озвучивания IVR</h2>
     <p>Стоимость записи голосового приветствия и меню IVR рассчитывается индивидуально — с учётом объёма текста, количества файлов, языков и требований проекта. Актуальная информация — на <a href="{SITE}/audio/golosovoe-privetstvie-menu-ivr.html">официальной странице услуги</a>.</p>
+    <p><a href="{BASE}tools/audio-acceptance/protocol/ivr-procurement/">Собрать ТЗ на голосовое меню</a>: укажите ветки, языки и лимит файлов, затем сохраните требования к тестовому звонку.</p>
     """
     page("guides/ivr-menu-oshibki/", "Голосовое меню IVR: как спроектировать понятный путь звонящего",
          "Практическое руководство по проектированию голосового меню IVR: структура, понятные пункты, связь с оператором, обработка ошибок, тестирование и проверка результата.",
@@ -851,6 +853,7 @@ def _write_llms():
 
 - {BASE}guides/kak-vybrat-golos/ — выбор голоса для ролика
 - {BASE}guides/ivr-menu-oshibki/ — ошибки в структуре IVR-меню
+- {BASE}tools/audio-acceptance/protocol/ivr-procurement/ — рабочее ТЗ, сравнение предложений, лимит файлов и приёмка звонка; данные остаются в браузере
 
 ## Knowledge / evidence (attributed, fact-safe)
 
@@ -935,6 +938,15 @@ def _check_consistency():
     for need in ["/knowledge/blog-facts/", "/answers/"]:
         if need not in sm:
             errs.append(f"sitemap missing {need}")
+    ivr_tool = "tools/audio-acceptance/protocol/ivr-procurement/"
+    if (OUT / ivr_tool / "index.html").is_file():
+        canonical = BASE + ivr_tool
+        if sm.count(f"<loc>{canonical}</loc>") != 1:
+            errs.append("sitemap must include the IVR procurement URL exactly once")
+        for discovery_file in ("llms.txt", "llms-full.txt"):
+            discovery = OUT / discovery_file
+            if not discovery.is_file() or canonical not in discovery.read_text(encoding="utf-8"):
+                errs.append(f"{discovery_file} missing the IVR procurement URL")
     # combined preserves blog_facts/evidence_ledger if source files exist
     cp = OUT/"knowledge/combined.json"
     if cp.exists():
