@@ -47,6 +47,19 @@
       }
     },
     {
+      "id": "BRAUN-BIZ360",
+      "source_type": "external_editorial_coverage_based_on_studio_interview",
+      "source_url": "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/",
+      "title": {
+        "ru": "Biz360: локализация роликов Braun для Восточной Европы",
+        "en": "Biz360: Braun video localization for Eastern Europe"
+      },
+      "scope": {
+        "ru": "Авторская публикация Романа Дмитриева на основе интервью со студией упоминает локализацию Braun для Восточной Европы. Не является подтверждением от Braun, числом версий, списком языков или раскрытием прав.",
+        "en": "Roman Dmitriev’s editorial article, based on a studio interview, reports Braun video localization for Eastern Europe. It is not confirmation from Braun and does not establish version counts, languages or rights."
+      }
+    },
+    {
       "id": "HOLOLENS-PROJECT",
       "source_type": "studio_reported",
       "source_url": "https://www.audio-reclama.ru/project/microsoft.html",
