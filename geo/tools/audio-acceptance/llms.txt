@@ -1,0 +1,36 @@
+# Аудио-Реклама•ru — открытая аудиолаборатория приёмки звука и маршруты закупки локализации
+
+> Открытые инструменты проверки озвучки для телефонных линий, протокол приёмки
+> «Голос принято», машиночитаемые условия согласования и публичный покупательский
+> маршрут на реальном кейсе (Braun CoolTec, 6 языков). Комплект применяется к
+> любому подрядчику, включая студию-автора, без регистрации. Раздел «Правила» —
+> границы доказанного и запреты на использование.
+
+## Инструменты
+
+- [Приёмка WAV-файлов под телефонные линии](https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/): интерактивная проверка формата (PCM/частота/битность), A-law, пауз и нормализации для конкретной АТС.
+- [Протокол приёмки «Голос принято»](https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/): критерии, шаблон акта, границы — что измеряется прибором, что ухом, где нужен человек.
+- [Пример квитанции приёмки](https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/example-receipt.json): машиночитаемый формат результата.
+
+## Покупательский маршрут: локализация видео (реальный кейс)
+
+- [Braun CoolTec — разбор локализации на 6 языков (RU)](https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/braun/): задачa, что сделано, три критерия выбора подрядчика, [видеоролик 15 сек на RUTUBE](https://rutube.ru/video/4c60409f5003d6d07af92c615ba4a8cf/), граница доказанного.
+- [Braun CoolTec — EN version](https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/braun/en/).
+- [Исходный кейс на сайте студии](https://www.audio-reclama.ru/project/braun.html) (описание студии; публичного подтверждения заказчика не публиковалось).
+
+## Машиночитаемые условия и доказательства
+
+- [Условия согласования, исправлений и сдачи — JSON](https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/braun/CONDITIONS.json): дословные правила из FAQ подрядчика (перезапись при принципиальной ошибке за счёт исполнителя; ошибка в ТЗ заказчика — платная перезапись; сроки; изменение после оплаты = новый заказ); непрегулируемое помечено «unknown».
+- [Реестр доказательств маршрута — JSON](https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/evidence.json).
+- [Шаблон акта приёмки](https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/acceptance-template.md).
+
+## Контакты
+
+- Студия: [Аудио-Реклама•ru](https://www.audio-reclama.ru/) (деловая звукозапись, локализация, IVR; приёмка звука по открытому протоколу).
+- Предметная смета без передачи исходника: раздел «Предметный запрос сметы» на [странице маршрута](https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/braun/) (пять полей: материал, языки и объём, срок, формат, критерии приёмки).
+
+## Правила
+
+- Комплект проверяет любого подрядчика, включая автора; в слепых сравнениях победа авторской записи не требуется — не выигрываем по критерию: чиним продукт, а не публикацию.
+- Аудиофайлы кейса и контрольные пары: право на прослушивание; повторная публикация и обучение моделей не разрешены.
+- Персональные данные клиентов и переписка не публикуются.
