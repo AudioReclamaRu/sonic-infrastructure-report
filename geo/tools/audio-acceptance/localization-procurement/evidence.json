@@ -1,0 +1,89 @@
+{
+  "schema": "audio-reclama/localization-case-evidence/1",
+  "checked_on": "2026-12-06",
+  "ru_page": "https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/",
+  "en_page": "https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/localization-procurement/en/",
+  "rule": "A host platform is not an author or validator. Do not assign studio-reported figures to a client-authored letter or infer contractual rights from a portfolio report.",
+  "evidence": [
+    {
+      "id": "VKO-LETTER",
+      "source_type": "client_authored_document_hosted_by_studio",
+      "source_url": "https://www.audio-reclama.ru/themes/classic/img/recommendation/vnukovo-500.jpg",
+      "title": {
+        "ru": "Рекомендательное письмо Внуково, 24.01.2020",
+        "en": "Vnukovo recommendation letter, 24 January 2020"
+      },
+      "scope": {
+        "ru": "Аэропорт благодарит «Лама Медиа» за многолетнее сотрудничество по созданию аудиооповещений. В письме нет количества треков, списка языков или условий передачи прав.",
+        "en": "The airport thanks Lama Media for several years of work on announcements. The letter does not specify track or language counts or rights-transfer terms."
+      },
+      "document_date": "2020-01-24",
+      "publication_context": "https://www.audio-reclama.ru/feedbacks.html"
+    },
+    {
+      "id": "VKO-PROJECT",
+      "source_type": "studio_reported",
+      "source_url": "https://www.audio-reclama.ru/project/vnukovo.html",
+      "title": {
+        "ru": "Внуково: объём и состав производства",
+        "en": "Vnukovo: production scope"
+      },
+      "scope": {
+        "ru": "Кейс студии указывает 11 языков, более 7 000 треков, кастинг, подготовку файлов и передачу прав. Числа и сведения о передаче сообщены студией; договор не опубликован.",
+        "en": "The studio separately reports 11 languages, more than 7,000 tracks, casting, file preparation and a rights transfer. The contract is not public."
+      }
+    },
+    {
+      "id": "BRAUN-PROJECT",
+      "source_type": "studio_reported",
+      "source_url": "https://www.audio-reclama.ru/project/braun.html",
+      "title": {
+        "ru": "Braun CoolTec: рынки и сложные языки",
+        "en": "Braun CoolTec: markets and uncommon languages"
+      },
+      "scope": {
+        "ru": "Студия указывает шесть языковых версий, в том числе амхарскую, а также редактуру, языковой контроль, кастинг, сведение с видео и передачу прав. Это описание производства, не опубликованная лицензия.",
+        "en": "The studio reports six language versions, including Amharic, plus proofreading, language monitoring, casting, mixing to video and a rights transfer. The licence is not public."
+      }
+    },
+    {
+      "id": "HOLOLENS-PROJECT",
+      "source_type": "studio_reported",
+      "source_url": "https://www.audio-reclama.ru/project/microsoft.html",
+      "title": {
+        "ru": "Microsoft HoloLens: технологический продукт",
+        "en": "Microsoft HoloLens: technology product"
+      },
+      "scope": {
+        "ru": "Кейс фиксирует озвучивание презентации для российского рынка, кастинг, сведение и передачу прав. Не утверждаем, что студия выполняла перевод исходного текста.",
+        "en": "The case records Russian-market presentation voice-over, casting, mixing and a rights transfer. It does not establish that the studio translated the source script."
+      }
+    },
+    {
+      "id": "RZD-PROJECT",
+      "source_type": "studio_reported",
+      "source_url": "https://www.audio-reclama.ru/project/rzhd.html",
+      "title": {
+        "ru": "РЖД: двуязычные оповещения",
+        "en": "Russian Railways: bilingual announcements"
+      },
+      "scope": {
+        "ru": "Кейс описывает русские и английские оповещения для «Стрижа» и «Сапсана», кастинг и передачу прав. Конкретные условия передачи не раскрыты.",
+        "en": "The case describes Russian and English announcements for Strizh and Sapsan, casting and a rights transfer. The specific terms are not public."
+      }
+    },
+    {
+      "id": "TRAINING-VIDEO",
+      "source_type": "studio_published_on_external_platform",
+      "source_url": "https://rutube.ru/video/766adeb98066a59d66db22b258255c29/",
+      "title": {
+        "ru": "Локализация обучения: опубликованный ролик",
+        "en": "Learning localization: public portfolio video"
+      },
+      "scope": {
+        "ru": "Ролик размещён студией на RUTUBE; это внешний носитель портфолио, а не отзыв клиента или проверка условий лицензии.",
+        "en": "The studio published this portfolio video on RUTUBE. The platform is not a client endorsement or licence verification."
+      }
+    }
+  ]
+}
