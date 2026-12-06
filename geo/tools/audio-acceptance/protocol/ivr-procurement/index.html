@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТЗ на голосовое меню IVR: конструктор для закупки и приёмки</title>
+<meta name="description" content="Соберите и скачайте ТЗ на запись IVR: языки, ветки меню, требования АТС, смета и тестовый звонок. Бесплатно, без регистрации и отправки данных.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<link rel="canonical" href="https://audioreclamaru.github.io/sonic-infrastructure-report/geo/tools/audio-acceptance/protocol/ivr-procurement/">
+<script src="brief.js" defer></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#17221e;font:16px/1.55 system-ui,sans-serif}main,footer{max-width:970px;margin:auto;padding:28px 18px}h1{font-size:clamp(2rem,7vw,4.35rem);line-height:1.04;letter-spacing:-.05em;margin:.2em 0}h2{font-size:1.45rem;margin-top:1.4em}h3{margin:.5em 0}.lead{max-width:67ch}.k{font-size:.77rem;letter-spacing:.1em;font-weight:700;color:#385b50}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}.card{background:white;border:1px solid #d5dad3;border-radius:14px;padding:17px}label{display:block;font-weight:650;margin-top:11px}input,textarea,button,select{font:inherit}select{display:block;max-width:100%;margin:4px 0;padding:5px}input,textarea{width:100%;border:1px solid #76817c;border-radius:7px;padding:8px;color:#17221e;background:white}textarea{min-height:110px;resize:vertical}button{background:#154c3d;color:white;border:0;border-radius:8px;padding:10px 14px;cursor:pointer;min-height:44px;margin:6px 6px 6px 0}button[disabled]{opacity:.5;cursor:default}a{color:#145142}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #99532c;outline-offset:3px}fieldset{min-width:0;border:0;padding:0;margin:0}legend{padding:0;font-weight:720}small,.hint{color:#465b52}dl{margin:0}dt{font-weight:700;margin-top:12px}dd{margin:0}pre{white-space:pre-wrap}[hidden]{display:none!important}
+</style></head>
+<body><main>
+<p class="k">ОТКРЫТЫЙ ИНСТРУМЕНТ ДЛЯ ПОКУПАТЕЛЯ · «ГОЛОС ПРИНЯТО?»</p>
+<h1>ТЗ на голосовое меню IVR</h1>
+<p class="lead">Отправьте одинаковые требования всем кандидатам, получите сопоставимые сметы и примите не просто файл, а работающий звонок. Инструмент бесплатный: ничего не отправляет, не просит входа и не сохраняет ваш текст.</p>
+<noscript><p>JavaScript отключён. Внизу страницы остались критерии и <a href="ivr-procurement-template.txt" download>пустой шаблон ТЗ</a>.</p></noscript>
+<section aria-labelledby="create-title">
+<h2 id="create-title">Собрать бриф за один проход</h2>
+<div class="grid">
+<fieldset class="card"><legend>1. Что нужно записать</legend>
+<label for="project">Название задачи</label><input id="project" maxlength="160" placeholder="Например, новое меню колл-центра">
+<label for="languages">Языки записи</label><input id="languages" maxlength="160" placeholder="Русский, английский">
+<label for="quantity">Объём</label><input id="quantity" maxlength="160" placeholder="20 фраз или перечень в разделе 2">
+<label for="platform">АТС / оператор и требования к файлам</label><input id="platform" maxlength="260" placeholder="Уточнить профиль у владельца АТС">
+<label for="deadline">Когда нужно проверить и запустить</label><input id="deadline" maxlength="180" placeholder="Дата или этапы; часы и часовой пояс">
+</fieldset>
+<fieldset class="card"><legend>2. Как работает меню</legend>
+<label for="routes">Цифра → фраза → куда ведёт</label><textarea id="routes" maxlength="8000" aria-describedby="rhint" placeholder="2 → Для поддержки нажмите два → очередь поддержки"></textarea>
+<p class="hint" id="rhint">Одна строка на ветку. Добавьте режимы «вне рабочего времени», «нет ввода» и «неверный ввод», если они есть.</p>
+<label for="pronunciation">Произношение, голос, паузы</label><textarea id="pronunciation" maxlength="3000" placeholder="Ударения, аббревиатуры, образец голоса, лимит длительности"></textarea>
+</fieldset></div>
+<p class="hint">Не вводите номера клиентов, SIP-ключи или пароли. Пустое поле сохранится как «уточнить», а не как согласованное условие.</p>
+<button type="button" id="generate" disabled>Собрать ТЗ</button>
+<section id="preview" hidden aria-labelledby="out-label"><label for="out" id="out-label">Готовое ТЗ (можно отредактировать)</label><textarea id="out" rows="16"></textarea><button type="button" id="download" disabled>Скачать .txt</button><button type="button" id="copy" disabled>Скопировать</button></section>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+<section aria-labelledby="compare">
+<h2 id="compare">Что сравнить в сметах</h2>
+<dl class="card"><dt>Сопоставимый состав</dt><dd>Отдельно оговорите перевод, подбор голоса, запись, монтаж, форматы и дополнительные языки. Сравнивайте цену одного и того же объёма.</dd>
+<dt>Что можно услышать до оплаты</dt><dd>Различайте портфолио, демо этого диктора и пробу на вашем тексте. Уточните доступность, стоимость и что считается согласованием.</dd>
+<dt>Граница правок и замены</dt><dd>Спросите, кто оплачивает ошибку исполнителя, изменение согласованного текста и замену недоступного голоса. Не считайте это включённым без письменной сметы.</dd>
+<dt>Проверка работающего звонка</dt><dd>Исполнитель и владелец АТС заранее договариваются, кто загружает файлы и кто фиксирует результаты тестового звонка.</dd></dl>
+<div id="comparison" class="grid" hidden aria-label="Сравнить два предложения"></div>
+<p><a href="ivr-offer-comparison.tsv" download>Скачать таблицу сравнения предложений (.tsv)</a></p>
+</section>
+<section aria-labelledby="accept"><h2 id="accept">По чему принять результат</h2>
+<ol><li>Сверить версию текста, имена файлов и профиль конкретной АТС. Само расширение файла ничего не гарантирует.</li>
+<li>В тестовом звонке проверить услышанную команду и фактическую очередь на каждом языке.</li>
+<li>Отдельно проверить неверный ввод, молчание и нерабочее время. Ошибка критической ветки не компенсируется остальными.</li></ol>
+<p><strong>Файл загрузился, команда слышна, но клиент попадает не туда?</strong> Эта ветка не принята.</p>
+<p><a href="ivr-procurement-template.txt" download>Скачать пустой шаблон без JavaScript</a> · <a href="../">Открытый протокол «Голос принято?»</a></p>
+</section>
+<section aria-labelledby="practice"><h2 id="practice">Реальные примеры и источники</h2>
+<p><a href="https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html">Аудиопримеры IVR студии «Аудио-Реклама•ru»</a>: меню Внуково, ABBYY и Ренессанс Кредит. Примеры показывают запись, а не приёмку на вашей системе. <a href="https://www.audio-reclama.ru/faq.html">Действующие условия студии</a> и <a href="https://novofon.com/instructions/novofon/pbx/">пример инструкции оператора АТС</a>. Инструмент не связан с оператором и подходит для запроса нескольким исполнителям.</p>
+</section></main>
+<footer><small>Разработано студией <a href="https://www.audio-reclama.ru/">Аудио-Реклама•ru</a>. Можно использовать закупочные критерии независимо от выбора подрядчика.</small></footer></body></html>
+
