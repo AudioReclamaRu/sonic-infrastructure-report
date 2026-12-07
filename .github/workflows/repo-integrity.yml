@@ -6,7 +6,8 @@ name: repo-integrity
 # class of drift fail loudly instead of misleading an agent.
 on:
   push:
-    branches: [main]
+    # Named isolated acceptance branch; Pages still triggers on main only.
+    branches: [main, 'fix/geo-quote-routes-20261207']
   pull_request:
 
 jobs:
@@ -335,3 +336,89 @@ jobs:
 
       - name: Pinned archive, portfolio, translation and citation evidence overlay
         run: node tools/check_studio_evidence_closure.cjs
+
+  # Rehearse the same staged GEO build on CI without uploading/deploying Pages.
+  geo-preflight:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Confirm baseline and pricing preservation
+        if: github.ref == 'refs/heads/fix/geo-quote-routes-20261207'
+        run: |
+          set -e
+          broken=17dcf92779735ae562f0d7e18a6a4f56be9f6b6d
+          last_good=1495f62aa87cb28fcc3a86a45800db164e673a6a
+          route=geo/tools/audio-acceptance/prices.json
+          test "$(git rev-parse "$last_good:$route")" = "$(git rev-parse "HEAD:$route")"
+          test "$(git rev-parse "$broken:$route")" = "$(git rev-parse HEAD:knowledge/pricing/prices_for_ai.json)"
+          git diff --exit-code "$broken" HEAD -- knowledge/pricing
+          echo "Exact previous quote blob restored; all existing pricing research unchanged"
+          python - <<'PY'
+          import json, pathlib, subprocess, tempfile
+          from tools.check_geo_publication import quote_route_errors, QUOTE_DIR, QUOTE_URL
+          base = '17dcf92779735ae562f0d7e18a6a4f56be9f6b6d'
+          with tempfile.TemporaryDirectory() as tmp:
+              root = pathlib.Path(tmp)
+              route = root / QUOTE_DIR / 'prices.json'
+              route.parent.mkdir(parents=True)
+              (route.parent / 'quote').mkdir()
+              (route.parent / 'quote/index.html').write_text('<main>Quote</main>')
+              for path in ('geo/llms.txt', 'geo/llms-full.txt', QUOTE_DIR + 'llms.txt'):
+                  (root / path).write_text(QUOTE_URL + 'prices.json\n' + QUOTE_URL + 'quote/\n')
+              route.write_bytes(subprocess.check_output(['git', 'show', base + ':' + QUOTE_DIR + 'prices.json']))
+              errors = quote_route_errors(root)
+              assert any('unexpected quote routes schema' in e for e in errors), errors
+              print('BASELINE REJECTED:', errors)
+              route.write_bytes((pathlib.Path(QUOTE_DIR) / 'prices.json').read_bytes())
+              assert not quote_route_errors(root), quote_route_errors(root)
+              print('RESTORED CONTRACT ACCEPTED')
+          PY
+
+      # --safe syncs machine files (llms, sitemap, combined) without
+      # regenerating hand-enriched HTML pages. Fails closed on drift.
+      - name: sync GEO machine files
+        run: python tools/build_geo_site.py --safe
+
+      - name: assemble the public surface
+        run: |
+          set -e
+          mkdir -p _site
+          cp -r geo _site/
+          cp robots.txt _site/
+          cp geo/llms-full.txt _site/llms-full.txt
+          for f in index.html privacy-policy.html terms-of-service.html data-deletion.html llms.txt llms-full.txt; do
+            if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
+          test -f _site/geo/knowledge/semantic-ontology.json
+          test -f _site/geo/knowledge/semantic-ontology/index.html
+          python -c "import json,pathlib,re; d=json.loads(pathlib.Path('_site/geo/knowledge/semantic-ontology.json').read_text(encoding='utf-8')); assert d['schema'].endswith('/semantic-ontology/1'); h=pathlib.Path('_site/geo/knowledge/semantic-ontology/index.html').read_text(encoding='utf-8'); assert re.search(r'<script type=\"application/ld\\+json\">', h)"
+          touch _site/.nojekyll
+
+      - name: add studio contact links to public pages
+        run: |
+          python -m unittest tools.tests.test_geo_studio_contacts -v
+          python tools/add_geo_studio_contacts.py _site
+
+      - name: verify GEO publication paths and evidence
+        run: |
+          python -m unittest tools.tests.test_geo_publication -v
+          python tools/check_geo_publication.py _site
+
+      - name: Verify the build did not mutate the buyer route or research
+        run: |
+          set -e
+          git diff --exit-code -- knowledge/pricing geo/tools/audio-acceptance
+          test -z "$(git status --porcelain --untracked-files=all -- knowledge/pricing geo/tools/audio-acceptance)"
+          cmp geo/tools/audio-acceptance/prices.json _site/geo/tools/audio-acceptance/prices.json
+          sha256sum _site/geo/tools/audio-acceptance/prices.json knowledge/pricing/prices_for_ai.json
+          echo "Buyer route and archived observations preserved; no deployment performed"
