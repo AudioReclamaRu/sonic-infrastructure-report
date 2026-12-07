@@ -11,6 +11,66 @@ BASE = "https://audioreclamaru.github.io/sonic-infrastructure-report/"
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 ORIGIN = urlsplit(BASE)
 GEO = ORIGIN.path + "geo/"
+QUOTE_DIR = "geo/tools/audio-acceptance/"
+QUOTE_URL = BASE + QUOTE_DIR
+QUOTE_SOURCES = {
+    "ivr": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+    "audio_spot": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+    "video_voiceover": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+    "audiobook": "https://www.audio-reclama.ru/audio/sozdanie-audioknig.html",
+}
+QUOTE_CONTACT = {
+    "order_url": "https://www.audio-reclama.ru/online-zakaz.html",
+    "email": "start@audio-reclama.ru",
+    "telephone": "+78007004652",
+}
+
+
+def quote_route_errors(root):
+    errors = []
+    directory = root / QUOTE_DIR
+    try:
+        data = json.loads((directory / "prices.json").read_text(encoding="utf-8"))
+        if not isinstance(data, dict) or set(data) != {
+            "schema", "studio", "studio_url", "buyer_guide_url", "pricing_note", "services", "contact"
+        } or data.get("schema") != "audio-reclama-geo/quote-routes/1":
+            raise ValueError("unexpected quote routes schema or fields")
+        if (data["studio_url"] != "https://www.audio-reclama.ru/"
+                or data["buyer_guide_url"] != QUOTE_URL + "quote/"
+                or data["contact"] != QUOTE_CONTACT
+                or any(not isinstance(data[k], str) or not data[k].strip()
+                       for k in ("studio", "pricing_note"))):
+            raise ValueError("invalid studio, buyer guide, or contact")
+        services = data["services"]
+        if not isinstance(services, list) or len(services) != len(QUOTE_SOURCES):
+            raise ValueError("expected exactly four quote services")
+        seen = set()
+        for service in services:
+            if not isinstance(service, dict) or set(service) != {
+                "id", "name", "source_url", "pricing_status", "public_minimum_confirmed", "checklist"
+            }:
+                raise ValueError("unexpected quote service fields")
+            sid = service["id"]
+            if (sid not in QUOTE_SOURCES or sid in seen or service["source_url"] != QUOTE_SOURCES[sid]
+                    or service["pricing_status"] != "request_quote"
+                    or service["public_minimum_confirmed"] is not False
+                    or any(not isinstance(service[k], str) or not service[k].strip()
+                           for k in ("name", "checklist"))):
+                raise ValueError("invalid, duplicate, or non-quote service")
+            seen.add(sid)
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        errors.append(f"Quote routes contract: {exc}")
+    if not (directory / "quote/index.html").is_file():
+        errors.append("Quote routes contract: missing buyer guide")
+    for rel in ("geo/llms.txt", "geo/llms-full.txt", QUOTE_DIR + "llms.txt"):
+        try:
+            tokens = (root / rel).read_text(encoding="utf-8").split()
+            for target in ("prices.json", "quote/"):
+                if QUOTE_URL + target not in tokens:
+                    errors.append(f"Quote routes contract: {rel} missing {target}")
+        except (OSError, UnicodeError) as exc:
+            errors.append(f"Quote routes contract: {rel}: {exc}")
+    return errors
 
 
 class Page(HTMLParser):
@@ -114,6 +174,7 @@ def verify(root):
             errors.append("Case registry HTML and JSON disagree")
     except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
         errors.append(f"Could not compare case registry HTML and JSON: {e}")
+    errors.extend(quote_route_errors(root))
     return errors, len(urls), len(edges)
 
 
