@@ -161,8 +161,8 @@ def demo_data():
          "reference_state": state, "reference_record_id": "REF-" + ident,
          "critical_defect_ids": defects}
         for ident, group, loc, state, defects in (
-            ("SYN-N01", "G1", "de-DE", "CRITICAL", ["NUMBER", "UNIT"]),
-            ("SYN-N04", "G2", "en-US", "CRITICAL", ["DATE"]),
+            ("SYN-E01", "G1", "de-DE", "CRITICAL", ["NUMBER", "UNIT"]),
+            ("SYN-E02", "G2", "en-US", "CRITICAL", ["DATE"]),
             ("SYN-C01", "G1", "de-DE", "CLEAN", []),
             ("SYN-C02", "G3", "fr-FR", "CLEAN", []),
             ("SYN-U01", "G4", "ru-RU", "UNRESOLVED", []),
