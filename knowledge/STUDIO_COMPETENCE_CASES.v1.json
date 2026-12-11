@@ -1954,8 +1954,8 @@
       "competence_ids": [
         "CAP-072"
       ],
-      "documented_observation": "Указана озвучка презентации; диктор Александр Хонин.",
-      "scope_limit": "Не подтверждает актуальные права на демонстрацию в иных каналах.",
+      "documented_observation": "Указана озвучка презентации; личность диктора не подтверждена (конфликт подписи и ссылки на профиль).",
+      "scope_limit": "Не подтверждает личность диктора и актуальные права на демонстрацию в иных каналах. P-SRC-003 в knowledge/STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json: до сверки утверждённых данных проекта не называть исполнителя.",
       "claims_current_relationship": false,
       "rights_for_republication": "NOT_CHECKED",
       "independent_client_confirmed": "NOT_EXECUTED",
