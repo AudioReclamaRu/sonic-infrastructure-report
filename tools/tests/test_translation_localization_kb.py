@@ -137,5 +137,109 @@ class TestTranslationLocalizationKb(unittest.TestCase):
         self.assertTrue(any("duplicate ID" in e for e in self.errors()))
 
 
+
+class TestVoiceAcceptanceStudyCounts(unittest.TestCase):
+    def setUp(self):
+        from tools.voice_acceptance_study import demo_data, score
+        self.score = score
+        self.data = demo_data()
+
+    def test_synthetic_tradeoff_is_not_efficacy(self):
+        r = self.score(self.data)
+        self.assertEqual(r["classification"], "SYNTHETIC_ILLUSTRATION")
+        self.assertEqual(r["reference_counts"], {"CRITICAL": 2, "CLEAN": 2, "OTHER": 0, "UNRESOLVED": 1})
+        a, b = [r["paired_primary_by_arm"][x] for x in ("BASELINE", "TRACE")]
+        self.assertEqual((a["critical_false_pass"], b["critical_false_pass"]), (1, 0))
+        self.assertEqual((a["critical_defects_unmatched"], b["critical_defects_unmatched"]), (2, 2))
+        self.assertEqual((a["clean_nonpass"], b["clean_nonpass"]), (0, 2))
+        self.assertEqual((a["elapsed_ms_sum"], b["elapsed_ms_sum"]), (5000, 8500))
+        self.assertEqual(r["efficacy"], "NOT_ESTABLISHED_BY_COUNTS")
+        self.assertEqual(r["production_release"], "NOT_AUTHORIZED")
+
+    def test_holding_everything_cannot_hide_missed_defects(self):
+        for row in self.data["reviews"]:
+            row["decision"] = "HOLD"
+            row["matched_critical_ids"] = []
+        r = self.score(self.data)["paired_primary_by_arm"]["TRACE"]
+        self.assertEqual(r["critical_false_pass"], 0)
+        self.assertEqual(r["critical_defects_unmatched"], 3)
+        self.assertEqual(r["clean_nonpass"], 2)
+
+    def test_missing_is_excluded_from_both_paired_arms(self):
+        row = self.data["reviews"][0]
+        row.update(decision="MISSING", elapsed_ms=None, matched_critical_ids=[],
+                   raw_record_id=None, adjudication_id=None, missing_reason="WITHDRAWN")
+        r = self.score(self.data)
+        self.assertEqual(r["status"], "INCOMPLETE_PRIMARY")
+        self.assertEqual(r["paired_reference_counts"]["CRITICAL"], 1)
+        self.assertEqual(r["all_primary_by_arm"]["BASELINE"]["missing_cases"], 1)
+        self.assertEqual(r["all_primary_by_arm"]["TRACE"]["critical_cases"], 2)
+        self.assertEqual(r["paired_primary_by_arm"]["TRACE"]["critical_cases"], 1)
+
+    def test_unknown_reference_not_counted_as_clean(self):
+        r = self.score(self.data)
+        self.assertEqual(r["paired_reference_counts"], {"CRITICAL": 2, "CLEAN": 2})
+        self.assertEqual(r["excluded_nonprimary_decisions_by_arm"]["TRACE"]["UNRESOLVED"]["HOLD"], 1)
+
+    def test_reviewer_id_cannot_cross_arms(self):
+        self.data["reviews"][5]["reviewer_id"] = self.data["reviews"][0]["reviewer_id"]
+        with self.assertRaises(ValueError):
+            self.score(self.data)
+
+    def test_missing_assignment_fails(self):
+        self.data["reviews"].pop()
+        with self.assertRaises(ValueError):
+            self.score(self.data)
+
+    def test_duplicate_assignment_fails(self):
+        self.data["reviews"][1] = copy.deepcopy(self.data["reviews"][0])
+        with self.assertRaises(ValueError):
+            self.score(self.data)
+
+    def test_duplicate_raw_record_fails(self):
+        self.data["reviews"][1]["raw_record_id"] = self.data["reviews"][0]["raw_record_id"]
+        with self.assertRaises(ValueError):
+            self.score(self.data)
+
+    def test_critical_truth_cannot_be_empty(self):
+        self.data["cases"][0]["critical_defect_ids"] = []
+        with self.assertRaises(ValueError):
+            self.score(self.data)
+
+    def test_unmatched_gold_id_cannot_be_claimed(self):
+        self.data["reviews"][0]["matched_critical_ids"] = ["INVENTED"]
+        with self.assertRaises(ValueError):
+            self.score(self.data)
+
+    def test_boolean_time_fails(self):
+        self.data["reviews"][0]["elapsed_ms"] = True
+        with self.assertRaises(ValueError):
+            self.score(self.data)
+
+    def test_no_primary_denominator(self):
+        for row in self.data["reviews"]:
+            row.update(decision="MISSING", elapsed_ms=None, matched_critical_ids=[],
+                       raw_record_id=None, adjudication_id=None, missing_reason="ACCESS_FAILED")
+        r = self.score(self.data)
+        self.assertEqual(r["status"], "NO_PAIRED_PRIMARY")
+        self.assertEqual(r["paired_reference_counts"], {"CRITICAL": 0, "CLEAN": 0})
+        self.assertEqual(r["efficacy"], "NOT_ESTABLISHED_BY_COUNTS")
+
+    def test_missing_with_elapsed_time_is_not_observation(self):
+        row = self.data["reviews"][0]
+        row.update(decision="MISSING", raw_record_id=None, adjudication_id=None,
+                   missing_reason="RECORD_LOST")
+        with self.assertRaises(ValueError):
+            self.score(self.data)
+
+    def test_report_does_not_authenticate_provenance(self):
+        r = self.score(self.data)
+        for k in ("ground_truth_verified", "reviewer_independence_verified",
+                  "preregistration_verified", "input_audio_verified"):
+            self.assertFalse(r[k])
+        self.assertEqual(r["statistical_inference"], "NOT_PERFORMED")
+
+
+
 if __name__ == "__main__":
     unittest.main()
