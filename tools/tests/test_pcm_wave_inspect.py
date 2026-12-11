@@ -206,5 +206,107 @@ class PCMInspectTests(unittest.TestCase):
         self.assertEqual(r["production_release"], "NOT_AUTHORIZED")
 
 
+
+class PCMStemSumTests(unittest.TestCase):
+    def setUp(self):
+        from tools.pcm_stem_sum_check import check, demo
+        self.check = check
+        self.demo = demo
+
+    def test_exact_sum(self):
+        r = self.check(wav([3, -4]), wav([1, -2]), wav([2, -2]))
+        self.assertEqual(r["status"], "EXACT_ADDITIVITY")
+        self.assertEqual(r["mismatch_frames"], 0)
+
+    def test_one_code_mismatch(self):
+        r = self.check(wav([3, -3]), wav([1, -2]), wav([2, -2]))
+        c = r["per_channel"][0]
+        self.assertEqual(r["status"], "SUM_DIFFERS")
+        self.assertEqual(c["first_mismatch_frame_zero_based"], 1)
+        self.assertEqual(c["max_abs_residual_codes"], 1)
+        self.assertEqual(c["residual_sum_squares_codes"], 1)
+
+    def test_stereo_channels_independent(self):
+        r = self.check(wav([1, 2, 5, 6], channels=2),
+                       wav([1, 1, 3, 3], channels=2),
+                       wav([0, 0, 1, 2], channels=2))
+        self.assertEqual(r["mismatch_frames"], 2)
+        self.assertEqual([x["mismatch_samples"] for x in r["per_channel"]], [1, 2])
+        self.assertEqual([x["first_mismatch_frame_zero_based"] for x in r["per_channel"]], [1, 0])
+
+    def test_unclipped_sum_not_saturated(self):
+        r = self.check(wav([32767, -32768]), wav([20000, -20000]), wav([20000, -20000]))
+        c = r["per_channel"][0]
+        self.assertEqual(r["status"], "SUM_DIFFERS")
+        self.assertEqual(c["unclipped_sum_out_of_range_samples"], 2)
+        self.assertEqual(c["max_abs_residual_codes"], 7233)
+
+    def test_24_bit_exact(self):
+        r = self.check(wav([7000000, -8000000, 0], bits=24),
+                       wav([3000000, -4000000, 10], bits=24),
+                       wav([4000000, -4000000, -10], bits=24))
+        self.assertEqual(r["status"], "EXACT_ADDITIVITY")
+
+    def test_same_mix_distinct_sources(self):
+        d = self.demo()
+        self.assertTrue(d["identical_mix_bytes"])
+        self.assertTrue(d["different_background_bytes"])
+        a, b = d["history_1"], d["history_2"]
+        self.assertEqual(a["sha256"]["mix"], b["sha256"]["mix"])
+        self.assertNotEqual(a["sha256"]["background_candidate"], b["sha256"]["background_candidate"])
+        self.assertEqual(a["status"], "EXACT_ADDITIVITY")
+        self.assertEqual(b["status"], "EXACT_ADDITIVITY")
+
+    def test_rate_mismatch(self):
+        with self.assertRaises(InputError):
+            self.check(wav([1]), wav([1], rate=44100), wav([0]))
+
+    def test_bit_depth_mismatch(self):
+        with self.assertRaises(InputError):
+            self.check(wav([1]), wav([1], bits=24), wav([0]))
+
+    def test_channel_mismatch(self):
+        with self.assertRaises(InputError):
+            self.check(wav([1, 1], channels=2), wav([1, 1]), wav([0, 0], channels=2))
+
+    def test_length_mismatch(self):
+        with self.assertRaises(InputError):
+            self.check(wav([1, 1]), wav([1]), wav([0, 0]))
+
+    def test_invalid_riff(self):
+        with self.assertRaises(InputError):
+            self.check(wav([1]), wav([1])[:-1], wav([0]))
+
+    def test_exact_sum_never_confirms_sources(self):
+        r = self.check(wav([1]), wav([1]), wav([0]))
+        self.assertFalse(r["source_identity_verified"])
+        self.assertFalse(r["actual_alignment_verified"])
+        self.assertFalse(r["rights_verified"])
+        self.assertEqual(r["production_release"], "NOT_AUTHORIZED")
+        self.assertEqual(r["perceptual_quality"], "NOT_EVALUATED")
+
+    def test_cli_local_files_and_exit_codes(self):
+        from contextlib import redirect_stdout
+        from io import StringIO
+        from tools.pcm_stem_sum_check import main
+        with tempfile.TemporaryDirectory() as d:
+            ps = [Path(d) / n for n in ("mix.wav", "voice.wav", "background.wav")]
+            for p, values in zip(ps, ([3], [1], [2])):
+                p.write_bytes(wav(values))
+            args = [str(p) for p in ps]
+            with redirect_stdout(StringIO()) as out:
+                self.assertEqual(main(args), 0)
+            self.assertNotIn(d, out.getvalue())
+            self.assertEqual(json.loads(out.getvalue())["status"], "EXACT_ADDITIVITY")
+            self.assertEqual(ps[0].read_bytes(), wav([3]))
+            ps[0].write_bytes(wav([4]))
+            with redirect_stdout(StringIO()):
+                self.assertEqual(main(args), 1)
+            ps[0].unlink()
+            with redirect_stdout(StringIO()):
+                self.assertEqual(main(args), 2)
+
+
+
 if __name__ == "__main__":
     unittest.main()
