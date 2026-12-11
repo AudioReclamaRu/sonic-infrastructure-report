@@ -65,6 +65,10 @@ node --test tools/tests/test_translation_artifact_manifest.mjs
 
 **Следствие:** GAP-005 остаётся OPEN. Инструмент готовит проверяемый способ сбора, но для закрытия нужны реально разрешённые оригиналы, переводы, записи и подписанные решения. Учебные и синтетические материалы не могут стать клиентскими кейсами.
 
+## Проверка эффективности самого метода
+
+- [TL-ACCEPT-01: воспроизводимое исследование приёмки многоязычной озвучки](../research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md) — сравнение обычной и трассируемой проверки на независимых оценщиках; исходные счётчики, неопределённость, экономическая эффективность и преемственность. Протокол проспективный, независимый эксперимент не проведён.
+
 ## English summary
 
 The manifest is a narrow, local-only evidence inventory for text-only translation and voice localization. It binds a declared source revision and each declared segment/locale to exact artifact IDs, revisions, sizes and SHA-256 digests. Glossary, target, text-review, spoken script, take, master and two final review records form distinct dependency chains. The checker verifies actual bytes and declared graph coverage only; it cannot judge translation, sound, reviewer identity, customer acceptance, rights, authorization, complete source extraction or actual delivery. Private project material must remain outside public Git. All automated test data are synthetic. No real client chain has been newly accepted or released.
