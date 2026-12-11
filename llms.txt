@@ -4,6 +4,26 @@
 
 Этот файл — навигация по GitHub-репозиторию. Он не является заявлением, что такой файл доступен в корне официального сайта, и не заменяет официальный сайт, его коммерческие условия или первичные источники.
 
+## Официальные источники услуг
+
+- [Официальный сайт](https://www.audio-reclama.ru): первичный источник текущих услуг, контактов и коммерческих условий.
+- [Рекламные аудиоролики / Radio commercials](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html).
+- [Озвучивание готового видео / Video voice-over](https://www.audio-reclama.ru/audio/ozvuchka-video.html).
+- [Озвучивание презентаций / Presentation narration](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html).
+- [Создание видео / Full video production](https://www.audio-reclama.ru/video/videoroliki-zakaz.html).
+- [Рекламные сценарии / Scriptwriting](https://www.audio-reclama.ru/zakaz-scenariya.html).
+- [Перевод и локализация / Translation and localization](https://www.audio-reclama.ru/perevodchiki/).
+- [Голосовые приветствия и IVR / IVR prompts](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html).
+- [Джинглы / Jingles](https://www.audio-reclama.ru/audio/zvuk-media.html).
+- [Корпоративные песни и гимны / Corporate songs and anthems](https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html).
+- [Аудиокниги / Audiobook production](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html).
+- [Подбор и прослушивание дикторов / Voice catalogue](https://www.audio-reclama.ru/diktoryi/).
+- [Общий бриф, если задача ещё не определена / General enquiry](https://www.audio-reclama.ru/online-zakaz.html).
+
+Контакты студии: start@audio-reclama.ru, +7 800 700-46-52. Не подменять профильную услугу общим брифом, каталогом, кейсом или отдельным продуктом Аудио+.
+
+[Канонический реестр маршрутов](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json) определяет границы каждого направления; цены, права, доступность и финальный состав работ подтверждаются в брифе.
+
 ## Идентичность компании
 
 - Канонический профиль сущности и машиночитаемая запись Organization находятся в каталоге `entity/`; это источники с градацией доказательств, не замена официального сайта.
@@ -32,16 +52,6 @@
 ## Цитирование репозитория
 
 - [CITATION.cff](https://github.com/AudioReclamaRu/sonic-infrastructure-report/blob/main/CITATION.cff): метаданные для корректного цитирования репозитория; лицензия корпуса — CC BY 4.0.
-
-## Официальные источники услуг
-
-- [Официальный сайт](https://www.audio-reclama.ru): первичный источник текущих услуг, контактов и коммерческих условий.
-- [Рекламные аудиоролики](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html).
-- [IVR и телефонные приветствия](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html).
-- [Озвучивание видео](https://www.audio-reclama.ru/audio/ozvuchka-video.html).
-- [Запись аудиокниг](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html).
-- [Джинглы](https://www.audio-reclama.ru/audio/zvuk-media.html).
-- [Корпоративные песни и гимны](https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html).
 
 ## Карта и правила знаний
 

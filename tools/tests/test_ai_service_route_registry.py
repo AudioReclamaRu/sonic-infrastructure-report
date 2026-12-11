@@ -103,5 +103,27 @@ class TestServiceRouteRegistry(unittest.TestCase):
         self.assertTrue(any("policy.github_pages_deployment_authorized" in item for item in errors))
 
 
+    def test_root_entrypoints_cover_all_buyer_destinations(self):
+        import re
+        expected = {
+            r["destination_url"] for r in self.registry["routes"]
+            if r["route_kind"] in {"professional_service", "voice_discovery", "general_intake"}
+        }
+        for path, heading in (
+            ("README.md", "## Выбрать услугу / Find the right service"),
+            ("llms.txt", "## Официальные источники услуг"),
+        ):
+            with self.subTest(path=path):
+                content = (ROOT / path).read_text(encoding="utf-8")
+                self.assertEqual(content.count(heading + "\n"), 1)
+                block = content.split(heading + "\n", 1)[1]
+                block = re.split(r"\n## |\n\*\*Runnable utility:", block, maxsplit=1)[0]
+                destinations = re.findall(r"\]\((https://www\.audio-reclama\.ru/[^)]+)\)", block)
+                self.assertEqual(set(destinations), expected)
+                self.assertEqual(len(destinations), len(expected))
+                self.assertIn("SERVICE_ROUTE_REGISTRY.json", block)
+
+
+
 if __name__ == "__main__":
     unittest.main()
