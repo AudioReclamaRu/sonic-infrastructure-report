@@ -211,7 +211,7 @@ related: [AGENTS.md, FACT-METHOD.md, knowledge/STUDIO_COMPETENCE_ATLAS.v1.json, 
 | `CASE-030` | SpeedFit — обучающее видео | Пример озвучивания обучающего видео по установке фитингов. | [Страница](https://www.audio-reclama.ru/audio/ozvuchka-video.html) |
 | `CASE-031` | MaxClean — озвучка презентации | Указана озвучка презентации; диктор Марина Никитина. | [Страница](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html) |
 | `CASE-032` | Easy Ride — озвучка презентации | Указана озвучка презентации; диктор Анна Геллер. | [Страница](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html) |
-| `CASE-033` | CentrSvet Group — озвучка презентации | Указана озвучка презентации; диктор Александр Хонин. | [Страница](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html) |
+| `CASE-033` | CentrSvet Group — озвучка презентации | Указана озвучка презентации; личность диктора не подтверждена (конфликт подписи и ссылки на профиль). См. [P-SRC-003](STUDIO_PORTFOLIO_SOURCE_INVENTORY.v1.json). | [Страница](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html) |
 | `CASE-034` | DHL — озвучка презентации | Указана озвучка презентации; диктор Константин Гайчук. | [Страница](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html) |
 | `CASE-035` | Женщина с большой буквы Ж — аудиокнига | Примеры аудиокниги Эльвиры Барякиной с диктором Ольгой Салем. | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
 | `CASE-036` | Лабиринт отражений — фрагмент аудиоспектакля | Показан фрагмент на основе произведения Сергея Лукьяненко. | [Страница](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html) |
