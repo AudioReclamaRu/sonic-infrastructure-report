@@ -1,0 +1,50 @@
+{
+  "schema": "studio-avt/sync-anchors/1",
+  "source_kind": "SYNTHETIC",
+  "picture_revision": "synthetic-24000-over-1001",
+  "audio_revision": "synthetic-counted-as-24",
+  "origin_reference": "synthetic-common-zero",
+  "common_origin_confirmed": true,
+  "picture_time_base": [
+    1001,
+    24000
+  ],
+  "audio_time_base": [
+    1,
+    48000
+  ],
+  "required_anchor_ids": [
+    "start",
+    "middle",
+    "end"
+  ],
+  "anchors": [
+    {
+      "id": "start",
+      "picture_tick": 0,
+      "audio_tick": 0,
+      "expected_offset_us": 0,
+      "early_tolerance_us": 40000,
+      "late_tolerance_us": 40000,
+      "uncertainty_us": 0
+    },
+    {
+      "id": "middle",
+      "picture_tick": 7200,
+      "audio_tick": 14400000,
+      "expected_offset_us": 0,
+      "early_tolerance_us": 40000,
+      "late_tolerance_us": 40000,
+      "uncertainty_us": 0
+    },
+    {
+      "id": "end",
+      "picture_tick": 14400,
+      "audio_tick": 28800000,
+      "expected_offset_us": 0,
+      "early_tolerance_us": 40000,
+      "late_tolerance_us": 40000,
+      "uncertainty_us": 0
+    }
+  ]
+}
