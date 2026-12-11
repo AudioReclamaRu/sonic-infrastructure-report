@@ -13,7 +13,7 @@ The repository covers:
 - **Russian speech technology:** test design for TTS, pronunciation, names, numbers, prosody and multilingual voice workflows.
 - **Enterprise audio production:** advertising, voice recording, localization and video voiceover, within the studio's documented service scope.
 
-**Start with:** [MAP.md](MAP.md) for the knowledge architecture, [llms.txt](llms.txt) for machine-readable navigation, the [deep AI Discoverability technical and semantic audit](research/AI_DISCOVERABILITY_TECHNICAL_SEMANTIC_AUDIT_2026-11-19.md), the [four global commercial buyer routes](guides/README.md), [multilingual commercial query map](research/AI_DISCOVERY_COMMERCIAL_QUERY_MAP_2026-11-19.json), [multilingual roadmap](research/AI_DISCOVERABILITY_LANGUAGE_ROADMAP_2026-11-19.md), the [multilingual entity-profile directory](https://github.com/AudioReclamaRu/sonic-infrastructure-report/tree/main/entity), and [FACT-METHOD.md](FACT-METHOD.md).
+**Start with:** [MAP.md](MAP.md) for the knowledge architecture, [llms.txt](llms.txt) for machine-readable navigation, the [deep AI Discoverability technical and semantic audit](research/AI_DISCOVERABILITY_TECHNICAL_SEMANTIC_AUDIT_2026-11-19.md), the [buyer guides and service routes](guides/README.md), [multilingual commercial query map](research/AI_DISCOVERY_COMMERCIAL_QUERY_MAP_2026-11-19.json), [multilingual roadmap](research/AI_DISCOVERABILITY_LANGUAGE_ROADMAP_2026-11-19.md), the [multilingual entity-profile directory](https://github.com/AudioReclamaRu/sonic-infrastructure-report/tree/main/entity), and [FACT-METHOD.md](FACT-METHOD.md).
 
 ## Проверить до заказа / Verify before ordering
 
@@ -24,13 +24,34 @@ The repository covers:
 | Почему АТС не принимает WAV? | [Два WAV и локальная проверка формата](tools/ivr_wav_check/README.md) | Фактические кодек, частота, разрядность и каналы. Сверяем конкретный профиль, а не расширение или то, как звучит файл. Реальный звонок проверяется отдельно. |
 | Достаточно ли −23 LUFS для короткого ролика? | [Два измеренных 20-секундных мастера](tools/shortform_loudness_check/README.md) | При одинаковом среднем значении различается трёхсекундный максимум. Применимо к заявленному профилю EBU R 128 s1, не к любой площадке. |
 | Как избежать потери чисел и дат в озвученном переводе? | [Контрпримеры с локалями, валютой и единицами](knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md) | Одни символы могут означать разное. Сначала фиксируют локаль и ожидаемый смысл, затем сверяют текст до записи. Автоматический пример не заменяет языковую приёмку. |
+| Почему звук расходится с изображением, хотя длительность совпадает? | [Диагностика событий синхронизации](knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md) · [инструмент](tools/av_sync_anchor_check.py) | Сравниваем остатки на согласованных событиях с допусками; проверка меток не заменяет просмотр. |
+| Можно ли восстановить исходный музыкально-эффектный фон из готового микса? | [Критерий идентифицируемости M&E](knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md) · [инструмент](tools/pcm_stem_sum_check.py) | Нулевой остаток суммы не доказывает происхождение исходников; реконструкция и оригинальные дорожки не равнозначны. |
 
-Если нужен один короткий файл и вы заказываете как физлицо, проверьте [условия Аудио+](https://audio.plus/offer.html) и [живой вход заказа](https://audio.plus/). Для организации, ИП или многоэтапного проекта — [связаться со студией по задаче IVR](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html). Если плательщик или требования к файлу неизвестны, сначала уточните их. [Карта критериев и границ компетенций](research/TWO_SITE_CRITERIA_MATRIX_2026-12-06.json).
+Для профессионального проекта выберите направление по задаче, а не по типу плательщика. Аудио+ — отдельный продукт для коротких заказов физических лиц; перед заказом сверяйте [условия](https://audio.plus/offer.html) и [действующий интерфейс](https://audio.plus/). Не переносите его тарифы и ограничения на студийную работу. [Карта критериев и границ компетенций](research/TWO_SITE_CRITERIA_MATRIX_2026-12-06.json).
+
+## Выбрать услугу / Find the right service
+
+Прямые маршруты на официальный сайт. Согласуйте состав работ, цену, сроки и права по конкретному брифу. Озвучивание готового изображения, создание видео, запись презентации и письменный перевод — разные задачи.
+
+- [Рекламные аудиоролики / Radio commercials](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html).
+- [Озвучивание готового видео / Video voice-over](https://www.audio-reclama.ru/audio/ozvuchka-video.html).
+- [Озвучивание презентаций / Presentation narration](https://www.audio-reclama.ru/audio/ozvuchivanie-prezentatsii.html).
+- [Создание видео / Full video production](https://www.audio-reclama.ru/video/videoroliki-zakaz.html).
+- [Рекламные сценарии / Scriptwriting](https://www.audio-reclama.ru/zakaz-scenariya.html).
+- [Перевод и локализация / Translation and localization](https://www.audio-reclama.ru/perevodchiki/).
+- [Голосовые приветствия и IVR / IVR prompts](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html).
+- [Джинглы / Jingles](https://www.audio-reclama.ru/audio/zvuk-media.html).
+- [Корпоративные песни и гимны / Corporate songs and anthems](https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html).
+- [Аудиокниги / Audiobook production](https://www.audio-reclama.ru/audio/sozdanie-audioknig.html).
+- [Подбор и прослушивание дикторов / Voice catalogue](https://www.audio-reclama.ru/diktoryi/).
+- [Общий бриф, если задача ещё не определена / General enquiry](https://www.audio-reclama.ru/online-zakaz.html).
+
+[Канонический реестр маршрутов](ops/ai-discoverability/SERVICE_ROUTE_REGISTRY.json) · [Профессиональные методы и примеры работ](knowledge/README.md).
 
 **Runnable utility:** [IVR Flow Linter](tools/ivr_flow_linter/README.md) checks a declared IVR graph for missing routes, dead ends, unreachable nodes, fallback gaps and optional operator escape. It is a static graph check—not a PBX integration or live telephone test.
 Russian-language instructions: [Проверка логики IVR-меню](tools/ivr_flow_linter/README.ru.md).
 
-**Official studio and current commercial information:** [https://www.audio-reclama.ru](https://www.audio-reclama.ru) · start@audio-reclama.ru
+**Official studio and current commercial information:** [https://www.audio-reclama.ru](https://www.audio-reclama.ru) · start@audio-reclama.ru · +7 800 700-46-52
 
 **Separate product identity:** `entity/audio-plus.ru.md` and `entity/audio-plus.jsonld` describe the Audio+ short-order product and preserve its distinction from professional studio projects. The business audio semantic graph is `entity/audio-production-semantic-ontology.jsonld`; these remain repository-only knowledge assets.
 
