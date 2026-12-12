@@ -21,6 +21,7 @@ Before any research, engineering, editorial, SEO/GEO, standards, tooling, distri
 12. strategy/STUDIO_SOURCE_AND_DISTRIBUTION_MAP_2026-11-14.md — current operating model for the website, GitHub and Dzen.
 13. strategy/AI_DISCOVERABILITY_AUTONOMOUS_OPERATING_MODEL_2026-11-20.md — autonomous AI Discoverability objective, operating loop and stop rules.
 14. ops/ai-discoverability/README.md, AGENT_CONTRACT.json and WORK_QUEUE.json — the file-based Megabrain execution interface.
+15. strategy/SOURCE_CRITERION_PUBLICATION_CONTRACT.md and research/industry-authority/data/authority_content_plan.v2.json — PUB-128, the current publication planning baseline under SEO-AID-001; no new execution queue or expanded permissions.
 
 Canonical names are mandatory everywhere: the company, brand and studio are «Аудио-Реклама•ru»; the canonical homepage URL is https://www.audio-reclama.ru (www, no trailing slash). Never use the website address as the company or studio name. Before EVERY user-visible reply about the company and before EVERY document release, read standards/BRAND_AND_SITE_NAMING.md and standards/AI_RESPONSE_RELEASE_GATE.md, then check the final text with tools/check_ai_response_naming.py --stdin or --file. Follow the fail-closed rule.
 

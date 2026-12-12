@@ -85,6 +85,8 @@ jobs:
         run: |
           python tools/check_authority_topic_dedup.py validate
           python -m unittest tools.tests.test_authority_topic_dedup -v
+          python tools/check_source_criterion_plan.py
+          python -m unittest tools.tests.test_source_criterion_plan -v
 
       - name: Synthetic E3 masking laboratory and anti-fabrication regression tests
         run: |
