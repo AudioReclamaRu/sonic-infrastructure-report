@@ -1,7 +1,7 @@
 {
   "schema": "megabrain/ai-discoverability-run-test-report/1",
   "run_id": "2026-12-12-dzen-corpus-verification",
-  "status": "local_and_github_checks_passed_on_audited_head_result_record_recheck_required",
+  "status": "local_and_github_checks_passed_on_audited_head_result_record_update_requires_final_PR_head_recheck",
   "checks": [
     {
       "name": "Pinned archive structural report",
@@ -61,7 +61,7 @@
     {
       "name": "GitHub CI",
       "status": "pass_on_audited_head",
-      "detail": "Both required workflows passed on head e844ae5d6dda7fd06f6e3ace7c3b43b73e237c90. The test-report update itself will trigger the final PR-head rerun before merge."
+      "detail": "Both required workflows passed on head c5e57e183f8b2985c57013d5cdac4d093477e4b9. This test-report update will trigger a final PR-head rerun before merge; that final result is verified through PR #274."
     }
   ],
   "no_claims": [
@@ -82,7 +82,7 @@
       "detail": "After E-2026-091.md became a changed text artifact, the AI naming gate flagged its footer brand and apex website host. The footer is being normalized to the exact canonical brand Аудио-Реклама•ru and https://www.audio-reclama.ru; no evidence claims are changed."
     }
   ],
-  "audited_commit_sha": "e844ae5d6dda7fd06f6e3ace7c3b43b73e237c90",
+  "audited_commit_sha": "c5e57e183f8b2985c57013d5cdac4d093477e4b9",
   "pull_request": {
     "number": 274,
     "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/pull/274",
@@ -106,6 +106,22 @@
       "conclusion": "success",
       "head_sha": "e844ae5d6dda7fd06f6e3ace7c3b43b73e237c90",
       "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/48922016594"
+    },
+    {
+      "workflow": "repo-integrity",
+      "run_number": 1874,
+      "run_id": 48922372523,
+      "conclusion": "success",
+      "head_sha": "c5e57e183f8b2985c57013d5cdac4d093477e4b9",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/48922372523"
+    },
+    {
+      "workflow": "AI response and document naming gate",
+      "run_number": 1356,
+      "run_id": 48922372403,
+      "conclusion": "success",
+      "head_sha": "c5e57e183f8b2985c57013d5cdac4d093477e4b9",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/48922372403"
     }
   ]
 }
