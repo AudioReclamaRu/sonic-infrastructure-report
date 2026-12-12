@@ -1,0 +1,40 @@
+{
+  "schema": "megabrain/ai-discoverability-run-decision-log/1",
+  "run_id": "2026-12-12-dzen-corpus-verification",
+  "decisions": [
+    {
+      "decision": "Keep AI-DISC-2026-008 at partial_output_available.",
+      "basis": "The structural checks reproduce, but one checksum remains unresolved, a current sample conflicts on publication age, and full retrieval provenance is not independently established."
+    },
+    {
+      "decision": "Treat the three normalized hashes as line-ending-normalized rather than exact matches.",
+      "basis": "The canonical verifier identifies assets/manifest.csv, evidence/inaccessible_items.csv and links.csv as matching only after reversing Git LF checkout normalization."
+    },
+    {
+      "decision": "Do not infer transcripts from the video/short metadata or upgrade archive completeness.",
+      "basis": "The pinned README and access report explicitly say that 172 videos and 30 shorts expose titles/descriptions only and have no public transcripts."
+    },
+    {
+      "decision": "Keep the shared retrieval timestamp and sample age conflict visible as unresolved provenance questions.",
+      "basis": "All 1002 log events use one timestamp, and the live sample's relative age conflicts with the archived CSV timestamp. Neither signal independently identifies the correct publication date."
+    },
+    {
+      "decision": "Update the existing repository queue item and do not create a parallel queue or copy the corpus.",
+      "basis": "The current contract makes WORK_QUEUE.json the single file-based work interface and restricts this task to repository-only evidence work."
+    },
+    {
+      "decision": "Add only the required frontmatter metadata to existing evidence/E-2026-091.md after the repository-wide integrity gate reports that omission.",
+      "basis": "The current main commit introduced that hand-authored Markdown file without required frontmatter. The frontmatter gate fails the entire candidate until it is present; the card's factual body and claims were left unchanged."
+    },
+    {
+      "decision": "Correct the existing E-2026-091 footer to the repository's canonical brand and www website host after the AI naming gate flags both values.",
+      "basis": "The naming gate requires Аудио-Реклама•ru and https://www.audio-reclama.ru. Only the footer attribution and website link changed; the evidence statement and limitations remain unchanged."
+    }
+  ],
+  "external_actions": {
+    "source_repo_write": false,
+    "publisher_or_social_post": false,
+    "calendar_change": false,
+    "full_corpus_copy": false
+  }
+}

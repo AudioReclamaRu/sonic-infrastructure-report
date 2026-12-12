@@ -1,0 +1,22 @@
+{
+  "schema": "megabrain/ai-discoverability-run-assessment/1",
+  "run_id": "2026-12-12-dzen-corpus-verification",
+  "date": "2026-12-12",
+  "work_item": "AI-DISC-2026-008",
+  "status": "partial_output_available_recheck_completed",
+  "decision_to_unlock": "Is the pinned Dzen export reliable enough for source-bounded article work, and what remains unproven for dates, videos and shorts?",
+  "finding": "The pinned archive's 26 structural checks reproduce successfully, and its internal counts reconcile when body length is counted as UTF-16 code units. The SHA256SUMS audit still finds one publications.csv mismatch and three Git line-ending-normalized files. A current public-page sample matches its title/channel but conflicts with the archived published_at date, while the repository retrieval log uses one shared timestamp. Keep the existing work item partial.",
+  "evidence": [
+    "research/AI_DISC_2026_008_DZEN_ARCHIVE_RECHECK_2026-12-12.md",
+    "ops/ai-discoverability/WORK_QUEUE.json",
+    "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/commit/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
+    "https://dzen.ru/a/aeT_vIRoKzDjEoS8"
+  ],
+  "limitations": [
+    "The checksum manifest's publications.csv digest differs from both the checked-out file and raw Git blob at the pinned commit; the source commit does not establish which digest is correct.",
+    "A single public-page sample cannot prove coverage or the retrieval history of all 355 publications; its relative page age conflicts with the archived timestamp.",
+    "All 1,002 events in the archived retrieval log share one timestamp, so per-page retrieval time is not independently established.",
+    "The 172 video and 30 short records expose only public text fields and contain no public transcripts; independent professional review and external release are not established."
+  ],
+  "next_decision": "Keep AI-DISC-2026-008 partial until a source revision or authoritative record resolves the checksum, all entries verify, and source coverage/date provenance is independently established. Keep the transcript boundary open unless public transcripts appear or the owner accepts title/description-only scope."
+}
