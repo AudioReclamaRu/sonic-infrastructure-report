@@ -132,6 +132,8 @@ The cited public pages establish video voice-over, translation/localization, sou
 
 The video package is ready when every language version is tied to an identified picture edit, approved script and final audio master; synchronization and spoken content have been reviewed; technical exports meet the recipient's specification; and rights and final approval are recorded.
 
+A matching start and end do not prove synchronization throughout the edit. [SC-059: reproducible decoded-media counterexample](../knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md) shows a local 100 ms shift with both endpoint anchors unchanged. Use scene-relevant interior anchors and receiver-specific limits, not the synthetic experiment's exact-zero test tolerance.
+
 ## Sources and related knowledge
 
 - [Official video voice-over service](https://www.audio-reclama.ru/audio/ozvuchka-video.html)
