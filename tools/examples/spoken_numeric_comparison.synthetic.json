@@ -1,0 +1,352 @@
+{
+  "schema": "studio/spoken-numeric-comparison/1",
+  "classification": "SYNTHETIC_ILLUSTRATION",
+  "source_revision": "SC070-source-v1",
+  "target_revision": "SC070-annotation-v1",
+  "required_ids": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q20",
+    "Q21"
+  ],
+  "rows": [
+    {
+      "id": "Q01",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "5",
+        "power10": 0,
+        "unit": "mW",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "5",
+        "power10": 0,
+        "unit": "MW",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      }
+    },
+    {
+      "id": "Q02",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "15",
+        "power10": -1,
+        "unit": "kHz",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "1500",
+        "power10": 0,
+        "unit": "Hz",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      }
+    },
+    {
+      "id": "Q03",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "15",
+        "power10": -1,
+        "unit": "kHz",
+        "operator": "eq",
+        "precision": "PRESERVE_LAST_PLACE"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "1500",
+        "power10": 0,
+        "unit": "Hz",
+        "operator": "eq",
+        "precision": "PRESERVE_LAST_PLACE"
+      }
+    },
+    {
+      "id": "Q04",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "15",
+        "power10": -1,
+        "unit": "kHz",
+        "operator": "eq",
+        "precision": "PRESERVE_LAST_PLACE"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "15",
+        "power10": 2,
+        "unit": "Hz",
+        "operator": "eq",
+        "precision": "PRESERVE_LAST_PLACE"
+      }
+    },
+    {
+      "id": "Q05",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "5",
+        "power10": 0,
+        "unit": "W",
+        "operator": "ge",
+        "precision": "VALUE_ONLY"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "5",
+        "power10": 0,
+        "unit": "W",
+        "operator": "gt",
+        "precision": "VALUE_ONLY"
+      }
+    },
+    {
+      "id": "Q06",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "2",
+        "power10": 0,
+        "unit": "%",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "2",
+        "power10": 0,
+        "unit": "pp",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      }
+    },
+    {
+      "id": "Q07",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "5",
+        "power10": 0,
+        "unit": "kHz",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "5",
+        "power10": 0,
+        "unit": "kW",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      }
+    },
+    {
+      "id": "Q08",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "5",
+        "power10": 0,
+        "unit": "KHz",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "5",
+        "power10": 0,
+        "unit": "kHz",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      }
+    },
+    {
+      "id": "Q09",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "5",
+        "power10": 0,
+        "unit": "W",
+        "operator": "le",
+        "precision": "VALUE_ONLY"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "5",
+        "power10": 0,
+        "unit": "W",
+        "operator": "ge",
+        "precision": "VALUE_ONLY"
+      }
+    },
+    {
+      "id": "Q10",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "9007199254740993",
+        "power10": 0,
+        "unit": "W",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "9007199254740992",
+        "power10": 0,
+        "unit": "W",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      }
+    },
+    {
+      "id": "Q11",
+      "before": {
+        "kind": "date",
+        "iso": "2026-04-05"
+      },
+      "after": {
+        "kind": "date",
+        "iso": "2026-05-04"
+      }
+    },
+    {
+      "id": "Q12",
+      "before": {
+        "kind": "date",
+        "iso": "2026-02-30"
+      },
+      "after": {
+        "kind": "date",
+        "iso": "2026-03-02"
+      }
+    },
+    {
+      "id": "Q13",
+      "before": {
+        "kind": "date",
+        "iso": "2028-02-29"
+      },
+      "after": {
+        "kind": "date",
+        "iso": "2028-02-29"
+      }
+    },
+    {
+      "id": "Q14",
+      "before": {
+        "kind": "currency",
+        "coefficient": "120050",
+        "power10": -2,
+        "currency": "USD"
+      },
+      "after": {
+        "kind": "currency",
+        "coefficient": "12005",
+        "power10": -1,
+        "currency": "USD"
+      }
+    },
+    {
+      "id": "Q15",
+      "before": {
+        "kind": "currency",
+        "coefficient": "120050",
+        "power10": -2,
+        "currency": "USD"
+      },
+      "after": {
+        "kind": "currency",
+        "coefficient": "120050",
+        "power10": -2,
+        "currency": "CAD"
+      }
+    },
+    {
+      "id": "Q16",
+      "before": {
+        "kind": "identifier",
+        "value": "0042"
+      },
+      "after": {
+        "kind": "identifier",
+        "value": "42"
+      }
+    },
+    {
+      "id": "Q17",
+      "before": {
+        "kind": "identifier",
+        "value": "0042"
+      },
+      "after": {
+        "kind": "identifier",
+        "value": 42
+      }
+    },
+    {
+      "id": "Q18",
+      "before": null,
+      "after": {
+        "kind": "date",
+        "iso": "2026-04-05"
+      }
+    },
+    {
+      "id": "Q19",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "1",
+        "power10": 0,
+        "unit": "W",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "1",
+        "power10": 0,
+        "unit": "W",
+        "operator": "unknown",
+        "precision": "VALUE_ONLY"
+      }
+    },
+    {
+      "id": "Q20",
+      "before": {
+        "kind": "quantity",
+        "coefficient": "0",
+        "power10": 0,
+        "unit": "W",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      },
+      "after": {
+        "kind": "quantity",
+        "coefficient": "0",
+        "power10": -3,
+        "unit": "mW",
+        "operator": "eq",
+        "precision": "VALUE_ONLY"
+      }
+    }
+  ]
+}
