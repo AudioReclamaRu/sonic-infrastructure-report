@@ -249,13 +249,32 @@ class PCMStemSumTests(unittest.TestCase):
 
     def test_same_mix_distinct_sources(self):
         d = self.demo()
+        self.assertEqual(d["receipt_schema"], "sc-044-pcm-stem-counterexample/1")
+        self.assertEqual((d["channels"], d["sample_rate_hz"], d["bits"], d["frames"]),
+                         (1, 48000, 16, 4))
+        self.assertEqual(d["dialogue_1_codes"], [1000, -1000, 500, -500])
+        self.assertEqual(d["dialogue_2_codes"], [1300, -1300, 300, -300])
+        self.assertEqual(d["background_1_codes"], [400, 400, -400, -400])
+        self.assertEqual(d["background_2_codes"], [100, 700, -200, -600])
+        self.assertEqual(d["mix_codes"], [1400, -600, 100, -900])
         self.assertTrue(d["identical_mix_bytes"])
+        self.assertTrue(d["different_dialogue_bytes"])
         self.assertTrue(d["different_background_bytes"])
         a, b = d["history_1"], d["history_2"]
         self.assertEqual(a["sha256"]["mix"], b["sha256"]["mix"])
+        self.assertNotEqual(a["sha256"]["dialogue_candidate"], b["sha256"]["dialogue_candidate"])
         self.assertNotEqual(a["sha256"]["background_candidate"], b["sha256"]["background_candidate"])
-        self.assertEqual(a["status"], "EXACT_ADDITIVITY")
-        self.assertEqual(b["status"], "EXACT_ADDITIVITY")
+        for history in (a, b):
+            self.assertEqual(history["status"], "EXACT_ADDITIVITY")
+            self.assertEqual(history["mismatch_frames"], 0)
+            self.assertFalse(history["source_identity_verified"])
+            self.assertFalse(history["actual_alignment_verified"])
+            self.assertEqual(history["production_release"], "NOT_AUTHORIZED")
+
+    def test_checked_in_sc044_receipt_matches_reproduction(self):
+        receipt_path = Path(__file__).resolve().parents[2] / "research/sc-044-pcm-stem-counterexample.receipt.json"
+        receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+        self.assertEqual(receipt, self.demo())
 
     def test_rate_mismatch(self):
         with self.assertRaises(InputError):

@@ -1,0 +1,110 @@
+{
+  "receipt_schema": "sc-044-pcm-stem-counterexample/1",
+  "source_kind": "SYNTHETIC_INTEGER_PCM",
+  "channels": 1,
+  "sample_rate_hz": 48000,
+  "bits": 16,
+  "frames": 4,
+  "construction": "dialogue_2 = dialogue_1 + h; background_2 = background_1 - h",
+  "perturbation_codes": [
+    300,
+    -300,
+    -200,
+    200
+  ],
+  "identical_mix_bytes": true,
+  "different_dialogue_bytes": true,
+  "different_background_bytes": true,
+  "dialogue_1_codes": [
+    1000,
+    -1000,
+    500,
+    -500
+  ],
+  "dialogue_2_codes": [
+    1300,
+    -1300,
+    300,
+    -300
+  ],
+  "background_1_codes": [
+    400,
+    400,
+    -400,
+    -400
+  ],
+  "background_2_codes": [
+    100,
+    700,
+    -200,
+    -600
+  ],
+  "mix_codes": [
+    1400,
+    -600,
+    100,
+    -900
+  ],
+  "history_1": {
+    "schema": "studio-pcm-stem-sum/1",
+    "status": "EXACT_ADDITIVITY",
+    "assumption": "SAME_ORIGIN_ORDER_AND_GAIN_UNITY_LINEAR_SUM_NO_PROCESSING",
+    "sha256": {
+      "mix": "1d787c298be27f56481c4fbf00366ffadaf3aa21ffedd3aa7f54686ee55a439d",
+      "dialogue_candidate": "b31177ddb43685e2cfda05561e221a9e0379df8df3d026bd65da730658e777bf",
+      "background_candidate": "34c7682661adc6a07eeafee5249808466220f29ff2a9d31c7417acb5c7cc7d02"
+    },
+    "channels": 1,
+    "sample_rate_hz": 48000,
+    "bits": 16,
+    "frames": 4,
+    "mismatch_frames": 0,
+    "per_channel": [
+      {
+        "channel_index": 1,
+        "mismatch_samples": 0,
+        "first_mismatch_frame_zero_based": null,
+        "max_abs_residual_codes": 0,
+        "residual_sum_squares_codes": 0,
+        "unclipped_sum_out_of_range_samples": 0
+      }
+    ],
+    "source_identity_verified": false,
+    "actual_alignment_verified": false,
+    "cause_of_residual_established": false,
+    "perceptual_quality": "NOT_EVALUATED",
+    "rights_verified": false,
+    "production_release": "NOT_AUTHORIZED"
+  },
+  "history_2": {
+    "schema": "studio-pcm-stem-sum/1",
+    "status": "EXACT_ADDITIVITY",
+    "assumption": "SAME_ORIGIN_ORDER_AND_GAIN_UNITY_LINEAR_SUM_NO_PROCESSING",
+    "sha256": {
+      "mix": "1d787c298be27f56481c4fbf00366ffadaf3aa21ffedd3aa7f54686ee55a439d",
+      "dialogue_candidate": "7d65c01b42225d989b7bca86b0d0e0cef5840176504caf9078c4e10c65cf4948",
+      "background_candidate": "6bcae11f379f7f749c88d49cd8bbc6ddd6818f660720aa30378d47924f2dbfb5"
+    },
+    "channels": 1,
+    "sample_rate_hz": 48000,
+    "bits": 16,
+    "frames": 4,
+    "mismatch_frames": 0,
+    "per_channel": [
+      {
+        "channel_index": 1,
+        "mismatch_samples": 0,
+        "first_mismatch_frame_zero_based": null,
+        "max_abs_residual_codes": 0,
+        "residual_sum_squares_codes": 0,
+        "unclipped_sum_out_of_range_samples": 0
+      }
+    ],
+    "source_identity_verified": false,
+    "actual_alignment_verified": false,
+    "cause_of_residual_established": false,
+    "perceptual_quality": "NOT_EVALUATED",
+    "rights_verified": false,
+    "production_release": "NOT_AUTHORIZED"
+  }
+}
