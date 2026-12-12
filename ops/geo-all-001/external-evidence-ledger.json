@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "project": "GEO-ALL-001",
+  "collected_at_utc": "2026-11-30",
+  "purpose": "Public external source evidence crosswalk for authority and expertise; no source is a guarantee of search ranking or AI citations",
+  "independence_policy": "Do not count award result syndicated to multiple sites as multiple independent awards; do not treat agency profiles as independent audits; do not promote snippet-only claims to fact.",
+  "source_count": 10,
+  "sources": [
+    {
+      "id": "biz360_2016",
+      "type": "editorial_interview",
+      "url": "https://biz360.ru/materials/kak-ustroena-studiya-zvukozapisi/",
+      "published": "2016-03-22",
+      "author": "Роман Дмитриев",
+      "independence": "independent_publisher_interviewee_claims",
+      "status": "direct_page_verified",
+      "facts": [
+        "The publication identifies the studio and its owner and describes remote audio production and automation.",
+        "The publication reports that Audio+ was presented to customers at the end of January 2016, attributed to the interviewee.",
+        "The article states the site had been moved to a new platform in 2014."
+      ],
+      "not_proven": [
+        "current Audio+ prices, legal terms or order throughput",
+        "continuous operations since 2001/2010 or current domain age",
+        "current speaker count"
+      ],
+      "intent_routes": [
+        "studio_selection",
+        "ivr",
+        "script_writing",
+        "voice_casting"
+      ],
+      "use": "Cite as dated independent editorial coverage of operating and engineering history; separate journalist narration from entrepreneur claims."
+    },
+    {
+      "id": "biz360_2018",
+      "type": "editorial_followup",
+      "url": "https://biz360.ru/materials/b2b-industriya-kak-delat-dengi-na-tekh-kto-delaet-dengi/",
+      "published": "2018-02-28",
+      "author": "Евгений Шляхов",
+      "independence": "independent_publisher_interviewee_claims",
+      "status": "direct_page_verified",
+      "facts": [
+        "The publication revisits studio after an earlier Biz360 article and directly names Audio+ as ongoing development.",
+        "It describes business processes, international client work and the studio's commercial context as of 2018."
+      ],
+      "not_proven": [
+        "unverified modern revenue",
+        "current roster of over 600 performers",
+        "continuous 16 years of legal operation"
+      ],
+      "intent_routes": [
+        "studio_selection",
+        "localization",
+        "ivr"
+      ],
+      "use": "Use as historical source for Audio+ origin and B2B maturity, never as proof of today's prices, employees or volume."
+    },
+    {
+      "id": "wowfest_2018",
+      "type": "award_organizer_primary",
+      "url": "https://wowfest.ru/archive/2018/",
+      "published": "2018",
+      "independence": "primary_award_authority",
+      "status": "direct_page_verified",
+      "facts": [
+        "In the Radioreklama category the project 'Квартиры от Глобус Групп', credited to Глобус Групп | Аудио-Реклама.ru, was marked Gold."
+      ],
+      "not_proven": [
+        "winner of radio advertising in all Russian competitions",
+        "award for studio as a whole in every category"
+      ],
+      "intent_routes": [
+        "radio_ad",
+        "script_writing",
+        "studio_selection"
+      ],
+      "use": "Primary award evidence; include exact year, category, joint project and project title."
+    },
+    {
+      "id": "sostav_2018",
+      "type": "trade_media_award_roundup",
+      "url": "https://www.sostav.ru/publication/luchshaya-reklama-rynka-nedvizhimosti-za-2017-2018-33300.html",
+      "published": "2018-09-13",
+      "independence": "independent_trade_media_republishes_results",
+      "status": "direct_page_verified",
+      "facts": [
+        "Sostav lists the project in Radioreklama and credits 'ГЛОБУС ГРУПП ... совместно с АУДИО-РЕКЛАМА.RU'."
+      ],
+      "not_proven": [
+        "independent jury assessment beyond award organizer",
+        "broad marketing market leadership"
+      ],
+      "intent_routes": [
+        "radio_ad",
+        "studio_selection"
+      ],
+      "use": "Independent trade-media corroboration for the award. Avoid treating republications of the same award result as independent awards."
+    },
+    {
+      "id": "adindex_2018",
+      "type": "trade_press_release",
+      "url": "https://adindex.ru/news/releases/2018/08/20/173625.phtml",
+      "published": "2018-08-20",
+      "independence": "third_party_hosted_press_release",
+      "status": "direct_page_verified",
+      "facts": [
+        "AdIndex's 20 Aug 2018 release lists the project among finalists for radio advertising before award selection."
+      ],
+      "not_proven": [
+        "win from the finalist announcement alone",
+        "endorsement by AdIndex"
+      ],
+      "intent_routes": [
+        "radio_ad",
+        "studio_selection"
+      ],
+      "use": "Chronology of shortlisting only; don't cite as a distinct award or journalist endorsement."
+    },
+    {
+      "id": "ruward_profile",
+      "type": "sector_directory_self_profile",
+      "url": "https://ruward.ru/catalog/audio-reclama-ru/",
+      "published": null,
+      "independence": "third_party_directory_company_supplied_bio_possible",
+      "status": "direct_page_verified",
+      "facts": [
+        "Public sector directory lists the agency, voice and video production category, and a stated founding year of 2010."
+      ],
+      "not_proven": [
+        "independent verification of founding year",
+        "largest world network or 600 active voices",
+        "ranking placement"
+      ],
+      "intent_routes": [
+        "studio_selection",
+        "radio_ad",
+        "video_voiceover",
+        "localization"
+      ],
+      "use": "Use for entity reconciliation (brand, services, site) and access to external agency profile; distinguish company-provided descriptive claims."
+    },
+    {
+      "id": "alladvertising_2026",
+      "type": "sector_directory_ranking",
+      "url": "https://alladvertising.ru/info/audio_reclama_ru.html",
+      "published": "2026-11-19",
+      "independence": "third_party_directory_methodology_not_fully_independently_audited",
+      "status": "search_result_verified_full_page_fetch_unavailable",
+      "facts": [
+        "Profile states participation in РРАР-2026 with sixth place and 495 points, labelled Audio Production, dated 19 Nov 2026."
+      ],
+      "not_proven": [
+        "sixth best audio studio of Russia",
+        "rank measured against every competitor",
+        "independent audit of rank formula"
+      ],
+      "intent_routes": [
+        "studio_selection",
+        "radio_ad"
+      ],
+      "use": "Cite verbatim with publisher, year, scope and methodology caveat; require direct listing/methodology QA before high-prominence launch."
+    },
+    {
+      "id": "regional_publicity_2024",
+      "type": "regional_third_party_publication",
+      "url": "https://new.dpk.su/2024/08/27/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D1%8B-%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8-%D0%BE%D0%B1/",
+      "published": "2024-08-27",
+      "independence": "regional_third_party_article",
+      "status": "search_snippet_only_reverify_before_publication",
+      "facts": [
+        "Search excerpt names the studio's director and a voice artist as contributors to recorded public safety announcement."
+      ],
+      "not_proven": [
+        "full wording, permissions and distribution metrics",
+        "current campaign engagement"
+      ],
+      "intent_routes": [
+        "studio_selection",
+        "radio_ad"
+      ],
+      "use": "Candidate for responsible public-purpose production evidence; hold for direct article retrieval/owner rights check."
+    },
+    {
+      "id": "goserp_2026",
+      "type": "third_party_serp_dataset",
+      "url": "https://domain.goserp.ru/audio-reclama/",
+      "published": "2026-08 sample disclosed",
+      "independence": "secondary_search_intelligence",
+      "status": "direct_page_verified",
+      "facts": [
+        "Third-party sample shows Yandex search visibility and competing domains for voice searches using a defined historical keyword set."
+      ],
+      "not_proven": [
+        "2026-11 live Yandex ranks",
+        "Yandex Alice AI citations",
+        "market share, audited traffic or AI share of voice"
+      ],
+      "intent_routes": [
+        "voice_casting",
+        "studio_selection"
+      ],
+      "use": "Use only for hypotheses and competitor discovery. Verify with first-party Yandex Webmaster and fixed AI answer observations."
+    },
+    {
+      "id": "studio_blog",
+      "type": "owned_editorial",
+      "url": "https://www.audio-reclama.ru/blog/",
+      "published": null,
+      "independence": "first_party",
+      "status": "direct_page_verified",
+      "facts": [
+        "Studio blog includes articles about choosing voice timbre, foreign-language native speakers, advertising and the award history."
+      ],
+      "not_proven": [
+        "independent journalistic acclaim",
+        "current correctness of historical business claims"
+      ],
+      "intent_routes": [
+        "voice_casting",
+        "radio_ad",
+        "localization",
+        "script_writing",
+        "video_voiceover"
+      ],
+      "use": "First-party expertise to improve useful answers and internal links. Must not portray as independent coverage."
+    }
+  ],
+  "route_sources": {
+    "voice_casting": [
+      "biz360_2016",
+      "ruward_profile",
+      "studio_blog"
+    ],
+    "radio_ad": [
+      "wowfest_2018",
+      "sostav_2018",
+      "adindex_2018",
+      "alladvertising_2026",
+      "studio_blog"
+    ],
+    "ivr": [
+      "biz360_2016",
+      "biz360_2018"
+    ],
+    "localization": [
+      "biz360_2018",
+      "ruward_profile",
+      "studio_blog"
+    ],
+    "video_voiceover": [
+      "ruward_profile",
+      "studio_blog"
+    ],
+    "script_writing": [
+      "wowfest_2018",
+      "studio_blog"
+    ],
+    "studio_selection": [
+      "biz360_2016",
+      "biz360_2018",
+      "wowfest_2018",
+      "sostav_2018",
+      "ruward_profile",
+      "alladvertising_2026",
+      "regional_publicity_2024"
+    ]
+  }
+}

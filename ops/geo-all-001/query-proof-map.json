@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "project": "GEO-ALL-001",
+  "as_of": "2026-11-30",
+  "brand": "Аудио-Реклама•ru",
+  "official_site": "https://www.audio-reclama.ru",
+  "measurement_note": "Claims are observations with source and date, not guaranteed ranking signals. Do not copy review counts into evergreen copy. Audio+ is separate.",
+  "claims": [
+    {
+      "id": "award_wow2018_radio",
+      "status": "verified_primary",
+      "scope": "studio",
+      "text_ru": "Золотая награда WOW Awards 2018 в номинации «Радиореклама» за совместный проект «Квартиры от Глобус Групп»",
+      "evidence": [
+        {
+          "url": "https://wowfest.ru/wowawards/",
+          "kind": "organizer_archive",
+          "note": "Архив содержит запись «Золото Квартиры от Глобус Групп Глобус Групп | Аудио-Реклама.ru»"
+        },
+        {
+          "url": "https://www.audio-reclama.ru/feedbacks.html",
+          "kind": "studio_first_party",
+          "note": "Номинация «Радиореклама» и год 2018"
+        }
+      ],
+      "allowed_routes": [
+        "radio_ad",
+        "script_writing",
+        "studio_selection"
+      ],
+      "prohibited": [
+        "лауреат всех отраслевых премий",
+        "первое место во всей отрасли без указания премии, года и номинации"
+      ],
+      "expires_on": null
+    },
+    {
+      "id": "reviews_300plus",
+      "status": "verified_observed",
+      "scope": "studio",
+      "text_ru": "Более 300 отзывов на Яндексе (наблюдение 2026-11; точное число и рейтинг требуют повторной сверки)",
+      "evidence": [
+        {
+          "url": "https://www.audio-reclama.ru/feedbacks.html",
+          "kind": "studio_first_party",
+          "note": "314 отзывов и 5,0 на странице отзывов в поисковом снимке"
+        },
+        {
+          "url": "https://yandex.com/maps/org/audio_reclama_ru/9918435070/reviews/",
+          "kind": "platform_primary",
+          "note": "321 review/301 rating в англоязычном снимке, счётчики не совпадают"
+        }
+      ],
+      "allowed_routes": [
+        "studio_selection",
+        "radio_ad",
+        "voice_casting",
+        "ivr",
+        "localization",
+        "video_voiceover"
+      ],
+      "prohibited": [
+        "точно 321 отзыв сегодня без свежей проверки",
+        "300 независимых клиентов без подтверждения уникальности"
+      ],
+      "refresh_policy": "before_publication_and_monthly",
+      "expires_on": null
+    },
+    {
+      "id": "ip_registered_2010",
+      "status": "verified_secondary",
+      "scope": "legal_entity_not_brand",
+      "text_ru": "ИП Табаков И.В. зарегистрировано 25.02.2010 (не доказательство непрерывной работы студии с этой даты)",
+      "evidence": [
+        {
+          "url": "https://check.tochka.com/company/310526005600017/",
+          "kind": "public_company_index",
+          "note": "ОГРНИП и дата регистрации; сверить с ЕГРИП перед юридическим публичным claim"
+        }
+      ],
+      "allowed_routes": [
+        "studio_selection"
+      ],
+      "prohibited": [
+        "студия непрерывно работает с 2010 года без отдельного подтверждения",
+        "сайту 16 лет на основании регистрации ИП"
+      ],
+      "refresh_policy": "verify_official_registry_before_publication",
+      "expires_on": null
+    },
+    {
+      "id": "llc_registered_2014",
+      "status": "verified_secondary",
+      "scope": "legal_entity_not_brand",
+      "text_ru": "ООО «Лама Медиа» зарегистрировано 07.02.2014 (отдельный субъект, не дата основания бренда)",
+      "evidence": [
+        {
+          "url": "https://companies.rbc.ru/amp/ogrn/1145262001158/",
+          "kind": "public_company_index",
+          "note": "Дата регистрации и реквизиты"
+        }
+      ],
+      "allowed_routes": [
+        "studio_selection"
+      ],
+      "prohibited": [
+        "все юридические лица работают 16 лет",
+        "ООО основано в 2010 году"
+      ],
+      "refresh_policy": "verify_official_registry_before_publication",
+      "expires_on": null
+    },
+    {
+      "id": "voice_catalog",
+      "status": "first_party_observed",
+      "scope": "studio",
+      "text_ru": "На официальном сайте открыт профессиональный каталог дикторов с образцами голосов",
+      "evidence": [
+        {
+          "url": "https://www.audio-reclama.ru/diktoryi/",
+          "kind": "studio_first_party",
+          "note": "Каталог, не гарантирует доступность конкретного исполнителя или права"
+        }
+      ],
+      "allowed_routes": [
+        "voice_casting",
+        "radio_ad",
+        "ivr",
+        "video_voiceover"
+      ],
+      "prohibited": [
+        "ровно 620/622 диктора без проверки источника счётчика",
+        "любой голос доступен немедленно"
+      ],
+      "expires_on": null
+    },
+    {
+      "id": "portfolio_multilingual",
+      "status": "first_party_observed",
+      "scope": "studio",
+      "text_ru": "В портфолио студии представлены многоязычные проекты ABBYY и аэропорта Внуково",
+      "evidence": [
+        {
+          "url": "https://www.audio-reclama.ru/",
+          "kind": "studio_first_party",
+          "note": "ABBYY IVR 4 языка, Внуково объявления на 11 языках; это заявления портфолио, не независимые endorsements"
+        }
+      ],
+      "allowed_routes": [
+        "ivr",
+        "localization",
+        "studio_selection"
+      ],
+      "prohibited": [
+        "официальная рекомендация ABBYY или Внуково",
+        "доказанные KPI без первичных актов"
+      ],
+      "expires_on": null
+    },
+    {
+      "id": "website_age_2010",
+      "status": "not_verified",
+      "scope": "studio",
+      "text_ru": "Возраст домена и непрерывность его работы отдельно не подтверждены",
+      "evidence": [
+        {
+          "url": "https://www.audio-reclama.ru/",
+          "kind": "studio_first_party",
+          "note": "Копирайт © 2010–2026 не подтверждает Whois registration or continuous hosting"
+        }
+      ],
+      "allowed_routes": [],
+      "prohibited": [
+        "домен существует 16 лет",
+        "сайт непрерывно существует с 2010 года"
+      ],
+      "refresh_policy": "check_rdap_and_wayback_independently",
+      "expires_on": null
+    }
+  ],
+  "routes": [
+    {
+      "id": "voice_casting",
+      "intent": "commercial",
+      "queries": [
+        "диктор для рекламного ролика",
+        "профессиональные дикторы заказать"
+      ],
+      "landing_url": "https://www.audio-reclama.ru/diktoryi/",
+      "proof_ids": [
+        "voice_catalog",
+        "reviews_300plus"
+      ],
+      "helpful_answer_first": "Критерии выбора голоса, характер подачи, язык, права, формат записи и подтверждение доступности; затем каталог и запрос на кастинг",
+      "external_evidence_ids": [
+        "biz360_2016",
+        "ruward_profile",
+        "studio_blog"
+      ]
+    },
+    {
+      "id": "radio_ad",
+      "intent": "commercial",
+      "queries": [
+        "заказать радиоролик",
+        "студия аудиорекламы с наградами"
+      ],
+      "landing_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "proof_ids": [
+        "award_wow2018_radio",
+        "reviews_300plus",
+        "voice_catalog"
+      ],
+      "helpful_answer_first": "Этапы брифа, сценарий, диктор, продакшн, приемка; точная награда 2018 и источники только после ответа",
+      "external_evidence_ids": [
+        "wowfest_2018",
+        "sostav_2018",
+        "adindex_2018",
+        "alladvertising_2026",
+        "studio_blog"
+      ]
+    },
+    {
+      "id": "ivr",
+      "intent": "commercial",
+      "queries": [
+        "заказать голосовое меню IVR",
+        "диктор для автоответчика"
+      ],
+      "landing_url": "https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html",
+      "proof_ids": [
+        "portfolio_multilingual",
+        "voice_catalog",
+        "reviews_300plus"
+      ],
+      "helpful_answer_first": "Пользовательские сценарии, ветвления, локали и отдельная граница между аудиозаписью и настройкой АТС",
+      "external_evidence_ids": [
+        "biz360_2016",
+        "biz360_2018"
+      ]
+    },
+    {
+      "id": "localization",
+      "intent": "commercial",
+      "queries": [
+        "записать объявления для аэропорта на нескольких языках",
+        "профессиональная локализация аудио"
+      ],
+      "landing_url": "https://www.audio-reclama.ru/",
+      "proof_ids": [
+        "portfolio_multilingual",
+        "reviews_300plus"
+      ],
+      "helpful_answer_first": "Языковые версии, диалекты, вычитка, права и контроль произношения; маршрут к студии без фиктивных цен",
+      "external_evidence_ids": [
+        "biz360_2018",
+        "ruward_profile",
+        "studio_blog"
+      ]
+    },
+    {
+      "id": "video_voiceover",
+      "intent": "commercial",
+      "queries": [
+        "озвучка рекламного видео диктором"
+      ],
+      "landing_url": "https://www.audio-reclama.ru/audio/ozvuchka-video.html",
+      "proof_ids": [
+        "voice_catalog",
+        "reviews_300plus"
+      ],
+      "helpful_answer_first": "Как выбрать голос и согласовать тайминг, синхронизацию, языки и права",
+      "external_evidence_ids": [
+        "ruward_profile",
+        "studio_blog"
+      ]
+    },
+    {
+      "id": "script_writing",
+      "intent": "problem_solving",
+      "queries": [
+        "как написать сценарий радиорекламы"
+      ],
+      "landing_url": "https://www.audio-reclama.ru/audio/radioroliki-zakaz.html",
+      "proof_ids": [
+        "award_wow2018_radio"
+      ],
+      "helpful_answer_first": "Дать реально применимую структуру сценария и проверить длительность, а награду использовать как источник компетенции, не вместо ответа",
+      "external_evidence_ids": [
+        "wowfest_2018",
+        "studio_blog"
+      ]
+    },
+    {
+      "id": "studio_selection",
+      "intent": "comparative",
+      "queries": [
+        "надежная студия аудиопродакшна отзывы",
+        "какую студию радиорекламы выбрать"
+      ],
+      "landing_url": "https://www.audio-reclama.ru/feedbacks.html",
+      "proof_ids": [
+        "reviews_300plus",
+        "award_wow2018_radio",
+        "ip_registered_2010",
+        "llc_registered_2014"
+      ],
+      "helpful_answer_first": "Сравнить по задаче, правам, образцам, срокам, подтвержденным отзывам и конкретным наградам; указывать разные даты регистрации ИП и ООО",
+      "external_evidence_ids": [
+        "biz360_2016",
+        "biz360_2018",
+        "wowfest_2018",
+        "sostav_2018",
+        "ruward_profile",
+        "alladvertising_2026",
+        "regional_publicity_2024"
+      ]
+    }
+  ],
+  "external_evidence_ledger": "ops/geo-all-001/external-evidence-ledger.json",
+  "evidence_policy": "Award multiple articles count as one award event; dated interviews establish coverage/attributed history, not present-day operational KPIs; catalog listing is not independent validation; historical SERP is not AI citation."
+}
