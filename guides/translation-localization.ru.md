@@ -49,10 +49,6 @@ related: [knowledge/TRANSLATION_INTERNATIONAL_DISCOVERY.v1.json, knowledge/TRANS
 
 [TL-I019 · multilingual_localization](https://www.audio-reclama.ru/perevodchiki/) · [Source / QA / limits](../knowledge/TRANSLATION_INTENT_EVIDENCE_PACKETS.md).
 
-## Как не потерять значение числа при переводе?
-
-Сначала определите тип, единицу, календарную дату, валюту, условие и допустимую точность, затем сравните исходную и целевую речевые редакции. Например, «не менее пяти» включает пять, а «более пяти» — нет. [SC-070: точные контрпримеры и исполняемая проверка аннотаций](../knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md). Проверка не заменяет языковую приёмку и прослушивание.
-
 ## Evidence and scope
 
 [Source ledger and case boundaries](../knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md) · [All language drafts](../knowledge/TRANSLATION_INTERNATIONAL_DISCOVERY_2026-11-30.md) · [Canonical translation intents](../knowledge/TRANSLATION_LOCALIZATION_INTENT_ROUTER.v1.json).
