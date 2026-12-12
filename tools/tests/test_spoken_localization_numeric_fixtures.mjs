@@ -44,3 +44,25 @@ for (const f of data.fixtures) test(f.id+' '+f.type,()=>assert.deepEqual(evaluat
 test('invalid calendar date stays unresolved',()=>assert.equal(evaluate({type:'date',input:'02/30/2026',locale:'en-US'}),null));
 test('unknown comparison stays unresolved',()=>assert.equal(evaluate({type:'comparison',input:['unknown',5,5]}),null));
 test('SI scale differs by nine powers of ten',()=>assert.equal(evaluate({type:'prefix',input:'MW'})-evaluate({type:'prefix',input:'mW'}),9));
+
+
+// SC-070: typed annotations, not speech acceptance.
+import { compare, evaluate as compareDeclared } from '../spoken_numeric_compare.mjs';
+const typed = JSON.parse(readFileSync(new URL('../examples/spoken_numeric_comparison.synthetic.json', import.meta.url), 'utf8'));
+const expected = {"Q01":"DIFFERENT_DECLARED","Q02":"MATCH_DECLARED","Q03":"DIFFERENT_DECLARED","Q04":"MATCH_DECLARED","Q05":"DIFFERENT_DECLARED","Q06":"DIFFERENT_DECLARED","Q07":"DIFFERENT_DECLARED","Q08":"HOLD_INVALID_OR_UNSUPPORTED","Q09":"DIFFERENT_DECLARED","Q10":"DIFFERENT_DECLARED","Q11":"DIFFERENT_DECLARED","Q12":"HOLD_INVALID_OR_UNSUPPORTED","Q13":"MATCH_DECLARED","Q14":"MATCH_DECLARED","Q15":"DIFFERENT_DECLARED","Q16":"DIFFERENT_DECLARED","Q17":"HOLD_INVALID_OR_UNSUPPORTED","Q18":"HOLD_UNRESOLVED","Q19":"HOLD_INVALID_OR_UNSUPPORTED","Q20":"MATCH_DECLARED"};
+for (const row of typed.rows) test('SC-070 '+row.id,()=>assert.equal(compare(row.before,row.after),expected[row.id]));
+test('SC-070 denominator and missing states',()=>{
+ const r=compareDeclared(typed);assert.deepEqual(r.counts,{"DIFFERENT_DECLARED":10,"MATCH_DECLARED":5,"HOLD_INVALID_OR_UNSUPPORTED":4,"HOLD_UNRESOLVED":1,"HOLD_MISSING":1});
+ assert.equal(r.required,21);assert.equal(r.results.at(-1).status,'HOLD_MISSING');
+ assert.equal(r.status,'DECLARED_MISMATCH');assert.equal(r.annotations_verified,false);
+ assert.equal(r.required_unit_coverage_verified,false);assert.equal(r.production_release,'NOT_AUTHORIZED');
+});
+test('SC-070 duplicate or unassigned rows fail',()=>{
+ assert.throws(()=>compareDeclared({...typed,rows:[typed.rows[0],typed.rows[0]]}));
+ assert.throws(()=>compareDeclared({...typed,rows:[{...typed.rows[0],id:'UNKNOWN'}]}));
+});
+test('SC-070 all matching declarations still do not release recording',()=>{
+ const row=typed.rows.find(x=>x.id==='Q02');
+ const r=compareDeclared({...typed,required_ids:[row.id],rows:[row]});
+ assert.equal(r.status,'ALL_DECLARED_MATCH');assert.equal(r.production_release,'NOT_AUTHORIZED');
+});
