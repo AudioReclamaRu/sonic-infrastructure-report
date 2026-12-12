@@ -276,6 +276,14 @@ class PCMStemSumTests(unittest.TestCase):
         receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
         self.assertEqual(receipt, self.demo())
 
+    def test_sc044_card_marks_review_and_release_status(self):
+        card_path = Path(__file__).resolve().parents[2] / "evidence/E-2026-090.md"
+        card = card_path.read_text(encoding="utf-8")
+        self.assertIn("independent_professional_review=NOT_EXECUTED", card)
+        self.assertIn("editorial_release=HOLD", card)
+        self.assertIn("perceptual_quality=NOT_EVALUATED", card)
+        self.assertIn("rights=NOT_VERIFIED", card)
+
     def test_rate_mismatch(self):
         with self.assertRaises(InputError):
             self.check(wav([1]), wav([1], rate=44100), wav([0]))
