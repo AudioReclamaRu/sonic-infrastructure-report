@@ -1,6 +1,19 @@
 ﻿# signal-scan.ps1 - daily market scan: HN Algolia + DuckDuckGo web search
 # Writes: repo reports/scans/scans-<date>.md + tg scan json at $ScanDir/<date>.json
 # ASCII-only source. Run daily via scheduled task.
+param(
+    [switch]$EditorialResearch,
+    [switch]$EditorialPlan
+)
+# Explicit review-only mode: return BEFORE the legacy directories, feed,
+# lead collection, and commercial path. Missing runtime must not fall through.
+if ($EditorialResearch -or $EditorialPlan) {
+    if ($EditorialResearch -and $EditorialPlan) { throw 'Select exactly one editorial mode' }
+    $node = Get-Command node -CommandType Application -ErrorAction Stop | Select-Object -First 1
+    $mode = if ($EditorialResearch) { '--run' } else { '--plan' }
+    & $node.Source (Join-Path $PSScriptRoot 'editorial_research_scan.cjs') $mode
+    exit $LASTEXITCODE
+}
 $ErrorActionPreference = 'Continue'
 
 $root = Split-Path -Parent $PSScriptRoot
