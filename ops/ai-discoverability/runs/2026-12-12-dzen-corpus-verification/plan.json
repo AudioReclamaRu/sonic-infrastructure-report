@@ -1,0 +1,46 @@
+{
+  "schema": "megabrain/ai-discoverability-run-plan/1",
+  "run_id": "2026-12-12-dzen-corpus-verification",
+  "scope": "read_only_pinned_source_recheck_and_canonical_queue_evidence_update",
+  "base_ref": "main@e4fe19319c66697eefe0a86ac5b482638149629f",
+  "steps": [
+    {
+      "step": 1,
+      "action": "Refresh the current publication contract, queue item, repository main and PR/CI state.",
+      "result": "completed"
+    },
+    {
+      "step": 2,
+      "action": "Check out only the pinned external archive commit in a separate scratch directory; do not write to the source repository.",
+      "result": "completed_at_730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8"
+    },
+    {
+      "step": 3,
+      "action": "Recompute the checksum manifest and independently reconcile the 26 structural categories, publication totals, body-character convention, links and image files.",
+      "result": "structural_26_of_26_passed; checksums_1006_exact_3_normalized_1_mismatch"
+    },
+    {
+      "step": 4,
+      "action": "Inspect one current public Dzen page represented in the pinned archive and compare only its visible title/channel/date signal.",
+      "result": "title_and_channel_match; relative_age_conflicts_with_archived_published_at; full_provenance_not_established"
+    },
+    {
+      "step": 5,
+      "action": "Update the existing queue item and add the dated evidence note and required run artifacts, without creating another queue or copying the corpus.",
+      "result": "completed"
+    },
+    {
+      "step": 6,
+      "action": "Run local contract validation, unit tests and required GitHub CI on the exact candidate; merge only if required checks pass and no blocking issue remains.",
+      "result": "local_contract_validation_and_11_contract_tests_passed; GitHub_CI_pending"
+    }
+  ],
+  "outputs": [
+    "research/AI_DISC_2026_008_DZEN_ARCHIVE_RECHECK_2026-12-12.md",
+    "ops/ai-discoverability/WORK_QUEUE.json",
+    "ops/ai-discoverability/runs/2026-12-12-dzen-corpus-verification/assessment.json",
+    "ops/ai-discoverability/runs/2026-12-12-dzen-corpus-verification/plan.json",
+    "ops/ai-discoverability/runs/2026-12-12-dzen-corpus-verification/test-report.json",
+    "ops/ai-discoverability/runs/2026-12-12-dzen-corpus-verification/decision-log.json"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "megabrain/ai-discoverability-run-test-report/1",
+  "run_id": "2026-12-12-dzen-corpus-verification",
+  "status": "local_checks_passed_expected_archive_failure_ci_pending",
+  "checks": [
+    {
+      "name": "Pinned archive structural report",
+      "status": "pass",
+      "detail": "All 26 reported structural categories were independently recomputed and passed at pinned commit 730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8. Counts reconcile: 355 publications, 153 articles, 172 videos, 30 shorts, 355 posts, 641 unique image URLs/files, 42 links, and 750319 UTF-16 code units."
+    },
+    {
+      "name": "Pinned archive checksum manifest",
+      "status": "unresolved_failure",
+      "detail": "The verifier checked all 1010 entries: 1006 exact, 3 line-ending-normalized, and 1 mismatch in publications.csv. Expected SHA-256 is a96bcc805bee019b7b9428ad301d48d659da6f68943652ddac5400e664340f69; the checked-out file and raw Git blob both hash to 37a1cb96b7f64655af3ee17b0bd7e75cf70ce533efe8f4fc0654c28054b86238. No line-ending or final-newline variant matched the expected digest."
+    },
+    {
+      "name": "Checksum verifier regression tests",
+      "status": "pass",
+      "detail": "All 7 existing synthetic tests passed; the verifier exits nonzero on the pinned unresolved publications.csv discrepancy, as intended."
+    },
+    {
+      "name": "Current public source spot check",
+      "status": "inconclusive_with_date_conflict",
+      "detail": "The visible Dzen title and channel match post aeT_vIRoKzDjEoS8. The live page shows relative age '7 months', while the archive CSV records 2026-11-17T20:06:50.539Z. This single sample does not establish full source coverage or retrieval provenance."
+    },
+    {
+      "name": "Retrieval log provenance",
+      "status": "inconclusive",
+      "detail": "The log has 1002 events and covers all publication IDs, but all events use the same timestamp 2026-11-26T15:13:34.652Z; per-page retrieval timing is not independently established."
+    },
+    {
+      "name": "Video and short transcript boundary",
+      "status": "partial",
+      "detail": "The pinned source states that all 172 video and 30 short records contain public metadata only and no public transcript. No transcript-based claims are made."
+    },
+    {
+      "name": "AI Discoverability contract validator",
+      "status": "pass",
+      "detail": "python tools/ai_discoverability_contract.py validate passed on the updated queue."
+    },
+    {
+      "name": "AI Discoverability contract tests",
+      "status": "pass",
+      "detail": "All 11 existing tests in tools.tests.test_ai_discoverability_contract passed."
+    },
+    {
+      "name": "GitHub CI",
+      "status": "pending",
+      "detail": "Required CI must pass on the exact PR head before merge."
+    }
+  ],
+  "no_claims": [
+    "No claim that the pinned archive is complete or that the publications.csv checksum is correct.",
+    "No claim of independently verified retrieval time or complete source-page provenance.",
+    "No claim that videos or shorts have transcripts or that the relative age conflict is resolved.",
+    "No public publication, deployment, full corpus copy, or independent professional review was performed."
+  ]
+}

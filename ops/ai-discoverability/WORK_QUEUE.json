@@ -305,7 +305,7 @@
       "language": "ru",
       "service": "cross_service_discovery",
       "target_surface": "repository_knowledge",
-      "obstacle": "The public export at commit 730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8 reports 355 full text extracts and 641 saved images, but marks completeness PARTIAL because 172 videos and 30 shorts have titles/descriptions only and no public transcripts were found. Independent recomputation of all 1,010 SHA256SUMS entries found 1,006 exact matches, 3 matches after reversing Git's LF normalization to the recorded CRLF bytes, and one unresolved mismatch in publications.csv. End-to-end source retrieval provenance is not independently verified.",
+      "obstacle": "The public export at commit 730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8 reports 355 full text extracts and 641 saved images, but marks completeness PARTIAL because 172 videos and 30 shorts have titles/descriptions only and no public transcripts were found. The 26/26 structural checks were reproduced on 2026-12-12. Recomputed SHA256SUMS still has one publications.csv mismatch and three LF-normalized files. A direct current-page spot check matched the archived title and channel but showed a relative age of seven months against the CSV timestamp 2026-11-17; all 1,002 retrieval events also share one timestamp. Full source and date provenance remains unverified.",
       "evidence_refs": [
         "research/RELAY_DZEN_CORPUS_TASK_STATUS_2026-11-26.md",
         "https://github.com/AudioReclamaRu/prime-lad-planetary-digital-twin/commit/730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8",
@@ -329,13 +329,16 @@
       "measurement_guard": null,
       "expected_effort": "medium",
       "risk": "low",
-      "blocker": "The source archive declares PARTIAL because 202 video/short items have no public transcripts. One of 1,010 independently recomputed SHA-256 entries (publications.csv) does not match; three other entries match only after accounting for Git's LF checkout normalization. Complete source-page retrieval provenance is also unverified, and the export's 26/26 structural report has not been rerun here.",
-      "unblock_condition": "Keep the archive-verification gap open until a source revision fixes or explains the publications.csv checksum, all 1,010 entries verify, and source coverage/retrieval provenance is independently established. Close the transcript limitation only if public transcripts become available or the owner explicitly accepts title/description-only scope; otherwise keep this item partial and make no transcript-based claims.",
+      "blocker": "The source archive declares PARTIAL because 202 video/short items have no public transcripts. The reproduced 26/26 structural checks do not prove source truth. One of 1,010 independently recomputed SHA-256 entries (publications.csv) does not match; three entries (assets/manifest.csv, evidence/inaccessible_items.csv, links.csv) match only after reversing Git's LF normalization. A current public-page sample matches the archived title and channel but conflicts on relative age (seven months in Dzen versus 2026-11-17 in publications.csv); the 1,002-event retrieval log has one shared timestamp. Complete source-page and date provenance remains unverified.",
+      "unblock_condition": "Keep the archive-verification gap open until a source revision or authoritative provenance record explains or corrects the publications.csv checksum, all 1,010 entries verify, and source coverage/retrieval/date provenance is independently established. Close the transcript limitation only if public transcripts become available or the owner explicitly accepts title/description-only scope; otherwise keep this item partial and make no transcript-based claims.",
       "validation_refs": [
         "research/RELAY_DZEN_CORPUS_TASK_STATUS_2026-11-26.md",
+        "research/AI_DISC_2026_008_DZEN_ARCHIVE_RECHECK_2026-12-12.md",
+        "https://dzen.ru/a/aeT_vIRoKzDjEoS8",
         "tools/verify_dzen_archive_checksums.py",
         "tools/tests/test_dzen_archive_checksums.py",
-        "Pinned commit 730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8: 1,006 exact matches; 3 CRLF-normalized matches; publications.csv mismatch"
+        "ops/ai-discoverability/runs/2026-12-12-dzen-corpus-verification/test-report.json",
+        "Pinned commit 730d9616a62719ad6ca23fb84e21bb9cc9cb3ba8: 26/26 structural checks pass; 1,006 exact hashes; 3 LF-normalized; publications.csv mismatch (manifest a96bcc805bee019b7b9428ad301d48d659da6f68943652ddac5400e664340f69, Git blob/worktree 37a1cb96b7f64655af3ee17b0bd7e75cf70ce533efe8f4fc0654c28054b86238)"
       ]
     },
     {
