@@ -90,18 +90,24 @@ def demo():
     b2 = [x-y for x, y in zip(b, h)]
     m1 = wav([x+y for x, y in zip(d, b)])
     m2 = wav([x+y for x, y in zip(a2, b2)])
-    if m1 != m2 or wav(b) == wav(b2):
+    if m1 != m2 or wav(d) == wav(a2) or wav(b) == wav(b2):
         raise AssertionError("counterexample construction failed")
     one = check(m1, wav(d), wav(b))
     two = check(m2, wav(a2), wav(b2))
     if one["status"] != "EXACT_ADDITIVITY" or two["status"] != "EXACT_ADDITIVITY":
         raise AssertionError("counterexample additivity failed")
     return {
+        "receipt_schema": "sc-044-pcm-stem-counterexample/1",
         "source_kind": "SYNTHETIC_INTEGER_PCM",
+        "channels": 1, "sample_rate_hz": 48000, "bits": 16, "frames": 4,
+        "construction": "dialogue_2 = dialogue_1 + h; background_2 = background_1 - h",
+        "perturbation_codes": h,
         "identical_mix_bytes": m1 == m2,
+        "different_dialogue_bytes": wav(d) != wav(a2),
         "different_background_bytes": wav(b) != wav(b2),
-        "mix_codes": [x+y for x, y in zip(d, b)],
+        "dialogue_1_codes": d, "dialogue_2_codes": a2,
         "background_1_codes": b, "background_2_codes": b2,
+        "mix_codes": [x+y for x, y in zip(d, b)],
         "history_1": one, "history_2": two,
     }
 
