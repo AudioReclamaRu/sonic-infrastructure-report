@@ -1,0 +1,4289 @@
+{
+  "schema": "studio/source-criterion-publication-plan/2",
+  "version": "2.0.0",
+  "date": "2026-12-12",
+  "contract_id": "SEO-AID-001/PUB-128",
+  "status": "PLANNING_BASELINE_NOT_RELEASED",
+  "supersedes_for_planning": "research/industry-authority/data/authority_content_plan.v1.json",
+  "preserve_dedup": "research/industry-authority/data/authority_topic_dedup.v1.json",
+  "canonical_execution_queue": "ops/ai-discoverability/WORK_QUEUE.json",
+  "contract": "strategy/SOURCE_CRITERION_PUBLICATION_CONTRACT.md",
+  "scope": {
+    "publication_units": 128,
+    "cycles": 16,
+    "per_cycle": 8,
+    "studio": 112,
+    "audio_plus": 16,
+    "legacy_topics": 35,
+    "capabilities": 80,
+    "weekly_target": 4,
+    "nominal_weeks": 32,
+    "cadence_is_not_release_permission": true
+  },
+  "cycle_titles": [
+    {
+      "cycle": 1,
+      "title": "Философия деловой звукозаписи",
+      "world_reference_targets": "ITU; AES; исследования коммуникации, культуры и экономики; human-centred design"
+    },
+    {
+      "cycle": 2,
+      "title": "Голос и кастинг",
+      "world_reference_targets": "Journal of Voice; JASA; ITU-T P.808; профессиональные кастинг-практики разных языков"
+    },
+    {
+      "cycle": 3,
+      "title": "Режиссура и культура речи",
+      "world_reference_targets": "фонетика; актёрская педагогика; профессиональные dubbing-guidelines; исследования речевого восприятия"
+    },
+    {
+      "cycle": 4,
+      "title": "Сценарий и аудиореклама",
+      "world_reference_targets": "исследования рекламы и памяти; отраслевые вещатели; радио и digital audio; методология причинных сравнений"
+    },
+    {
+      "cycle": 5,
+      "title": "Искусство звукозаписи",
+      "world_reference_targets": "AES; ITU; акустические исследования; публичные производственные спецификации"
+    },
+    {
+      "cycle": 6,
+      "title": "Психоакустика, сведение и мастеринг",
+      "world_reference_targets": "ITU-R BS.1770; ITU-T P.808/P.835; EBU R 128; AES77; ARIB; исследования маскировки"
+    },
+    {
+      "cycle": 7,
+      "title": "Музыка и аудиобрендинг",
+      "world_reference_targets": "исследования sonic branding, музыкальной памяти и восприятия; музыкальные и правовые организации"
+    },
+    {
+      "cycle": 8,
+      "title": "Звук и изображение",
+      "world_reference_targets": "международные AVT и delivery-guidelines; AES/ITU/EBU; профессиональная кино- и телевизионная практика"
+    },
+    {
+      "cycle": 9,
+      "title": "Перевод как профессиональное производство",
+      "world_reference_targets": "ISO 17100/18587 с проверкой редакции и scope; ACL/IWSLT/EMNLP; предметные специалисты"
+    },
+    {
+      "cycle": 10,
+      "title": "Многоязычное аудиовизуальное производство",
+      "world_reference_targets": "международные dubbing-guidelines; AVT; рецензируемая оценка speech translation; ITU-T P.808"
+    },
+    {
+      "cycle": 11,
+      "title": "Телефония и голосовые интерфейсы",
+      "world_reference_targets": "ITU-T G.711; документация реального интегратора; исследования диалога, UX и доступности"
+    },
+    {
+      "cycle": 12,
+      "title": "Звук общественного пространства",
+      "world_reference_targets": "международные стандарты акустики и разборчивости; требования операторов и локальные нормы; транспортные и культурные практики"
+    },
+    {
+      "cycle": 13,
+      "title": "Аудиокнига и искусство звучащей литературы",
+      "world_reference_targets": "международные издательские спецификации; исследования наррации; литература, права и художественная критика"
+    },
+    {
+      "cycle": 14,
+      "title": "Образование, музеи и доступность",
+      "world_reference_targets": "W3C WCAG 2.2; EBU accessibility; музейные и образовательные практики; исследования обучения"
+    },
+    {
+      "cycle": 15,
+      "title": "Права, технологии и профессиональная этика",
+      "world_reference_targets": "WIPO; профессиональные союзы разных стран; применимое право и договорные условия; EBU BWF; Library of Congress"
+    },
+    {
+      "cycle": 16,
+      "title": "Экономика и мировой уровень производства",
+      "world_reference_targets": "ASQ Cost of Quality; исследования экономики культуры; фактические производственные наблюдения; международные индустриальные сравнения"
+    }
+  ],
+  "source_coverage": [
+    {
+      "id": "D01",
+      "topic": "Мировой эталон, а не локальный конкурент",
+      "publication_ids": [
+        "SC-006",
+        "SC-011",
+        "SC-029",
+        "SC-047",
+        "SC-065",
+        "SC-107",
+        "SC-113",
+        "SC-125",
+        "SC-127"
+      ],
+      "decision": "Мировая практика: несколько независимых регионов и типов источника; отличать действующие стандарты от гипотез."
+    },
+    {
+      "id": "D02",
+      "topic": "Цепочка задача → критерий → демонстрация → проверка → самостоятельное применение",
+      "publication_ids": [
+        "SC-001",
+        "SC-003",
+        "SC-012",
+        "SC-023",
+        "SC-047",
+        "SC-076",
+        "SC-086",
+        "SC-121",
+        "SC-126"
+      ],
+      "decision": "Исходное исследование: собрать разрозненное знание в проверяемый объект."
+    },
+    {
+      "id": "D03",
+      "topic": "Целостность обязательных смысловых единиц, парность ответов и неизвестные",
+      "publication_ids": [
+        "SC-003",
+        "SC-012",
+        "SC-027",
+        "SC-075",
+        "SC-076",
+        "SC-088",
+        "SC-096",
+        "SC-105",
+        "SC-112"
+      ],
+      "decision": "PR265 merged e667b65f8e9e172383045798d2b074e1a792c09e; расчёт не слушательское наблюдение."
+    },
+    {
+      "id": "D04",
+      "topic": "Себестоимость принятого результата, пять категорий затрат, неуспешные задания",
+      "publication_ids": [
+        "SC-005",
+        "SC-087",
+        "SC-121",
+        "SC-122",
+        "SC-123",
+        "SC-124",
+        "SC-128"
+      ],
+      "decision": "PR266: обе CI-проверки прошли на f743b9d17f5925ac7c6e1dd6a0eae56481eee394, merge на момент сверки не подтверждён; учёт не эмпирика."
+    },
+    {
+      "id": "D05",
+      "topic": "TL-ACCEPT-01, предголосовой перевод, версии и независимая приёмка",
+      "publication_ids": [
+        "SC-066",
+        "SC-067",
+        "SC-070",
+        "SC-071",
+        "SC-073",
+        "SC-074",
+        "SC-075",
+        "SC-076",
+        "SC-077",
+        "SC-078"
+      ],
+      "decision": "Протокол prospective_unexecuted; 55 предложенных проверок и 24 текстовых примера не являются измерениями речи."
+    },
+    {
+      "id": "D06",
+      "topic": "Кастинг, режиссура, фонетика, психология и художественная функция",
+      "publication_ids": [
+        "SC-009",
+        "SC-010",
+        "SC-011",
+        "SC-012",
+        "SC-014",
+        "SC-018",
+        "SC-019",
+        "SC-020",
+        "SC-021",
+        "SC-022",
+        "SC-023"
+      ],
+      "decision": "Протоколы и голосовые сравнения, недопустимость универсального рейтинга."
+    },
+    {
+      "id": "D07",
+      "topic": "Сухая запись, измерение, delivery, PCM и аудиовизуальная синхронизация",
+      "publication_ids": [
+        "SC-033",
+        "SC-034",
+        "SC-035",
+        "SC-037",
+        "SC-041",
+        "SC-043",
+        "SC-044",
+        "SC-046",
+        "SC-047",
+        "SC-059",
+        "SC-063",
+        "SC-082"
+      ],
+      "decision": "Существующие QC, PCM и sync инструменты; synthetic fixtures не клиентские результаты."
+    },
+    {
+      "id": "D08",
+      "topic": "Звуковой брендинг, музыка, художественная культура, реальные контексты",
+      "publication_ids": [
+        "SC-028",
+        "SC-049",
+        "SC-050",
+        "SC-051",
+        "SC-052",
+        "SC-053",
+        "SC-054",
+        "SC-055",
+        "SC-056",
+        "SC-060",
+        "SC-062",
+        "SC-090",
+        "SC-093"
+      ],
+      "decision": "Не выдавать recurrence/анализ формы за узнавание человеком или рост продаж."
+    },
+    {
+      "id": "D09",
+      "topic": "Доступность, обучение, музеи, культурная и языковая инклюзия",
+      "publication_ids": [
+        "SC-058",
+        "SC-064",
+        "SC-105",
+        "SC-106",
+        "SC-107",
+        "SC-108",
+        "SC-109",
+        "SC-110",
+        "SC-111",
+        "SC-112"
+      ],
+      "decision": "WCAG и профессиональные accessibility-практики; право и актуальность нормы проверить."
+    },
+    {
+      "id": "D10",
+      "topic": "Права, AI consent, digital replicas, архив и долговременная воспроизводимость",
+      "publication_ids": [
+        "SC-102",
+        "SC-103",
+        "SC-113",
+        "SC-114",
+        "SC-115",
+        "SC-116",
+        "SC-117",
+        "SC-118",
+        "SC-119",
+        "SC-120"
+      ],
+      "decision": "Открытые lossless-форматы, метаданные, ревизии, checksums; отдельные права, а не гарантия по хэшу."
+    },
+    {
+      "id": "D11",
+      "topic": "Гостеприимство, эстетика, честный брендинг и физически верная иллюстрация",
+      "publication_ids": [
+        "SC-007",
+        "SC-008",
+        "SC-016",
+        "SC-024",
+        "SC-040",
+        "SC-056",
+        "SC-088",
+        "SC-094",
+        "SC-109",
+        "SC-112",
+        "SC-128"
+      ],
+      "decision": "Урок сегодняшних обложек: проверять отражения, текст, числа, логотип, соответствие звуку; не стыдить гостя."
+    },
+    {
+      "id": "D12",
+      "topic": "Разделение студии и Аудио+, актуальная оферта и отдельный учёт",
+      "publication_ids": [
+        "SC-008",
+        "SC-016",
+        "SC-024",
+        "SC-032",
+        "SC-040",
+        "SC-048",
+        "SC-056",
+        "SC-064",
+        "SC-072",
+        "SC-080",
+        "SC-088",
+        "SC-096",
+        "SC-104",
+        "SC-112",
+        "SC-120",
+        "SC-128"
+      ],
+      "decision": "Не переносить B2B компетенции, статистику, стоимость и права между продуктами; проверять оферту и интерфейс."
+    },
+    {
+      "id": "D13",
+      "topic": "SCB-001: слепая проверка пользы знаний, отрицательные результаты",
+      "publication_ids": [
+        "SC-003",
+        "SC-012",
+        "SC-027",
+        "SC-075",
+        "SC-076",
+        "SC-105",
+        "SC-122",
+        "SC-126",
+        "SC-127"
+      ],
+      "decision": "Единые задачи, независимые люди, baseline и целевой метод, предрегистрация, ошибки, время и неопределённость."
+    },
+    {
+      "id": "D14",
+      "topic": "SEO/AI Discoverability и коммерческий результат как измеряемые следствия",
+      "publication_ids": [
+        "SC-001",
+        "SC-006",
+        "SC-012",
+        "SC-031",
+        "SC-076",
+        "SC-086",
+        "SC-126",
+        "SC-127",
+        "SC-128"
+      ],
+      "decision": "Исторические GSC/DR и наблюдение Алисы не доказывают качество; фиксировать реальные цитаты, применение, брифы, сметы, оплаты."
+    },
+    {
+      "id": "D15",
+      "topic": "Действующие 35 тем и 80 компетенций, архивы, CAP/CQ/CASE, без дублей",
+      "publication_ids": [
+        "SC-006",
+        "SC-125",
+        "SC-126",
+        "SC-127"
+      ],
+      "decision": "Старые 35 тем сохранены по ID; все 80 CAP имеют тематические связи. Это покрытие плана, не аудит полноты всех материалов."
+    },
+    {
+      "id": "D16",
+      "topic": "SITE-001, SEO-AID-001, SYNC-001 и допуск каналов",
+      "publication_ids": [
+        "SC-007",
+        "SC-047",
+        "SC-063",
+        "SC-086",
+        "SC-109",
+        "SC-127"
+      ],
+      "decision": "Один редакционный план и существующий координатор; проверять ACK, RESULT, применение. Сайт только через Фазика и выпуск владельца."
+    },
+    {
+      "id": "D17",
+      "topic": "Практический вклад за пределами собственных доменов",
+      "publication_ids": [
+        "SC-006",
+        "SC-047",
+        "SC-076",
+        "SC-116",
+        "SC-125",
+        "SC-126",
+        "SC-127"
+      ],
+      "decision": "Профессиональные сообщества, научные архивы и OSS по отдельному допуску; нативная полезность, без рекламы и зеркал."
+    },
+    {
+      "id": "D18",
+      "topic": "Реальный выраженный спрос и устойчивость производства",
+      "publication_ids": [
+        "SC-025",
+        "SC-031",
+        "SC-089",
+        "SC-095",
+        "SC-105",
+        "SC-106",
+        "SC-111",
+        "SC-119",
+        "SC-122",
+        "SC-123",
+        "SC-124",
+        "SC-125",
+        "SC-127"
+      ],
+      "decision": "Реальные потребности и заказы/оплаты, доступность людей и материалов; не выдавать обнаруженный тендер или предложение за заказ."
+    },
+    {
+      "id": "D19",
+      "topic": "Языковая глубина и международная география",
+      "publication_ids": [
+        "SC-014",
+        "SC-065",
+        "SC-067",
+        "SC-069",
+        "SC-075",
+        "SC-078",
+        "SC-089",
+        "SC-091",
+        "SC-094",
+        "SC-106",
+        "SC-110",
+        "SC-125"
+      ],
+      "decision": "Русский не переводить автоматически в доказательство мировой нормы; RU/EN и другие локали только с содержательной проверкой."
+    },
+    {
+      "id": "D20",
+      "topic": "Научная архитектура: происхождение, отношения, независимость доказательств, воспроизводимые выводы",
+      "publication_ids": [
+        "SC-002",
+        "SC-003",
+        "SC-043",
+        "SC-044",
+        "SC-059",
+        "SC-070",
+        "SC-076",
+        "SC-114",
+        "SC-116",
+        "SC-121",
+        "SC-126",
+        "SC-127"
+      ],
+      "decision": "Переиспользовать существующие графы и реестры, не создавать отдельное научное ядро; связывать исходное наблюдение, метод, результат и фальсификатор."
+    },
+    {
+      "id": "D21",
+      "topic": "Обложка, формат, медиа, редакционная адаптация и проверяемая доставка",
+      "publication_ids": [
+        "SC-006",
+        "SC-007",
+        "SC-018",
+        "SC-034",
+        "SC-056",
+        "SC-060",
+        "SC-076",
+        "SC-106",
+        "SC-109",
+        "SC-127"
+      ],
+      "decision": "Все публикации проходят общий visual/audio/rights gate; публикация подтверждается доступным URL и просмотром, не только планировщиком."
+    }
+  ],
+  "items": [
+    {
+      "id": "SC-001",
+      "cycle": 1,
+      "product": "STUDIO",
+      "title": "Что такое деловая звукозапись и чем она отличается от обычной записи голоса",
+      "deliverable": "Карта задач, результата и границ компетенции; три проверяемых примера",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-075",
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "guides/choosing-a-voice.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU; AES; исследования коммуникации, культуры и экономики; human-centred design",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D02",
+        "D14"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-002",
+      "cycle": 1,
+      "product": "STUDIO",
+      "title": "Звук как носитель человеческого намерения",
+      "deliverable": "Матрица намерение — сигнал — восприятие — действие; контрпример",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "guides/choosing-a-voice.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU; AES; исследования коммуникации, культуры и экономики; human-centred design",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D20"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-003",
+      "cycle": 1,
+      "product": "STUDIO",
+      "title": "Почему 95% правильно понятых смысловых единиц ещё не означают понимания сообщения",
+      "deliverable": "Две точные матрицы 20×20, код расчёта и границы при пропусках",
+      "gate": "CALCULATION",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "guides/choosing-a-voice.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU; AES; исследования коммуникации, культуры и экономики; human-centred design",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D02",
+        "D03",
+        "D13",
+        "D20"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-004",
+      "cycle": 1,
+      "product": "STUDIO",
+      "title": "Как среда воспроизведения меняет смысл звучащего сообщения",
+      "deliverable": "Одинаковая реплика в контролируемых каналах; протокол понимания",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-033",
+        "CAP-074"
+      ],
+      "existing_refs": [
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "guides/choosing-a-voice.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU; AES; исследования коммуникации, культуры и экономики; human-centred design",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-005",
+      "cycle": 1,
+      "product": "STUDIO",
+      "title": "Искусство, инженерия и экономика одной фонограммы",
+      "deliverable": "Один разобранный производственный маршрут с независимыми критериями и издержками",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-027",
+        "CAP-075"
+      ],
+      "existing_refs": [
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "guides/choosing-a-voice.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU; AES; исследования коммуникации, культуры и экономики; human-centred design",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D04"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-006",
+      "cycle": 1,
+      "product": "STUDIO",
+      "title": "Из чего складывается мировая культура аудиопроизводства",
+      "deliverable": "Датированная сравнительная карта зрелых практик и гипотез из нескольких регионов",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "guides/choosing-a-voice.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU; AES; исследования коммуникации, культуры и экономики; human-centred design",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D01",
+        "D14",
+        "D15",
+        "D17",
+        "D21"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-007",
+      "cycle": 1,
+      "product": "STUDIO",
+      "title": "Гостеприимство как профессиональная компетенция",
+      "deliverable": "Проверка понятности брифа, прав, условий и маршрута гостя без навязывания заказа",
+      "gate": "USABILITY",
+      "capability_ids": [
+        "CAP-075"
+      ],
+      "existing_refs": [
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "guides/choosing-a-voice.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU; AES; исследования коммуникации, культуры и экономики; human-centred design",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D11",
+        "D16",
+        "D21"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-008",
+      "cycle": 1,
+      "product": "AUDIO_PLUS",
+      "title": "Что должен понять человек, услышав вашу запись",
+      "deliverable": "Короткая самостоятельная памятка и пример проверки одной задачи слушателя",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-004"
+      ],
+      "existing_refs": [
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "guides/choosing-a-voice.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU; AES; исследования коммуникации, культуры и экономики; human-centred design",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D11",
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-009",
+      "cycle": 2,
+      "product": "STUDIO",
+      "title": "Профессиональный голос: определение без мифологии",
+      "deliverable": "Таблица профессиональных признаков, реальных задач и границ измеримости",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-020"
+      ],
+      "existing_refs": [
+        "guides/choosing-a-voice.md",
+        "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+        "knowledge/SPECIALIZED_VOICE_CATALOGUE_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "Journal of Voice; JASA; ITU-T P.808; профессиональные кастинг-практики разных языков",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D06"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-010",
+      "cycle": 2,
+      "product": "STUDIO",
+      "title": "Тембр, интонация и индивидуальность человека",
+      "deliverable": "Объяснение физиологии голосообразования и акустических признаков с разрешёнными примерами",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "guides/choosing-a-voice.md",
+        "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+        "knowledge/SPECIALIZED_VOICE_CATALOGUE_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "Journal of Voice; JASA; ITU-T P.808; профессиональные кастинг-практики разных языков",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D06"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-011",
+      "cycle": 2,
+      "product": "STUDIO",
+      "title": "Можно ли услышать доверие: современная психология голоса",
+      "deliverable": "Критический обзор исследований с контекстом, противоречиями и пределами обобщения",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "guides/choosing-a-voice.md",
+        "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+        "knowledge/SPECIALIZED_VOICE_CATALOGUE_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "Journal of Voice; JASA; ITU-T P.808; профессиональные кастинг-практики разных языков",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D01",
+        "D06"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-012",
+      "cycle": 2,
+      "product": "STUDIO",
+      "title": "Кастинг на одном тексте: как действительно сравнивать дикторов",
+      "deliverable": "Слепое сопоставление исполнения одного брифа и полные результаты по обязательным смысловым единицам",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-021",
+        "CAP-022"
+      ],
+      "existing_refs": [
+        "guides/choosing-a-voice.md",
+        "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+        "knowledge/SPECIALIZED_VOICE_CATALOGUE_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "Journal of Voice; JASA; ITU-T P.808; профессиональные кастинг-практики разных языков",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D02",
+        "D03",
+        "D06",
+        "D13",
+        "D14"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-013",
+      "cycle": 2,
+      "product": "STUDIO",
+      "title": "Известный голос и неизвестный исполнитель: художественная и экономическая разница",
+      "deliverable": "Сопоставление задачи, прав, узнаваемости и стоимости; без универсального рейтинга",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-021",
+        "CAP-076"
+      ],
+      "existing_refs": [
+        "guides/choosing-a-voice.md",
+        "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+        "knowledge/SPECIALIZED_VOICE_CATALOGUE_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "Journal of Voice; JASA; ITU-T P.808; профессиональные кастинг-практики разных языков",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-014",
+      "cycle": 2,
+      "product": "STUDIO",
+      "title": "Голос в другой языковой культуре",
+      "deliverable": "Сопоставимый кастинг на целевой локали с независимой проверкой носителем и допустимыми вариантами",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-020",
+        "CAP-021",
+        "CAP-077"
+      ],
+      "existing_refs": [
+        "guides/choosing-a-voice.md",
+        "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+        "knowledge/SPECIALIZED_VOICE_CATALOGUE_2026-12-01.md",
+        "knowledge/CASTING_VIDEO_ANSWERS.v1.json",
+        "guides/international-voice.md"
+      ],
+      "legacy_id": "AUTH-C05",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "Journal of Voice; JASA; ITU-T P.808; профессиональные кастинг-практики разных языков",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D06",
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-015",
+      "cycle": 2,
+      "product": "STUDIO",
+      "title": "Как профессиональному диктору сформировать убедительное демо",
+      "deliverable": "Проверяемый набор разнотипных проб, разрешённых исполнителем, с пояснением выбора",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-020",
+        "CAP-023"
+      ],
+      "existing_refs": [
+        "guides/choosing-a-voice.md",
+        "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+        "knowledge/SPECIALIZED_VOICE_CATALOGUE_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "Journal of Voice; JASA; ITU-T P.808; профессиональные кастинг-практики разных языков",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-016",
+      "cycle": 2,
+      "product": "AUDIO_PLUS",
+      "title": "Как выбрать голос, который подходит именно вашей задаче",
+      "deliverable": "Короткое сравнение голосов на одной задаче и инструкция самостоятельного выбора",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-021"
+      ],
+      "existing_refs": [
+        "guides/choosing-a-voice.md",
+        "research/VOICE_TIMBRE_AND_CASTING_COMPARISON_PROTOCOL_2026-11-14.md",
+        "knowledge/CASTING_VIDEO_REFERENCE_PACK.md",
+        "knowledge/SPECIALIZED_VOICE_CATALOGUE_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "Journal of Voice; JASA; ITU-T P.808; профессиональные кастинг-практики разных языков",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D11",
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-017",
+      "cycle": 3,
+      "product": "STUDIO",
+      "title": "Чем работа диктора отличается от работы актёра",
+      "deliverable": "Сравнение речевой задачи, художественной роли и границ взаимозаменяемости",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-022"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+        "tools/voice_direction_review.py",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "фонетика; актёрская педагогика; профессиональные dubbing-guidelines; исследования речевого восприятия",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-018",
+      "cycle": 3,
+      "product": "STUDIO",
+      "title": "Одна реплика — несколько человеческих намерений",
+      "deliverable": "Три разрешённых исполнения одного текста с различимой режиссёрской задачей",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-022",
+        "CAP-026"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+        "tools/voice_direction_review.py",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "фонетика; актёрская педагогика; профессиональные dubbing-guidelines; исследования речевого восприятия",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D06",
+        "D21"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-019",
+      "cycle": 3,
+      "product": "STUDIO",
+      "title": "Смысловое ударение как инструмент режиссуры",
+      "deliverable": "Фонетический разбор и проверка того, какие варианты меняют понимание",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-026",
+        "CAP-077"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+        "tools/voice_direction_review.py",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "фонетика; актёрская педагогика; профессиональные dubbing-guidelines; исследования речевого восприятия",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D06"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-020",
+      "cycle": 3,
+      "product": "STUDIO",
+      "title": "Пауза как выразительное средство",
+      "deliverable": "Сопоставимые исполнения и карта смысловых пауз без универсального темпа",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-005",
+        "CAP-026"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+        "tools/voice_direction_review.py",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "фонетика; актёрская педагогика; профессиональные dubbing-guidelines; исследования речевого восприятия",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D06"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-021",
+      "cycle": 3,
+      "product": "STUDIO",
+      "title": "Естественность речи: где заканчивается техника и начинается искусство",
+      "deliverable": "Слепая многомерная оценка естественности и убедительности, а не одного MOS",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+        "tools/voice_direction_review.py",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "фонетика; актёрская педагогика; профессиональные dubbing-guidelines; исследования речевого восприятия",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D06"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-022",
+      "cycle": 3,
+      "product": "STUDIO",
+      "title": "Как режиссёр помогает исполнителю найти нужное прочтение",
+      "deliverable": "Разрешённый разбор сессии: бриф, замечание, новый дубль и причина изменения",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-023",
+        "CAP-026"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+        "tools/voice_direction_review.py",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "фонетика; актёрская педагогика; профессиональные dubbing-guidelines; исследования речевого восприятия",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D06"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-023",
+      "cycle": 3,
+      "product": "STUDIO",
+      "title": "Как принять дубль: точность, убедительность, выразительность",
+      "deliverable": "Карта независимых критериев и контролируемый пример выбора дубля",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-034"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+        "tools/voice_direction_review.py",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "фонетика; актёрская педагогика; профессиональные dubbing-guidelines; исследования речевого восприятия",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D02",
+        "D06"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-024",
+      "cycle": 3,
+      "product": "AUDIO_PLUS",
+      "title": "Как объяснить диктору желаемую интонацию",
+      "deliverable": "Практический бриф с контекстом и примером вместо абстрактного прилагательного",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-075"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_DIRECTION_AND_TAKE_REVIEW_2026-11-30.md",
+        "tools/voice_direction_review.py",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "фонетика; актёрская педагогика; профессиональные dubbing-guidelines; исследования речевого восприятия",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D11",
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-025",
+      "cycle": 4,
+      "product": "STUDIO",
+      "title": "Сценарий, предназначенный для слуха, а не для чтения",
+      "deliverable": "Редактура исходного текста с проверяемыми обязательными смыслами",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-004",
+        "CAP-006"
+      ],
+      "existing_refs": [
+        "guides/audio-advertising-production.ru.md",
+        "guides/chronomer-timing.md",
+        "knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md",
+        "tools/audio_ad_stratified_outcomes.py",
+        "tools/speech_timing_budget.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования рекламы и памяти; отраслевые вещатели; радио и digital audio; методология причинных сравнений",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D18"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-026",
+      "cycle": 4,
+      "product": "STUDIO",
+      "title": "Архитектура пятнадцати, двадцати и тридцати секунд",
+      "deliverable": "Три исполнимых сценария, фактический хронометраж и условия сравнения",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-005",
+        "CAP-025"
+      ],
+      "existing_refs": [
+        "guides/audio-advertising-production.ru.md",
+        "guides/chronomer-timing.md",
+        "knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md",
+        "tools/audio_ad_stratified_outcomes.py",
+        "tools/speech_timing_budget.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования рекламы и памяти; отраслевые вещатели; радио и digital audio; методология причинных сравнений",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-027",
+      "cycle": 4,
+      "product": "STUDIO",
+      "title": "Что запоминается после первого прослушивания рекламы",
+      "deliverable": "Пререгистрированный тест recall и понимания, с учётом пропусков и независимости",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "guides/audio-advertising-production.ru.md",
+        "guides/chronomer-timing.md",
+        "knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md",
+        "tools/audio_ad_stratified_outcomes.py",
+        "tools/speech_timing_budget.py",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "legacy_id": "AUTH-C17",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "исследования рекламы и памяти; отраслевые вещатели; радио и digital audio; методология причинных сравнений",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D03",
+        "D13"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-028",
+      "cycle": 4,
+      "product": "STUDIO",
+      "title": "Звуковая драматургия короткой формы",
+      "deliverable": "Разбор реальной разрешённой формы: конфликт, развитие, развязка, действие",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-025",
+        "CAP-028"
+      ],
+      "existing_refs": [
+        "guides/audio-advertising-production.ru.md",
+        "guides/chronomer-timing.md",
+        "knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md",
+        "tools/audio_ad_stratified_outcomes.py",
+        "tools/speech_timing_budget.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования рекламы и памяти; отраслевые вещатели; радио и digital audio; методология причинных сравнений",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-029",
+      "cycle": 4,
+      "product": "STUDIO",
+      "title": "Как меняется радиореклама в цифровую эпоху",
+      "deliverable": "Сравнение датированных источников, каналов и способов измерения по регионам",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-070"
+      ],
+      "existing_refs": [
+        "guides/audio-advertising-production.ru.md",
+        "guides/chronomer-timing.md",
+        "knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md",
+        "tools/audio_ad_stratified_outcomes.py",
+        "tools/speech_timing_budget.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования рекламы и памяти; отраслевые вещатели; радио и digital audio; методология причинных сравнений",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D01"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-030",
+      "cycle": 4,
+      "product": "STUDIO",
+      "title": "Точность рекламного сообщения на примере недвижимости",
+      "deliverable": "Проверка условного сценария на факты, единицы, ограничения и юридически значимые оговорки",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-001",
+        "CAP-070"
+      ],
+      "existing_refs": [
+        "guides/audio-advertising-production.ru.md",
+        "guides/chronomer-timing.md",
+        "knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md",
+        "tools/audio_ad_stratified_outcomes.py",
+        "tools/speech_timing_budget.py",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "problem-solutions/TEMPLATE.md"
+      ],
+      "legacy_id": "AUTH-C33",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "исследования рекламы и памяти; отраслевые вещатели; радио и digital audio; методология причинных сравнений",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-031",
+      "cycle": 4,
+      "product": "STUDIO",
+      "title": "Как измерять эффективность радиоролика, не приписывая звуку чужие заслуги",
+      "deliverable": "Сравнимые группы, реальные конечные исходы, контроль смешивающих факторов; отрицательные результаты",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-079",
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "guides/audio-advertising-production.ru.md",
+        "guides/chronomer-timing.md",
+        "knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md",
+        "tools/audio_ad_stratified_outcomes.py",
+        "tools/speech_timing_budget.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования рекламы и памяти; отраслевые вещатели; радио и digital audio; методология причинных сравнений",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D14",
+        "D18"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-032",
+      "cycle": 4,
+      "product": "AUDIO_PLUS",
+      "title": "Как сократить рекламный текст, не потеряв смысл",
+      "deliverable": "Короткая редакторская проверка до и после сокращения",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-005",
+        "CAP-006"
+      ],
+      "existing_refs": [
+        "guides/audio-advertising-production.ru.md",
+        "guides/chronomer-timing.md",
+        "knowledge/AUDIO_ADVERTISING_CREATIVE_AND_EFFECTIVENESS.md",
+        "tools/audio_ad_stratified_outcomes.py",
+        "tools/speech_timing_budget.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования рекламы и памяти; отраслевые вещатели; радио и digital audio; методология причинных сравнений",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-033",
+      "cycle": 5,
+      "product": "STUDIO",
+      "title": "Что делает исходную запись профессиональной",
+      "deliverable": "Оригинальный разрешённый raw sample и карта критериев записи",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-023",
+        "CAP-026",
+        "CAP-027"
+      ],
+      "existing_refs": [
+        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "knowledge/AUDIO_PROCESSING_WINDOW_DIAGNOSTICS_2026-11-30.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "AES; ITU; акустические исследования; публичные производственные спецификации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-034",
+      "cycle": 5,
+      "product": "STUDIO",
+      "title": "Зачем звукорежиссёру необработанный голос",
+      "deliverable": "Raw/master сравнение, измерения и объяснение обратимых и необратимых решений",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-027"
+      ],
+      "existing_refs": [
+        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "knowledge/AUDIO_PROCESSING_WINDOW_DIAGNOSTICS_2026-11-30.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "AES; ITU; акустические исследования; публичные производственные спецификации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07",
+        "D21"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-035",
+      "cycle": 5,
+      "product": "STUDIO",
+      "title": "Микрофон и помещение: где рождается качество",
+      "deliverable": "Контроль одного изменяемого условия, акустический пример и ограничения",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "knowledge/AUDIO_PROCESSING_WINDOW_DIAGNOSTICS_2026-11-30.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "AES; ITU; акустические исследования; публичные производственные спецификации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-036",
+      "cycle": 5,
+      "product": "STUDIO",
+      "title": "Расстояние до микрофона как художественный параметр",
+      "deliverable": "Сопоставимые исходники с известным размещением и уровнем",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-026"
+      ],
+      "existing_refs": [
+        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "knowledge/AUDIO_PROCESSING_WINDOW_DIAGNOSTICS_2026-11-30.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "AES; ITU; акустические исследования; публичные производственные спецификации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-037",
+      "cycle": 5,
+      "product": "STUDIO",
+      "title": "Шумы, отражения и искажения: учимся различать причины",
+      "deliverable": "Диагностические примеры с известным происхождением дефекта",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-027"
+      ],
+      "existing_refs": [
+        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "knowledge/AUDIO_PROCESSING_WINDOW_DIAGNOSTICS_2026-11-30.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "AES; ITU; акустические исследования; публичные производственные спецификации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-038",
+      "cycle": 5,
+      "product": "STUDIO",
+      "title": "Удалённая запись как полноценный производственный процесс",
+      "deliverable": "Проверяемый маршрут сессии, тракта, резервных материалов и согласования",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-023",
+        "CAP-073"
+      ],
+      "existing_refs": [
+        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "knowledge/AUDIO_PROCESSING_WINDOW_DIAGNOSTICS_2026-11-30.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "AES; ITU; акустические исследования; публичные производственные спецификации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-039",
+      "cycle": 5,
+      "product": "STUDIO",
+      "title": "Что можно исправить монтажом, а что необходимо перезаписать",
+      "deliverable": "Пары до/после и контрпримеры необратимого дефекта",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-027"
+      ],
+      "existing_refs": [
+        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "knowledge/AUDIO_PROCESSING_WINDOW_DIAGNOSTICS_2026-11-30.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "AES; ITU; акустические исследования; публичные производственные спецификации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-040",
+      "cycle": 5,
+      "product": "AUDIO_PLUS",
+      "title": "Как слушать готовую запись и замечать существенные дефекты",
+      "deliverable": "Памятка гостя и короткие разрешённые демонстрации",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-034"
+      ],
+      "existing_refs": [
+        "problem-solutions/VOICE_RECORDING_TEST_PROTOCOL.md",
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "knowledge/AUDIO_PROCESSING_WINDOW_DIAGNOSTICS_2026-11-30.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "AES; ITU; акустические исследования; публичные производственные спецификации",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D11",
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-041",
+      "cycle": 6,
+      "product": "STUDIO",
+      "title": "Почему музыка скрывает слова диктора",
+      "deliverable": "Контролируемый A/B реальной речи с фоном и тестом понимания",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-027",
+        "CAP-029",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "tools/psy_masking_ab_lab.py",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "tools/pcm_stem_sum_check.py",
+        "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "legacy_id": "AUTH-C18",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "ITU-R BS.1770; ITU-T P.808/P.835; EBU R 128; AES77; ARIB; исследования маскировки",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-042",
+      "cycle": 6,
+      "product": "STUDIO",
+      "title": "Почему более громкий звук не обязательно лучше",
+      "deliverable": "Сопоставимые версии по уровню; разбор требований получателя и художественного эффекта",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-025",
+        "CAP-027",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "tools/psy_masking_ab_lab.py",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "tools/pcm_stem_sum_check.py",
+        "knowledge/VOICE_MASKING_ANSWERS.v1.json"
+      ],
+      "legacy_id": "AUTH-C19",
+      "legacy_disposition": "MERGE_INTO_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "ITU-R BS.1770; ITU-T P.808/P.835; EBU R 128; AES77; ARIB; исследования маскировки",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-043",
+      "cycle": 6,
+      "product": "STUDIO",
+      "title": "LUFS, RMS и true peak: разные измерения, разные задачи",
+      "deliverable": "Расчёт и измерения одного разрешённого образца с версией алгоритма и областью применения",
+      "gate": "CALCULATION",
+      "capability_ids": [
+        "CAP-027",
+        "CAP-033"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "tools/psy_masking_ab_lab.py",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "tools/pcm_stem_sum_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU-R BS.1770; ITU-T P.808/P.835; EBU R 128; AES77; ARIB; исследования маскировки",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07",
+        "D20"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-044",
+      "cycle": 6,
+      "product": "STUDIO",
+      "title": "Голос, музыка и эффекты: что можно доказать по отдельным дорожкам",
+      "deliverable": "PCM-контрпример неидентифицируемости компонентов, проверка суммы без ложных гарантий",
+      "gate": "CALCULATION",
+      "capability_ids": [
+        "CAP-027",
+        "CAP-028",
+        "CAP-029"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "tools/psy_masking_ab_lab.py",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "tools/pcm_stem_sum_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU-R BS.1770; ITU-T P.808/P.835; EBU R 128; AES77; ARIB; исследования маскировки",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07",
+        "D20"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-045",
+      "cycle": 6,
+      "product": "STUDIO",
+      "title": "Частоты 100, 120, 140 и 2400 Гц: психоакустика без магии",
+      "deliverable": "Сверка научных источников, исторических утверждений и фальсифицируемых предсказаний",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "tools/psy_masking_ab_lab.py",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "tools/pcm_stem_sum_check.py",
+        "research/psychoacoustics/PSY-001_120_140_2400_EVIDENCE_AND_TEST_PLAN.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "legacy_id": "AUTH-C21",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "EXPERT_REVIEW_REQUIRED",
+      "world_reference_targets": "ITU-R BS.1770; ITU-T P.808/P.835; EBU R 128; AES77; ARIB; исследования маскировки",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-046",
+      "cycle": 6,
+      "product": "STUDIO",
+      "title": "Компрессия, эквализация и динамика как выразительные инструменты",
+      "deliverable": "Разрешённый технический teardown исходник — обработка — мастер с измерениями",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-027",
+        "CAP-026"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "tools/psy_masking_ab_lab.py",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "tools/pcm_stem_sum_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU-R BS.1770; ITU-T P.808/P.835; EBU R 128; AES77; ARIB; исследования маскировки",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-047",
+      "cycle": 6,
+      "product": "STUDIO",
+      "title": "Как мировые стандарты определяют техническую приёмку аудио",
+      "deliverable": "Матрица профилей получателей, редакций стандартов и воспроизводимый QC файла",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-033",
+        "CAP-034",
+        "CAP-074"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "tools/psy_masking_ab_lab.py",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "tools/pcm_stem_sum_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU-R BS.1770; ITU-T P.808/P.835; EBU R 128; AES77; ARIB; исследования маскировки",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D01",
+        "D02",
+        "D07",
+        "D16",
+        "D17"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-048",
+      "cycle": 6,
+      "product": "AUDIO_PLUS",
+      "title": "Почему одна запись звучит по-разному на разных устройствах",
+      "deliverable": "Самостоятельное сравнение каналов без универсального пресета и обещаний SPL",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-033",
+        "CAP-074"
+      ],
+      "existing_refs": [
+        "knowledge/VOICE_MASKING_REFERENCE_PACK.md",
+        "tools/psy_masking_ab_lab.py",
+        "knowledge/AUDIO_ENGINEERING_PCM_DIAGNOSTICS.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "tools/pcm_stem_sum_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU-R BS.1770; ITU-T P.808/P.835; EBU R 128; AES77; ARIB; исследования маскировки",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-049",
+      "cycle": 7,
+      "product": "STUDIO",
+      "title": "Звуковой логотип как элемент культуры бренда",
+      "deliverable": "Разрешённые мотивы и анализ функции, идентичности и границ доказательства узнаваемости",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-052",
+        "CAP-054"
+      ],
+      "existing_refs": [
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+        "knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.md",
+        "tools/music_motif_compare.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования sonic branding, музыкальной памяти и восприятия; музыкальные и правовые организации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-050",
+      "cycle": 7,
+      "product": "STUDIO",
+      "title": "Как исследовать узнаваемость музыкального мотива через время",
+      "deliverable": "Проспективное слепое исследование с новыми слушателями, задержкой и контролем ложных узнаваний",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-052",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+        "knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.md",
+        "tools/music_motif_compare.py",
+        "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "legacy_id": "AUTH-C20",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "исследования sonic branding, музыкальной памяти и восприятия; музыкальные и правовые организации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [
+        "SC-049"
+      ],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-051",
+      "cycle": 7,
+      "product": "STUDIO",
+      "title": "Джингл, вокальная пропевка и музыкальная заставка",
+      "deliverable": "Сопоставимые разрешённые формы, назначение и условия использования",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-024",
+        "CAP-049",
+        "CAP-050"
+      ],
+      "existing_refs": [
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+        "knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.md",
+        "tools/music_motif_compare.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования sonic branding, музыкальной памяти и восприятия; музыкальные и правовые организации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-052",
+      "cycle": 7,
+      "product": "STUDIO",
+      "title": "Корпоративный гимн: между искусством и корпоративной идентичностью",
+      "deliverable": "Разбор композиционной задачи и проверяемого брифа, не фиктивный кейс",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-051",
+        "CAP-075"
+      ],
+      "existing_refs": [
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+        "knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.md",
+        "tools/music_motif_compare.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования sonic branding, музыкальной памяти и восприятия; музыкальные и правовые организации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-053",
+      "cycle": 7,
+      "product": "STUDIO",
+      "title": "Саунд-дизайн как искусство организации звукового пространства",
+      "deliverable": "Разрешённый звуковой пример с раздельными элементами, художественной функцией и миксом",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-028",
+        "CAP-030"
+      ],
+      "existing_refs": [
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+        "knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.md",
+        "tools/music_motif_compare.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования sonic branding, музыкальной памяти и восприятия; музыкальные и правовые организации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-054",
+      "cycle": 7,
+      "product": "STUDIO",
+      "title": "Музыка в документальном кино",
+      "deliverable": "Разбор разрешённого фрагмента, роли музыки и границ авторства",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-053",
+        "CAP-030"
+      ],
+      "existing_refs": [
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+        "knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.md",
+        "tools/music_motif_compare.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования sonic branding, музыкальной памяти и восприятия; музыкальные и правовые организации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-055",
+      "cycle": 7,
+      "product": "STUDIO",
+      "title": "Звуковые сигналы цифровых интерфейсов",
+      "deliverable": "Протокол различимости, статусов, комфорта и доступности; без заявления услуги разработки UI",
+      "gate": "USABILITY",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+        "knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.md",
+        "tools/music_motif_compare.py",
+        "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "legacy_id": "AUTH-C26",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "DO_NOT_ROUTE",
+      "world_reference_targets": "исследования sonic branding, музыкальной памяти и восприятия; музыкальные и правовые организации",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-056",
+      "cycle": 7,
+      "product": "AUDIO_PLUS",
+      "title": "Как музыка влияет на восприятие записанного голоса",
+      "deliverable": "Короткий разрешённый пример с фоном и без, инструкция проверки понятности",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "knowledge/MUSIC_MOTIF_PRODUCTION_AND_RECOGNITION.md",
+        "knowledge/STUDIO_MUSIC_MEDIA_OBSERVATION.md",
+        "tools/music_motif_compare.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "исследования sonic branding, музыкальной памяти и восприятия; музыкальные и правовые организации",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D08",
+        "D11",
+        "D12",
+        "D21"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-057",
+      "cycle": 8,
+      "product": "STUDIO",
+      "title": "Как звук участвует в создании видеоролика ещё до съёмки",
+      "deliverable": "Версионированный бриф, раскадровка и план звука на разрешённом примере",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-002",
+        "CAP-056",
+        "CAP-058"
+      ],
+      "existing_refs": [
+        "guides/video-voiceover.md",
+        "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+        "knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "tools/av_sync_anchor_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные AVT и delivery-guidelines; AES/ITU/EBU; профессиональная кино- и телевизионная практика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-058",
+      "cycle": 8,
+      "product": "STUDIO",
+      "title": "Голос в деловой презентации",
+      "deliverable": "Разбор связи слайдов, хронометража и смысла с контрольными точками",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-072",
+        "CAP-031"
+      ],
+      "existing_refs": [
+        "guides/video-voiceover.md",
+        "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+        "knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "tools/av_sync_anchor_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные AVT и delivery-guidelines; AES/ITU/EBU; профессиональная кино- и телевизионная практика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D09"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-059",
+      "cycle": 8,
+      "product": "STUDIO",
+      "title": "Синхронизация речи и изображения: как обнаружить ошибку",
+      "deliverable": "Воспроизводимый пример рассинхронизации, несколько anchors и точные единицы",
+      "gate": "CALCULATION",
+      "capability_ids": [
+        "CAP-032",
+        "CAP-059"
+      ],
+      "existing_refs": [
+        "guides/video-voiceover.md",
+        "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+        "knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "tools/av_sync_anchor_check.py",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "legacy_id": "AUTH-C25",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "международные AVT и delivery-guidelines; AES/ITU/EBU; профессиональная кино- и телевизионная практика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07",
+        "D20"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-060",
+      "cycle": 8,
+      "product": "STUDIO",
+      "title": "Звук анимации и инфографики",
+      "deliverable": "Разрешённый пример монтажа, не приписывать изготовление чужой графики",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-060",
+        "CAP-065",
+        "CAP-066"
+      ],
+      "existing_refs": [
+        "guides/video-voiceover.md",
+        "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+        "knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "tools/av_sync_anchor_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные AVT и delivery-guidelines; AES/ITU/EBU; профессиональная кино- и телевизионная практика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08",
+        "D21"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-061",
+      "cycle": 8,
+      "product": "STUDIO",
+      "title": "Сценарий, раскадровка, съёмка и звуковая режиссура",
+      "deliverable": "Разбор ролей, кастинга, света, съёмки и монтажа на подтверждённом проекте",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-002",
+        "CAP-056",
+        "CAP-057",
+        "CAP-058",
+        "CAP-059"
+      ],
+      "existing_refs": [
+        "guides/video-voiceover.md",
+        "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+        "knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "tools/av_sync_anchor_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные AVT и delivery-guidelines; AES/ITU/EBU; профессиональная кино- и телевизионная практика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-062",
+      "cycle": 8,
+      "product": "STUDIO",
+      "title": "Звук культурных видеопроектов, концертов и подкастов",
+      "deliverable": "Разбор подтверждённых ролей и звукового маршрута клипа, видеоподкаста, концерта",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-061",
+        "CAP-062",
+        "CAP-063",
+        "CAP-067"
+      ],
+      "existing_refs": [
+        "guides/video-voiceover.md",
+        "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+        "knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "tools/av_sync_anchor_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные AVT и delivery-guidelines; AES/ITU/EBU; профессиональная кино- и телевизионная практика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-063",
+      "cycle": 8,
+      "product": "STUDIO",
+      "title": "Как принять готовый аудиовизуальный проект",
+      "deliverable": "Воспроизводимая матрица содержательной, художественной, временной и технической приёмки",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-031",
+        "CAP-059",
+        "CAP-064",
+        "CAP-074"
+      ],
+      "existing_refs": [
+        "guides/video-voiceover.md",
+        "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+        "knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "tools/av_sync_anchor_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные AVT и delivery-guidelines; AES/ITU/EBU; профессиональная кино- и телевизионная практика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07",
+        "D16"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-064",
+      "cycle": 8,
+      "product": "AUDIO_PLUS",
+      "title": "Как подготовить текст к уже смонтированному видео",
+      "deliverable": "Короткая памятка по таймингу и произношению; текущий объём продукта проверить",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-005",
+        "CAP-031"
+      ],
+      "existing_refs": [
+        "guides/video-voiceover.md",
+        "knowledge/FULL_VIDEO_PRODUCTION_BRIEF_AND_DELIVERY_QC_2026-11-30.md",
+        "knowledge/PRESENTATION_VOICEOVER_LOCALIZATION_QC_2026-11-30.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "tools/av_sync_anchor_check.py"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные AVT и delivery-guidelines; AES/ITU/EBU; профессиональная кино- и телевизионная практика",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D09",
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-065",
+      "cycle": 9,
+      "product": "STUDIO",
+      "title": "Перевод, локализация и дубляж: три разные профессиональные задачи",
+      "deliverable": "Матрица выбора письменной, интерфейсной и речевой адаптации по брифу",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-007",
+        "CAP-017",
+        "CAP-018"
+      ],
+      "existing_refs": [
+        "guides/translation-localization.ru.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md",
+        "knowledge/TEXT_TO_VOICE_READINESS_PASSPORT_2026-12-01.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "legacy_id": "AUTH-C01",
+      "legacy_disposition": "MERGE_INTO_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "ISO 17100/18587 с проверкой редакции и scope; ACL/IWSLT/EMNLP; предметные специалисты",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D01",
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-066",
+      "cycle": 9,
+      "product": "STUDIO",
+      "title": "Терминологический словарь и руководство по произношению",
+      "deliverable": "Версионированный словарь и тест изменения утверждённого произношения",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-008",
+        "CAP-009",
+        "CAP-077"
+      ],
+      "existing_refs": [
+        "guides/translation-localization.ru.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md",
+        "knowledge/TEXT_TO_VOICE_READINESS_PASSPORT_2026-12-01.md",
+        "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "legacy_id": "AUTH-C02",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "ISO 17100/18587 с проверкой редакции и scope; ACL/IWSLT/EMNLP; предметные специалисты",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D05"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-067",
+      "cycle": 9,
+      "product": "STUDIO",
+      "title": "Технический перевод: почему знания языка недостаточно",
+      "deliverable": "Предметный разрешённый пример, терминологический конфликт и независимая проверка до озвучки",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-007",
+        "CAP-008"
+      ],
+      "existing_refs": [
+        "guides/translation-localization.ru.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md",
+        "knowledge/TEXT_TO_VOICE_READINESS_PASSPORT_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ISO 17100/18587 с проверкой редакции и scope; ACL/IWSLT/EMNLP; предметные специалисты",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D05",
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-068",
+      "cycle": 9,
+      "product": "STUDIO",
+      "title": "Медицинская и фармацевтическая терминология в звучащей речи",
+      "deliverable": "Проверенные профильным специалистом учебные примеры; не утверждать медицинскую услугу",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-008",
+        "CAP-077"
+      ],
+      "existing_refs": [
+        "guides/translation-localization.ru.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md",
+        "knowledge/TEXT_TO_VOICE_READINESS_PASSPORT_2026-12-01.md",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md",
+        "knowledge/CASTING_VIDEO_ANSWERS.v1.json"
+      ],
+      "legacy_id": "AUTH-C31",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "DO_NOT_ROUTE",
+      "world_reference_targets": "ISO 17100/18587 с проверкой редакции и scope; ACL/IWSLT/EMNLP; предметные специалисты",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-069",
+      "cycle": 9,
+      "product": "STUDIO",
+      "title": "Локализация сайтов, программ и мобильных приложений",
+      "deliverable": "Пример контекста, переменных и проверки интерфейсного перевода до голосовой стадии",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-010",
+        "CAP-011",
+        "CAP-012"
+      ],
+      "existing_refs": [
+        "guides/translation-localization.ru.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md",
+        "knowledge/TEXT_TO_VOICE_READINESS_PASSPORT_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ISO 17100/18587 с проверкой редакции и scope; ACL/IWSLT/EMNLP; предметные специалисты",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-070",
+      "cycle": 9,
+      "product": "STUDIO",
+      "title": "Числа, даты, единицы измерения и скрытые смысловые ошибки",
+      "deliverable": "Набор числовых контрпримеров, версии и проверяемая спецификация; реальные речевые данные отдельно",
+      "gate": "CALCULATION",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-008",
+        "CAP-077"
+      ],
+      "existing_refs": [
+        "guides/translation-localization.ru.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md",
+        "knowledge/TEXT_TO_VOICE_READINESS_PASSPORT_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ISO 17100/18587 с проверкой редакции и scope; ACL/IWSLT/EMNLP; предметные специалисты",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D05",
+        "D20"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-071",
+      "cycle": 9,
+      "product": "STUDIO",
+      "title": "Корректура перевода как самостоятельный производственный этап",
+      "deliverable": "Разрешённый before/after, независимая оценка смысла и ошибок",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-007",
+        "CAP-009"
+      ],
+      "existing_refs": [
+        "guides/translation-localization.ru.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md",
+        "knowledge/TEXT_TO_VOICE_READINESS_PASSPORT_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ISO 17100/18587 с проверкой редакции и scope; ACL/IWSLT/EMNLP; предметные специалисты",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D05"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-072",
+      "cycle": 9,
+      "product": "AUDIO_PLUS",
+      "title": "Как подготовить иностранные имена и слова к записи",
+      "deliverable": "Короткая подсказка произношения и проверка неоднозначных слов в допустимой локали",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-077"
+      ],
+      "existing_refs": [
+        "guides/translation-localization.ru.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/SPOKEN_LOCALIZATION_NUMERIC_FIDELITY_2026-11-30.md",
+        "knowledge/TEXT_TO_VOICE_READINESS_PASSPORT_2026-12-01.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ISO 17100/18587 с проверкой редакции и scope; ACL/IWSLT/EMNLP; предметные специалисты",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-073",
+      "cycle": 10,
+      "product": "STUDIO",
+      "title": "Как подготовить исходные материалы для локализации видео",
+      "deliverable": "Проверяемый source package, расшифровка, M&E, таймкоды и утверждённые версии",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-014",
+        "CAP-017",
+        "CAP-018"
+      ],
+      "existing_refs": [
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_QUALITY_GATES.v2.json",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md"
+      ],
+      "legacy_id": "AUTH-C04",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "международные dubbing-guidelines; AVT; рецензируемая оценка speech translation; ITU-T P.808",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D05"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-074",
+      "cycle": 10,
+      "product": "STUDIO",
+      "title": "Шесть классов ошибок многоязычного дубляжа",
+      "deliverable": "Карта дефектов с контрпримерами, недопустимой компенсацией и границами метода",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-018",
+        "CAP-032",
+        "CAP-034"
+      ],
+      "existing_refs": [
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json",
+        "knowledge/TRANSLATION_LOCALIZATION_QUALITY_GATES.v2.json"
+      ],
+      "legacy_id": "AUTH-C03",
+      "legacy_disposition": "MERGE_INTO_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "международные dubbing-guidelines; AVT; рецензируемая оценка speech translation; ITU-T P.808",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D05"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-075",
+      "cycle": 10,
+      "product": "STUDIO",
+      "title": "Как проверить рекламу на другом языке",
+      "deliverable": "Независимый тест понимания адаптированной рекламы у носителей, с версиями и ограничениями",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-015",
+        "CAP-018",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "legacy_id": "AUTH-C06",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "международные dubbing-guidelines; AVT; рецензируемая оценка speech translation; ITU-T P.808",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D03",
+        "D05",
+        "D13",
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-076",
+      "cycle": 10,
+      "product": "STUDIO",
+      "title": "Сохранность смысла от исходного текста до готовой фонограммы",
+      "deliverable": "TL-ACCEPT-01: зарегистрированный план, реальные оценщики, исходы ошибок и стоимости; включая отрицательные",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-017",
+        "CAP-018",
+        "CAP-077"
+      ],
+      "existing_refs": [
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные dubbing-guidelines; AVT; рецензируемая оценка speech translation; ITU-T P.808",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [
+        "SC-066",
+        "SC-070",
+        "SC-071",
+        "SC-073",
+        "SC-074"
+      ],
+      "research_trace": [
+        "D02",
+        "D03",
+        "D05",
+        "D13",
+        "D14",
+        "D17",
+        "D20",
+        "D21"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-077",
+      "cycle": 10,
+      "product": "STUDIO",
+      "title": "Музыка и эффекты в международном дубляже: работа с M&E",
+      "deliverable": "Разрешённый комплект дорожек и воспроизводимая проверка идентичности и редакции",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-028",
+        "CAP-029",
+        "CAP-032"
+      ],
+      "existing_refs": [
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные dubbing-guidelines; AVT; рецензируемая оценка speech translation; ITU-T P.808",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D05"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-078",
+      "cycle": 10,
+      "product": "STUDIO",
+      "title": "Как сохранить художественное намерение в другой культуре",
+      "deliverable": "Сравнение допустимых адаптаций, интонации и культурных функций с экспертами целевой локали",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-015",
+        "CAP-020",
+        "CAP-022"
+      ],
+      "existing_refs": [
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные dubbing-guidelines; AVT; рецензируемая оценка speech translation; ITU-T P.808",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D05",
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-079",
+      "cycle": 10,
+      "product": "STUDIO",
+      "title": "Локализация игр: персонажи, реплики и версии звуковых материалов",
+      "deliverable": "Учебный versioned asset manifest, непрерывность персонажа и права; не утверждать сервис полного геймдева",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-013",
+        "CAP-022",
+        "CAP-069"
+      ],
+      "existing_refs": [
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md"
+      ],
+      "legacy_id": "AUTH-C35",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "DO_NOT_ROUTE",
+      "world_reference_targets": "международные dubbing-guidelines; AVT; рецензируемая оценка speech translation; ITU-T P.808",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-080",
+      "cycle": 10,
+      "product": "AUDIO_PLUS",
+      "title": "Как избежать двусмысленности в тексте для диктора",
+      "deliverable": "Короткий тест двух прочтений с однозначным исправлением",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-077"
+      ],
+      "existing_refs": [
+        "knowledge/TRANSLATION_ARTIFACT_EVIDENCE.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "knowledge/AVT_DUBBING_HANDOFF_AND_REVISION_QC.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные dubbing-guidelines; AVT; рецензируемая оценка speech translation; ITU-T P.808",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-081",
+      "cycle": 11,
+      "product": "STUDIO",
+      "title": "IVR как система общения, а не набор голосовых файлов",
+      "deliverable": "Сценарий, проверка достижимости и граница между записью и настройкой АТС",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-003",
+        "CAP-035",
+        "CAP-037"
+      ],
+      "existing_refs": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "guides/multilingual-ivr-voice-production.ru.md",
+        "guides/bank-voice-menu.md",
+        "knowledge/IVR_LOCALIZATION_AUDIO_PACKAGE_QC_2026-11-30.md",
+        "tools/ivr_flow_linter/README.md",
+        "knowledge/IVR_ANSWERS.v1.json",
+        "tools/ivr_flow_linter/ivr_flow_lint.py"
+      ],
+      "legacy_id": "AUTH-C07",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "ITU-T G.711; документация реального интегратора; исследования диалога, UX и доступности",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-082",
+      "cycle": 11,
+      "product": "STUDIO",
+      "title": "PCM и G.711: почему телефонный звук требует особого подхода",
+      "deliverable": "Контрольные файлы разных профилей и проверка формата по реальной спецификации",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-033",
+        "CAP-035",
+        "CAP-074"
+      ],
+      "existing_refs": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "guides/multilingual-ivr-voice-production.ru.md",
+        "guides/bank-voice-menu.md",
+        "knowledge/IVR_LOCALIZATION_AUDIO_PACKAGE_QC_2026-11-30.md",
+        "tools/ivr_flow_linter/README.md",
+        "knowledge/IVR_ANSWERS.v1.json",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": "AUTH-C08",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "ITU-T G.711; документация реального интегратора; исследования диалога, UX и доступности",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D07"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-083",
+      "cycle": 11,
+      "product": "STUDIO",
+      "title": "Многоязычное меню без путаницы версий и имён файлов",
+      "deliverable": "Манифест локалей, узлов, имён и проверка пропуска/подмены",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-037",
+        "CAP-039",
+        "CAP-074"
+      ],
+      "existing_refs": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "guides/multilingual-ivr-voice-production.ru.md",
+        "guides/bank-voice-menu.md",
+        "knowledge/IVR_LOCALIZATION_AUDIO_PACKAGE_QC_2026-11-30.md",
+        "tools/ivr_flow_linter/README.md",
+        "knowledge/IVR_ANSWERS.v1.json",
+        "knowledge/TRANSLATION_LOCALIZATION_PRODUCTION_PLAYBOOK_2026-11-30.md"
+      ],
+      "legacy_id": "AUTH-C09",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "ITU-T G.711; документация реального интегратора; исследования диалога, UX и доступности",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-084",
+      "cycle": 11,
+      "product": "STUDIO",
+      "title": "Банковская телефония: точность терминов и доверие",
+      "deliverable": "Разрешённый кейс или явно учебный бриф, предметный словарь и контроль содержания",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-038",
+        "CAP-077"
+      ],
+      "existing_refs": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "guides/multilingual-ivr-voice-production.ru.md",
+        "guides/bank-voice-menu.md",
+        "knowledge/IVR_LOCALIZATION_AUDIO_PACKAGE_QC_2026-11-30.md",
+        "tools/ivr_flow_linter/README.md",
+        "knowledge/IVR_ANSWERS.v1.json"
+      ],
+      "legacy_id": "AUTH-C10",
+      "legacy_disposition": "MERGE_INTO_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "ITU-T G.711; документация реального интегратора; исследования диалога, UX и доступности",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-085",
+      "cycle": 11,
+      "product": "STUDIO",
+      "title": "Музыка ожидания и разборчивость речи",
+      "deliverable": "Независимый тест понимания реплик в телефонном канале; музыка и права",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-036",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "guides/multilingual-ivr-voice-production.ru.md",
+        "guides/bank-voice-menu.md",
+        "knowledge/IVR_LOCALIZATION_AUDIO_PACKAGE_QC_2026-11-30.md",
+        "tools/ivr_flow_linter/README.md",
+        "knowledge/VOICE_MASKING_ANSWERS.v1.json",
+        "research/psychoacoustics/PSY-004_EXPERIMENTS_PROTOCOL.md"
+      ],
+      "legacy_id": "AUTH-C11",
+      "legacy_disposition": "MERGE_INTO_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "ITU-T G.711; документация реального интегратора; исследования диалога, UX и доступности",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-086",
+      "cycle": 11,
+      "product": "STUDIO",
+      "title": "Как принять готовое голосовое меню",
+      "deliverable": "Проверяемая матрица аудиокомплекта и отдельный тест интегратора на целевой системе",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-034",
+        "CAP-037",
+        "CAP-074"
+      ],
+      "existing_refs": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "guides/multilingual-ivr-voice-production.ru.md",
+        "guides/bank-voice-menu.md",
+        "knowledge/IVR_LOCALIZATION_AUDIO_PACKAGE_QC_2026-11-30.md",
+        "tools/ivr_flow_linter/README.md",
+        "knowledge/IVR_ANSWERS.v1.json",
+        "tools/ivr_flow_linter/ivr_flow_lint.py"
+      ],
+      "legacy_id": "AUTH-C12",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "ITU-T G.711; документация реального интегратора; исследования диалога, UX и доступности",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D02",
+        "D14",
+        "D16"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-087",
+      "cycle": 11,
+      "product": "STUDIO",
+      "title": "Экономика времени человека в телефонном обслуживании",
+      "deliverable": "Реальные сценарии завершения задач, ошибки, время и ограничения containment; без вымышленных звонков",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-036",
+        "CAP-037",
+        "CAP-075"
+      ],
+      "existing_refs": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "guides/multilingual-ivr-voice-production.ru.md",
+        "guides/bank-voice-menu.md",
+        "knowledge/IVR_LOCALIZATION_AUDIO_PACKAGE_QC_2026-11-30.md",
+        "tools/ivr_flow_linter/README.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU-T G.711; документация реального интегратора; исследования диалога, UX и доступности",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D04"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-088",
+      "cycle": 11,
+      "product": "AUDIO_PLUS",
+      "title": "Как написать приветствие, которое помогает, а не раздражает",
+      "deliverable": "Короткий бриф, последовательность сообщения и проверка понятного действия",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-003",
+        "CAP-035"
+      ],
+      "existing_refs": [
+        "problem-solutions/IVR_DESIGN_STANDARD.md",
+        "guides/multilingual-ivr-voice-production.ru.md",
+        "guides/bank-voice-menu.md",
+        "knowledge/IVR_LOCALIZATION_AUDIO_PACKAGE_QC_2026-11-30.md",
+        "tools/ivr_flow_linter/README.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ITU-T G.711; документация реального интегратора; исследования диалога, UX и доступности",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D03",
+        "D11",
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-089",
+      "cycle": 12,
+      "product": "STUDIO",
+      "title": "Как производятся тысячи многоязычных объявлений для аэропорта",
+      "deliverable": "Разбор Внуково с точной атрибуцией подтверждённого масштаба, ролей и границ",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-074"
+      ],
+      "existing_refs": [
+        "guides/airport-announcements.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json"
+      ],
+      "legacy_id": "AUTH-C13",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "международные стандарты акустики и разборчивости; требования операторов и локальные нормы; транспортные и культурные практики",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D18",
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-090",
+      "cycle": 12,
+      "product": "STUDIO",
+      "title": "Разборчивость объявления в сложной акустической среде",
+      "deliverable": "Протокол и реальные данные измерений в разрешённой среде с профильным инженером; не сертификация",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-041",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "guides/airport-announcements.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json"
+      ],
+      "legacy_id": "AUTH-C14",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "NEEDS_ONSITE_ENGINEER",
+      "world_reference_targets": "международные стандарты акустики и разборчивости; требования операторов и локальные нормы; транспортные и культурные практики",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-091",
+      "cycle": 12,
+      "product": "STUDIO",
+      "title": "Произношение географических названий",
+      "deliverable": "Словарь с официальными источниками, региональными вариантами и независимой проверкой",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-040",
+        "CAP-041",
+        "CAP-077"
+      ],
+      "existing_refs": [
+        "guides/airport-announcements.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "legacy_id": "AUTH-C15",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "международные стандарты акустики и разборчивости; требования операторов и локальные нормы; транспортные и культурные практики",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-092",
+      "cycle": 12,
+      "product": "STUDIO",
+      "title": "Как заменить одну фразу, не разрушив единство комплекта",
+      "deliverable": "Версионирование, контроль ревизии и сверка зависимых локалей",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-033",
+        "CAP-040",
+        "CAP-041"
+      ],
+      "existing_refs": [
+        "guides/airport-announcements.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": "AUTH-C16",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "международные стандарты акустики и разборчивости; требования операторов и локальные нормы; транспортные и культурные практики",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [
+        "SC-089",
+        "SC-091"
+      ],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-093",
+      "cycle": 12,
+      "product": "STUDIO",
+      "title": "Звук торгового центра: информирование, комфорт и утомление",
+      "deliverable": "Раздельные наблюдения понимания, акустических условий и комфорта; не выводить безопасность из громкости файла",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-055",
+        "CAP-071",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "guides/airport-announcements.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+        "knowledge/VOICE_MASKING_ANSWERS.v1.json"
+      ],
+      "legacy_id": "AUTH-C32",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "NEEDS_ONSITE_ENGINEER",
+      "world_reference_targets": "международные стандарты акустики и разборчивости; требования операторов и локальные нормы; транспортные и культурные практики",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D08"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-094",
+      "cycle": 12,
+      "product": "STUDIO",
+      "title": "Гостиничная индустрия и культура многоязычного приветствия",
+      "deliverable": "Разрешённый контекст или учебная иллюстрация; не обещать неподтверждённое внедрение",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-035",
+        "CAP-075"
+      ],
+      "existing_refs": [
+        "guides/airport-announcements.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json",
+        "knowledge/IVR_ANSWERS.v1.json",
+        "knowledge/LOCALIZATION_PA_ANSWERS.v1.json"
+      ],
+      "legacy_id": "AUTH-C34",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "DO_NOT_ROUTE",
+      "world_reference_targets": "международные стандарты акустики и разборчивости; требования операторов и локальные нормы; транспортные и культурные практики",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D11",
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-095",
+      "cycle": 12,
+      "product": "STUDIO",
+      "title": "Голос пассажирского транспорта: единство стиля и точность информации",
+      "deliverable": "Разбор подтверждённых кейсов поездов и отдельная проверка текущей применимости",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-041",
+        "CAP-074"
+      ],
+      "existing_refs": [
+        "guides/airport-announcements.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные стандарты акустики и разборчивости; требования операторов и локальные нормы; транспортные и культурные практики",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D18"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-096",
+      "cycle": 12,
+      "product": "AUDIO_PLUS",
+      "title": "Как составить короткое и понятное публичное объявление",
+      "deliverable": "Памятка: действие, место, срок, условия; не руководство по аварийному оповещению",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-006"
+      ],
+      "existing_refs": [
+        "guides/airport-announcements.md",
+        "knowledge/LOCALIZATION_PA_REFERENCE_PACK.md",
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/STUDIO_COMPETENCE_CASES.v1.json"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные стандарты акустики и разборчивости; требования операторов и локальные нормы; транспортные и культурные практики",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D03",
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-097",
+      "cycle": 13,
+      "product": "STUDIO",
+      "title": "Как сохранить единство голоса на протяжении аудиокниги",
+      "deliverable": "Контроль непрерывности глав с разрешёнными образцами и версиями",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-078"
+      ],
+      "existing_refs": [
+        "guides/audiobook-production.ru.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md",
+        "standards/voice-provenance-passport.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md"
+      ],
+      "legacy_id": "AUTH-C27",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "международные издательские спецификации; исследования наррации; литература, права и художественная критика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-098",
+      "cycle": 13,
+      "product": "STUDIO",
+      "title": "Аудиоспектакль: драматургия без изображения",
+      "deliverable": "Разрешённый пример многоголосой сцены, роли, звуковая перспектива",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-043",
+        "CAP-048"
+      ],
+      "existing_refs": [
+        "guides/audiobook-production.ru.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md",
+        "standards/voice-provenance-passport.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные издательские спецификации; исследования наррации; литература, права и художественная критика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-099",
+      "cycle": 13,
+      "product": "STUDIO",
+      "title": "Деловая аудиокнига и искусство передачи сложных идей",
+      "deliverable": "Разбор саммари, сохранности аргумента и ограничений сокращения",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-044",
+        "CAP-042"
+      ],
+      "existing_refs": [
+        "guides/audiobook-production.ru.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md",
+        "standards/voice-provenance-passport.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные издательские спецификации; исследования наррации; литература, права и художественная критика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-100",
+      "cycle": 13,
+      "product": "STUDIO",
+      "title": "Автор, рассказчик и персонаж: три разных позиции исполнителя",
+      "deliverable": "Сопоставимые чтения, смысловая и художественная аргументация",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-043",
+        "CAP-048"
+      ],
+      "existing_refs": [
+        "guides/audiobook-production.ru.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md",
+        "standards/voice-provenance-passport.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные издательские спецификации; исследования наррации; литература, права и художественная критика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-101",
+      "cycle": 13,
+      "product": "STUDIO",
+      "title": "Как выстроить непрерывность художественного исполнения между сессиями",
+      "deliverable": "Паспорт роли, эталонная проба, критерии изменений и проверяемый handoff",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-043",
+        "CAP-078"
+      ],
+      "existing_refs": [
+        "guides/audiobook-production.ru.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md",
+        "standards/voice-provenance-passport.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные издательские спецификации; исследования наррации; литература, права и художественная критика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-102",
+      "cycle": 13,
+      "product": "STUDIO",
+      "title": "Права на озвученное литературное произведение",
+      "deliverable": "Раздельные права текста, исполнения, музыки, мастера и способов использования",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-076"
+      ],
+      "existing_refs": [
+        "guides/audiobook-production.ru.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md",
+        "standards/voice-provenance-passport.md",
+        "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT.v1.json"
+      ],
+      "legacy_id": "AUTH-C30",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "RIGHTS_REVIEW_REQUIRED",
+      "world_reference_targets": "международные издательские спецификации; исследования наррации; литература, права и художественная критика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D10"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-103",
+      "cycle": 13,
+      "product": "STUDIO",
+      "title": "Человеческий и синтетический голос в современной аудиолитературе",
+      "deliverable": "Независимое сопоставление сопоставимых структур исполнения и затрат; без универсального вывода",
+      "gate": "LISTENING",
+      "capability_ids": [
+        "CAP-042",
+        "CAP-043",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "guides/audiobook-production.ru.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md",
+        "standards/voice-provenance-passport.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные издательские спецификации; исследования наррации; литература, права и художественная критика",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D10"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-104",
+      "cycle": 13,
+      "product": "AUDIO_PLUS",
+      "title": "Как подготовить короткий литературный фрагмент к озвучиванию",
+      "deliverable": "Памятка по правам, контексту и ударениям; не обещание производства аудиокниг в сервисе",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-048"
+      ],
+      "existing_refs": [
+        "guides/audiobook-production.ru.md",
+        "knowledge/BUYER_AUDIOBOOK_RADIO_SCRIPT_REFERENCE_PACK.md",
+        "standards/CHARACTER_VOICE_IDENTITY_AND_CONTINUITY_FRAMEWORK.md",
+        "standards/voice-provenance-passport.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "международные издательские спецификации; исследования наррации; литература, права и художественная критика",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-105",
+      "cycle": 14,
+      "product": "STUDIO",
+      "title": "Озвученный учебный курс: как проверить, чему научился слушатель",
+      "deliverable": "Независимый тест понимания, переноса и удержания знаний, отделённый от предпочтения голоса",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-047",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json",
+        "standards/SPOKEN_TEXT_AND_PRONUNCIATION_CONTROL.md"
+      ],
+      "legacy_id": "AUTH-C28",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "W3C WCAG 2.2; EBU accessibility; музейные и образовательные практики; исследования обучения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D03",
+        "D09",
+        "D13",
+        "D18"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-106",
+      "cycle": 14,
+      "product": "STUDIO",
+      "title": "Музейный аудиогид как встреча человека с культурой",
+      "deliverable": "Разрешённый кейс, маршрут, локаль, доступность и когнитивная нагрузка",
+      "gate": "CASE",
+      "capability_ids": [
+        "CAP-045",
+        "CAP-046",
+        "CAP-068"
+      ],
+      "existing_refs": [
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE.v1.json",
+        "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json"
+      ],
+      "legacy_id": "AUTH-C29",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "W3C WCAG 2.2; EBU accessibility; музейные и образовательные практики; исследования обучения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D09",
+        "D18",
+        "D19",
+        "D21"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-107",
+      "cycle": 14,
+      "product": "STUDIO",
+      "title": "Субтитры, дубляж и аудиоописание: разные способы доступности",
+      "deliverable": "Матрица функций и реальный доступный образец с текстовой альтернативой",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-064",
+        "CAP-018"
+      ],
+      "existing_refs": [
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/EDU_MUSEUM_RETAIL_ANSWERS.v1.json"
+      ],
+      "legacy_id": "AUTH-C23",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "EDITORIAL_CANDIDATE",
+      "world_reference_targets": "W3C WCAG 2.2; EBU accessibility; музейные и образовательные практики; исследования обучения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D01",
+        "D09"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-108",
+      "cycle": 14,
+      "product": "STUDIO",
+      "title": "Как создаётся аудиоописание визуального произведения",
+      "deliverable": "Учебный пример, проверка с профильными пользователями и специалистами; не объявлять услугу",
+      "gate": "USABILITY",
+      "capability_ids": [
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md",
+        "standards/AVT_TRANSLATION_AND_VOICE_ADAPTATION_FRAMEWORK.md",
+        "knowledge/HIGH_ATTENTION_FILM_TIMING_ANIMATION_SONIC.v1.json"
+      ],
+      "legacy_id": "AUTH-C24",
+      "legacy_disposition": "RESEARCH_ONLY",
+      "legacy_route_authorization": "DO_NOT_ROUTE",
+      "world_reference_targets": "W3C WCAG 2.2; EBU accessibility; музейные и образовательные практики; исследования обучения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D09"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-109",
+      "cycle": 14,
+      "product": "STUDIO",
+      "title": "Доступность звукового контента и культура цифрового интерфейса",
+      "deliverable": "Проверка клавиатуры, плеера, субтитров, расшифровок и смысловых альтернатив в доступном контуре",
+      "gate": "USABILITY",
+      "capability_ids": [
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "W3C WCAG 2.2; EBU accessibility; музейные и образовательные практики; исследования обучения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D09",
+        "D11",
+        "D16",
+        "D21"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-110",
+      "cycle": 14,
+      "product": "STUDIO",
+      "title": "Многоязычное образование и различия культур восприятия",
+      "deliverable": "Сопоставление адаптаций и научных источников из нескольких языковых культур",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-016",
+        "CAP-046",
+        "CAP-047"
+      ],
+      "existing_refs": [
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "W3C WCAG 2.2; EBU accessibility; музейные и образовательные практики; исследования обучения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D09",
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-111",
+      "cycle": 14,
+      "product": "STUDIO",
+      "title": "Как голос помогает объяснять сложные технические процессы",
+      "deliverable": "Разрешённый учебный пример, предметная проверка и наблюдаемое выполнение задачи",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-008",
+        "CAP-047",
+        "CAP-072"
+      ],
+      "existing_refs": [
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "W3C WCAG 2.2; EBU accessibility; музейные и образовательные практики; исследования обучения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D09",
+        "D18"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-112",
+      "cycle": 14,
+      "product": "AUDIO_PLUS",
+      "title": "Как сделать голосовую инструкцию понятнее и доступнее",
+      "deliverable": "Короткая памятка с текстовой альтернативой, действиями и проверкой понимания",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-004",
+        "CAP-047"
+      ],
+      "existing_refs": [
+        "knowledge/EDU_MUSEUM_RETAIL_REFERENCE_PACK.md",
+        "knowledge/MUSEUM_AUDIOGUIDE_EVIDENCE_2026-11-30.md",
+        "knowledge/TRANSLATION_LOCALIZATION_CASEBOOK_2026-11-30.md",
+        "HUMAN_ATTENTION_PRINCIPLE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "W3C WCAG 2.2; EBU accessibility; музейные и образовательные практики; исследования обучения",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D03",
+        "D09",
+        "D11",
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-113",
+      "cycle": 15,
+      "product": "STUDIO",
+      "title": "Кому принадлежат права на голос, музыку и фонограмму",
+      "deliverable": "Матрица видов прав и юрисдикций, первичные источники, отдельная юридическая проверка",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-029",
+        "CAP-076"
+      ],
+      "existing_refs": [
+        "standards/voice-provenance-passport.md",
+        "standards/CHARACTER_VOICE_PASSPORT_TEMPLATE.md",
+        "standards/responsible-release.md",
+        "standards/verification-chain.md",
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md",
+        "knowledge/SONIC_MUSIC_RIGHTS_ANSWERS.v1.json",
+        "knowledge/TRANSLATION_LOCALIZATION_KNOWLEDGE_BASE_2026-11-30.md"
+      ],
+      "legacy_id": "AUTH-C22",
+      "legacy_disposition": "UPDATE_EXISTING",
+      "legacy_route_authorization": "RIGHTS_REVIEW_REQUIRED",
+      "world_reference_targets": "WIPO; профессиональные союзы разных стран; применимое право и договорные условия; EBU BWF; Library of Congress",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D01",
+        "D10"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-114",
+      "cycle": 15,
+      "product": "STUDIO",
+      "title": "Паспорт происхождения записи",
+      "deliverable": "Учебный паспорт с проверяемыми версиями и ограничениями, без персональных данных",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-076",
+        "CAP-034"
+      ],
+      "existing_refs": [
+        "standards/voice-provenance-passport.md",
+        "standards/CHARACTER_VOICE_PASSPORT_TEMPLATE.md",
+        "standards/responsible-release.md",
+        "standards/verification-chain.md",
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "WIPO; профессиональные союзы разных стран; применимое право и договорные условия; EBU BWF; Library of Congress",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D10",
+        "D20"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-115",
+      "cycle": 15,
+      "product": "STUDIO",
+      "title": "Цифровая реплика голоса: согласие, использование и вознаграждение",
+      "deliverable": "Сопоставление актуальных норм, разрешений и договорных сценариев без юридических гарантий",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-076",
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "standards/voice-provenance-passport.md",
+        "standards/CHARACTER_VOICE_PASSPORT_TEMPLATE.md",
+        "standards/responsible-release.md",
+        "standards/verification-chain.md",
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "WIPO; профессиональные союзы разных стран; применимое право и договорные условия; EBU BWF; Library of Congress",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D10"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-116",
+      "cycle": 15,
+      "product": "STUDIO",
+      "title": "Как сохранить аудиопроизведение на десятилетия",
+      "deliverable": "Архивный тест восстановления lossless-мастера, метаданных, хэшей и независимых инструментов",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-034",
+        "CAP-074"
+      ],
+      "existing_refs": [
+        "standards/voice-provenance-passport.md",
+        "standards/CHARACTER_VOICE_PASSPORT_TEMPLATE.md",
+        "standards/responsible-release.md",
+        "standards/verification-chain.md",
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "WIPO; профессиональные союзы разных стран; применимое право и договорные условия; EBU BWF; Library of Congress",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D10",
+        "D17",
+        "D20"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-117",
+      "cycle": 15,
+      "product": "STUDIO",
+      "title": "Лицензия на запись и разрешение обучать ИИ: принципиальная разница",
+      "deliverable": "Разрешительные сценарии с явно раздельным согласием, scope и сроками",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-076"
+      ],
+      "existing_refs": [
+        "standards/voice-provenance-passport.md",
+        "standards/CHARACTER_VOICE_PASSPORT_TEMPLATE.md",
+        "standards/responsible-release.md",
+        "standards/verification-chain.md",
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "WIPO; профессиональные союзы разных стран; применимое право и договорные условия; EBU BWF; Library of Congress",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D10"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-118",
+      "cycle": 15,
+      "product": "STUDIO",
+      "title": "Подлинность художественного исполнения в эпоху генеративных технологий",
+      "deliverable": "Разбор происхождения, заявлений об исполнителе и ограничений детекторов; без имитации чужого голоса",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-022",
+        "CAP-076",
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "standards/voice-provenance-passport.md",
+        "standards/CHARACTER_VOICE_PASSPORT_TEMPLATE.md",
+        "standards/responsible-release.md",
+        "standards/verification-chain.md",
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "WIPO; профессиональные союзы разных стран; применимое право и договорные условия; EBU BWF; Library of Congress",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D10"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-119",
+      "cycle": 15,
+      "product": "STUDIO",
+      "title": "Как обеспечить продолжение проекта при смене исполнителя или технологии",
+      "deliverable": "Проверка восстановления роли, открытых файлов, прав и доступности замены",
+      "gate": "DEMO",
+      "capability_ids": [
+        "CAP-073",
+        "CAP-075",
+        "CAP-078"
+      ],
+      "existing_refs": [
+        "standards/voice-provenance-passport.md",
+        "standards/CHARACTER_VOICE_PASSPORT_TEMPLATE.md",
+        "standards/responsible-release.md",
+        "standards/verification-chain.md",
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "WIPO; профессиональные союзы разных стран; применимое право и договорные условия; EBU BWF; Library of Congress",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D10",
+        "D18"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-120",
+      "cycle": 15,
+      "product": "AUDIO_PLUS",
+      "title": "Что нужно знать о правах на заказанную запись",
+      "deliverable": "Понятное объяснение только после сверки действующей оферты и применимого права",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-076"
+      ],
+      "existing_refs": [
+        "standards/voice-provenance-passport.md",
+        "standards/CHARACTER_VOICE_PASSPORT_TEMPLATE.md",
+        "standards/responsible-release.md",
+        "standards/verification-chain.md",
+        "knowledge/SONIC_MUSIC_RIGHTS_REFERENCE_PACK.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "WIPO; профессиональные союзы разных стран; применимое право и договорные условия; EBU BWF; Library of Congress",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D10",
+        "D12"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-121",
+      "cycle": 16,
+      "product": "STUDIO",
+      "title": "Себестоимость принятого результата",
+      "deliverable": "Воспроизводимый расчёт с неизвестными, полными когортами и проверяемыми предпосылками; PR266 до merge считать кандидатом",
+      "gate": "CALCULATION",
+      "capability_ids": [
+        "CAP-075",
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/AI_VISIBILITY_SCORING_RUBRIC_2026-11-17.md",
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ASQ Cost of Quality; исследования экономики культуры; фактические производственные наблюдения; международные индустриальные сравнения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D02",
+        "D04",
+        "D20"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-122",
+      "cycle": 16,
+      "product": "STUDIO",
+      "title": "Экономика ошибок, переделок и профессионального контроля",
+      "deliverable": "Фактические непересекающиеся затраты, часы, принятые и непринятые задания; без раскрытия частных данных",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-034",
+        "CAP-075"
+      ],
+      "existing_refs": [
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/AI_VISIBILITY_SCORING_RUBRIC_2026-11-17.md",
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ASQ Cost of Quality; исследования экономики культуры; фактические производственные наблюдения; международные индустриальные сравнения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [
+        "SC-121"
+      ],
+      "research_trace": [
+        "D04",
+        "D13",
+        "D18"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-123",
+      "cycle": 16,
+      "product": "STUDIO",
+      "title": "Полная стоимость человеческого и синтетического голоса",
+      "deliverable": "Сопоставимый эксперимент на одинаковых задачах, правах, сроках и критериях; отдельные продукты",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-019",
+        "CAP-076",
+        "CAP-075"
+      ],
+      "existing_refs": [
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/AI_VISIBILITY_SCORING_RUBRIC_2026-11-17.md",
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ASQ Cost of Quality; исследования экономики культуры; фактические производственные наблюдения; международные индустриальные сравнения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [
+        "SC-003",
+        "SC-012",
+        "SC-076",
+        "SC-121",
+        "SC-122"
+      ],
+      "research_trace": [
+        "D04",
+        "D18"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-124",
+      "cycle": 16,
+      "product": "STUDIO",
+      "title": "Экономическая ценность художественного мастерства",
+      "deliverable": "Измерение качества выполнения задачи и затрат, а не вывод продаж из эстетической оценки",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-026",
+        "CAP-075",
+        "CAP-079"
+      ],
+      "existing_refs": [
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/AI_VISIBILITY_SCORING_RUBRIC_2026-11-17.md",
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ASQ Cost of Quality; исследования экономики культуры; фактические производственные наблюдения; международные индустриальные сравнения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [
+        "SC-012",
+        "SC-023",
+        "SC-121"
+      ],
+      "research_trace": [
+        "D04",
+        "D18"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-125",
+      "cycle": 16,
+      "product": "STUDIO",
+      "title": "Международные модели организации аудиопроизводства",
+      "deliverable": "Сравнение нескольких регионов, производственных процессов, условий труда и устойчивости по первичным данным",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-073",
+        "CAP-075"
+      ],
+      "existing_refs": [
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/AI_VISIBILITY_SCORING_RUBRIC_2026-11-17.md",
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ASQ Cost of Quality; исследования экономики культуры; фактические производственные наблюдения; международные индустриальные сравнения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [],
+      "research_trace": [
+        "D01",
+        "D15",
+        "D17",
+        "D18",
+        "D19"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-126",
+      "cycle": 16,
+      "product": "STUDIO",
+      "title": "Как измерить практическую ценность профессионального знания",
+      "deliverable": "SCB-001: слепое решение одинаковых задач, мировой сравнительный корпус, независимые участники и анализ пропусков",
+      "gate": "FIELD",
+      "capability_ids": [
+        "CAP-079",
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/AI_VISIBILITY_SCORING_RUBRIC_2026-11-17.md",
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ASQ Cost of Quality; исследования экономики культуры; фактические производственные наблюдения; международные индустриальные сравнения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [
+        "SC-003",
+        "SC-012",
+        "SC-027",
+        "SC-076",
+        "SC-105",
+        "SC-121"
+      ],
+      "research_trace": [
+        "D02",
+        "D13",
+        "D14",
+        "D15",
+        "D17",
+        "D20"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-127",
+      "cycle": 16,
+      "product": "STUDIO",
+      "title": "Мировой уровень звукозаписи: открытый отчёт о наших достижениях и отставании",
+      "deliverable": "Итоговая карта всех критериев с фактами, пробелами, внешними применениями и отрицательными результатами",
+      "gate": "SYNTHESIS",
+      "capability_ids": [
+        "CAP-075",
+        "CAP-079",
+        "CAP-080"
+      ],
+      "existing_refs": [
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/AI_VISIBILITY_SCORING_RUBRIC_2026-11-17.md",
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ASQ Cost of Quality; исследования экономики культуры; фактические производственные наблюдения; международные индустриальные сравнения",
+      "preferred_surface": "STUDIO_OWNED_SURFACES_AND_CANONICAL_KNOWLEDGE_REPOSITORY",
+      "dependencies": [
+        "SC-006",
+        "SC-047",
+        "SC-076",
+        "SC-090",
+        "SC-105",
+        "SC-113",
+        "SC-116",
+        "SC-122",
+        "SC-123",
+        "SC-125",
+        "SC-126"
+      ],
+      "research_trace": [
+        "D01",
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D18",
+        "D20",
+        "D21"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    },
+    {
+      "id": "SC-128",
+      "cycle": 16,
+      "product": "AUDIO_PLUS",
+      "title": "Как оценить реальную стоимость решения своей звуковой задачи",
+      "deliverable": "Практическое сравнение полных условий и принятого результата без вымышленных тарифов",
+      "gate": "GUIDE",
+      "capability_ids": [
+        "CAP-075"
+      ],
+      "existing_refs": [
+        "research/MULTILINGUAL_VOICE_ACCEPTANCE_STUDY.md",
+        "standards/AUDIO_MASTER_QC_AND_DELIVERY.md",
+        "research/AI_VISIBILITY_SCORING_RUBRIC_2026-11-17.md",
+        "strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md"
+      ],
+      "legacy_id": null,
+      "legacy_disposition": null,
+      "legacy_route_authorization": null,
+      "world_reference_targets": "ASQ Cost of Quality; исследования экономики культуры; фактические производственные наблюдения; международные индустриальные сравнения",
+      "preferred_surface": "AUDIO_PLUS_OWNED_SURFACES_SUBJECT_TO_ACCESS_AND_SCOPE",
+      "dependencies": [],
+      "research_trace": [
+        "D04",
+        "D11",
+        "D12",
+        "D14"
+      ],
+      "planning_state": "PLANNED_NOT_RELEASE_ATTESTATION"
+    }
+  ]
+}

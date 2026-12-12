@@ -14,7 +14,7 @@ related: [AGENTS.md, FACT-METHOD.md, strategy/EXPERT_KNOWLEDGE_INFRASTRUCTURE.md
 ## Рабочие материалы
 
 1. [AUTH-001 — отраслевой атлас](AUTH-001_INDUSTRY_EVIDENCE_ATLAS.md): 18 сегментов, публичные примеры, границы доказательства.
-2. [AUTH-002 — 35 самостоятельных направлений](AUTH-002_CONTENT_BACKLOG.md) и [машиночитаемые записи](data/authority_content_plan.v1.json): идеи — **не подтверждённая частотность поисковых запросов**.
+2. **Текущий план исполнения:** [контракт SEO-AID-001/PUB-128](../../strategy/SOURCE_CRITERION_PUBLICATION_CONTRACT.md) и [128 единиц, версия 2](data/authority_content_plan.v2.json). Сохраняет все 35 прежних тем с исходными ограничениями, связывает 80 компетенций и 21 основание исследований. Проверка: `python tools/check_source_criterion_plan.py`; план не удостоверяет публикации. [AUTH-002 — исторические 35 направлений](AUTH-002_CONTENT_BACKLOG.md) и [версия 1](data/authority_content_plan.v1.json): идеи — **не подтверждённая частотность поисковых запросов**.
 3. [AUTH-003 — 25 заготовок Q&A](AUTH-003_READY_FAQ_DRAFTS.md): текст для экспертного ревью, не опубликованный FAQ.
 4. [AUTH-004 — 5 производственных playbook](AUTH-004_PRODUCTION_PLAYBOOKS.md): IVR, локализация, пассажирские объявления, рекламный микс, длинные форматы.
 
