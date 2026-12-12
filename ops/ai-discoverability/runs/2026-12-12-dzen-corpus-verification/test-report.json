@@ -54,5 +54,12 @@
     "No claim of independently verified retrieval time or complete source-page provenance.",
     "No claim that videos or shorts have transcripts or that the relative age conflict is resolved.",
     "No public publication, deployment, full corpus copy, or independent professional review was performed."
+  ],
+  "remediation_history": [
+    {
+      "head": "6bd6109435c97e94ae4adca3072cdad84fe0e285",
+      "status": "repo_integrity_frontmatter_failure",
+      "detail": "The first repo-integrity run failed at the hand-authored Markdown frontmatter check. After adding frontmatter to the new research note, the local gate identified existing evidence/E-2026-091.md as missing frontmatter. Only required metadata was added to E-2026-091.md; its factual body was unchanged. The naming-gate run passed on the first head."
+    }
   ]
 }

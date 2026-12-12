@@ -32,7 +32,12 @@
     {
       "step": 6,
       "action": "Run local contract validation, unit tests and required GitHub CI on the exact candidate; merge only if required checks pass and no blocking issue remains.",
-      "result": "local_contract_validation_and_11_contract_tests_passed; GitHub_CI_pending"
+      "result": "local_contract_validation_and_11_contract_tests_passed; first_repo_integrity_run_found_missing_markdown_frontmatter; naming_gate_passed"
+    },
+    {
+      "step": 7,
+      "action": "Add required metadata frontmatter to existing evidence/E-2026-091.md after the repository-wide integrity gate identifies it as missing; preserve its factual body unchanged.",
+      "result": "frontmatter_only_added; local_and_github_checks_to_rerun"
     }
   ],
   "outputs": [
@@ -41,6 +46,7 @@
     "ops/ai-discoverability/runs/2026-12-12-dzen-corpus-verification/assessment.json",
     "ops/ai-discoverability/runs/2026-12-12-dzen-corpus-verification/plan.json",
     "ops/ai-discoverability/runs/2026-12-12-dzen-corpus-verification/test-report.json",
-    "ops/ai-discoverability/runs/2026-12-12-dzen-corpus-verification/decision-log.json"
+    "ops/ai-discoverability/runs/2026-12-12-dzen-corpus-verification/decision-log.json",
+    "evidence/E-2026-091.md"
   ]
 }

@@ -1,3 +1,14 @@
+---
+type: research_report
+date: 2026-12-12
+lang: en
+status: partial_checksum_and_source_provenance_open
+related:
+  - ops/ai-discoverability/WORK_QUEUE.json
+  - ops/ai-discoverability/AGENT_CONTRACT.json
+  - research/RELAY_DZEN_CORPUS_TASK_STATUS_2026-11-26.md
+---
+
 # AI-DISC-2026-008: pinned Dzen archive recheck (2026-12-12)
 
 ## Scope and source identity
