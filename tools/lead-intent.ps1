@@ -11,6 +11,21 @@ param(
 )
 $ErrorActionPreference = 'Continue'
 
+function Read-LegacyScan([string]$Path) {
+    $data = Get-Content -LiteralPath $Path -Raw -Encoding UTF8 -ErrorAction Stop | ConvertFrom-Json -ErrorAction Stop
+    if ($null -eq $data) { throw 'Missing scan object' }
+    if ($data.editorial_research_only -eq $true -or ([string]$data.schema -like 'kg-editorial-research-*')) {
+        throw 'EDITORIAL_RESEARCH_ONLY: commercial intake forbidden'
+    }
+    return $data
+}
+# Reject explicitly supplied editorial observations before touching any
+# Windows production paths, enrichment, queues or notification code.
+if ($Scan) {
+    try { $scanData = Read-LegacyScan $Scan }
+    catch { Write-Error $_.Exception.Message; exit 2 }
+}
+
 $repo = 'F:\Pill\tmp\opencode\sonic-repo'
 $tgDir = 'F:\Pill\tmp\opencode\tg'
 $toolsDir = Join-Path $repo 'tools'
@@ -18,14 +33,18 @@ $todayMark = Get-Date -Format 'yyyy-MM-dd'
 $intelDir = Join-Path $repo 'reports\intel'
 $outreachDir = Join-Path $repo 'reports\outreach'
 $leadsDir = Join-Path $tgDir 'leads'
-foreach ($d in @($intelDir, $outreachDir, $leadsDir)) { if (-not (Test-Path $d)) { New-Item -ItemType Directory -Path $d -Force | Out-Null } }
+
 
 if (-not $Scan) {
     $scanJson = Get-ChildItem (Join-Path $tgDir 'scan') -Filter '*.json' -ErrorAction SilentlyContinue | Sort-Object Name -Descending | Select-Object -First 1
     if (-not $scanJson) { Write-Output 'NO_SCAN'; exit 1 }
     $Scan = $scanJson.FullName
 }
-$scanData = Get-Content $Scan -Raw -Encoding UTF8 | ConvertFrom-Json
+if ($null -eq $scanData) {
+    try { $scanData = Read-LegacyScan $Scan }
+    catch { Write-Error $_.Exception.Message; exit 2 }
+}
+foreach ($d in @($intelDir, $outreachDir, $leadsDir)) { if (-not (Test-Path $d)) { New-Item -ItemType Directory -Path $d -Force | Out-Null } }
 $tt = Get-Content (Join-Path $toolsDir 'intent-templates.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 
 function Count-Hits([string]$text, [object]$kws) {
