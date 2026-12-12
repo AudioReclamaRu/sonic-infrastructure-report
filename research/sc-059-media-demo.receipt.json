@@ -1,0 +1,55 @@
+{
+  "schema": "sc-059/synthetic-media-demo/1",
+  "classification": "SYNTHETIC_DIGITAL_MEASUREMENT",
+  "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers",
+  "files": [
+    {
+      "file": "control.mov",
+      "sha256": "d984afa0c2c86fc56fd4e7c7de294d52d756df23df36937ffd399cf6bfc25eae",
+      "video_frames": 150,
+      "audio_samples": 288000,
+      "picture_event_frames": [
+        10,
+        75,
+        140
+      ],
+      "audio_event_samples": [
+        19200,
+        144000,
+        268800
+      ],
+      "residual_us": [
+        0,
+        0,
+        0
+      ],
+      "decoded_contiguous_pts_verified": true
+    },
+    {
+      "file": "middle_late.mov",
+      "sha256": "7e60343bea6313d067afd50238cd29673eda683a65e235afe8643193337a2003",
+      "video_frames": 150,
+      "audio_samples": 288000,
+      "picture_event_frames": [
+        10,
+        75,
+        140
+      ],
+      "audio_event_samples": [
+        19200,
+        148800,
+        268800
+      ],
+      "residual_us": [
+        0,
+        100000,
+        0
+      ],
+      "decoded_contiguous_pts_verified": true
+    }
+  ],
+  "human_listening_trial": "NOT_EXECUTED",
+  "playback_device_latency": "NOT_MEASURED",
+  "production_release": "NOT_AUTHORIZED"
+}
