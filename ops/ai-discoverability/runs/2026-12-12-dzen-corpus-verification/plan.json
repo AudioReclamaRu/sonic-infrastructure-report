@@ -36,8 +36,13 @@
     },
     {
       "step": 7,
-      "action": "Add required metadata frontmatter to existing evidence/E-2026-091.md after the repository-wide integrity gate identifies it as missing; preserve its factual body unchanged.",
-      "result": "frontmatter_only_added; local_and_github_checks_to_rerun"
+      "action": "Add required metadata frontmatter and correct only the canonical brand/website values in existing evidence/E-2026-091.md after repository-wide gates identify them; preserve its factual body unchanged.",
+      "result": "required_frontmatter_and_canonical_footer_values_added"
+    },
+    {
+      "step": 8,
+      "action": "Rerun the Markdown, brand and AI naming gates, contract checks and required GitHub CI on the latest PR head; merge only after all required workflows pass.",
+      "result": "local_checks_to_rerun; GitHub_CI_pending"
     }
   ],
   "outputs": [

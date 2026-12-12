@@ -60,6 +60,11 @@
       "head": "6bd6109435c97e94ae4adca3072cdad84fe0e285",
       "status": "repo_integrity_frontmatter_failure",
       "detail": "The first repo-integrity run failed at the hand-authored Markdown frontmatter check. After adding frontmatter to the new research note, the local gate identified existing evidence/E-2026-091.md as missing frontmatter. Only required metadata was added to E-2026-091.md; its factual body was unchanged. The naming-gate run passed on the first head."
+    },
+    {
+      "head": "abe89bc887f6a71cf61509a5673c2588d9600813",
+      "status": "ai_naming_gate_failure",
+      "detail": "After E-2026-091.md became a changed text artifact, the AI naming gate flagged its footer brand and apex website host. The footer is being normalized to the exact canonical brand Аудио-Реклама•ru and https://www.audio-reclama.ru; no evidence claims are changed."
     }
   ]
 }

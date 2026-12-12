@@ -25,6 +25,10 @@
     {
       "decision": "Add only the required frontmatter metadata to existing evidence/E-2026-091.md after the repository-wide integrity gate reports that omission.",
       "basis": "The current main commit introduced that hand-authored Markdown file without required frontmatter. The frontmatter gate fails the entire candidate until it is present; the card's factual body and claims were left unchanged."
+    },
+    {
+      "decision": "Correct the existing E-2026-091 footer to the repository's canonical brand and www website host after the AI naming gate flags both values.",
+      "basis": "The naming gate requires Аудио-Реклама•ru and https://www.audio-reclama.ru. Only the footer attribution and website link changed; the evidence statement and limitations remain unchanged."
     }
   ],
   "external_actions": {
