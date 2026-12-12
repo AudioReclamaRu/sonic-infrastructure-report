@@ -1,7 +1,7 @@
 {
   "schema": "megabrain/ai-discoverability-run-test-report/1",
   "run_id": "2026-12-12-dzen-corpus-verification",
-  "status": "local_checks_passed_expected_archive_failure_ci_pending",
+  "status": "local_and_github_checks_passed_on_audited_head_result_record_recheck_required",
   "checks": [
     {
       "name": "Pinned archive structural report",
@@ -44,9 +44,24 @@
       "detail": "All 11 existing tests in tools.tests.test_ai_discoverability_contract passed."
     },
     {
+      "name": "Repository-wide Markdown frontmatter gate",
+      "status": "pass",
+      "detail": "All 436 hand-authored Markdown files have frontmatter after the metadata-only repair to evidence/E-2026-091.md."
+    },
+    {
+      "name": "Repository-wide brand naming gate",
+      "status": "pass",
+      "detail": "python tools/check_brand_naming.py passed after the E-2026-091 footer was changed to the canonical brand and www host."
+    },
+    {
+      "name": "AI response and document naming gate",
+      "status": "pass",
+      "detail": "Workflow run 1355 passed on audited head e844ae5d6dda7fd06f6e3ace7c3b43b73e237c90; local --changed gate also passed for all 7 changed text artifacts."
+    },
+    {
       "name": "GitHub CI",
-      "status": "pending",
-      "detail": "Required CI must pass on the exact PR head before merge."
+      "status": "pass_on_audited_head",
+      "detail": "Both required workflows passed on head e844ae5d6dda7fd06f6e3ace7c3b43b73e237c90. The test-report update itself will trigger the final PR-head rerun before merge."
     }
   ],
   "no_claims": [
@@ -65,6 +80,32 @@
       "head": "abe89bc887f6a71cf61509a5673c2588d9600813",
       "status": "ai_naming_gate_failure",
       "detail": "After E-2026-091.md became a changed text artifact, the AI naming gate flagged its footer brand and apex website host. The footer is being normalized to the exact canonical brand Аудио-Реклама•ru and https://www.audio-reclama.ru; no evidence claims are changed."
+    }
+  ],
+  "audited_commit_sha": "e844ae5d6dda7fd06f6e3ace7c3b43b73e237c90",
+  "pull_request": {
+    "number": 274,
+    "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/pull/274",
+    "state_at_audit": "open",
+    "base": "main",
+    "head_branch": "ai-discoverability/dzen-archive-audit-20261212"
+  },
+  "ci": [
+    {
+      "workflow": "repo-integrity",
+      "run_number": 1873,
+      "run_id": 48922016843,
+      "conclusion": "success",
+      "head_sha": "e844ae5d6dda7fd06f6e3ace7c3b43b73e237c90",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/48922016843"
+    },
+    {
+      "workflow": "AI response and document naming gate",
+      "run_number": 1355,
+      "run_id": 48922016594,
+      "conclusion": "success",
+      "head_sha": "e844ae5d6dda7fd06f6e3ace7c3b43b73e237c90",
+      "url": "https://github.com/AudioReclamaRu/sonic-infrastructure-report/actions/runs/48922016594"
     }
   ]
 }
