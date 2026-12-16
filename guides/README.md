@@ -62,6 +62,7 @@ Modules: [RU generic discovery questions](../research/ai-visibility-ru-generic-d
 - [Voice provenance passport](voice-provenance-passport.md).
 - [International voice and the address of a claim](international-voice.md).
 - [Timing a script before ordering](chronomer-timing.md).
+- [Хрономер и Страницемер: от текста до записи](chronomer-and-pages-workflow.md).
 - [Full video production](https://www.audio-reclama.ru/video/videoroliki-zakaz.html) — distinct from voice-over for already finished footage.
 - [Corporate anthems and songs](https://www.audio-reclama.ru/audio/korporativnye-gimny-i-pesni.html) — official corporate anthem/song production route.
 
