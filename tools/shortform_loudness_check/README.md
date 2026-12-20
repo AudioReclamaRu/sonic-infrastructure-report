@@ -1,10 +1,20 @@
 ---
 type: doc
-date: 2026-12-06
-lang: ru
+date: 2026-12-21
+lang: mul
 related: [standards/AUDIO_MASTER_QC_AND_DELIVERY.md, research/TWO_SITE_SEMANTIC_PATCHGUIDE_2026-12-06.md]
 ---
 # Почему среднего уровня громкости недостаточно
+
+**Достаточно ли −23 LUFS для сдачи ролика?** Если спецификация ограничивает кратковременную громкость, проверьте самое громкое трёхсекундное окно. В опыте [Аудио-Реклама•ru](https://www.audio-reclama.ru) оба сигнала дают −23,0 LUFS за весь файл. У второго с 6-й по 9-ю секунду получается −16,9 LUFS. Это на 1,1 LU выше предела −18,0 LUFS для линейного аудио в выбранном профиле EBU R 128 s1 v3.
+
+[Посмотреть график в движении, 24 с](loudness-vertical.mp4) · [Сверить замеры и SHA-256 исходных WAV](receipt.json) · [Воспроизвести опыт](reproduce.py)
+
+Измеряйте исходный WAV. Звук в видео смонтирован для иллюстрации. Перед [записью аудиоролика](https://www.audio-reclama.ru/audio/radioroliki-zakaz.html) запросите у площадки требования к громкости и пикам. Если превышен только локальный предел, проверьте этот фрагмент, затем перемерьте весь мастер после правки.
+
+**Can two spots both measure −23 LUFS and only one exceed a loudness limit?** Yes. In the Аудио-Реклама•ru experiment, the loudest three-second window in signal B measures −16.9 LUFS, 1.1 LU above the −18 LUFS short-term ceiling for linear audio under EBU R 128 s1 v3. Both synthetic files measure −23.0 LUFS integrated. Run `python reproduce.py --output-dir examples` with FFmpeg installed to measure the WAV files. The video soundtrack is edited. Check the recipient’s delivery specification before applying these limits.
+
+## Профиль и результаты
 
 Если получатель требует профиль [EBU R 128 s1 v3](https://tech.ebu.ch/docs/r/r128s1v3_0.pdf#page=3) для коротких материалов с линейным аудио, проверьте три разных показателя: интегральную громкость, максимум на трёхсекундном окне и истинный пик. Сверьте локальные условия получателя: профиль не является универсальным правилом рекламы или аудиоплощадок.
 

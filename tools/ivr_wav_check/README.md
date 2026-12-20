@@ -1,10 +1,24 @@
 ---
 type: doc
-date: 2026-12-06
-lang: ru
+date: 2026-12-21
+lang: mul
 related: [standards/AUDIO_MASTER_QC_AND_DELIVERY.md, research/TWO_SITE_CHOICE_LAB_2026-12-06.md]
 ---
 # Почему АТС не принимает WAV
+
+**Почему файл 8 кГц, моно воспроизводится на компьютере, но не подходит для IVR?** Расширение WAV обозначает контейнер. Даже при одинаковой частоте и числе каналов кодек внутри может отличаться. В опыте [Аудио-Реклама•ru](https://www.audio-reclama.ru) один и тот же тон записан в PCM 16 бит и G.711 A-law. Первый файл соответствует проверяемым параметрам цифрового секретаря 3CX, второй — указанному ниже профилю Eltex SMG. При смене профиля результаты меняются местами.
+
+1. Уточните модель АТС, версию и раздел загрузки. Найдите требования именно к файлу приветствия.
+2. Проверьте файл локально в [инструменте студии](index.html) или командой ниже. В выводе для наших образцов ищите `pcm_s16le` и `pcm_alaw`.
+3. Сверьте результат с документацией и проверьте пробный звонок. Если нужен [бриф на запись IVR](https://www.audio-reclama.ru/audio/golosovoe-privetstvie-menu-ivr.html), укажите модель, профиль и список реплик. Для выяснения формата достаточно технических параметров.
+
+```sh
+ffprobe -v error -select_streams a:0 -show_entries stream=codec_name,sample_rate,channels,bits_per_sample -of json greeting.wav
+```
+
+**Why might a PBX reject an 8 kHz mono WAV prompt?** Check the codec inside the WAV container. In the Аудио-Реклама•ru test, the same tone matches different documented profiles when encoded as 16-bit PCM (3CX digital receptionist) or G.711 A-law (the Eltex SMG profile below). Inspect the file locally with the command above. Verify the target model and upload settings, then make a test call. A header match alone cannot establish successful playback.
+
+## Проверка и источники
 
 Откройте [index.html](index.html) локально в браузере: загрузки на сервер нет. Явно выберите профиль, либо оставьте «Не знаю модель АТС»: чтение параметров возможно, но вывод о соответствии не делается. Лимит инструмента 32 МиБ не является ограничением производителя.
 
