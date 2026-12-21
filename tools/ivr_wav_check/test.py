@@ -42,11 +42,31 @@ with sync_playwright() as pw:
             pcm,alaw=decode('pcm.wav'),decode('alaw.wav')
             correlation=sum(x*y for x,y in zip(pcm,alaw))/math.sqrt(sum(x*x for x in pcm)*sum(y*y for y in alaw))
             assert correlation > .99, correlation
+            # Keep the same bytes but change the name and MIME type.
+            src.select_option('cx')
+            p.locator('#file').set_input_files(dict(name='private-name.mp3',mimeType='audio/mpeg',buffer=(Path(d)/'alaw.wav').read_bytes()))
+            p.wait_for_function("document.querySelector('#result').dataset.name==='check'")
+            assert status()=='mismatch'
+            report=p.locator('#report').input_value()
+            assert 'private-name' not in report and '0.400' in report and 'A-law' in report
+            p.locator('#listen').click()
+            p.locator('#player').evaluate('async a => { a.muted=true; await a.play(); a.pause() }')
+            with p.expect_download() as info:
+                p.locator('#save').click()
+            assert info.value.suggested_filename=='ivr-pcm16-8000.wav'
+            copy=Path(d)/'copy.wav'
+            info.value.save_as(copy)
+            assert decode('copy.wav')==alaw
+            p.locator('#file').set_input_files(copy)
+            p.wait_for_function("document.querySelector('#result').dataset.status==='match'")
+            assert p.locator('#player').is_hidden()
+            assert p.locator('#result').get_attribute('data-name')==''
             bad=Path(d)/'truncated.wav'
             bad.write_bytes(dest.read_bytes()[:-2])
             p.locator('#file').set_input_files(bad)
             p.wait_for_function("document.querySelector('#result').dataset.status==='invalid'")
             assert 'длиной' in p.locator('#result').inner_text()
+            assert p.locator('#save').is_hidden() and not p.locator('#report').input_value()
             p.locator('#file').set_input_files(dict(name='fake.wav',mimeType='audio/wav',buffer=b'Random file'))
             p.wait_for_function("document.querySelector('#result').innerText.includes('не поддерживаемый')")
             p.locator('#file').set_input_files(dict(name='too-big.wav',mimeType='audio/wav',buffer=bytes(32*1024*1024+1)))
