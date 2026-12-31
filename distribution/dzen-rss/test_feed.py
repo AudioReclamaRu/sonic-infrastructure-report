@@ -1,12 +1,12 @@
 import tempfile, unittest, xml.etree.ElementTree as ET
 from pathlib import Path
-from feed import export, DRAFT
+from feed import export, DRAFT, READY
 P=Path(__file__).resolve().parent/'source'/'lord-2027'
 NS={'content':'http://purl.org/rss/1.0/modules/content/'}
 class FeedTests(unittest.TestCase):
  def test_fixture_keeps_article_links_images_and_stable_guid(self):
   with tempfile.TemporaryDirectory() as td:
-   out=Path(td); r=export(P,out,'https://kg.example.invalid',fixture=True)
+   out=Path(td); r=export(P,out,'https://kg.example.invalid',fixture=True,release_state=READY)
    self.assertEqual(r['article_links'],134); self.assertEqual(r['article_images'],4)
    tree=ET.parse(out/'rss.xml'); it=tree.find('./channel/item')
    self.assertEqual(it.find('guid').text,'urn:kg:lord-2027'); self.assertFalse(it.find('guid').attrib.get('isPermaLink')=='true')
@@ -17,6 +17,11 @@ class FeedTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as td:
    for origin in ('https://kg.example.invalid','https://kg.example.com'):
     with self.assertRaises(ValueError): export(P,Path(td),origin,fixture=False,release_state=DRAFT)
+ def test_export_explicit_draft_does_not_leak(self):
+  with tempfile.TemporaryDirectory() as td:
+   root=Path(td); r=export(P,root,'https://kg.example.invalid',fixture=True,release_state=DRAFT)
+   self.assertEqual(r['item_count'],0)
+   self.assertFalse((root/'articles/lord-2027').exists())
  def test_bad_lock_does_not_export(self):
   with tempfile.TemporaryDirectory() as td:
    with self.assertRaises((FileNotFoundError,ValueError)): export(Path(td),Path(td)/'out','https://kg.example.invalid',fixture=True)

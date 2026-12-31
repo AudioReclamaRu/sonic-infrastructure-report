@@ -88,9 +88,9 @@ def export(source,out,origin,fixture=False,release_state=DRAFT):
  m=re.search(r'<body(?:\s[^>]*)?>(.*?)</body>',html,re.S|re.I)
  if not m:raise ValueError('Body missing')
  assets=tuple((name,(source/name).read_bytes()) for name in lock['content_hashes'] if re.search(r'\.(?:png|jpg|jpeg)$',name,re.I))
- a=Article('lord-2027',lock['title'],m.group(1),assets,'2026-12-31T12:00:00+03:00',READY)
+ a=Article('lord-2027',lock['title'],m.group(1),assets,'2026-12-31T12:00:00+03:00',release_state)
  return build_feed([a],out,origin,fixture=True)
 
 if __name__=='__main__':
  import argparse
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('source',type=Path);p.add_argument('output',type=Path);a=p.parse_args();print(json.dumps(export(a.source,a.output,'https://kg.example.invalid',fixture=True),ensure_ascii=False))
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('source',type=Path);p.add_argument('output',type=Path);a=p.parse_args();print(json.dumps(export(a.source,a.output,'https://kg.example.invalid',fixture=True,release_state=READY),ensure_ascii=False))
