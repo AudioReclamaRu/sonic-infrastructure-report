@@ -1,0 +1,14 @@
+{
+  "revision": "R17.1-source",
+  "title": "Звук, которому доверяют",
+  "content_hashes": {
+    "Dzen-LORD-2027-R17.md": "e4e6f58288177007b6a1044bfeef58da656cc31956b8e8e6dfa62e9ecdc828dd",
+    "Dzen-LORD-2027-R17-editor.html": "607699a7ea540877f8945f1b8e59897ba0010c5da9a2274798c6186013febb8a",
+    "cover.jpg": "ce812f36483449c84ab45219a145ce3a2f207e28900de500205b46b709cddd6c",
+    "01-three-ways.png": "bb1182fec63e47bd099f03e8aece7a11e776ceff9b049822e2cd645bbe14cbb4",
+    "02-one-change.png": "7ac43ea7d144b0c50b6eea657d829207e342a0f61e98260b1945e2519a81556a",
+    "03-client-kit.png": "71536d7e77ffdd54e641143656257ba466731649ed04f9cf45c1d81e90f05fa3"
+  },
+  "state": "R17 accepted content; exact root URL normalized for canonical naming gate; independent Dzen ingestion not verified",
+  "rule": "No change to editorial copy, illustrations, or links beyond canonical root slash; no live release until receiver verified."
+}
