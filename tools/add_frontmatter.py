@@ -45,6 +45,11 @@ import subprocess
 import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+UTF8_BOM = b'\xef\xbb\xbf'
+
+
+class FrontmatterError(Exception):
+    """Raised when the tool cannot inventory files or apply a safe write."""
 
 # generated layers: never touched
 SKIP_DIRS = ('reports/', 'state/', 'feed/')
@@ -85,11 +90,19 @@ DATE_RE = re.compile(r'(\d{4}-\d{2}-\d{2})')
 
 
 def _git(*args):
+    cmd = ' '.join(args)
     try:
-        return subprocess.run(['git'] + list(args), cwd=REPO, capture_output=True,
-                              text=True, timeout=60).stdout
-    except (OSError, subprocess.SubprocessError):
-        return ''
+        proc = subprocess.run(['git'] + list(args), cwd=REPO, capture_output=True,
+                              text=True, timeout=60)
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise FrontmatterError('git %s could not be run: %s' % (cmd, exc)) from exc
+    if proc.returncode != 0:
+        detail = (proc.stderr or proc.stdout or '').strip()
+        msg = 'git %s failed with exit %d' % (cmd, proc.returncode)
+        if detail:
+            msg += ': ' + detail
+        raise FrontmatterError(msg)
+    return proc.stdout
 
 
 def tracked_md():
@@ -102,9 +115,18 @@ def tracked_md():
     return files
 
 
-def _read(rel):
-    with open(os.path.join(REPO, rel), 'r', encoding='utf-8') as f:
+def _read_bytes(rel):
+    with open(os.path.join(REPO, rel), 'rb') as f:
         return f.read()
+
+
+def _read(rel):
+    # Universal newlines are fine for scanning/parsing; writes use raw bytes.
+    return _read_bytes(rel).decode('utf-8').replace('\r\n', '\n').replace('\r', '\n')
+
+
+def _newline_for(raw):
+    return b'\r\n' if b'\r\n' in raw else b'\n'
 
 
 def _git_date(rel):
@@ -201,16 +223,35 @@ def main():
                     help='exit 1 if any hand-authored .md lacks frontmatter')
     a = ap.parse_args()
 
-    files = tracked_md()
+    try:
+        files = tracked_md()
+    except FrontmatterError as exc:
+        print('ERROR: could not obtain the list of tracked .md files from git: %s'
+              % exc, file=sys.stderr)
+        return 1
+
+    # --check is the CI gate for a corpus that is known to contain hundreds of
+    # hand-authored markdown files. An empty scan is not evidence that every
+    # file has frontmatter: it is indistinguishable from a broken inventory
+    # and previously printed a false OK.
+    if a.check and not files:
+        print('ERROR: git listed no hand-authored .md files; --check refuses '
+              'an empty scan', file=sys.stderr)
+        return 1
+
     todo, notes_all, done = [], [], 0
-    for rel in files:
-        text = _read(rel)
-        if FM_RE.match(text):
-            done += 1
-            continue
-        fm, notes = decide(rel, text)
-        todo.append((rel, fm, notes))
-        notes_all.extend(notes)
+    try:
+        for rel in files:
+            text = _read(rel)
+            if FM_RE.match(text):
+                done += 1
+                continue
+            fm, notes = decide(rel, text)
+            todo.append((rel, fm, notes))
+            notes_all.extend(notes)
+    except FrontmatterError as exc:
+        print('ERROR: %s' % exc, file=sys.stderr)
+        return 1
     print('scanned %d hand-authored .md | already has frontmatter: %d | needs: %d'
           % (len(files), done, len(todo)))
 
@@ -233,10 +274,16 @@ def main():
 
     for rel, fm, _ in todo:
         p = os.path.join(REPO, rel)
-        nl = '\r\n' if _read(rel).count('\r\n') > 0 else '\n'
-        text = _read(rel)
-        with open(p, 'w', encoding='utf-8', newline='') as f:
-            f.write(fm.replace('\n', nl) + text)
+        raw = _read_bytes(rel)
+        nl = _newline_for(raw)
+        bom = b''
+        body = raw
+        if raw.startswith(UTF8_BOM):
+            bom = UTF8_BOM
+            body = raw[len(UTF8_BOM):]
+        fm_bytes = fm.replace('\n', nl.decode('ascii')).encode('utf-8')
+        with open(p, 'wb') as f:
+            f.write(bom + fm_bytes + body)
     print('applied frontmatter to %d files' % len(todo))
     return 0
 
